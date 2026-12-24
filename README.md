@@ -44,6 +44,7 @@ The site is two static files, with no build step and no server code:
 ```json
 {
   "updated": "2026-12-24",
+  "last_added": "2026-12-24T18:09:24-05:00",
   "contact_email": "canadiancyberincidents@gmail.com",
   "coverage_note": "Text shown in the footer about coverage and its limits.",
   "incidents": [
@@ -73,6 +74,8 @@ The site is two static files, with no build step and no server code:
 
 Field rules:
 
+- `updated`: the date the list was last checked (Toronto time).
+- `last_added`: the date and time new entries were last added, in ISO 8601 with the Toronto UTC offset. The site shows this as "Last updated".
 - `date`: `YYYY-MM-DD`. If only the month is known, use the 15th and add `"approx": 1`.
 - `status` for incidents: `confirmed`, `affects`, `update` or `notice`. Claims always use `claimed`.
 - `sector` for incidents: one of Government, Municipal, Health, Education, Retail, Finance, Insurance, Telecom, Technology, Utilities, Energy, Manufacturing, Transportation, Media, Legal, Professional services, Justice, Social services, Non-profit, Hospitality, Agriculture, Construction, Mining, Politics or Other.
