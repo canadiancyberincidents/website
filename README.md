@@ -92,7 +92,7 @@ Reddit is watched for early leads only. Nothing is added from Reddit, or from a 
 `index.html` fetches `incidents.json`, so open it through a local web server rather than straight from disk:
 
 ```sh
-git clone https://github.com/<owner>/website.git
+git clone https://github.com/canadiancyberincidents/website.git
 cd website
 python3 -m http.server 8000
 ```
