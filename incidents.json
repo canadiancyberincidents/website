@@ -4,6 +4,40 @@
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
   {
+   "date": "2026-12-23",
+   "org": "IKEA Canada",
+   "title": "IKEA Canada customer details taken in reviews-vendor breach",
+   "summary": "Affects people who reviewed products in 2024 or earlier: names, emails and order details; no sign passwords or payment data were taken.",
+   "sector": "Retail",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/23/ikea-canada-warns-customers-of-data-breach-involving-product-reviews/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "org": "Government of Alberta",
+   "title": "Alberta to notify affected residents in early January; about 100 services taken offline",
+   "summary": "Officials say the stolen data, a mix of real and fake records, is being downloaded online; some services are already restored.",
+   "sector": "Government",
+   "province": "AB",
+   "status": "update",
+   "sources": [
+    {
+     "name": "The Canadian Press via Yahoo Finance",
+     "url": "https://ca.finance.yahoo.com/news/officials-albertans-affected-massive-cyberattack-202235295.html"
+    },
+    {
+     "name": "Today in BC",
+     "url": "https://todayinbc.com/2026/12/23/alberta-government-works-to-enhance-security-for-online-systems/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-22",
    "org": "Government of Alberta",
    "title": "Alberta takes some government systems and websites offline for security upgrades after cyberattack",
@@ -15,6 +49,25 @@
     {
      "name": "CTV News",
      "url": "https://www.ctvnews.ca/edmonton/article/some-alberta-government-systems-websites-offline-for-upgrades-after-cyberattack/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "org": "City of Sault Ste. Marie",
+   "title": "Ransomware attack hits Sault Ste. Marie online property tax service",
+   "summary": "Personal data in old web server logs was taken and attackers threaten to publish it; the service is offline.",
+   "sector": "Municipal",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "City of Sault Ste. Marie",
+     "url": "https://saultstemarie.ca/city-takes-immediate-action-following-cybersecurity-incident/"
+    },
+    {
+     "name": "BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/23/ransomware-attack-forces-city-of-sault-ste-marie-to-take-online-property-tax-service-offline/"
     }
    ]
   },
@@ -39,6 +92,25 @@
   },
   {
    "date": "2026-12-19",
+   "org": "Sleep Country Canada",
+   "title": "Sleep Country tells customers personal information was copied",
+   "summary": "An outsider reached some systems on Nov. 28; the number of people affected is not disclosed.",
+   "sector": "Retail",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Fundy Tech",
+     "url": "https://fundy.tech/news/sleep-country-says-a-recent-breach-exposed-customer-data"
+    },
+    {
+     "name": "CybersecurityNews.ca",
+     "url": "https://cybersecuritynews.ca/breaches/sleep-country-canada-customer-information-taken"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
    "org": "Government of Alberta",
    "title": "Alberta offers credit monitoring; about 350,000 may be affected",
    "summary": "",
@@ -53,6 +125,70 @@
     {
      "name": "Government of Alberta",
      "url": "https://www.alberta.ca/cybersecurity-incident"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "org": "Township of Langley",
+   "title": "Langley Township calendar subscribers' contact data potentially exposed",
+   "summary": "Up to 364 names and emails; the website host spotted the activity on Nov. 3.",
+   "sector": "Municipal",
+   "province": "BC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Langley Advance Times",
+     "url": "https://langleyadvancetimes.com/2026/12/22/364-affected-by-cybersecurity-incident-on-township-website/"
+    },
+    {
+     "name": "Fraser Valley Today",
+     "url": "https://fraservalleytoday.ca/2026/12/20/cybersecurity-incident-in-langley/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "org": "Wilderness Seaplanes",
+   "title": "Wilderness Seaplanes passenger data exposed via reservation system",
+   "summary": "Vendor Intelisys was breached; names, contact details and birth dates affected, but no card data.",
+   "sector": "Transportation",
+   "province": "BC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "North Island Gazette",
+     "url": "https://northislandgazette.com/2026/12/18/port-hardy-seaplane-operator-affected-by-data-hack/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "org": "BC Ferries",
+   "title": "BC Ferries turns off app booking over security vulnerability",
+   "summary": "A separate website flaw had exposed three customers' names; website bookings still work.",
+   "sector": "Transportation",
+   "province": "BC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/12200184/bc-ferries-mobile-app-security-vulnerability/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "org": "Trévi",
+   "title": "Trévi customers' contact and order details exposed through Yotpo breach",
+   "summary": "The pool retailer says its own systems, banking data and ID data were not affected.",
+   "sector": "Retail",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CybersecurityNews.ca",
+     "url": "https://cybersecuritynews.ca/breaches/trevi-customer-contact-and-order-details-exposed-through-yotpo-breach"
     }
    ]
   },
@@ -7938,6 +8074,45 @@
   }
  ],
  "claims": [
+  {
+   "date": "2026-12-24",
+   "org": "Canadian Fruit & Produce",
+   "group": "Qilin",
+   "sector": "Agriculture and Food Production",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/Q2FuYWRpYW4gRnJ1aXQgJiBQcm9kdWNlQHFpbGlu"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "org": "CARSTAR",
+   "group": "Play",
+   "sector": "Retail & E-Commerce",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/Q0FSU1RBUkBwbGF5"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "org": "Ivandafish",
+   "group": "Play",
+   "sector": "Other",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/SXZhbmRhZmlzaEBwbGF5"
+    }
+   ]
+  },
   {
    "date": "2026-12-23",
    "org": "Fowler Financial Group",
