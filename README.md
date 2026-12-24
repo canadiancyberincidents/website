@@ -1,0 +1,126 @@
+# Canadian cyber incidents
+
+A running list of cyberattacks, data breaches and ransomware claims affecting Canadian organizations since January 1, 2020, newest first, each linked to its source.
+
+Live site: **https://canadiancyberincidents.com**
+
+## What the site shows
+
+- **River**: every item, newest first, grouped by month and day, with filters (all, confirmed, leak-site claims) and search by organization, sector, province or threat group.
+- **Years and months**: browse any year or month, with a bar chart of items per month.
+- **Stats**: totals and charts by year, sector, province and ransomware group.
+- **Submit a tip**: a form that opens the visitor's email app with a pre-filled tip.
+- **FAQ** and **Privacy** pages.
+
+It works on phones, tablets and desktops, with light and dark modes.
+
+## How to read the list
+
+| Label | Meaning |
+|---|---|
+| Confirmed / reported | From the organization's own notice, a regulator or a news report. |
+| Update | A significant new development in an incident already listed. |
+| Affects Canadians | A foreign company's breach that reached people in Canada. |
+| Gov. notice | A government statement. |
+| Leak-site claim | A ransomware or extortion group says it attacked the organization. Claims can be exaggerated, outdated or false. They are not confirmed breaches. |
+
+Dates are the day an incident was discovered or first publicly reported, which can be well after the attack itself.
+
+The list is not complete. Many incidents are never made public, and public leak-site trackers recorded few Canadian victims before 2023, so early years are under-counted. Anonymized victims ("Company #123") are left out.
+
+## How it's built
+
+The site is two static files, with no build step and no server code:
+
+| File | Purpose |
+|---|---|
+| `index.html` | The whole site: layout, styles and the JavaScript that renders every view from the data. |
+| `incidents.json` | All the data. |
+
+`index.html` loads Tailwind CSS, Heroicons and the Manrope font from jsDelivr and Google Fonts, then fetches `incidents.json` and draws the page in the browser. Navigation uses URL fragments (`#river`, `#years`, `#year-2026`, `#month-2026-12`, `#stats`, `#submit`, `#faq`, `#privacy`), so every view has its own link.
+
+### Data format
+
+```json
+{
+  "updated": "2026-12-24",
+  "contact_email": "canadiancyberincidents@gmail.com",
+  "coverage_note": "Text shown in the footer about coverage and its limits.",
+  "incidents": [
+    {
+      "date": "2026-12-21",
+      "org": "Canadian Blood Services",
+      "title": "Short headline",
+      "summary": "One short line, or an empty string",
+      "sector": "Health",
+      "province": "ON",
+      "status": "confirmed",
+      "sources": [{ "name": "Publisher", "url": "https://..." }]
+    }
+  ],
+  "claims": [
+    {
+      "date": "2026-12-20",
+      "org": "Victim name as posted",
+      "group": "Akira",
+      "sector": "Manufacturing",
+      "status": "claimed",
+      "sources": [{ "name": "ransomware.live", "url": "https://www.ransomware.live/..." }]
+    }
+  ]
+}
+```
+
+Field rules:
+
+- `date`: `YYYY-MM-DD`. If only the month is known, use the 15th and add `"approx": 1`.
+- `status` for incidents: `confirmed`, `affects`, `update` or `notice`. Claims always use `claimed`.
+- `sector` for incidents: one of Government, Municipal, Health, Education, Retail, Finance, Insurance, Telecom, Technology, Utilities, Energy, Manufacturing, Transportation, Media, Legal, Professional services, Justice, Social services, Non-profit, Hospitality, Agriculture, Construction, Mining, Politics or Other.
+- `province`: two-letter code (`ON`, `QC`, `BC` …), or `""` for national or foreign organizations.
+- `sources`: `https` links only, to the original article or official notice.
+- Both arrays are kept sorted newest first.
+- Titles and summaries are written in our own words, not copied from articles.
+
+## Sources watched
+
+Canadian Centre for Cyber Security, the Office of the Privacy Commissioner of Canada, provincial privacy regulators, company and municipal notices, SEC and SEDAR+ filings, ransomware.live, KonBriefing, DataBreaches.net, BleepingComputer, The Record, CBC, CTV, Global News, CityNews and regional outlets.
+
+Reddit is watched for early leads only. Nothing is added from Reddit, or from a tip, unless a public source confirms it, and the entry always cites that source.
+
+## Running it locally
+
+`index.html` fetches `incidents.json`, so open it through a local web server rather than straight from disk:
+
+```sh
+git clone https://github.com/<owner>/website.git
+cd website
+python3 -m http.server 8000
+```
+
+Then visit http://localhost:8000.
+
+## Deployment
+
+The site is hosted on Cloudflare Pages, connected to this repository:
+
+- Framework preset: None
+- Build command: (empty)
+- Build output directory: `/`
+
+Every push to the main branch deploys automatically. Cloudflare Web Analytics is turned on for the project; it does not use cookies.
+
+## Reporting an incident or a correction
+
+- Use **Submit a tip** on the site, or email **canadiancyberincidents@gmail.com**.
+- For a correction, include the organization, the date of the entry, what is wrong and, if possible, a public source showing the correct information.
+- Please don't send passwords, stolen data or personal details about other people.
+
+Pull requests that fix data are welcome too. Edit `incidents.json`, follow the field rules above, and include a public source for every change.
+
+## Disclaimer
+
+Being attacked, or being named by a criminal group, does not by itself mean an organization was careless or broke the law. This site does not publish stolen data or link to it. Linked articles belong to their publishers.
+
+## License
+
+The code in this repository is licensed under the [GNU General Public License v3.0](LICENSE).
