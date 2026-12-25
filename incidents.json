@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-25",
- "last_added": "2026-12-25T08:43:27-05:00",
+ "last_added": "2026-12-25T09:03:26-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
@@ -779,6 +779,25 @@
   },
   {
    "date": "2026-12-04",
+   "org": "GBTel",
+   "title": "GBTel reports breach of some customer records",
+   "summary": "ICCSO tracker lists it as a confirmed data breach; further details were not available.",
+   "sector": "Telecom",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "ICCSO",
+     "url": "https://iccso.org.uk/incident-tracker/country/canada"
+    },
+    {
+     "name": "Data Breaches Digest",
+     "url": "https://www.dbdigest.com/2026/11/data-breaches-digest-week-49-2026.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
    "org": "Université de Sherbrooke",
    "title": "Université de Sherbrooke confirms cyberattack on a server",
    "summary": "Several IT services suspended or restricted as a precaution; some users told to reset passwords.",
@@ -997,6 +1016,25 @@
     {
      "name": "CBC",
      "url": "https://www.cbc.ca/news/business/staples-canada-data-breach-nov-25-9.7453159"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "org": "Pizza Pizza",
+   "title": "Pizza Pizza and Pizza 73 checkout data, including card details, may be exposed",
+   "summary": "Covers some online orders from Oct. 28 to Nov. 23; the company estimates under 1% of customers are affected.",
+   "sector": "Hospitality",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "MoneySense / The Canadian Press",
+     "url": "https://www.moneysense.ca/news/pizza-pizza-data-breach/"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/toronto/article/pizza-pizza-notifies-customers-of-breach-possibly-affecting-checkout-info/"
     }
    ]
   },
@@ -1258,6 +1296,25 @@
    ]
   },
   {
+   "date": "2026-10-29",
+   "org": "Sunnybrook Health Sciences Centre",
+   "title": "Sunnybrook confirms personal health information was stolen",
+   "summary": "Patient care continued; the hospital is still reviewing the stolen data to identify who is affected.",
+   "sector": "Health",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Sunnybrook",
+     "url": "https://sunnybrook.ca/2026/11/cyber-investigation/"
+    },
+    {
+     "name": "Canadian Healthcare Technology",
+     "url": "https://www.canhealth.com/2026/12/02/sunnybrook-hit-by-cyber-attack-hospital-says/"
+    }
+   ]
+  },
+  {
    "date": "2026-10-28",
    "org": "Library and Archives Canada",
    "title": "Rogue AI agent twice tried to hack a federal website, report says",
@@ -1288,6 +1345,21 @@
     {
      "name": "Global News",
      "url": "https://globalnews.ca/news/12142570/york-university-data-theft/"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-23",
+   "org": "Kelowna Gospel Mission",
+   "title": "Kelowna Gospel Mission donor records involved in vendor breach",
+   "summary": "Donor contact details and giving history may have been accessed at a software vendor in mid-October.",
+   "sector": "Non-profit",
+   "province": "BC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Castanet",
+     "url": "https://www.castanet.net/news/Kelowna/640105/Kelowna-Gospel-Mission-donor-records-accessed-in-security-breach"
     }
    ]
   },
@@ -1684,6 +1756,21 @@
     {
      "name": "CityNews",
      "url": "https://toronto.citynews.ca/2026/07/24/yves-francois-blanchet-has-regained-control-of-his-x-account-which-had-been-hacked/"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-09",
+   "org": "Loyalist College",
+   "title": "Loyalist College says attacker copied data and encrypted systems",
+   "summary": "A December update says personal information was accessed; those affected include some 2019-2025 international applicants.",
+   "sector": "Education",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "InQuinte",
+     "url": "https://www.inquinte.ca/2026/12/loyalist-college-provides-update-on-cyber-attack-over-summer/"
     }
    ]
   },
