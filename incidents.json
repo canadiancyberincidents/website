@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-24",
- "last_added": "2026-12-24T20:07:42-05:00",
+ "last_added": "2026-12-24T22:04:00-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
@@ -110,6 +110,25 @@
     {
      "name": "CTV News",
      "url": "https://www.ctvnews.ca/edmonton/article/some-alberta-government-systems-websites-offline-for-upgrades-after-cyberattack/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "org": "ClickDimensions (Click)",
+   "title": "ClickDimensions marketing platform offline after customer credentials misused",
+   "summary": "The vendor lists its Canadian data centre among those affected and told customers to replace credentials.",
+   "sector": "Technology",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "ClickDimensions status page",
+     "url": "https://status.clickdimensions.com/"
+    },
+    {
+     "name": "eSentire",
+     "url": "https://www.esentire.com/security-advisories/clickdimensions-application-secrets-abused-to-access-microsoft-cloud-environments"
     }
    ]
   },
@@ -254,6 +273,21 @@
     {
      "name": "Global News",
      "url": "https://globalnews.ca/news/12200184/bc-ferries-mobile-app-security-vulnerability/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "org": "Renoworks Software",
+   "title": "Renoworks finds intruder in its production database",
+   "summary": "Calgary software firm says access dates to at least October 2; whether files were taken is unverified.",
+   "sector": "Technology",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Renoworks (Newswire)",
+     "url": "https://www.newswire.ca/news-releases/renoworks-discloses-cybersecurity-incident-835545487.html"
     }
    ]
   },
@@ -493,6 +527,21 @@
   },
   {
    "date": "2026-12-14",
+   "org": "The North West Company",
+   "title": "North West Company prepaid card data may have been accessed at a provider",
+   "summary": "WeGo website and app users' contact, card and transaction details may be involved.",
+   "sector": "Retail",
+   "province": "MB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "The North West Company (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/14/3420644/0/en/the-north-west-company-inc-announces-third-party-service-provider-data-security-incident.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
    "org": "Bow Valley College",
    "title": "Bow Valley College student and staff data taken through vendor system",
    "summary": "Thesis SM student portal breached Dec. 11-13; contact details and social insurance numbers may be exposed.",
@@ -575,6 +624,21 @@
     {
      "name": "Global News",
      "url": "https://globalnews.ca/news/12194112/indigo-cyberattack/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "org": "CBC/Radio-Canada",
+   "title": "CBC/Radio-Canada email provider breached and used for phishing",
+   "summary": "A limited number of account holders' email addresses were taken on December 2.",
+   "sector": "Media",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Broadcast Dialogue",
+     "url": "https://broadcastdialogue.com/cbc-radio-canada-confirms-email-breach-and-phishing-campaign/"
     }
    ]
   },
@@ -1514,6 +1578,21 @@
     {
      "name": "BleepingComputer",
      "url": "https://bleepingcomputer.com/news/security/mount-royal-university-confirms-breach-as-hackers-claim-attack"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-12",
+   "org": "Klue",
+   "title": "Klue integration breach exposed data in connected customer systems",
+   "summary": "Vancouver software firm says stolen tokens gave access to some customers' platforms, including Salesforce.",
+   "sector": "Technology",
+   "province": "BC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Klue",
+     "url": "https://klue.com/blog/an-update-on-recent-klue-security-incident"
     }
    ]
   },
