@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-25",
- "last_added": "2026-12-25T09:07:42-05:00",
+ "last_added": "2026-12-25T10:06:07-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
@@ -704,6 +704,25 @@
   },
   {
    "date": "2026-12-09",
+   "org": "Government of New Brunswick",
+   "title": "Intruders reach some New Brunswick government webpages; sites pulled for patching",
+   "summary": "About 70 pages affected during a Microsoft web-server vulnerability alert; the province says no government or personal data was compromised.",
+   "sector": "Government",
+   "province": "NB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CBC News (via Yahoo)",
+     "url": "https://ca.news.yahoo.com/n-b-government-websites-impacted-215626189.html"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/atlantic/new-brunswick/article/nb-government-webpages-disabled-amid-cybersecurity-threat-return-online/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
    "org": "LCBO",
    "title": "LCBO takes online ordering offline during security checks",
    "summary": "",
@@ -812,6 +831,25 @@
     {
      "name": "La Tribune",
      "url": "https://www.latribune.ca/actualites/actualites-locales/sherbrooke/2026/12/07/luniversite-de-sherbrooke-visee-par-une-cyberattaque-276VUTACMND7BFVEOBGS4SLQDQ/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "org": "Les libraires (Coopérative des librairies indépendantes du Québec)",
+   "title": "Les libraires says old customer invoices were accessed",
+   "summary": "Contact details and book orders from before May 2023 were exposed; card numbers and passwords were not.",
+   "sector": "Retail",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Mon Carnet",
+     "url": "https://moncarnet.com/2026/12/12/cyberincident-chez-les-libraires-des-renseignements-personnels-de-clients-compromis/"
+    },
+    {
+     "name": "Linformatique.org",
+     "url": "https://www.linformatique.org/les-libraires-piratage-factures-clients-quebec/"
     }
    ]
   },
