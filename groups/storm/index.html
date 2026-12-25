@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" data-page="group" data-group="Storm">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Storm | Canadian cyber incidents</title>
+<link rel="canonical" href="https://canadiancyberincidents.com/groups/storm/">
+<meta property="og:site_name" content="Canadian cyber incidents">
+<meta property="og:title" content="Storm | Canadian cyber incidents">
+<meta property="og:url" content="https://canadiancyberincidents.com/groups/storm/">
+<meta property="og:type" content="website">
+<meta name="description" content="Canadian organizations named on the Storm leak site since 2020, with dates, sectors and sources. Claims are not confirmed breaches.">
+<meta property="og:description" content="Canadian organizations named on the Storm leak site since 2020, with dates, sectors and sources. Claims are not confirmed breaches.">
+<script>
+/* Theme: saved choice, then the viewer's theme, then the device setting, else light. Runs before paint. */
+(()=>{
+  const root=document.documentElement,mq=matchMedia('(prefers-color-scheme: dark)');
+  let saved=null;try{saved=localStorage.getItem('theme')}catch(e){}
+  const apply=()=>{
+    const host=root.getAttribute('data-theme');
+    const t=saved||(host==='dark'||host==='light'?host:(mq.matches?'dark':'light'));
+    root.classList.toggle('dark',t==='dark');
+    root.style.colorScheme=t;
+    const b=document.getElementById('theme');
+    if(b){const l='Switch to '+(t==='dark'?'light':'dark')+' mode';b.setAttribute('aria-label',l);b.title=l}
+  };
+  apply();
+  mq.addEventListener('change',apply);
+  new MutationObserver(apply).observe(root,{attributes:true,attributeFilter:['data-theme']});
+  addEventListener('DOMContentLoaded',()=>{
+    apply();
+    document.getElementById('theme').addEventListener('click',()=>{
+      saved=root.classList.contains('dark')?'light':'dark';
+      try{localStorage.setItem('theme',saved)}catch(e){}
+      apply();
+    });
+  });
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.18/dist/index.global.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style type="text/tailwindcss">
+@custom-variant dark (&:where(.dark, .dark *));
+/* dock: room for sticky bars (tablet and up, and not a phone on its side) */
+@custom-variant dock (@media (width >= 48rem) and (height >= 37.5rem));
+@theme{--font-sans:Manrope,system-ui,sans-serif;--breakpoint-3xl:120rem}
+@layer base{
+  a{@apply underline-offset-2}
+  :focus-visible{@apply rounded-sm outline-3 outline-offset-2 outline-sky-700 dark:outline-sky-300}
+  button,summary{cursor:pointer}
+  ::placeholder{@apply text-slate-500 opacity-100 dark:text-slate-400}
+}
+@layer components{
+  .wrap{@apply mx-auto w-full max-w-[80rem] px-4 sm:px-6 lg:px-8 3xl:max-w-[100rem]}
+  .btn{@apply inline-flex min-h-11 items-center justify-center gap-1.5 rounded-full border border-slate-400 bg-white px-4 text-sm font-semibold text-slate-800 no-underline transition hover:border-slate-900 hover:bg-slate-100 disabled:opacity-60 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-slate-300 dark:hover:bg-slate-800}
+  .btn-pri{@apply border-slate-900 bg-slate-900 px-6 text-white hover:bg-slate-700 dark:border-amber-300 dark:bg-amber-300 dark:text-slate-900 dark:hover:bg-amber-200}
+  .chip{@apply px-3.5 aria-pressed:border-slate-900 aria-pressed:bg-slate-900 aria-pressed:text-white dark:aria-pressed:border-amber-300 dark:aria-pressed:bg-amber-300 dark:aria-pressed:text-slate-900}
+  .card{@apply rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900}
+  .field{@apply w-full rounded-lg border border-slate-500 bg-white px-3 py-2.5 text-base text-slate-900 aria-invalid:border-2 aria-invalid:border-red-700 dark:bg-slate-900 dark:text-slate-100 dark:aria-invalid:border-red-400}
+  .lnk{@apply font-semibold text-sky-800 underline decoration-sky-800/40 hover:decoration-current dark:text-sky-300 dark:decoration-sky-300/40}
+  .mute{@apply text-slate-600 dark:text-slate-400}
+  .h1{@apply mt-6 mb-2 text-3xl font-extrabold tracking-tight text-balance outline-none sm:mt-8 sm:text-4xl lg:text-5xl}
+  .h2{@apply mt-8 mb-3 text-xl font-extrabold tracking-tight}
+  .sub{@apply mb-5 max-w-[68ch] text-slate-600 sm:mb-6 lg:text-lg dark:text-slate-400}
+  .empty{@apply py-8 text-slate-600 dark:text-slate-400}
+  .navl{@apply flex min-h-12 flex-col items-center justify-center gap-0.5 rounded-xl px-2 text-[13px] font-semibold whitespace-nowrap text-slate-700 no-underline hover:bg-slate-100 aria-[current=page]:bg-slate-900 aria-[current=page]:text-white md:min-h-11 md:flex-row md:gap-1.5 md:rounded-full md:px-3.5 md:text-[15px] dark:text-slate-200 dark:hover:bg-slate-800 dark:aria-[current=page]:bg-amber-300 dark:aria-[current=page]:text-slate-900}
+  .footh{@apply mb-1 text-base font-extrabold text-white}
+  .footl{@apply inline-flex min-h-11 items-center gap-2 font-semibold text-slate-200 no-underline hover:text-white hover:underline md:min-h-9}
+}
+</style>
+<style>
+/* Unlayered so these win over the host page's default body styles. */
+*{min-width:0}
+html{scroll-padding-top:1rem}
+body{margin:0;background:#f8fafc;color:#0f172a;font:1rem/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+.dark body{background:#020617;color:#e2e8f0}
+[data-icon]{display:inline-block;flex:none;width:1.25rem;height:1.25rem}
+[data-icon] svg{display:block;width:100%;height:100%}
+footer :focus-visible{outline-color:#fcd34d}
+/* Keep focused items clear of the sticky header and filter bar. */
+@media (min-width:48rem) and (min-height:37.5rem){html{scroll-padding-top:11rem}}
+/* Large desktop monitors: scale the whole page up a step. */
+@media (min-width:120rem){html{font-size:112.5%}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Windows high-contrast mode drops backgrounds, so mark state and draw bars another way. */
+@media (forced-colors:active){[aria-current=page],[aria-pressed=true]{outline:3px solid Highlight;outline-offset:-3px}.bar{forced-color-adjust:none}}
+@media print{header nav,#theme,#skip,[role=search],footer nav,#top{display:none!important}.card{box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body>
+<a id="skip" href="#view" class="btn btn-pri sr-only focus:not-sr-only focus:!fixed focus:top-2 focus:left-2 focus:z-50 focus:!px-6 focus:!py-2.5">Skip to main content</a>
+<div class="flex min-h-screen flex-col">
+<header class="z-20 border-b border-slate-200 bg-white dock:sticky dock:top-0 dark:border-slate-800 dark:bg-slate-900">
+  <div class="wrap flex flex-wrap items-center gap-x-3 gap-y-2 py-2.5 md:h-16 md:flex-nowrap md:py-0">
+    <a class="flex min-h-11 flex-1 items-center gap-2.5 no-underline" href="/#river">
+      <span class="grid size-10 flex-none place-items-center rounded-xl bg-amber-300 text-slate-900"><span data-icon="ShieldExclamationIcon" class="!size-6"></span></span>
+      <span class="leading-tight"><span class="block text-base font-extrabold tracking-tight sm:text-lg">Canadian cyber incidents</span><span class="mute hidden text-[13px] lg:block" id="head-upd">Breaches and ransomware since 2020</span></span>
+    </a>
+    <nav class="order-last w-full md:order-none md:w-auto" aria-label="Main">
+      <ul class="grid grid-cols-[1fr_1fr_1fr_auto] gap-1 md:flex" role="list">
+        <li><a href="/#river" id="n-river" class="navl"><span data-icon="NewspaperIcon"></span>River</a></li>
+        <li><a href="/#years" id="n-years" class="navl"><span data-icon="CalendarDaysIcon"></span>Years</a></li>
+        <li><a href="/#stats" id="n-stats" class="navl"><span data-icon="ChartBarIcon"></span>Stats</a></li>
+        <li><a href="/#submit" id="n-submit" class="navl"><span data-icon="PaperAirplaneIcon"></span>Submit a tip</a></li>
+      </ul>
+    </nav>
+    <button type="button" id="theme" class="btn size-11 flex-none !px-0" aria-label="Switch color theme">
+      <span data-icon="MoonIcon" class="dark:!hidden"></span><span data-icon="SunIcon" class="!hidden dark:!inline-block"></span>
+    </button>
+  </div>
+</header>
+
+<main class="wrap flex-1 pb-12 outline-none" id="view" tabindex="-1"><p class="empty" role="status">Loading incidents…</p></main>
+
+<footer class="border-t border-slate-800 bg-slate-900 text-[15px] text-slate-300">
+  <div class="wrap pt-10 pb-6 lg:pt-14">
+    <div class="grid grid-cols-2 gap-x-6 gap-y-8 md:grid-cols-4 lg:grid-cols-[1.4fr_.7fr_.9fr_2fr] lg:gap-x-12">
+      <div class="col-span-2 md:col-span-4 lg:col-span-1">
+        <p class="flex items-center gap-2.5 text-lg font-extrabold text-white"><span class="grid size-9 flex-none place-items-center rounded-xl bg-amber-300 text-slate-900"><span data-icon="ShieldExclamationIcon"></span></span>Canadian cyber incidents</p>
+        <p class="mt-3 max-w-[60ch]" id="note"></p>
+      </div>
+      <nav aria-labelledby="f-browse" class="md:col-span-1">
+        <h2 class="footh" id="f-browse">Browse</h2>
+        <ul role="list">
+          <li><a class="footl" href="/#river">River</a></li>
+          <li><a class="footl" href="/#years">Years</a></li>
+          <li><a class="footl" href="/#stats">Stats</a></li>
+          <li><a class="footl" href="/groups/">Leak groups</a></li>
+          <li><a class="footl" href="/#submit">Submit a tip</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="f-help" class="md:col-span-1">
+        <h2 class="footh" id="f-help">Help</h2>
+        <ul role="list">
+          <li><a class="footl" href="/#faq"><span data-icon="QuestionMarkCircleIcon"></span>FAQ</a></li>
+          <li><a class="footl" href="/#privacy"><span data-icon="ShieldCheckIcon"></span>Privacy</a></li>
+          <li><a class="footl" data-mail href="#"><span data-icon="EnvelopeIcon"></span>Contact</a><span class="block text-sm break-all select-all" data-mailtext></span></li>
+        </ul>
+      </nav>
+      <div class="col-span-2 lg:col-span-1">
+        <h2 class="footh">How to read the list</h2>
+        <dl class="mt-2 space-y-2">
+          <div><dt class="inline font-bold text-white">Confirmed / reported:</dt> <dd class="inline">from the organization's own notice, a regulator or news reports.</dd></div>
+          <div><dt class="inline font-bold text-white">Leak-site claims:</dt> <dd class="inline">what ransomware and extortion groups post about victims, as logged by public trackers such as ransomware.live. They are claims, not confirmed breaches.</dd></div>
+          <div><dt class="inline font-bold text-white">Affects Canadians:</dt> <dd class="inline">a foreign company's breach that reached Canadians.</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="mt-10 border-t border-slate-700 pt-6 text-sm">
+      <h2 class="font-bold text-white">Sources watched</h2>
+      <p class="mt-1 max-w-[120ch]">Canadian Centre for Cyber Security, Office of the Privacy Commissioner, provincial privacy regulators, company and municipal notices, SEC and SEDAR+ filings, ransomware.live, KonBriefing, DataBreaches.net, BleepingComputer, The Record, CBC, CTV, Global News, CityNews and regional outlets. Reddit is watched for early leads only; nothing is added from Reddit unless another source confirms it.</p>
+    </div>
+    <div class="mt-6 flex flex-wrap items-center justify-between gap-x-6 gap-y-3 border-t border-slate-700 pt-5 text-sm">
+      <p>© <span id="cyear">2026</span> Canadian cyber incidents · canadiancyberincidents.com. Code licensed under <a class="underline hover:text-white" href="https://github.com/canadiancyberincidents/website/blob/main/LICENSE">GPL-3.0</a>. Linked articles belong to their publishers.</p>
+      <button type="button" id="top" class="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-slate-500 px-4 font-semibold text-white hover:border-white"><span data-icon="ArrowUpIcon" class="!size-4"></span>Back to top</button>
+    </div>
+  </div>
+</footer>
+</div>
+
+<script type="module" src="/assets/icons.js"></script>
+<script src="/assets/app.js"></script>
+</body>
+</html>

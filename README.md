@@ -9,6 +9,7 @@ Live site: **https://canadiancyberincidents.com**
 - **River**: every item, newest first, grouped by month and day, with filters (all, confirmed, leak-site claims) and search by organization, sector, province or threat group.
 - **Years and months**: browse any year or month, with a bar chart of items per month.
 - **Stats**: totals and charts by year, sector, province and ransomware group.
+- **Leak groups**: a list of every group at `/groups/`, and a page for each one (such as `/groups/qilin/`) with its claims, dates, sectors and the reported incidents that name it. Group names across the site link to these pages.
 - **Submit a tip**: a form that opens the visitor's email app with a pre-filled tip.
 - **FAQ** and **Privacy** pages.
 
@@ -30,14 +31,28 @@ The list is not complete. Many incidents are never made public, and public leak-
 
 ## How it's built
 
-The site is two static files, with no build step and no server code:
+The site is static files, with no build step on the host and no server code:
 
 | File | Purpose |
 |---|---|
-| `index.html` | The whole site: layout, styles and the JavaScript that renders every view from the data. |
+| `index.html` | Layout and styles, and the template for the group pages. |
+| `assets/app.js` | The JavaScript that renders every view from the data. |
+| `assets/icons.js` | Loads the icons. |
 | `incidents.json` | All the data. |
+| `groups/` | Generated: one subdirectory per leak group. Don't edit by hand. |
+| `tools/build-groups.mjs` | Writes `groups/`. |
 
 `index.html` loads Tailwind CSS, Heroicons and the Manrope font from jsDelivr and Google Fonts, then fetches `incidents.json` and draws the page in the browser. Navigation uses URL fragments (`#river`, `#years`, `#year-2026`, `#month-2026-12`, `#stats`, `#submit`, `#faq`, `#privacy`), so every view has its own link.
+
+### Group pages
+
+The group pages read `incidents.json` in the browser, so new claims show up without rebuilding. After adding a claim by a new group, or changing `index.html`, run this (Node 18 or later, nothing to install) and commit the result:
+
+```sh
+node tools/build-groups.mjs
+```
+
+Add `--check` to see whether anything is out of date. Until a new group has its own page, its links open the same view at `/groups/#name`.
 
 ### Data format
 
@@ -104,11 +119,11 @@ Then visit http://localhost:8000.
 
 ## Deployment
 
-The site is hosted on Cloudflare Pages, connected to this repository:
+The site is hosted on Cloudflare (Workers static assets), connected to this repository:
 
-- Framework preset: None
+- Framework: Static
 - Build command: (empty)
-- Build output directory: `/`
+- Assets directory: `/`
 
 Every push to the main branch deploys automatically. Cloudflare Web Analytics is turned on for the project; it does not use cookies.
 
