@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24",
- "last_added": "2026-12-24T22:36:03-05:00",
+ "updated": "2026-12-25",
+ "last_added": "2026-12-25T01:08:15-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
@@ -8393,6 +8393,19 @@
     {
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/safepay"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "org": "m5 Marketing Communications",
+   "group": "Moneymessage",
+   "sector": "Professional Services",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/bTUgTWFya2V0aW5nIENvbW11bmljYXRpb25zQG1vbmV5bWVzc2FnZQ"
     }
    ]
   },
