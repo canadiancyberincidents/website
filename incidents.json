@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-24",
- "last_added": "2026-12-24T19:06:17-05:00",
+ "last_added": "2026-12-24T20:07:42-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
@@ -186,6 +186,25 @@
     {
      "name": "Government of Alberta",
      "url": "https://www.alberta.ca/cybersecurity-incident"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "org": "Patagonia",
+   "title": "Patagonia tells customers their data was accessed in Yotpo breach",
+   "summary": "Names, emails and order history were accessed via the reviews vendor; Canadian customers were among those notified.",
+   "sector": "Retail",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "iPhone in Canada",
+     "url": "https://www.iphoneincanada.ca/2026/12/24/ikea-canada-product-review-data-breach/"
+    },
+    {
+     "name": "The Circuitry",
+     "url": "https://thecircuitry.to/brief/4ca11ac7-5856-446e-b58d-c0216c101f48"
     }
    ]
   },
@@ -382,6 +401,44 @@
     {
      "name": "BNN Bloomberg",
      "url": "https://bnnbloomberg.ca/business/technology/2026/12/17/17000-files-corrupted-in-nova-scotia-health-cybersecurity-breach"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "org": "Xacte",
+   "title": "Quebec medical billing platform Xacte offline after cybersecurity incident",
+   "summary": "Access was suspended as a precaution; the platform used by thousands of doctors is not expected back before December 29.",
+   "sector": "Health",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Montreal Gazette",
+     "url": "https://montrealgazette.com/news/health/quebec-medical-billing-website-still-shut-down-a-week-after-cyberattack/"
+    },
+    {
+     "name": "AV Resilience",
+     "url": "https://www.avresilienceconsulting.com/qubec-medical-billing-platform-xacte-remains-unavailable-after-cybersecurity-incident-895968"
+    },
+    {
+     "name": "Canada Outages",
+     "url": "https://canadaoutages.ca/incidents/xacte-platform-outage-2026-12-16/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "org": "Busters Towing",
+   "title": "Vancouver towing contractor Busters confirms cybersecurity incident",
+   "summary": "The company has not said which systems or data are involved.",
+   "sector": "Transportation",
+   "province": "BC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "theBreaker.news",
+     "url": "https://bobmackin.substack.com/p/exclusive-busters-towing-confirms"
     }
    ]
   },
