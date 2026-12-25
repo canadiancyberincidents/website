@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-25",
- "last_added": "2026-12-25T15:14:57-05:00",
+ "last_added": "2026-12-25T18:17:52-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
@@ -1652,6 +1652,29 @@
   },
   {
    "date": "2026-09-04",
+   "org": "Communauto",
+   "title": "Communauto member records accessed through an employee's account",
+   "summary": "The car-sharing service says payment data and passwords were out of reach; Montreal police are investigating.",
+   "sector": "Transportation",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Communauto",
+     "url": "https://communauto.com/communauto-acts-quickly-following-potential-cybersecurity-incident-informs-users/?lang=en"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/montreal/article/communauto-warns-customers-of-potential-data-breach-involving-personal-information/"
+    },
+    {
+     "name": "Fuites Infos",
+     "url": "https://fuitesinfos.fr/article/2026-09-14-communauto"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-04",
    "org": "Toronto Pearson",
    "title": "Pearson airport's X account briefly hijacked for crypto promo",
    "summary": "Airport operations unaffected.",
@@ -1692,6 +1715,25 @@
     {
      "name": "MBC Radio",
      "url": "https://www.mbcradio.com/2026/10/saskatoon-tribal-council-investigating-cybersecurity-incident"
+    }
+   ]
+  },
+  {
+   "date": "2026-08-26",
+   "org": "Eastlink",
+   "title": "Eastlink breach affects about 75,000 customers",
+   "summary": "Names, contact details, account numbers and PINs may have been exposed; banking data is not believed to be involved.",
+   "sector": "Telecom",
+   "province": "NS",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "The Wire Report",
+     "url": "https://www.thewirereport.ca/2026/09/01/eastlink-data-breach-affects-75000-customers/"
+    },
+    {
+     "name": "Kaseya",
+     "url": "https://www.kaseya.com/blog/the-week-in-breach-news-09-02-26/"
     }
    ]
   },
@@ -2035,6 +2077,25 @@
     {
      "name": "CanadaBreaches",
      "url": "https://canadabreaches.ca/breach/duc-2026"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-27",
+   "org": "Rogers and Fido",
+   "title": "Rogers and Fido confirm outsider accessed customer information",
+   "summary": "Names, contact details and account numbers were involved; no count given, and no financial data, SINs or passwords.",
+   "sector": "Telecom",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "MobileSyrup",
+     "url": "https://mobilesyrup.com/2026/03/30/rogers-fido-customer-info-accessed-data-breach/"
+    },
+    {
+     "name": "iPhone in Canada",
+     "url": "https://www.iphoneincanada.ca/2026/03/28/rogers-and-fido-confirm-data-breach-affecting-customer-information/"
     }
    ]
   },
