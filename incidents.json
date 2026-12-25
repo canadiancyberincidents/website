@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-25",
- "last_added": "2026-12-25T08:18:20-05:00",
+ "last_added": "2026-12-25T08:31:49-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
@@ -1176,6 +1176,44 @@
   },
   {
    "date": "2026-10-30",
+   "org": "Borden Ladner Gervais (BLG)",
+   "title": "BLG says intruder reached client files in its Microsoft cloud",
+   "summary": "One of four large law firms hit in October by callers posing as IT support.",
+   "sector": "Legal",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "BLG",
+     "url": "https://www.blg.com/en/about-us/news/2026/10/blg-statement"
+    },
+    {
+     "name": "The Logic",
+     "url": "https://thelogic.co/briefing/bay-street-law-firm-says-hackers-accessed-information-related-to-clients/"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "org": "Bennett Jones",
+   "title": "Bennett Jones says client revenue reports were compromised",
+   "summary": "Descriptions of work for some clients were also involved; document and accounting systems were not affected, the firm says.",
+   "sector": "Legal",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "The Logic",
+     "url": "https://thelogic.co/briefing/bay-street-law-firm-says-hackers-accessed-information-related-to-clients/"
+    },
+    {
+     "name": "Bressler Risk Blog",
+     "url": "https://bresslerriskblog.com/four-canadian-law-firms-hacked-new-york-state-bar-on-ai-ethics-for-lawyers-florida-lawyer-ai-ethics-opinion-seeking-comments/"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-30",
    "org": "School District 23 (Central Okanagan)",
    "title": "Phishing via four hijacked accounts shuts SD23 email",
    "summary": "",
@@ -1220,6 +1258,25 @@
     {
      "name": "Global News",
      "url": "https://globalnews.ca/news/12142570/york-university-data-theft/"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-23",
+   "org": "Davies Ward Phillips & Vineberg",
+   "title": "Davies law firm says information from one account was compromised",
+   "summary": "One of four large law firms hit in October by callers posing as IT support.",
+   "sector": "Legal",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "The Logic",
+     "url": "https://thelogic.co/briefing/bay-street-law-firm-says-hackers-accessed-information-related-to-clients/"
+    },
+    {
+     "name": "Bressler Risk Blog",
+     "url": "https://bresslerriskblog.com/four-canadian-law-firms-hacked-new-york-state-bar-on-ai-ethics-for-lawyers-florida-lawyer-ai-ethics-opinion-seeking-comments/"
     }
    ]
   },
@@ -2023,6 +2080,21 @@
     {
      "name": "CBC",
      "url": "https://www.cbc.ca/news/canada/ottawa/unigym-gatineau-possible-data-breach-9.6950792"
+    }
+   ]
+  },
+  {
+   "date": "2026-01-14",
+   "org": "Canadian Investment Regulatory Organization (CIRO)",
+   "title": "CIRO says August 2025 breach affected about 750,000 investors",
+   "summary": "Social insurance numbers, birth dates, income and account details may be involved; notification letters began the same day.",
+   "sector": "Finance",
+   "province": "ON",
+   "status": "update",
+   "sources": [
+    {
+     "name": "CIRO",
+     "url": "https://www.ciro.ca/newsroom/publications/canadian-investment-regulatory-organization-update-regarding-unauthorized-access-some-canadian"
     }
    ]
   },
