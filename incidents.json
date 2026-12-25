@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-25",
- "last_added": "2026-12-25T11:03:54-05:00",
+ "last_added": "2026-12-25T12:10:01-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
@@ -1613,6 +1613,21 @@
     {
      "name": "CTV News",
      "url": "https://www.ctvnews.ca/windsor/article/increasingly-sophisticated-data-breach-affecting-williams-food-equipment-puts-customers-on-alert/"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-11",
+   "org": "Telus",
+   "title": "Telus warns customers their accounts were entered with compromised credentials",
+   "summary": "Access occurred between February 2025 and June 2026; contact, billing and partial card details were exposed.",
+   "sector": "Telecom",
+   "province": "BC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Daily Hive",
+     "url": "https://dailyhive.com/canada/telus-security-incident"
     }
    ]
   },
@@ -6677,6 +6692,25 @@
    ]
   },
   {
+   "date": "2022-12-10",
+   "org": "SSENSE",
+   "title": "Montreal fashion retailer SSENSE finds intruder in its systems",
+   "summary": "Former employees' records, including ID and hiring documents, were accessed.",
+   "sector": "Retail",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "SSENSE notice (Massachusetts regulator)",
+     "url": "https://www.mass.gov/doc/assigned-data-breach-number-29117-atallah-group-inc/download"
+    },
+    {
+     "name": "The Logic",
+     "url": "https://thelogic.co/briefing/ssense-didnt-report-cyberattack-to-government-agency-ex-employees/"
+    }
+   ]
+  },
+  {
    "date": "2022-12-02",
    "org": "Livingston International",
    "title": "Customs broker Livingston International reports breach affecting 5,199 people",
@@ -8142,6 +8176,21 @@
     {
      "name": "Global News",
      "url": "https://globalnews.ca/news/7436670/cyberattack-saskatchewan-polytechnic"
+    }
+   ]
+  },
+  {
+   "date": "2020-10-29",
+   "org": "CIUSSS du Centre-Ouest-de-l'Île-de-Montréal",
+   "title": "Montreal west-central health agency unplugs from internet after intrusion",
+   "summary": "The agency said staff and patient information was not compromised.",
+   "sector": "Health",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CBC News",
+     "url": "https://www.cbc.ca/news/canada/montreal/cyber-security-west-island-health-agency-1.5781734"
     }
    ]
   },
