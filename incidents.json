@@ -1,9 +1,24 @@
 {
  "updated": "2026-12-25",
- "last_added": "2026-12-25T01:08:15-05:00",
+ "last_added": "2026-12-25T03:12:43-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
+  {
+   "date": "2026-12-24",
+   "org": "City of West Kelowna",
+   "title": "West Kelowna online services to stay down until January",
+   "summary": "Property tax and utility account access, mapping and the development tracker remain offline; the city reports no sign of compromised data so far.",
+   "sector": "Municipal",
+   "province": "BC",
+   "status": "update",
+   "sources": [
+    {
+     "name": "Castanet",
+     "url": "https://www.castanet.net/news/West-Kelowna/642182/Some-West-Kelowna-systems-remain-offline-due-to-cyberattack"
+    }
+   ]
+  },
   {
    "date": "2026-12-23",
    "org": "Altitude Sports",
@@ -699,6 +714,21 @@
     {
      "name": "CBC News",
      "url": "https://www.cbc.ca/lite/story/9.7453318"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "org": "Workers' Compensation Board of Nova Scotia",
+   "title": "WCB Nova Scotia confirms personal information taken in data breach",
+   "summary": "Files came from part of its IT environment; the board is still analyzing them and will notify those affected.",
+   "sector": "Government",
+   "province": "NS",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "WCB Nova Scotia",
+     "url": "https://www.wcb.ns.ca/news/2026/wcb-nova-scotia-advises-data-breach"
     }
    ]
   },
