@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-25",
- "last_added": "2026-12-25T09:03:26-05:00",
+ "last_added": "2026-12-25T09:07:42-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
@@ -7159,6 +7159,21 @@
    ]
   },
   {
+   "date": "2022-02-08",
+   "org": "GiveSendGo",
+   "title": "GiveSendGo storage left Freedom Convoy donors' ID scans exposed",
+   "summary": "A misconfigured cloud bucket held over 50 GB of files, including passport and licence images; a separate hack followed days later.",
+   "sector": "Technology",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2022/02/08/ottawa-trucker-freedom-convoy-exposed-donation/"
+    }
+   ]
+  },
+  {
    "date": "2022-01-25",
    "org": "Scarborough Health Network",
    "title": "Unauthorized access to personal information at Scarborough Health Network",
@@ -7301,6 +7316,25 @@
     }
    ],
    "approx": 1
+  },
+  {
+   "date": "2021-12-12",
+   "org": "Superior Plus",
+   "title": "Propane distributor Superior Plus hit by ransomware",
+   "summary": "Some systems were taken offline; the company said it had no evidence at the time that personal data was compromised.",
+   "sector": "Energy",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Superior Plus (Business Wire)",
+     "url": "https://www.businesswire.com/news/home/20211214005564/en/Superior-Plus-Announces-Cyber-Security-Incident"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/north-american-propane-distributor-superior-plus-discloses-ransomware-attack/"
+    }
+   ]
   },
   {
    "date": "2021-12-12",
@@ -7565,6 +7599,26 @@
      "url": "https://www.itworldcanada.com/article/canadian-voip-provider-held-for-ransom-by-ddos-attack/458648"
     }
    ]
+  },
+  {
+   "date": "2021-09-15",
+   "org": "Ronmor Holdings",
+   "title": "Calgary real estate developer Ronmor confirms ransomware attack",
+   "summary": "Learned of the attack in late September; some confidential company data was compromised. REvil claimed 755 GB.",
+   "sector": "Other",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "IT World Canada",
+     "url": "https://www.itworldcanada.com/article/calgary-real-estate-developer-hit-by-ransomware/463870"
+    },
+    {
+     "name": "Insurance Business",
+     "url": "https://www.insurancebusinessmag.com/ca/news/cyber/canadian-real-estate-company-slammed-by-ransomware-attack-315732.aspx"
+    }
+   ],
+   "approx": 1
   },
   {
    "date": "2021-09-15",
