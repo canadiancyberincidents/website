@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-25",
- "last_added": "2026-12-25T08:31:49-05:00",
+ "last_added": "2026-12-25T08:43:27-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
@@ -644,6 +644,21 @@
   },
   {
    "date": "2026-12-11",
+   "org": "Town of Whitecourt",
+   "title": "Whitecourt disables town systems after cybersecurity incident",
+   "summary": "Online payments are unavailable while systems return in stages; the town has not said whether data was taken.",
+   "sector": "Municipal",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Town of Whitecourt",
+     "url": "https://www.whitecourt.ca/your-town/news-events/news/post/investigation-of-cybersecurity-incident-ongoing"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
    "org": "CBC/Radio-Canada",
    "title": "CBC/Radio-Canada email provider breached and used for phishing",
    "summary": "A limited number of account holders' email addresses were taken on December 2.",
@@ -1107,6 +1122,21 @@
     {
      "name": "Global News",
      "url": "https://globalnews.ca/news/12162247/bell-cyber-security-incident-personal-info-accessed/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-13",
+   "org": "Region of Durham",
+   "title": "Durham Region calendar users' details exposed through former vendor platform",
+   "summary": "Names, emails and some hashed passwords were in the GHD Digital iCreate calendar system; full card numbers were not stored.",
+   "sector": "Municipal",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Region of Durham",
+     "url": "https://www.durham.ca/regional-government/departments/corporate-services/icreate/"
     }
    ]
   },
