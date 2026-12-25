@@ -1,9 +1,54 @@
 {
  "updated": "2026-12-24",
- "last_added": "2026-12-24T18:09:24-05:00",
+ "last_added": "2026-12-24T19:06:17-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
+  {
+   "date": "2026-12-23",
+   "org": "Altitude Sports",
+   "title": "Altitude Sports warns customers their information may be compromised",
+   "summary": "Among several retailers emailing Quebec customers about recent security incidents.",
+   "sector": "Retail",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CKAJ",
+     "url": "https://ckaj.org/cyberattaques-la-liste-des-detaillants-sallonge/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "org": "Éconofitness",
+   "title": "Éconofitness warns customers their information may be compromised",
+   "summary": "The gym chain is among several businesses emailing Quebec customers about recent security incidents.",
+   "sector": "Retail",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CKAJ",
+     "url": "https://ckaj.org/cyberattaques-la-liste-des-detaillants-sallonge/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "org": "McMaster University",
+   "title": "McMaster breach reported to involve more than 1,000 people, including SINs",
+   "summary": "Grades and home addresses were also reported exposed; the university is offering 24 months of credit monitoring.",
+   "sector": "Education",
+   "province": "ON",
+   "status": "update",
+   "sources": [
+    {
+     "name": "MobileSyrup",
+     "url": "https://mobilesyrup.com/2026/12/23/mcmaster-university-data-breach-exposes-addresses-sins-more/"
+    }
+   ]
+  },
   {
    "date": "2026-12-23",
    "org": "IKEA Canada",
@@ -35,6 +80,21 @@
     {
      "name": "Today in BC",
      "url": "https://todayinbc.com/2026/12/23/alberta-government-works-to-enhance-security-for-online-systems/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "org": "City of Cambridge",
+   "title": "Cambridge calendar subscribers' information may have been exposed",
+   "summary": "Breach involved the iCreate platform behind the city's online calendar.",
+   "sector": "Municipal",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/kitchener/article/cambridge-confirms-some-residents-may-be-impacted-by-icreate-breach/"
     }
    ]
   },
@@ -371,6 +431,40 @@
     {
      "name": "Global News",
      "url": "https://globalnews.ca/news/12194843/loblaw-class-action-data-breach/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "org": "Bow Valley College",
+   "title": "Bow Valley College student and staff data taken through vendor system",
+   "summary": "Thesis SM student portal breached Dec. 11-13; contact details and social insurance numbers may be exposed.",
+   "sector": "Education",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Calgary Herald via Yahoo News",
+     "url": "https://ca.news.yahoo.com/bow-valley-college-cybersecurity-incident-215750118.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "org": "Moneris",
+   "title": "Moneris says intruder obtained merchant data and some card details",
+   "summary": "Merchant portals were taken offline for days; core payment processing was not affected, the company says.",
+   "sector": "Finance",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CHCH",
+     "url": "https://www.chch.com/chch-news/prolonged-disruptions-at-moneris-expose-local-need-to-improve-cybersecurity/"
+    },
+    {
+     "name": "TMC Insight",
+     "url": "https://insight.tmcnet.com/insight/moneris-confirms-unauthorized-access-amid-outages-4afd09"
     }
    ]
   },
