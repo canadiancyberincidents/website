@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-25",
- "last_added": "2026-12-25T03:12:43-05:00",
+ "last_added": "2026-12-25T08:05:07-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
@@ -1035,6 +1035,25 @@
    ]
   },
   {
+   "date": "2026-11-19",
+   "org": "1Password",
+   "title": "1Password breach exposes some customers' account details and source code",
+   "summary": "Intruder used an employee's GitHub account; password vaults were not accessed.",
+   "sector": "Technology",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "1Password",
+     "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/"
+    }
+   ]
+  },
+  {
    "date": "2026-11-18",
    "org": "KPMG Canada",
    "title": "Some KPMG Canada clients' tax documents accessed",
@@ -1525,6 +1544,25 @@
     {
      "name": "Delta Optimist",
      "url": "https://www.delta-optimist.com/local-news/delta-school-district-reports-website-cyber-attack-12721085"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-23",
+   "org": "Municipality of Saint-Noël",
+   "title": "Cyberattack hits Saint-Noël drinking water station",
+   "summary": "Caught quickly and restored; municipality says public health was not at risk.",
+   "sector": "Municipal",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Ma Gaspésie",
+     "url": "https://magaspesie.ca/2026/07/31/la-station-deau-potable-de-saint-noel-fut-ciblee-par-une-cyberattaque-russe/"
+    },
+    {
+     "name": "CBC News (via Yahoo)",
+     "url": "https://ca.news.yahoo.com/timeline-major-canadian-cyberattacks-2026-090000085.html"
     }
    ]
   },
