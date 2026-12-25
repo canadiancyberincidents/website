@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-25",
- "last_added": "2026-12-25T18:17:52-05:00",
+ "last_added": "2026-12-25T18:49:40-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
@@ -8797,6 +8797,32 @@
    ]
   },
   {
+   "date": "2026-12-25",
+   "org": "Avmax Group",
+   "group": "Thegentlemen",
+   "sector": "Transportation",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/QXZtYXggR3JvdXBAdGhlZ2VudGxlbWVu"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "org": "Lean Industries",
+   "group": "Thegentlemen",
+   "sector": "Financial Services",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/TGVhbiBJbmR1c3RyaWVzQHRoZWdlbnRsZW1lbg=="
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "org": "Canadian Fruit & Produce",
    "group": "Qilin",
@@ -9538,6 +9564,19 @@
    ]
   },
   {
+   "date": "2026-11-28",
+   "org": "Multotec Canada",
+   "group": "Rhysida",
+   "sector": "Manufacturing",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/TXVsdG90ZWNAcmh5c2lkYQ=="
+    }
+   ]
+  },
+  {
    "date": "2026-11-27",
    "org": "rogers-group",
    "group": "Iah6477",
@@ -9785,6 +9824,19 @@
    ]
   },
   {
+   "date": "2026-11-17",
+   "org": "KK Technologies Inc.",
+   "group": "Rhysida",
+   "sector": "Technology",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/S0sgVGVjaG5vbG9naWVzIEluYy5Acmh5c2lkYQ=="
+    }
+   ]
+  },
+  {
    "date": "2026-11-16",
    "org": "Opus Wealth Advisors",
    "group": "N0n",
@@ -9950,6 +10002,19 @@
     {
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/map/CA"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-16",
+   "org": "Glenmore Pharmacy & Medical Clinic",
+   "group": "ShadowByt3$",
+   "sector": "Healthcare",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/R2xlbm1vcmUgUGhhcm1hY3kgJiBNZWRpY2FsIENsaW5pY0BTaGFkb3dCeXQzJA=="
     }
    ]
   },
@@ -13603,6 +13668,19 @@
     {
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/dragonforce"
+    }
+   ]
+  },
+  {
+   "date": "2026-04-13",
+   "org": "Després Mécanique Mobile",
+   "group": "Qilin",
+   "sector": "Professional Services",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/RGVzcHLDqXMgTcOpY2FuaXF1ZSBNb2JpbGVAcWlsaW4="
     }
    ]
   },
@@ -23839,6 +23917,19 @@
    ]
   },
   {
+   "date": "2024-09-25",
+   "org": "ATG Communications Group",
+   "group": "Akira",
+   "sector": "Professional Services",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/QVRHIENvbW11bmljYXRpb25zIEdyb3VwQGFraXJh"
+    }
+   ]
+  },
+  {
    "date": "2024-09-23",
    "org": "BroadGrain Commodities",
    "group": "Play",
@@ -28936,6 +29027,19 @@
     {
      "name": "ransomwatch (joshhighet) posts.json",
      "url": "https://raw.githubusercontent.com/joshhighet/ransomwatch/main/posts.json"
+    }
+   ]
+  },
+  {
+   "date": "2023-05-22",
+   "org": "SIGMA (Boisbriand, Quebec)",
+   "group": "Medusa",
+   "sector": "Technology",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/U0lHTUFAbWVkdXNh"
     }
    ]
   },
