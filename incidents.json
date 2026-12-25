@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-25",
- "last_added": "2026-12-25T10:06:07-05:00",
+ "last_added": "2026-12-25T11:03:54-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
@@ -125,6 +125,21 @@
     {
      "name": "CTV News",
      "url": "https://www.ctvnews.ca/edmonton/article/some-alberta-government-systems-websites-offline-for-upgrades-after-cyberattack/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "org": "Dye & Durham",
+   "title": "Dye & Durham suspends Australian property-search platform after suspicious activity",
+   "summary": "Toronto-based firm's Search Manager went offline, disrupting banks' settlement tools; no Canadian impact reported.",
+   "sector": "Technology",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Banking Day",
+     "url": "https://www.bankingday.com/dye-durham-breached-mortgage-settlements-affected"
     }
    ]
   },
