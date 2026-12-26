@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-26",
- "last_added": "2026-12-26T09:09:25-05:00",
+ "last_added": "2026-12-26T18:14:17-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
@@ -9698,6 +9698,19 @@
   }
  ],
  "claims": [
+  {
+   "date": "2026-12-26",
+   "org": "mantiscan",
+   "group": "Qilin",
+   "sector": "Technology",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/bWFudGlzY2FuQHFpbGlu"
+    }
+   ]
+  },
   {
    "date": "2026-12-25",
    "org": "Thousand Islands Playhouse",
