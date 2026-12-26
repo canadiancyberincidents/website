@@ -42,11 +42,18 @@ The site is static files, with no build step on the host and no server code:
 | `tools/site.css` | The Tailwind CSS source for `assets/site.css`. |
 | `incidents.json` | All the data. |
 | `groups/` | Generated: one subdirectory per leak group. Don't edit by hand. |
-| `tools/build-groups.mjs` | Writes `groups/`. |
+| `sitemap.xml`, `404.html` | Generated. Don't edit by hand. |
+| `_headers` | Security headers. The script hash in it is filled in by the build script. |
+| `robots.txt` | Points search engines to the sitemap. |
+| `favicon.*`, `apple-touch-icon.png`, `assets/share.png` | Site icons, and the picture shown when a link is shared. |
+| `wrangler.jsonc`, `.assetsignore` | Cloudflare settings, and the files it should not publish. |
+| `tools/build-groups.mjs` | Writes `groups/`, `sitemap.xml` and `404.html`. |
 
-`index.html` holds the Heroicons as inline SVG, loads `assets/site.css` and the Manrope font (from Google Fonts), then fetches `incidents.json` and draws the page in the browser. Navigation uses URL fragments (`#river`, `#years`, `#year-2026`, `#month-2026-12`, `#stats`, `#submit`, `#faq`, `#privacy`), so every view has its own link.
+`index.html` holds the Heroicons as inline SVG, loads `assets/site.css`, then fetches `incidents.json` and draws the page in the browser. Navigation uses URL fragments (`#river`, `#years`, `#year-2026`, `#month-2026-12`, `#stats`, `#submit`, `#faq`, `#privacy`), so every view has its own link.
 
 ### Styles
+
+Text uses the font built into each device (San Francisco, Segoe UI or Roboto), so there is no font to download.
 
 Styles use Tailwind CSS, compiled ahead of time. After changing `tools/site.css`, or using a new class name in `index.html` or `assets/app.js`, run this and commit the result:
 
@@ -60,7 +67,7 @@ To add an icon, add its `<symbol>` to the list at the top of `<body>` in `index.
 
 ### Group pages
 
-The group pages read `incidents.json` in the browser, so new claims show up without rebuilding. After adding a claim by a new group, or changing `index.html`, run this (Node 18 or later, nothing to install) and commit the result:
+The group pages read `incidents.json` in the browser, so new claims show up without rebuilding. The script also writes `sitemap.xml`, whose dates come from `incidents.json`. After changing `incidents.json` or `index.html`, run this (Node 18 or later, nothing to install) and commit the result:
 
 ```sh
 node tools/build-groups.mjs
@@ -135,9 +142,8 @@ Then visit http://localhost:8000.
 
 The site is hosted on Cloudflare (Workers static assets), connected to this repository:
 
-- Framework: Static
+- Settings: `wrangler.jsonc`
 - Build command: (empty)
-- Assets directory: `/`
 
 Every push to the main branch deploys automatically. Cloudflare Web Analytics is turned on for the project; it does not use cookies.
 

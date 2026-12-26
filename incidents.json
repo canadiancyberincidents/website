@@ -102,7 +102,7 @@
    "date": "2026-12-23",
    "org": "IKEA Canada",
    "title": "IKEA Canada customer details taken in reviews-vendor breach",
-   "summary": "Affects people who reviewed products in 2024 or earlier: names, emails and order details; no sign passwords or payment data were taken.",
+   "summary": "Affects people who reviewed products in 2024 or earlier: names, emails and order details; no sign that passwords or payment data were taken.",
    "sector": "Retail",
    "province": "",
    "status": "confirmed",
@@ -15339,6 +15339,23 @@
    ]
   },
   {
+   "date": "2026-02-12",
+   "org": "excavationtourigny.ca",
+   "group": "Incransom",
+   "sector": "Manufacturing",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/ZXhjYXZhdGlvbnRvdXJpZ255LmNhQGluY3JhbnNvbQ"
+    },
+    {
+     "name": "ransomware.live group page",
+     "url": "https://www.ransomware.live/group/incransom"
+    }
+   ]
+  },
+  {
    "date": "2026-02-11",
    "org": "John O's Foods",
    "group": "Bravox",
@@ -15867,23 +15884,6 @@
     {
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/nitrogen"
-    }
-   ]
-  },
-  {
-   "date": "2026-01-18",
-   "org": "excavationtourigny.ca",
-   "group": "Incransom",
-   "sector": "Manufacturing",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live",
-     "url": "https://www.ransomware.live/id/ZXhjYXZhdGlvbnRvdXJpZ255LmNhQGluY3JhbnNvbQ"
-    },
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/incransom"
     }
    ]
   },
@@ -17165,6 +17165,23 @@
    ]
   },
   {
+   "date": "2025-11-19",
+   "org": "reidhurstnagy.com",
+   "group": "Incransom",
+   "sector": "Financial Services",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/cmVpZGh1cnN0bmFneS5jb21AaW5jcmFuc29t"
+    },
+    {
+     "name": "ransomware.live group page",
+     "url": "https://www.ransomware.live/group/incransom"
+    }
+   ]
+  },
+  {
    "date": "2025-11-18",
    "org": "dulay.ca",
    "group": "Medusalocker",
@@ -17178,6 +17195,23 @@
     {
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/medusalocker"
+    }
+   ]
+  },
+  {
+   "date": "2025-11-18",
+   "org": "baisyaakov.ca",
+   "group": "Incransom",
+   "sector": "Education",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/YmFpc3lhYWtvdi5jYUBpbmNyYW5zb20"
+    },
+    {
+     "name": "ransomware.live group page",
+     "url": "https://www.ransomware.live/group/incransom"
     }
    ]
   },
@@ -17698,23 +17732,6 @@
   },
   {
    "date": "2025-10-19",
-   "org": "reidhurstnagy.com",
-   "group": "Incransom",
-   "sector": "Financial Services",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live",
-     "url": "https://www.ransomware.live/id/cmVpZGh1cnN0bmFneS5jb21AaW5jcmFuc29t"
-    },
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/incransom"
-    }
-   ]
-  },
-  {
-   "date": "2025-10-19",
    "org": "Stephenson's Rental Services",
    "group": "Qilin",
    "sector": "Professional Services",
@@ -17727,23 +17744,6 @@
     {
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/qilin"
-    }
-   ]
-  },
-  {
-   "date": "2025-10-17",
-   "org": "baisyaakov.ca",
-   "group": "Incransom",
-   "sector": "Education",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live",
-     "url": "https://www.ransomware.live/id/YmFpc3lhYWtvdi5jYUBpbmNyYW5zb20"
-    },
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/incransom"
     }
    ]
   },
@@ -18135,7 +18135,7 @@
    ]
   },
   {
-   "date": "2025-10-03",
+   "date": "2025-10-04",
    "org": "IONODES",
    "group": "Qilin",
    "sector": "Technology",
@@ -19335,23 +19335,6 @@
     {
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/play"
-    }
-   ]
-  },
-  {
-   "date": "2025-07-03",
-   "org": "Del Corona &Scardigli Canada",
-   "group": "Akira",
-   "sector": "Transportation",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live",
-     "url": "https://www.ransomware.live/id/RGVsIENvcm9uYSAmU2NhcmRpZ2xpIENhbmFkYUBha2lyYQ"
-    },
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/akira"
     }
    ]
   },
@@ -22559,6 +22542,23 @@
    ]
   },
   {
+   "date": "2025-01-31",
+   "org": "Dolmor Salon",
+   "group": "Medusa",
+   "sector": "Retail & E-Commerce",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/RG9sbW9yIFNhbG9uQG1lZHVzYQ"
+    },
+    {
+     "name": "ransomware.live group page",
+     "url": "https://www.ransomware.live/group/medusa"
+    }
+   ]
+  },
+  {
    "date": "2025-01-30",
    "org": "Ottawa Family Physicians",
    "group": "Qilin",
@@ -22759,23 +22759,6 @@
     {
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/clop"
-    }
-   ]
-  },
-  {
-   "date": "2025-01-23",
-   "org": "Dolmor Salon",
-   "group": "Medusa",
-   "sector": "Retail & E-Commerce",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live",
-     "url": "https://www.ransomware.live/id/RG9sbW9yIFNhbG9uQG1lZHVzYQ"
-    },
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/medusa"
     }
    ]
   },
@@ -24205,6 +24188,23 @@
    ]
   },
   {
+   "date": "2024-10-28",
+   "org": "guymontigers.com",
+   "group": "Ransomhub",
+   "sector": "Education",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/Z3V5bW9udGlnZXJzLmNvbUByYW5zb21odWI"
+    },
+    {
+     "name": "ransomware.live group page",
+     "url": "https://www.ransomware.live/group/ransomhub"
+    }
+   ]
+  },
+  {
    "date": "2024-10-27",
    "org": "Island Coastal Services Ltd",
    "group": "Medusa",
@@ -24626,23 +24626,6 @@
     {
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/hunters"
-    }
-   ]
-  },
-  {
-   "date": "2024-10-03",
-   "org": "guymontigers.com",
-   "group": "Ransomhub",
-   "sector": "Education",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live",
-     "url": "https://www.ransomware.live/id/Z3V5bW9udGlnZXJzLmNvbUByYW5zb21odWI"
-    },
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/ransomhub"
     }
    ]
   },
@@ -27372,6 +27355,23 @@
    ]
   },
   {
+   "date": "2024-03-16",
+   "org": "duttonbrock.com",
+   "group": "Lockbit3",
+   "sector": "Professional Services",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/ZHV0dG9uYnJvY2suY29tQGxvY2tiaXQz"
+    },
+    {
+     "name": "ransomware.live group page",
+     "url": "https://www.ransomware.live/group/lockbit3"
+    }
+   ]
+  },
+  {
    "date": "2024-03-15",
    "org": "rushenergyservices.com",
    "group": "Lockbit3",
@@ -28239,34 +28239,8 @@
   {
    "date": "2023-12-25",
    "org": "ontariopork.on.ca",
-   "group": "Dispossessor",
-   "sector": "Agriculture and Food Production",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/dispossessor"
-    }
-   ]
-  },
-  {
-   "date": "2023-12-25",
-   "org": "ontariopork.on.ca",
    "group": "Lockbit3",
    "sector": "Agriculture and Food Production",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/lockbit3"
-    }
-   ]
-  },
-  {
-   "date": "2023-12-23",
-   "org": "duttonbrock.com",
-   "group": "Lockbit3",
-   "sector": "Professional Services",
    "status": "claimed",
    "sources": [
     {
@@ -28367,19 +28341,6 @@
    ]
   },
   {
-   "date": "2023-12-13",
-   "org": "haes.ca",
-   "group": "Blackbasta",
-   "sector": "Healthcare",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/blackbasta"
-    }
-   ]
-  },
-  {
    "date": "2023-12-07",
    "org": "California Innovations",
    "group": "Play",
@@ -28458,19 +28419,6 @@
    ]
   },
   {
-   "date": "2023-12-04",
-   "org": "concordegroup.ca",
-   "group": "Cactus",
-   "sector": "Professional Services",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/cactus"
-    }
-   ]
-  },
-  {
    "date": "2023-12-02",
    "org": "Lisa Mayer CA, Professional Corporation",
    "group": "Alphv",
@@ -28497,6 +28445,40 @@
    ]
   },
   {
+   "date": "2023-11-29",
+   "org": "Canadian Psychological Association",
+   "group": "Snatch",
+   "sector": "Professional Services",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/Q2FuYWRpYW4gUHN5Y2hvbG9naWNhbCBBc3NvY2lhdGlvbkBzbmF0Y2g"
+    },
+    {
+     "name": "ransomware.live group page",
+     "url": "https://www.ransomware.live/group/snatch"
+    }
+   ]
+  },
+  {
+   "date": "2023-11-29",
+   "org": "Canderel Management",
+   "group": "Play",
+   "sector": "Professional Services",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/Q2FuZGVyZWwgTWFuYWdlbWVudEBwbGF5"
+    },
+    {
+     "name": "ransomware.live group page",
+     "url": "https://www.ransomware.live/group/play"
+    }
+   ]
+  },
+  {
    "date": "2023-11-28",
    "org": "FYIdoctors",
    "group": "Cactus",
@@ -28506,19 +28488,6 @@
     {
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/cactus"
-    }
-   ]
-  },
-  {
-   "date": "2023-11-27",
-   "org": "Canadian Psychological Association",
-   "group": "Snatch",
-   "sector": "Professional Services",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/snatch"
     }
    ]
   },
@@ -28627,6 +28596,23 @@
    ]
   },
   {
+   "date": "2023-11-14",
+   "org": "boulangerieauger.com",
+   "group": "Blackbasta",
+   "sector": "Agriculture and Food Production",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/Ym91bGFuZ2VyaWVhdWdlci5jb21AYmxhY2tiYXN0YQ"
+    },
+    {
+     "name": "ransomware.live group page",
+     "url": "https://www.ransomware.live/group/blackbasta"
+    }
+   ]
+  },
+  {
    "date": "2023-11-13",
    "org": "Moneris Solutions",
    "group": "Medusa",
@@ -28640,15 +28626,36 @@
    ]
   },
   {
-   "date": "2023-11-09",
-   "org": "Canderel Management",
-   "group": "Play",
-   "sector": "Professional Services",
+   "date": "2023-11-13",
+   "org": "shopbentley.com",
+   "group": "Blackbasta",
+   "sector": "Retail & E-Commerce",
    "status": "claimed",
    "sources": [
     {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/c2hvcGJlbnRsZXkuY29tQGJsYWNrYmFzdGE"
+    },
+    {
      "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/play"
+     "url": "https://www.ransomware.live/group/blackbasta"
+    }
+   ]
+  },
+  {
+   "date": "2023-11-10",
+   "org": "ayakitchens.com",
+   "group": "Blackbasta",
+   "sector": "Manufacturing",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/YXlha2l0Y2hlbnMuY29tQGJsYWNrYmFzdGE"
+    },
+    {
+     "name": "ransomware.live group page",
+     "url": "https://www.ransomware.live/group/blackbasta"
     }
    ]
   },
@@ -28662,6 +28669,23 @@
     {
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/akira"
+    }
+   ]
+  },
+  {
+   "date": "2023-11-08",
+   "org": "Avianor Group",
+   "group": "Noescape",
+   "sector": "Transportation",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/QXZpYW5vciBHcm91cEBub2VzY2FwZQ"
+    },
+    {
+     "name": "ransomware.live group page",
+     "url": "https://www.ransomware.live/group/noescape"
     }
    ]
   },
@@ -28693,11 +28717,15 @@
   },
   {
    "date": "2023-11-07",
-   "org": "boulangerieauger.com",
+   "org": "secci.ca",
    "group": "Blackbasta",
-   "sector": "Agriculture and Food Production",
+   "sector": "Professional Services",
    "status": "claimed",
    "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/c2VjY2kuY2FAYmxhY2tiYXN0YQ"
+    },
     {
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/blackbasta"
@@ -28731,19 +28759,6 @@
    ]
   },
   {
-   "date": "2023-10-31",
-   "org": "ayakitchens.com",
-   "group": "Blackbasta",
-   "sector": "Manufacturing",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/blackbasta"
-    }
-   ]
-  },
-  {
    "date": "2023-10-30",
    "org": "groupemontclair.com",
    "group": "Lockbit3",
@@ -28753,32 +28768,6 @@
     {
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/lockbit3"
-    }
-   ]
-  },
-  {
-   "date": "2023-10-27",
-   "org": "Avianor Group",
-   "group": "Noescape",
-   "sector": "Transportation",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/noescape"
-    }
-   ]
-  },
-  {
-   "date": "2023-10-26",
-   "org": "secci.ca",
-   "group": "Blackbasta",
-   "sector": "Professional Services",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/blackbasta"
     }
    ]
   },
@@ -28797,14 +28786,18 @@
   },
   {
    "date": "2023-10-24",
-   "org": "shopbentley.com",
-   "group": "Blackbasta",
-   "sector": "Retail & E-Commerce",
+   "org": "Florists Supply Ltd",
+   "group": "Noescape",
+   "sector": "Agriculture and Food Production",
    "status": "claimed",
    "sources": [
     {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/RmxvcmlzdHMgU3VwcGx5IEx0ZEBub2VzY2FwZQ"
+    },
+    {
      "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/blackbasta"
+     "url": "https://www.ransomware.live/group/noescape"
     }
    ]
   },
@@ -28836,19 +28829,6 @@
   },
   {
    "date": "2023-10-23",
-   "org": "Florists Supply Ltd",
-   "group": "Noescape",
-   "sector": "Agriculture and Food Production",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/noescape"
-    }
-   ]
-  },
-  {
-   "date": "2023-10-23",
    "org": "www.centredusablon.ca",
    "group": "Noescape",
    "sector": "Unknown",
@@ -28874,19 +28854,6 @@
    ]
   },
   {
-   "date": "2023-10-21",
-   "org": "chs.ca",
-   "group": "Dispossessor",
-   "sector": "Healthcare",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/dispossessor"
-    }
-   ]
-  },
-  {
    "date": "2023-10-19",
    "org": "thecsi.com",
    "group": "Lockbit3",
@@ -28896,32 +28863,6 @@
     {
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/lockbit3"
-    }
-   ]
-  },
-  {
-   "date": "2023-10-19",
-   "org": "thecsi.com",
-   "group": "Dispossessor",
-   "sector": "Technology",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/dispossessor"
-    }
-   ]
-  },
-  {
-   "date": "2023-10-15",
-   "org": "REV Engineering",
-   "group": "Akira",
-   "sector": "Energy & Utilities",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/akira"
     }
    ]
   },
@@ -28987,19 +28928,6 @@
     {
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/lockbit3"
-    }
-   ]
-  },
-  {
-   "date": "2023-10-06",
-   "org": "cote-expert-equipements.com",
-   "group": "Dispossessor",
-   "sector": "Agriculture and Food Production",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/dispossessor"
     }
    ]
   },
@@ -29161,27 +29089,18 @@
   },
   {
    "date": "2023-09-11",
-   "org": "cfsigroup.ca",
-   "group": "Dispossessor",
-   "sector": "Financial Services",
+   "org": "Unimarketing",
+   "group": "Cactus",
+   "sector": "Technology",
    "status": "claimed",
    "sources": [
     {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/dispossessor"
-    }
-   ]
-  },
-  {
-   "date": "2023-09-08",
-   "org": "universalproperties.ca",
-   "group": "Dispossessor",
-   "sector": "Professional Services",
-   "status": "claimed",
-   "sources": [
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/VW5pbWFya2V0aW5nQGNhY3R1cw"
+    },
     {
      "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/dispossessor"
+     "url": "https://www.ransomware.live/group/cactus"
     }
    ]
   },
@@ -29195,6 +29114,23 @@
     {
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/8base"
+    }
+   ]
+  },
+  {
+   "date": "2023-09-08",
+   "org": "atWork Office Furniture",
+   "group": "Cactus",
+   "sector": "Retail & E-Commerce",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/YXRXb3JrIE9mZmljZSBGdXJuaXR1cmVAY2FjdHVz"
+    },
+    {
+     "name": "ransomware.live group page",
+     "url": "https://www.ransomware.live/group/cactus"
     }
    ]
   },
@@ -29368,19 +29304,6 @@
    ]
   },
   {
-   "date": "2023-08-11",
-   "org": "atWork Office Furniture",
-   "group": "Cactus",
-   "sector": "Retail & E-Commerce",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/cactus"
-    }
-   ]
-  },
-  {
    "date": "2023-08-09",
    "org": "csem.qc.ca",
    "group": "Lockbit3",
@@ -29403,19 +29326,6 @@
     {
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/medusalocker"
-    }
-   ]
-  },
-  {
-   "date": "2023-08-03",
-   "org": "Unimarketing",
-   "group": "Cactus",
-   "sector": "Technology",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/cactus"
     }
    ]
   },
@@ -29498,12 +29408,16 @@
    ]
   },
   {
-   "date": "2023-07-22",
+   "date": "2023-07-23",
    "org": "Chan and Associates",
    "group": "8base",
    "sector": "Professional Services",
    "status": "claimed",
    "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/Q2hhbiBhbmQgQXNzb2NpYXRlc0A4YmFzZQ"
+    },
     {
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/8base"
@@ -29559,19 +29473,6 @@
     {
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/lockbit3"
-    }
-   ]
-  },
-  {
-   "date": "2023-07-14",
-   "org": "bulldogbag.com",
-   "group": "Underground",
-   "sector": "Manufacturing",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/underground"
     }
    ]
   },
@@ -29732,6 +29633,23 @@
    ]
   },
   {
+   "date": "2023-06-06",
+   "org": "nosm.ca",
+   "group": "Lockbit3",
+   "sector": "Education",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/bm9zbS5jYUBsb2NrYml0Mw"
+    },
+    {
+     "name": "ransomware.live group page",
+     "url": "https://www.ransomware.live/group/lockbit3"
+    }
+   ]
+  },
+  {
    "date": "2023-06-05",
    "org": "North West Paving Ltd",
    "group": "Alphv",
@@ -29741,19 +29659,6 @@
     {
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/alphv"
-    }
-   ]
-  },
-  {
-   "date": "2023-06-03",
-   "org": "nosm.ca",
-   "group": "Lockbit3",
-   "sector": "Education",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/lockbit3"
     }
    ]
   },
@@ -29884,6 +29789,23 @@
     {
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/medusa"
+    }
+   ]
+  },
+  {
+   "date": "2023-05-23",
+   "org": "Canadian Nurses Association",
+   "group": "Nokoyawa",
+   "sector": "Healthcare",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/Q2FuYWRpYW4gTnVyc2VzIEFzc29jaWF0aW9uQG5va295YXdh"
+    },
+    {
+     "name": "ransomware.live group page",
+     "url": "https://www.ransomware.live/group/nokoyawa"
     }
    ]
   },
@@ -30044,6 +29966,23 @@
    ]
   },
   {
+   "date": "2023-04-29",
+   "org": "logicalsolutions.bc.ca",
+   "group": "Lockbit3",
+   "sector": "Technology",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/bG9naWNhbHNvbHV0aW9ucy5iYy5jYUBsb2NrYml0Mw"
+    },
+    {
+     "name": "ransomware.live group page",
+     "url": "https://www.ransomware.live/group/lockbit3"
+    }
+   ]
+  },
+  {
    "date": "2023-04-27",
    "org": "Family Day Care Services",
    "group": "Akira",
@@ -30079,32 +30018,6 @@
     {
      "name": "ransomwatch (joshhighet) posts.json",
      "url": "https://raw.githubusercontent.com/joshhighet/ransomwatch/main/posts.json"
-    }
-   ]
-  },
-  {
-   "date": "2023-04-24",
-   "org": "logicalsolutions.bc.ca",
-   "group": "Lockbit3",
-   "sector": "Technology",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/lockbit3"
-    }
-   ]
-  },
-  {
-   "date": "2023-04-24",
-   "org": "Canadian Nurses Association",
-   "group": "Nokoyawa",
-   "sector": "Healthcare",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/nokoyawa"
     }
    ]
   },
@@ -30157,19 +30070,6 @@
     {
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/lockbit3"
-    }
-   ]
-  },
-  {
-   "date": "2023-04-15",
-   "org": "Tennis Canada",
-   "group": "Akira",
-   "sector": "Government & Defense",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/akira"
     }
    ]
   },
@@ -30408,6 +30308,23 @@
    ]
   },
   {
+   "date": "2023-03-20",
+   "org": "emotorsdirect.ca",
+   "group": "Lockbit3",
+   "sector": "Professional Services",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/ZW1vdG9yc2RpcmVjdC5jYUBsb2NrYml0Mw"
+    },
+    {
+     "name": "ransomware.live group page",
+     "url": "https://www.ransomware.live/group/lockbit3"
+    }
+   ]
+  },
+  {
    "date": "2023-03-18",
    "org": "INVESTQUEBEC.COM",
    "group": "Clop",
@@ -30443,19 +30360,6 @@
     {
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/play"
-    }
-   ]
-  },
-  {
-   "date": "2023-03-15",
-   "org": "emotorsdirect.ca",
-   "group": "Lockbit3",
-   "sector": "Professional Services",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/lockbit3"
     }
    ]
   },
@@ -30812,84 +30716,6 @@
   },
   {
    "date": "2022-12-22",
-   "org": "csagroup.org",
-   "group": "Clop",
-   "sector": "Professional Services",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live",
-     "url": "https://www.ransomware.live/group/clop"
-    }
-   ]
-  },
-  {
-   "date": "2022-12-22",
-   "org": "coulsongroup.com",
-   "group": "Clop",
-   "sector": "Manufacturing",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live",
-     "url": "https://www.ransomware.live/group/clop"
-    }
-   ]
-  },
-  {
-   "date": "2022-12-22",
-   "org": "absoluteresults.com",
-   "group": "Clop",
-   "sector": "Retail & E-Commerce",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live",
-     "url": "https://www.ransomware.live/group/clop"
-    }
-   ]
-  },
-  {
-   "date": "2022-12-22",
-   "org": "boutinexpress.com",
-   "group": "Clop",
-   "sector": "Transportation",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live",
-     "url": "https://www.ransomware.live/group/clop"
-    }
-   ]
-  },
-  {
-   "date": "2022-12-22",
-   "org": "compassnrg.com",
-   "group": "Clop",
-   "sector": "Energy & Utilities",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live",
-     "url": "https://www.ransomware.live/group/clop"
-    }
-   ]
-  },
-  {
-   "date": "2022-12-22",
-   "org": "pricedex.com",
-   "group": "Clop",
-   "sector": "Technology",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live",
-     "url": "https://www.ransomware.live/group/clop"
-    }
-   ]
-  },
-  {
-   "date": "2022-12-22",
    "org": "PARKLAND.CA",
    "group": "Clop",
    "sector": "Energy & Utilities",
@@ -30898,32 +30724,6 @@
     {
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/clop"
-    }
-   ]
-  },
-  {
-   "date": "2022-12-22",
-   "org": "DURHAM.CA",
-   "group": "Clop",
-   "sector": "Government & Defense",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/clop"
-    }
-   ]
-  },
-  {
-   "date": "2022-12-16",
-   "org": "Tubular Steel Inc",
-   "group": "Royal",
-   "sector": "Manufacturing",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/royal"
     }
    ]
   },
@@ -31015,6 +30815,23 @@
     {
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/blackbasta"
+    }
+   ]
+  },
+  {
+   "date": "2022-11-28",
+   "org": "Tubular Steel Inc",
+   "group": "Royal",
+   "sector": "Manufacturing",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live group page",
+     "url": "https://www.ransomware.live/group/royal"
+    },
+    {
+     "name": "ransomwatch (joshhighet) posts.json",
+     "url": "https://raw.githubusercontent.com/joshhighet/ransomwatch/main/posts.json"
     }
    ]
   },
@@ -31457,6 +31274,23 @@
     {
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/alphv"
+    }
+   ]
+  },
+  {
+   "date": "2022-05-27",
+   "org": "pricedex.com",
+   "group": "Clop",
+   "sector": "Technology",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/clop"
+    },
+    {
+     "name": "ransomwatch (joshhighet) posts.json",
+     "url": "https://raw.githubusercontent.com/joshhighet/ransomwatch/main/posts.json"
     }
    ]
   },
@@ -32176,6 +32010,23 @@
    ]
   },
   {
+   "date": "2021-10-19",
+   "org": "absoluteresults.com",
+   "group": "Clop",
+   "sector": "Retail & E-Commerce",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/clop"
+    },
+    {
+     "name": "ransomwatch (joshhighet) posts.json",
+     "url": "https://raw.githubusercontent.com/joshhighet/ransomwatch/main/posts.json"
+    }
+   ]
+  },
+  {
    "date": "2021-10-17",
    "org": "Nakisa",
    "group": "Conti",
@@ -32185,6 +32036,40 @@
     {
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/conti"
+    }
+   ]
+  },
+  {
+   "date": "2021-10-05",
+   "org": "coulsongroup.com",
+   "group": "Clop",
+   "sector": "Manufacturing",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/clop"
+    },
+    {
+     "name": "ransomwatch (joshhighet) posts.json",
+     "url": "https://raw.githubusercontent.com/joshhighet/ransomwatch/main/posts.json"
+    }
+   ]
+  },
+  {
+   "date": "2021-10-05",
+   "org": "compassnrg.com",
+   "group": "Clop",
+   "sector": "Energy & Utilities",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/clop"
+    },
+    {
+     "name": "ransomwatch (joshhighet) posts.json",
+     "url": "https://raw.githubusercontent.com/joshhighet/ransomwatch/main/posts.json"
     }
    ]
   },
@@ -32367,6 +32252,57 @@
     {
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/lockbit2"
+    }
+   ]
+  },
+  {
+   "date": "2021-09-09",
+   "org": "csagroup.org",
+   "group": "Clop",
+   "sector": "Professional Services",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/clop"
+    },
+    {
+     "name": "ransomwatch (joshhighet) posts.json",
+     "url": "https://raw.githubusercontent.com/joshhighet/ransomwatch/main/posts.json"
+    }
+   ]
+  },
+  {
+   "date": "2021-09-09",
+   "org": "boutinexpress.com",
+   "group": "Clop",
+   "sector": "Transportation",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/group/clop"
+    },
+    {
+     "name": "ransomwatch (joshhighet) posts.json",
+     "url": "https://raw.githubusercontent.com/joshhighet/ransomwatch/main/posts.json"
+    }
+   ]
+  },
+  {
+   "date": "2021-09-09",
+   "org": "DURHAM.CA",
+   "group": "Clop",
+   "sector": "Government & Defense",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live group page",
+     "url": "https://www.ransomware.live/group/clop"
+    },
+    {
+     "name": "ransomwatch (joshhighet) posts.json",
+     "url": "https://raw.githubusercontent.com/joshhighet/ransomwatch/main/posts.json"
     }
    ]
   },
@@ -32618,12 +32554,16 @@
    ]
   },
   {
-   "date": "2021-06-05",
+   "date": "2021-06-23",
    "org": "Gateway Property Management",
    "group": "Ragnarlocker",
    "sector": "Professional Services",
    "status": "claimed",
    "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/R0FURVdBWSBQcm9wZXJ0eSBNYW5hZ2VtZW50QHJhZ25hcmxvY2tlcg=="
+    },
     {
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/ragnarlocker"

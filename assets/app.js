@@ -1,5 +1,5 @@
 {
-const CONTACT_PLACEHOLDER='contact@example.com'; // replace with the real contact address
+const CONTACT_DEFAULT='canadiancyberincidents@gmail.com'; // shown until incidents.json loads; keep the same as its contact_email
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const MONL=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const PROV={AB:'Alberta',BC:'British Columbia',MB:'Manitoba',NB:'New Brunswick',NL:'Newfoundland and Labrador',NS:'Nova Scotia',NT:'Northwest Territories',NU:'Nunavut',ON:'Ontario',PE:'Prince Edward Island',QC:'Quebec',SK:'Saskatchewan',YT:'Yukon'};
@@ -12,7 +12,7 @@ const {page:PAGE='',group:GROUP=''}=document.documentElement.dataset;
 const ic=(n,c='')=>`<span data-icon="${n}" class="${c}" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.5"><use href="#${n}"/></svg></span>`;
 const V=$('view');
 let D,ALL=[],filter='all',q='',shown=3;
-let mail=CONTACT_PLACEHOLDER;
+let mail=CONTACT_DEFAULT;
 /* Every email subject starts with where on the site it was sent from, e.g. "[FAQ] Correction request". */
 const mailHref=(src='Footer',subj='Contact')=>`mailto:${mail}?subject=${encodeURIComponent('['+src+'] '+subj)}`;
 const mailLink=(src,subj)=>`<a class="lnk break-words" href="${esc(mailHref(src,subj))}">${esc(mail)}</a>`;
@@ -200,14 +200,14 @@ function faqView(){
 function privacyView(){
   const sec=(h,b)=>`<section class="border-t border-slate-200 py-6 lg:grid lg:grid-cols-[18rem_minmax(0,1fr)] lg:gap-8 dark:border-slate-800"><h2 class="mb-2 text-xl font-extrabold tracking-tight">${h}</h2><div class="max-w-[70ch] space-y-3 text-slate-700 dark:text-slate-300">${b}</div></section>`;
   const ul=a=>`<ul class="list-disc space-y-1 pl-5">${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
-  V.innerHTML=`<div><h1 class="h1">Privacy</h1><p class="sub">What this site collects, where it goes and your choices. Last updated December 25, 2026.</p>
+  V.innerHTML=`<div><h1 class="h1">Privacy</h1><p class="sub">What this site collects, where it goes and your choices. Last updated December 26, 2026.</p>
   ${sec('Reading the site','<p>You do not enter any personal information to read the list, and the site has no accounts, sign-ins or advertising.</p>')}
   ${sec('Hosting and logs',`<p>The site is hosted on Cloudflare (Cloudflare Pages). Like any web host, Cloudflare receives technical details with every request, such as your IP address, browser type, the page requested and the time. Cloudflare uses this to deliver the site and protect it from attacks and abuse, and keeps logs as described in <a class="lnk" href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>.</p>`)}
   ${sec('Analytics',`<p>We use Cloudflare Web Analytics to count visits and see which pages are read. It does not use cookies or local storage, and it does not track or fingerprint individual visitors by IP address or browser details. We see only totals, such as page views and the countries and referring sites they come from, never who you are.</p>`)}
   ${sec('If you send a tip',`<p>The tip form does not store anything on this site. It opens your own email app with the tip filled in, addressed to us, and nothing is sent until you press Send there. A tip therefore reaches us as an ordinary email (see below).</p><p>Tips are used only to check and add incidents. Checking may be done with the help of an AI assistant. Your name and email address are never published in the list. Please do not send passwords, stolen data or personal details about other people.</p>`)}
   ${sec('If you email us',`<p>Our address is a Gmail account, so your message is handled by Google under its own privacy policy. We receive your email address and whatever you write, and use them only to reply and to handle your request.</p>`)}
   ${sec('Stored in your browser','<p>If you use the light or dark mode button, your choice is saved in your browser\u2019s local storage. Nothing else is stored, and clearing your browser data removes it.</p>')}
-  ${sec('Other services involved',`<p>The page also loads its typeface from Google Fonts. Google receives technical details such as your IP address and browser type when your browser fetches the files. Links to sources take you to other websites with their own policies.</p>`)}
+  ${sec('Links to other sites','<p>Links to sources take you to other websites with their own policies.</p>')}
   ${sec('About the incidents listed','<p>Entries are drawn from public sources and are about organizations. The site does not publish stolen data or link to download it.</p>')}
   ${sec('Your choices',`<p>To ask what we hold from you, or to have an email you sent corrected or deleted, write to ${mailLink('Privacy page','Privacy request')}.</p>`)}</div>`;
 }
@@ -274,11 +274,12 @@ function groupView(name){
   Object.keys(g).sort().reverse().map(k=>mhead(k,mname(k))+daysHTML(g[k])).join(''))}`;
 }
 /* Router */
-const SITE='Canadian cyber incidents';
+const SITE='Canadian cyber incidents',HOME_TITLE='Canadian cyber incidents: data breaches and ransomware'; // HOME_TITLE: keep the same as <title> in index.html
 const STATIC={faq:faqView,privacy:privacyView};
 let first=true;
 function route(){
   current='';
+  if(PAGE==='404')return; // its text is already in the page
   if(PAGE){if(!D)return;PAGE==='group'?groupView(GROUP):groupsView();return shownView()}
   const h=location.hash.slice(1)||'river';
   ['river','years','stats','submit'].forEach(n=>$('n-'+n).removeAttribute('aria-current'));
@@ -298,7 +299,7 @@ function route(){
 function shownView(){
   /* Tell screen readers and the tab bar that the view changed. */
   const h1=V.querySelector('h1');
-  document.title=(h1.textContent===SITE?'':h1.textContent+' | ')+SITE;
+  document.title=h1.textContent===SITE?HOME_TITLE:h1.textContent+' | '+SITE;
   scrollTo(0,0);
   if(!first){h1.tabIndex=-1;h1.focus({preventScroll:true})}
   first=false;
@@ -315,8 +316,8 @@ Promise.all([
   fetch('/incidents.json',{cache:'no-cache'}).then(r=>r.json()),
   fetch('/groups/pages.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>[])
 ]).then(([d,pages])=>{
-  D=d;ALL=[...d.incidents,...d.claims];HAS=new Set(pages);setGroups();mail=d.contact_email||CONTACT_PLACEHOLDER;setContact();$('note').textContent=d.coverage_note||'';const u=stamp(d);$('head-upd').textContent='Last updated: '+u.day+(u.time?' at '+u.time:'');
+  D=d;ALL=[...d.incidents,...d.claims];HAS=new Set(pages);setGroups();mail=d.contact_email||CONTACT_DEFAULT;setContact();$('note').textContent=d.coverage_note||'';const u=stamp(d);$('head-upd').textContent='Last updated: '+u.day+(u.time?' at '+u.time:'');
   if(isStatic()&&!first){STATIC[location.hash.slice(1)]();return}
   route();
-}).catch(()=>{if(!isStatic())V.innerHTML='<p class="empty">Could not load the incident list.</p>'});
+}).catch(()=>{if(!isStatic()&&PAGE!=='404')V.innerHTML='<p class="empty">Could not load the incident list.</p>'});
 }
