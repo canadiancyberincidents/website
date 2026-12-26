@@ -44,9 +44,11 @@ The site is static files, with no build step on the host and no server code:
 | `groups/` | Generated: one subdirectory per leak group. Don't edit by hand. |
 | `tools/build-groups.mjs` | Writes `groups/`. |
 
-`index.html` holds the Heroicons as inline SVG, loads `assets/site.css` and the Manrope font (from Google Fonts), then fetches `incidents.json` and draws the page in the browser. Navigation uses URL fragments (`#river`, `#years`, `#year-2026`, `#month-2026-12`, `#stats`, `#submit`, `#faq`, `#privacy`), so every view has its own link.
+`index.html` holds the Heroicons as inline SVG, loads `assets/site.css`, then fetches `incidents.json` and draws the page in the browser. Navigation uses URL fragments (`#river`, `#years`, `#year-2026`, `#month-2026-12`, `#stats`, `#submit`, `#faq`, `#privacy`), so every view has its own link.
 
 ### Styles
+
+Text uses the font built into each device (San Francisco, Segoe UI or Roboto), so there is no font to download.
 
 Styles use Tailwind CSS, compiled ahead of time. After changing `tools/site.css`, or using a new class name in `index.html` or `assets/app.js`, run this and commit the result:
 
