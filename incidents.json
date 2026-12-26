@@ -102,7 +102,7 @@
    "date": "2026-12-23",
    "org": "IKEA Canada",
    "title": "IKEA Canada customer details taken in reviews-vendor breach",
-   "summary": "Affects people who reviewed products in 2024 or earlier: names, emails and order details; no sign passwords or payment data were taken.",
+   "summary": "Affects people who reviewed products in 2024 or earlier: names, emails and order details; no sign that passwords or payment data were taken.",
    "sector": "Retail",
    "province": "",
    "status": "confirmed",
@@ -28239,19 +28239,6 @@
   {
    "date": "2023-12-25",
    "org": "ontariopork.on.ca",
-   "group": "Dispossessor",
-   "sector": "Agriculture and Food Production",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/dispossessor"
-    }
-   ]
-  },
-  {
-   "date": "2023-12-25",
-   "org": "ontariopork.on.ca",
    "group": "Lockbit3",
    "sector": "Agriculture and Food Production",
    "status": "claimed",
@@ -28367,19 +28354,6 @@
    ]
   },
   {
-   "date": "2023-12-13",
-   "org": "haes.ca",
-   "group": "Blackbasta",
-   "sector": "Healthcare",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/blackbasta"
-    }
-   ]
-  },
-  {
    "date": "2023-12-07",
    "org": "California Innovations",
    "group": "Play",
@@ -28454,19 +28428,6 @@
     {
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/lockbit3"
-    }
-   ]
-  },
-  {
-   "date": "2023-12-04",
-   "org": "concordegroup.ca",
-   "group": "Cactus",
-   "sector": "Professional Services",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/cactus"
     }
    ]
   },
@@ -28874,19 +28835,6 @@
    ]
   },
   {
-   "date": "2023-10-21",
-   "org": "chs.ca",
-   "group": "Dispossessor",
-   "sector": "Healthcare",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/dispossessor"
-    }
-   ]
-  },
-  {
    "date": "2023-10-19",
    "org": "thecsi.com",
    "group": "Lockbit3",
@@ -28896,32 +28844,6 @@
     {
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/lockbit3"
-    }
-   ]
-  },
-  {
-   "date": "2023-10-19",
-   "org": "thecsi.com",
-   "group": "Dispossessor",
-   "sector": "Technology",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/dispossessor"
-    }
-   ]
-  },
-  {
-   "date": "2023-10-15",
-   "org": "REV Engineering",
-   "group": "Akira",
-   "sector": "Energy & Utilities",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/akira"
     }
    ]
   },
@@ -28987,19 +28909,6 @@
     {
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/lockbit3"
-    }
-   ]
-  },
-  {
-   "date": "2023-10-06",
-   "org": "cote-expert-equipements.com",
-   "group": "Dispossessor",
-   "sector": "Agriculture and Food Production",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/dispossessor"
     }
    ]
   },
@@ -29156,32 +29065,6 @@
     {
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/lockbit3"
-    }
-   ]
-  },
-  {
-   "date": "2023-09-11",
-   "org": "cfsigroup.ca",
-   "group": "Dispossessor",
-   "sector": "Financial Services",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/dispossessor"
-    }
-   ]
-  },
-  {
-   "date": "2023-09-08",
-   "org": "universalproperties.ca",
-   "group": "Dispossessor",
-   "sector": "Professional Services",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/dispossessor"
     }
    ]
   },
@@ -29559,19 +29442,6 @@
     {
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/lockbit3"
-    }
-   ]
-  },
-  {
-   "date": "2023-07-14",
-   "org": "bulldogbag.com",
-   "group": "Underground",
-   "sector": "Manufacturing",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/underground"
     }
    ]
   },
@@ -30157,19 +30027,6 @@
     {
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/lockbit3"
-    }
-   ]
-  },
-  {
-   "date": "2023-04-15",
-   "org": "Tennis Canada",
-   "group": "Akira",
-   "sector": "Government & Defense",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/akira"
     }
    ]
   },
