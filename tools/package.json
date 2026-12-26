@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "description": "Builds assets/site.css from tools/site.css. Only needed when changing styles or class names.",
+  "scripts": {
+    "css": "tailwindcss -i site.css -o ../assets/site.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.1.18",
+    "tailwindcss": "4.1.18"
+  }
+}

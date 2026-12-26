@@ -9,7 +9,7 @@ const safe=u=>/^https:\/\//.test(u||'')?esc(u):'#';
 const $=i=>document.getElementById(i);
 /* Pages under /groups/ carry data-page (and data-group); everything else is a #view of the home page. */
 const {page:PAGE='',group:GROUP=''}=document.documentElement.dataset;
-const ic=(n,c='')=>`<span data-icon="${n}" class="${c}" aria-hidden="true"></span>`;
+const ic=(n,c='')=>`<span data-icon="${n}" class="${c}" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.5"><use href="#${n}"/></svg></span>`;
 const V=$('view');
 let D,ALL=[],filter='all',q='',shown=3;
 let mail=CONTACT_PLACEHOLDER;
@@ -200,14 +200,14 @@ function faqView(){
 function privacyView(){
   const sec=(h,b)=>`<section class="border-t border-slate-200 py-6 lg:grid lg:grid-cols-[18rem_minmax(0,1fr)] lg:gap-8 dark:border-slate-800"><h2 class="mb-2 text-xl font-extrabold tracking-tight">${h}</h2><div class="max-w-[70ch] space-y-3 text-slate-700 dark:text-slate-300">${b}</div></section>`;
   const ul=a=>`<ul class="list-disc space-y-1 pl-5">${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
-  V.innerHTML=`<div><h1 class="h1">Privacy</h1><p class="sub">What this site collects, where it goes and your choices. Last updated December 24, 2026.</p>
+  V.innerHTML=`<div><h1 class="h1">Privacy</h1><p class="sub">What this site collects, where it goes and your choices. Last updated December 25, 2026.</p>
   ${sec('Reading the site','<p>You do not enter any personal information to read the list, and the site has no accounts, sign-ins or advertising.</p>')}
   ${sec('Hosting and logs',`<p>The site is hosted on Cloudflare (Cloudflare Pages). Like any web host, Cloudflare receives technical details with every request, such as your IP address, browser type, the page requested and the time. Cloudflare uses this to deliver the site and protect it from attacks and abuse, and keeps logs as described in <a class="lnk" href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>.</p>`)}
   ${sec('Analytics',`<p>We use Cloudflare Web Analytics to count visits and see which pages are read. It does not use cookies or local storage, and it does not track or fingerprint individual visitors by IP address or browser details. We see only totals, such as page views and the countries and referring sites they come from, never who you are.</p>`)}
   ${sec('If you send a tip',`<p>The tip form does not store anything on this site. It opens your own email app with the tip filled in, addressed to us, and nothing is sent until you press Send there. A tip therefore reaches us as an ordinary email (see below).</p><p>Tips are used only to check and add incidents. Checking may be done with the help of an AI assistant. Your name and email address are never published in the list. Please do not send passwords, stolen data or personal details about other people.</p>`)}
   ${sec('If you email us',`<p>Our address is a Gmail account, so your message is handled by Google under its own privacy policy. We receive your email address and whatever you write, and use them only to reply and to handle your request.</p>`)}
   ${sec('Stored in your browser','<p>If you use the light or dark mode button, your choice is saved in your browser\u2019s local storage. Nothing else is stored, and clearing your browser data removes it.</p>')}
-  ${sec('Other services involved',`<p>The page also loads files from:</p>${ul(['jsDelivr, for Tailwind CSS, Heroicons and the React library the icons use','Google Fonts, for the typeface'])}<p>These services receive technical details such as your IP address and browser type when your browser fetches the files. Links to sources take you to other websites with their own policies.</p>`)}
+  ${sec('Other services involved',`<p>The page also loads its typeface from Google Fonts. Google receives technical details such as your IP address and browser type when your browser fetches the files. Links to sources take you to other websites with their own policies.</p>`)}
   ${sec('About the incidents listed','<p>Entries are drawn from public sources and are about organizations. The site does not publish stolen data or link to download it.</p>')}
   ${sec('Your choices',`<p>To ask what we hold from you, or to have an email you sent corrected or deleted, write to ${mailLink('Privacy page','Privacy request')}.</p>`)}</div>`;
 }
@@ -312,7 +312,7 @@ setContact();
 const isStatic=()=>!PAGE&&STATIC[location.hash.slice(1)];
 if(isStatic())route();
 Promise.all([
-  fetch('/incidents.json',{cache:'no-store'}).then(r=>r.json()),
+  fetch('/incidents.json',{cache:'no-cache'}).then(r=>r.json()),
   fetch('/groups/pages.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>[])
 ]).then(([d,pages])=>{
   D=d;ALL=[...d.incidents,...d.claims];HAS=new Set(pages);setGroups();mail=d.contact_email||CONTACT_PLACEHOLDER;setContact();$('note').textContent=d.coverage_note||'';const u=stamp(d);$('head-upd').textContent='Last updated: '+u.day+(u.time?' at '+u.time:'');
