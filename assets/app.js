@@ -1,5 +1,5 @@
 {
-const CONTACT_PLACEHOLDER='contact@example.com'; // replace with the real contact address
+const CONTACT_DEFAULT='canadiancyberincidents@gmail.com'; // shown until incidents.json loads; keep the same as its contact_email
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const MONL=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const PROV={AB:'Alberta',BC:'British Columbia',MB:'Manitoba',NB:'New Brunswick',NL:'Newfoundland and Labrador',NS:'Nova Scotia',NT:'Northwest Territories',NU:'Nunavut',ON:'Ontario',PE:'Prince Edward Island',QC:'Quebec',SK:'Saskatchewan',YT:'Yukon'};
@@ -12,7 +12,7 @@ const {page:PAGE='',group:GROUP=''}=document.documentElement.dataset;
 const ic=(n,c='')=>`<span data-icon="${n}" class="${c}" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.5"><use href="#${n}"/></svg></span>`;
 const V=$('view');
 let D,ALL=[],filter='all',q='',shown=3;
-let mail=CONTACT_PLACEHOLDER;
+let mail=CONTACT_DEFAULT;
 /* Every email subject starts with where on the site it was sent from, e.g. "[FAQ] Correction request". */
 const mailHref=(src='Footer',subj='Contact')=>`mailto:${mail}?subject=${encodeURIComponent('['+src+'] '+subj)}`;
 const mailLink=(src,subj)=>`<a class="lnk break-words" href="${esc(mailHref(src,subj))}">${esc(mail)}</a>`;
@@ -279,6 +279,7 @@ const STATIC={faq:faqView,privacy:privacyView};
 let first=true;
 function route(){
   current='';
+  if(PAGE==='404')return; // its text is already in the page
   if(PAGE){if(!D)return;PAGE==='group'?groupView(GROUP):groupsView();return shownView()}
   const h=location.hash.slice(1)||'river';
   ['river','years','stats','submit'].forEach(n=>$('n-'+n).removeAttribute('aria-current'));
@@ -315,8 +316,8 @@ Promise.all([
   fetch('/incidents.json',{cache:'no-cache'}).then(r=>r.json()),
   fetch('/groups/pages.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>[])
 ]).then(([d,pages])=>{
-  D=d;ALL=[...d.incidents,...d.claims];HAS=new Set(pages);setGroups();mail=d.contact_email||CONTACT_PLACEHOLDER;setContact();$('note').textContent=d.coverage_note||'';const u=stamp(d);$('head-upd').textContent='Last updated: '+u.day+(u.time?' at '+u.time:'');
+  D=d;ALL=[...d.incidents,...d.claims];HAS=new Set(pages);setGroups();mail=d.contact_email||CONTACT_DEFAULT;setContact();$('note').textContent=d.coverage_note||'';const u=stamp(d);$('head-upd').textContent='Last updated: '+u.day+(u.time?' at '+u.time:'');
   if(isStatic()&&!first){STATIC[location.hash.slice(1)]();return}
   route();
-}).catch(()=>{if(!isStatic())V.innerHTML='<p class="empty">Could not load the incident list.</p>'});
+}).catch(()=>{if(!isStatic()&&PAGE!=='404')V.innerHTML='<p class="empty">Could not load the incident list.</p>'});
 }

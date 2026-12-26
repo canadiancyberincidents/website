@@ -1,10 +1,12 @@
-/* Writes groups/<slug>/index.html for every leak group in incidents.json, plus groups/index.html and groups/pages.json.
+/* Writes groups/<slug>/index.html for every leak group in incidents.json, plus groups/index.html, groups/pages.json,
+   sitemap.xml, 404.html and the theme script's hash in _headers.
    Each page is index.html with its own title, description and address; the list itself is drawn from incidents.json in the browser.
-   Run after changing index.html or adding a claim by a new group:  node tools/build-groups.mjs
+   Run after changing index.html or incidents.json:                 node tools/build-groups.mjs
    Check that everything is up to date without writing:             node tools/build-groups.mjs --check */
 import {readFileSync,writeFileSync,mkdirSync,readdirSync,existsSync,rmSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {join,dirname} from 'node:path';
+import {createHash} from 'node:crypto';
 
 const root=join(dirname(fileURLToPath(import.meta.url)),'..'),out=join(root,'groups'),check=process.argv.includes('--check');
 const SITE='https://canadiancyberincidents.com';
@@ -27,26 +29,53 @@ function page({attrs,title,desc,path}){
   return h;
 }
 
-const groups=new Map();
-for(const {group} of JSON.parse(readFileSync(join(root,'incidents.json'),'utf8')).claims){
+const groups=new Map(),latest=new Map(),data=JSON.parse(readFileSync(join(root,'incidents.json'),'utf8'));
+for(const {group,date} of data.claims){
   if(!group)continue;
   const s=slug(group);
   if(!s)throw Error(`No usable address for group "${group}"`);
   if(groups.has(s)&&groups.get(s)!==group)throw Error(`"${group}" and "${groups.get(s)}" would share /groups/${s}/`);
   groups.set(s,group);
+  if(date>(latest.get(s)||''))latest.set(s,date);
 }
 const files=new Map([
   ['index.html',page({attrs:'data-page="groups"',title:'Leak groups',path:'/groups/',desc:'Ransomware and extortion groups that have named Canadian organizations on their leak sites since 2020.'})],
   ['pages.json',JSON.stringify([...groups.keys()].sort(),null,1)+'\n']]);
 for(const [s,g] of groups)files.set(`${s}/index.html`,page({attrs:`data-page="group" data-group="${esc(g)}"`,title:g,path:`/groups/${s}/`,desc:`Canadian organizations named on the ${g} leak site since 2020, with dates, sectors and sources. Claims are not confirmed breaches.`}));
 
+
+/* Files at the site root. */
+const rootFiles=new Map();
+/* sitemap.xml: the home page and group list carry the date entries were last added; a group page, the date of its latest claim. */
+const added=(data.last_added||data.updated).slice(0,10);
+const urls=[['/',added],['/groups/',added],...[...groups.keys()].sort().map(s=>[`/groups/${s}/`,latest.get(s)])];
+rootFiles.set('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.map(([u,d])=>`<url><loc>${SITE}${u}</loc><lastmod>${d}</lastmod></url>`).join('\n')}
+</urlset>
+`);
+/* 404.html: index.html with its own text, no canonical address, and kept out of search results. */
+const swap=(h,re,to)=>{if(!re.test(h))throw Error(`index.html: ${re} not found`);return h.replace(re,()=>to)};
+let missing=page({attrs:'data-page="404"',title:'Page not found',path:'/',desc:'This page does not exist.'});
+missing=swap(missing,/<link rel="canonical"[^>]*>/,'<meta name="robots" content="noindex">');
+missing=swap(missing,/<meta property="og:url"[^>]*>\n/,'');
+missing=swap(missing,/<p class="empty min-h-screen" role="status">[^<]*<\/p>/,'<h1 class="h1">Page not found</h1><p class="sub">There is no page at this address. It may have moved, or the link may be mistyped.</p><div class="flex flex-wrap gap-2"><a class="btn btn-pri" href="/">See the latest incidents</a><a class="btn" href="/groups/">Browse leak groups</a></div>');
+rootFiles.set('404.html',missing);
+/* _headers: allow the inline theme script by its hash, so the security policy keeps matching when that script changes. */
+const inline=[...template.matchAll(/<script>([\s\S]*?)<\/script>/g)];
+if(inline.length!==1)throw Error('index.html: expected exactly one inline script');
+const hash=createHash('sha256').update(inline[0][1]).digest('base64');
+rootFiles.set('_headers',swap(readFileSync(join(root,'_headers'),'utf8'),/'sha256-[^']*'/,`'sha256-${hash}'`));
+
 const changed=[...files].filter(([f,h])=>!existsSync(join(out,f))||readFileSync(join(out,f),'utf8')!==h).map(([f])=>f);
+const rootChanged=[...rootFiles].filter(([f,h])=>!existsSync(join(root,f))||readFileSync(join(root,f),'utf8')!==h).map(([f])=>f);
 const stale=existsSync(out)?readdirSync(out,{withFileTypes:true}).filter(d=>d.isDirectory()&&!groups.has(d.name)).map(d=>d.name):[];
 if(check){
-  if(changed.length||stale.length){console.error(`Out of date: ${[...changed,...stale].join(', ')}\nRun: node tools/build-groups.mjs`);process.exit(1)}
-  console.log(`${groups.size} group pages are up to date.`);
+  if(changed.length||stale.length||rootChanged.length){console.error(`Out of date: ${[...changed,...stale,...rootChanged].join(', ')}\nRun: node tools/build-groups.mjs`);process.exit(1)}
+  console.log(`${groups.size} group pages, sitemap.xml, 404.html and _headers are up to date.`);
 }else{
   for(const f of changed){mkdirSync(dirname(join(out,f)),{recursive:true});writeFileSync(join(out,f),files.get(f))}
+  for(const f of rootChanged)writeFileSync(join(root,f),rootFiles.get(f));
   for(const s of stale)rmSync(join(out,s),{recursive:true});
-  console.log(`${groups.size} groups: ${changed.length} files written, ${stale.length} old pages removed.`);
+  console.log(`${groups.size} groups: ${changed.length} files written, ${stale.length} old pages removed. Root files written: ${rootChanged.join(', ')||'none'}.`);
 }

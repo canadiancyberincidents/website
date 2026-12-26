@@ -1,0 +1,13 @@
+# Not part of the website
+/.gitignore
+/README.md
+/LICENSE
+/tools
+/wrangler.jsonc
+.git
+.wrangler
+node_modules
+.dev.vars*
+.env*
+.DS_Store
+.npmrc
