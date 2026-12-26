@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25",
- "last_added": "2026-12-25T18:49:40-05:00",
+ "updated": "2026-12-26",
+ "last_added": "2026-12-26T00:26:58-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
@@ -768,6 +768,21 @@
   },
   {
    "date": "2026-12-08",
+   "org": "Collingwood General and Marine Hospital",
+   "title": "Collingwood hospital says staff information was copied",
+   "summary": "An intruder reached part of the internal document system on November 25; no patient health information has been identified in the files.",
+   "sector": "Health",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Collingwood General and Marine Hospital",
+     "url": "https://cgmh.on.ca/news-article/cybersecurity-incident"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
    "org": "Workers' Compensation Board of Nova Scotia",
    "title": "WCB Nova Scotia confirms personal information taken in data breach",
    "summary": "Files came from part of its IT environment; the board is still analyzing them and will notify those affected.",
@@ -808,6 +823,21 @@
     {
      "name": "CBC",
      "url": "https://www.cbc.ca/news/business/willful-cyberattack-data-breach-9.7464819"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "org": "Bitcoin Well",
+   "title": "Bitcoin Well breach exposes customer ID details; ATMs paused",
+   "summary": "Names, addresses, phone and ID numbers were exposed, and about 1.56 bitcoin of company funds was taken.",
+   "sector": "Finance",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Bitcoin Well (TheNewswire)",
+     "url": "https://www.thenewswire.com/press-releases/1k6WF5GXd-bitcoin-well-announces-cyber-security-incident.html"
     }
    ]
   },
