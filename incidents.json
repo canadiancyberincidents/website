@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-26",
- "last_added": "2026-12-26T00:40:51-05:00",
+ "last_added": "2026-12-26T01:01:45-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
@@ -1730,6 +1730,21 @@
    ]
   },
   {
+   "date": "2026-09-15",
+   "org": "Metrobus",
+   "title": "Metrobus network incident knocks out live bus tracking",
+   "summary": "Buses kept running; payment systems are not believed to be involved.",
+   "sector": "Transportation",
+   "province": "NL",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "NTV",
+     "url": "https://ntv.ca/news/metrobus-reports-cybersecurity-incident-on-its-internal-network/"
+    }
+   ]
+  },
+  {
    "date": "2026-09-13",
    "org": "Williams Food Equipment",
    "title": "Windsor retailer's customer orders copied via software vendor",
@@ -2043,6 +2058,21 @@
    ]
   },
   {
+   "date": "2026-07-15",
+   "org": "Neopharm Labs",
+   "title": "Ransomware group posts Neopharm Labs employee data online",
+   "summary": "Payroll, banking, SIN and medical-leave records of staff may be involved.",
+   "sector": "Health",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Neopharm Labs notice (Mass.gov)",
+     "url": "https://www.mass.gov/doc/2026-1673-neopharm-labs-inc/download"
+    }
+   ]
+  },
+  {
    "date": "2026-07-09",
    "org": "Loyalist College",
    "title": "Loyalist College says attacker copied data and encrypted systems",
@@ -2054,6 +2084,21 @@
     {
      "name": "InQuinte",
      "url": "https://www.inquinte.ca/2026/12/loyalist-college-provides-update-on-cyber-attack-over-summer/"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-07",
+   "org": "City of Belleville",
+   "title": "Belleville accidentally exposes residents' contact details on public map",
+   "summary": "Not a hack: property details, phone numbers and emails were visible through an online mapping service.",
+   "sector": "Municipal",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "City of Belleville",
+     "url": "https://www.belleville.ca/news/posts/city-of-belleville-issues-statement-regarding-privacy-matter/"
     }
    ]
   },
@@ -2235,6 +2280,25 @@
     {
      "name": "Global News",
      "url": "https://globalnews.ca/news/11840444/canadian-universities-data-leak/"
+    }
+   ]
+  },
+  {
+   "date": "2026-04-30",
+   "org": "Elections Alberta",
+   "title": "Alberta voter list posted online by separatist group; court orders it down",
+   "summary": "Unauthorized disclosure, not a hack. Elections Alberta believes 568 people accessed the list.",
+   "sector": "Politics",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/edmonton/article/injunction-granted-to-shutter-database-of-alberta-voter-information/"
+    },
+    {
+     "name": "CTV News / The Canadian Press",
+     "url": "https://www.ctvnews.ca/edmonton/alberta-legislature/article/alberta-elections-officials-say-more-than-550-people-accessed-renegade-voter-database/"
     }
    ]
   },
@@ -2545,6 +2609,21 @@
   },
   {
    "date": "2026-02-06",
+   "org": "New Brunswick Medicare",
+   "title": "New Brunswick mails Medicare details to wrong addresses",
+   "summary": "Accidental mailing error, not a hack; about 365 households are involved.",
+   "sector": "Health",
+   "province": "NB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Government of New Brunswick",
+     "url": "https://www.gnb.ca/fr/nouvelles/n-b.2026.02.une-erreur-de-courrier-touche-des-renseignements-sur-lassurance-maladie.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-06",
    "org": "Waterloo Regional Health Network",
    "title": "Waterloo hospital network reports incident on report-sharing link",
    "summary": "The link to a provincial patient-report tool was affected; patients were later warned their data may be involved.",
@@ -2559,6 +2638,21 @@
     {
      "name": "CTV News",
      "url": "https://www.ctvnews.ca/kitchener/article/wrhn-patients-warned-of-security-breach-involving-personal-health-information"
+    }
+   ]
+  },
+  {
+   "date": "2026-01-29",
+   "org": "City of Hamilton",
+   "title": "Hamilton committee applications accidentally viewable on agenda portal",
+   "summary": "Vendor configuration error, not a hack; 33 applicants were notified.",
+   "sector": "Municipal",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "The Public Record",
+     "url": "https://thepublicrecord.ca/2026/05/city-says-latest-privacy-breach-was-limited-measures-taken-to-prevent-a-repeat/"
     }
    ]
   },
@@ -2710,6 +2804,21 @@
     {
      "name": "The Pulse of the Eastern Townships",
      "url": "https://publisherpt.substack.com/p/breaking-etsb-computer-network-under"
+    }
+   ]
+  },
+  {
+   "date": "2025-12-12",
+   "org": "Pornhub (Aylo)",
+   "title": "Pornhub confirms premium-member data taken; group demands payment",
+   "summary": "The viewing-history data came from analytics service Mixpanel; how it was taken is disputed.",
+   "sector": "Technology",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2025/12/16/hacking-group-says-its-extorting-pornhub-after-stealing-users-viewing-data/"
     }
    ]
   },
@@ -2984,6 +3093,21 @@
     {
      "name": "Oxford County",
      "url": "https://www.oxfordcounty.ca/news/posts/notice-of-compromised-personal-and-private-information-for-some-oxford-county-services/"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-01",
+   "org": "Agility PR Solutions",
+   "title": "Agility PR affected by Salesloft Drift breach",
+   "summary": "Limited business contact and support-ticket details were exposed for a few clients.",
+   "sector": "Professional services",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Nudge Security Drift tracker",
+     "url": "https://driftbreach.com/"
     }
    ]
   },
@@ -4037,6 +4161,21 @@
    ]
   },
   {
+   "date": "2024-12-23",
+   "org": "Halton Region",
+   "title": "Halton long-term care home records accessed through third-party software",
+   "summary": "Allendale residents' health records from 2005 to July 2024 may have been accessed.",
+   "sector": "Health",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Halton Region",
+     "url": "https://www.halton.ca/news/media-releases/2024/public-posting-of-privacy-breach"
+    }
+   ]
+  },
+  {
    "date": "2024-12-15",
    "org": "International Civil Aviation Organization (ICAO)",
    "title": "Unauthorized access reported at Montreal-based UN aviation agency ICAO",
@@ -4225,6 +4364,21 @@
     {
      "name": "CTV News",
      "url": "https://calgary.ctvnews.ca/calgary-public-library-locations-closed-due-to-cybersecurity-breach-1.7071908"
+    }
+   ]
+  },
+  {
+   "date": "2024-08-26",
+   "org": "Park'N Fly",
+   "title": "Park'N Fly breach exposes about 1 million customers' details",
+   "summary": "An intruder used unauthorized VPN access in July; no payment data was stored there.",
+   "sector": "Transportation",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CTV News",
+     "url": "https://toronto.ctvnews.ca/park-n-fly-data-breach-included-personal-information-of-1m-canadian-customers-company-says-1.7014541"
     }
    ]
   },
@@ -4831,6 +4985,21 @@
    ]
   },
   {
+   "date": "2024-03-07",
+   "org": "Interior Health",
+   "title": "Police find document listing over 20,000 Interior Health staff",
+   "summary": "Names, SINs and addresses of 2003-2009 employees; how it leaked is unknown.",
+   "sector": "Health",
+   "province": "BC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Interior Health",
+     "url": "https://www.interiorhealth.ca/media/2024-03-07/interior-health-looking-contact-employees-2003-2009"
+    }
+   ]
+  },
+  {
    "date": "2024-03-04",
    "org": "Giant Tiger",
    "title": "Giant Tiger customer contact data copied from third-party vendor",
@@ -4992,6 +5161,21 @@
     }
    ],
    "approx": 1
+  },
+  {
+   "date": "2024-02-08",
+   "org": "Hamilton Paramedic Service",
+   "title": "Hamilton paramedics accidentally send patient records to wrong hospitals",
+   "summary": "Accidental disclosure, not a hack.",
+   "sector": "Health",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "City of Hamilton",
+     "url": "https://hamilton.ca/city-council/news-notices/news-releases/paramedics-improving-processes-after-wrong-information"
+    }
+   ]
   },
   {
    "date": "2024-02-05",
@@ -5156,6 +5340,21 @@
     {
      "name": "CBC News",
      "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/grenfell-cybersecurity-issue-12-31-1.7071898"
+    }
+   ]
+  },
+  {
+   "date": "2023-12-28",
+   "org": "CatalX (Catalyx)",
+   "title": "Crypto exchange CatalX halts trading after security breach",
+   "summary": "An undisclosed amount of customer funds was lost; the company said an employee may be involved.",
+   "sector": "Finance",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2023/12/28/crypto-exchange-catalyx-suspends-trading-withdrawals-following-security-breach/"
     }
    ]
   },
@@ -5533,6 +5732,21 @@
   },
   {
    "date": "2023-09-26",
+   "org": "Flair Airlines",
+   "title": "Researchers find Flair database passwords exposed on its website",
+   "summary": "Accidental exposure lasting about seven months; no confirmed misuse, and Flair had not commented.",
+   "sector": "Transportation",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/151512/data-breach/canadian-flair-airlines-data-leak.html"
+    }
+   ]
+  },
+  {
+   "date": "2023-09-26",
    "org": "The Ottawa Hospital",
    "title": "DDoS attack targets The Ottawa Hospital",
    "summary": "",
@@ -5704,6 +5918,21 @@
     {
      "name": "CBC News",
      "url": "https://www.cbc.ca/news/canada/north/yukon-government-cyber-attack-website-systems-down-1.6967076"
+    }
+   ]
+  },
+  {
+   "date": "2023-09-13",
+   "org": "City of North Bay",
+   "title": "Phishing attack exposes details of 300 North Bay customers",
+   "summary": "",
+   "sector": "Municipal",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/northern-ontario/article/private-info-of-300-people-breached-in-municipal-phishing-attack-in-north-bay/"
     }
    ]
   },
@@ -6396,6 +6625,21 @@
     {
      "name": "The Record",
      "url": "https://therecord.media/canadian-uni-dealing-with-ransomware-attack"
+    }
+   ]
+  },
+  {
+   "date": "2023-05-25",
+   "org": "Empire Life",
+   "title": "Empire Life client data exposed through supplier InvestorCOM",
+   "summary": "The supplier was hit through a flaw in GoAnywhere file-transfer software.",
+   "sector": "Insurance",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Advisor.ca",
+     "url": "https://www.advisor.ca/investments/products/data-breach-victims-include-empire-life/"
     }
    ]
   },
@@ -7103,6 +7347,21 @@
    ]
   },
   {
+   "date": "2022-12-05",
+   "org": "Amnesty International Canada",
+   "title": "Amnesty Canada says likely China-backed hackers breached its systems",
+   "summary": "Found in October 2022; no evidence donor or member data was taken.",
+   "sector": "Non-profit",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2022/12/06/amnesty-canada-targeted-chinese-hackers/"
+    }
+   ]
+  },
+  {
    "date": "2022-12-02",
    "org": "Livingston International",
    "title": "Customs broker Livingston International reports breach affecting 5,199 people",
@@ -7114,6 +7373,36 @@
     {
      "name": "Maine Attorney General",
      "url": "https://apps.web.maine.gov/online/aeviewer/ME/40/32664882-0910-4fb4-93cb-fe0040e90528.shtml"
+    }
+   ]
+  },
+  {
+   "date": "2022-11-25",
+   "org": "Durham District School Board",
+   "title": "Malware attack disrupts Durham District School Board",
+   "summary": "Files were encrypted; the board found no evidence personal data was stolen.",
+   "sector": "Education",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Durham District School Board",
+     "url": "https://www.ddsb.ca/news/posts/cyber-incident-final-update/"
+    }
+   ]
+  },
+  {
+   "date": "2022-11-19",
+   "org": "Coinsquare",
+   "title": "Coinsquare customer database accessed by intruder",
+   "summary": "Names, addresses, birth dates and account balances were exposed; funds were not affected.",
+   "sector": "Finance",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/post/190097/coinsquare-confirms-data-breach-says-customer-assets-not-at-risk-coindesk"
     }
    ]
   },
@@ -7498,6 +7787,21 @@
     }
    ],
    "approx": 1
+  },
+  {
+   "date": "2022-04-13",
+   "org": "Secrétariat du Conseil du trésor (Quebec)",
+   "title": "Files on about 31,450 Quebec job candidates found at employee's home",
+   "summary": "Mishandled data, not a hack: names and SINs were on external storage kept against the rules.",
+   "sector": "Government",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Government of Quebec",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/declaration-dun-bris-de-confidentialite-a-legard-de-donnees-personnelles-39424"
+    }
+   ]
   },
   {
    "date": "2022-03-31",
@@ -8186,6 +8490,21 @@
    ]
   },
   {
+   "date": "2021-08-06",
+   "org": "City of Oshawa",
+   "title": "Oshawa accidentally circulates sick-leave file on 160 staff",
+   "summary": "Internal email mistake, not a hack.",
+   "sector": "Municipal",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "INdurham",
+     "url": "https://durham.insauga.com/city-of-oshawa-dealing-with-internal-privacy-breach"
+    }
+   ]
+  },
+  {
    "date": "2021-07-15",
    "org": "D-BOX Technologies",
    "title": "Ransomware disrupts D-BOX Technologies near Montreal",
@@ -8356,6 +8675,21 @@
    ]
   },
   {
+   "date": "2021-03-25",
+   "org": "Region of Durham",
+   "title": "Durham Region data stolen in Accellion file-transfer attack",
+   "summary": "The region learned of the January attack through a ransom note.",
+   "sector": "Municipal",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "IPC Ontario",
+     "url": "https://ipc.on.ca/en/node/3228"
+    }
+   ]
+  },
+  {
    "date": "2021-03-20",
    "org": "Sierra Wireless",
    "title": "Ransomware halts production at Sierra Wireless",
@@ -8371,6 +8705,21 @@
     {
      "name": "The Record",
      "url": "https://therecord.media/production-halted-at-sierra-wireless-factories-following-ransomware-attack"
+    }
+   ]
+  },
+  {
+   "date": "2021-03-17",
+   "org": "Canadian Firearms Program (RCMP)",
+   "title": "Hack of RCMP firearms program supplier may affect 2.2 million licence holders",
+   "summary": "The full scale was reported in 2026 from government documents.",
+   "sector": "Government",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Investigative Journalism Foundation",
+     "url": "https://theijf.org/article/rcmp-firearms-program-hack"
     }
    ]
   },
@@ -8430,6 +8779,21 @@
    ]
   },
   {
+   "date": "2021-02-16",
+   "org": "Lakehead University",
+   "title": "Cyberattack takes Lakehead University servers offline",
+   "summary": "Both campuses were affected and the reading break was extended.",
+   "sector": "Education",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/7654808/lakehead-university-extends-reading-break-cybersecurity/"
+    }
+   ]
+  },
+  {
    "date": "2021-02-15",
    "org": "Bombardier",
    "title": "Bombardier data breach via file transfer software flaw",
@@ -8452,6 +8816,21 @@
     }
    ],
    "approx": 1
+  },
+  {
+   "date": "2021-02-14",
+   "org": "Discount Car and Truck Rentals",
+   "title": "DarkSide ransomware hits Discount Car and Truck Rentals",
+   "summary": "The group claimed 120 GB of stolen data; the parent company confirmed the attack.",
+   "sector": "Transportation",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Auto Rental News",
+     "url": "https://www.autorentalnews.com/news/discount-car-and-truck-rentals-hit-by-ransomeware-attack"
+    }
+   ]
   },
   {
    "date": "2021-02-05",
@@ -8672,6 +9051,21 @@
    "approx": 1
   },
   {
+   "date": "2020-09-29",
+   "org": "Medisys Health Group",
+   "title": "Medisys pays ransom after breach affecting about 60,000 clients",
+   "summary": "Contact details, health numbers and test results may have been exposed.",
+   "sector": "Health",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/7367127/medisys-data-breach/"
+    }
+   ]
+  },
+  {
    "date": "2020-09-22",
    "org": "Shopify",
    "title": "Shopify says two rogue staff stole merchant customer data",
@@ -8736,6 +9130,21 @@
     }
    ],
    "approx": 1
+  },
+  {
+   "date": "2020-09-09",
+   "org": "University of Ottawa",
+   "title": "uOttawa class accidentally broadcasts student details on YouTube",
+   "summary": "Accidental exposure, not a hack: names, emails and programs were visible in a public stream.",
+   "sector": "Education",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "The Fulcrum",
+     "url": "https://thefulcrum.ca/sciencetech/students-information-leaked-in-youtube-broadcast/"
+    }
+   ]
   },
   {
    "date": "2020-09-08",
@@ -8863,6 +9272,21 @@
    ]
   },
   {
+   "date": "2020-07-19",
+   "org": "Durham Radio",
+   "title": "Ransomware briefly knocks five Durham Radio stations off air",
+   "summary": "The company did not pay and restored its systems.",
+   "sector": "Media",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Billboard Canada",
+     "url": "https://ca.billboard.com/fyi/durham-radio-beats-back-ransomware-attack"
+    }
+   ]
+  },
+  {
    "date": "2020-07-15",
    "org": "Royal Military College Saint-Jean",
    "title": "Military college hit by malware; DoppelPaymer later leaks data",
@@ -8908,6 +9332,21 @@
   },
   {
    "date": "2020-06-29",
+   "org": "Heartland Farm Mutual",
+   "title": "Heartland Farm Mutual employee email account breached",
+   "summary": "A small number of people's personal information may have been exposed.",
+   "sector": "Insurance",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/7124198/heartland-farm-mutual-data-breach/"
+    }
+   ]
+  },
+  {
+   "date": "2020-06-29",
    "org": "OneClass",
    "title": "OneClass study platform leaked data on 1M+ North American students",
    "summary": "Unsecured cloud bucket exposed student and instructor records.",
@@ -8949,6 +9388,37 @@
    ]
   },
   {
+   "date": "2020-05-21",
+   "org": "North Bay Parry Sound District Health Unit",
+   "title": "Health unit's COVID-19 dashboard accidentally exposes tested people's details",
+   "summary": "Accidental exposure, not a hack: names and test information could be reached online.",
+   "sector": "Health",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://www.databreaches.net/ontario-north-bay-parry-sound-district-health-unit-announces-privacy-breach/"
+    }
+   ]
+  },
+  {
+   "date": "2020-05-15",
+   "org": "North Okanagan Pediatric Clinic",
+   "title": "Vernon pediatric clinic targeted by file-encrypting attack",
+   "summary": "The clinic found no evidence patient information was accessed.",
+   "sector": "Health",
+   "province": "BC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Black Press Media",
+     "url": "https://bpbpd.wpengine.com/news/vernon-pediatric-clinic-hacked"
+    }
+   ],
+   "approx": 1
+  },
+  {
    "date": "2020-05-15",
    "org": "Nova Scotia Workers' Compensation Appeals Tribunal",
    "title": "N.S. WCAT breach exposed over 10,000 unredacted decisions",
@@ -8983,6 +9453,21 @@
     }
    ],
    "approx": 1
+  },
+  {
+   "date": "2020-04-08",
+   "org": "Maropost",
+   "title": "Maropost database found open online with 95 million email records",
+   "summary": "Accidental exposure, not a hack; the company said the addresses were test data, which researchers disputed.",
+   "sector": "Technology",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2020/04/08/95m-records-exposed-database-belonging-marketing-firm-maropost/"
+    }
+   ]
   },
   {
    "date": "2020-03-26",
@@ -9081,6 +9566,40 @@
     {
      "name": "CBC News",
      "url": "https://amp.cbc.ca/news/canada/british-columbia/sfu-ransomware-attack-1.5483180"
+    }
+   ]
+  },
+  {
+   "date": "2020-02-21",
+   "org": "Quebec Ministry of Education",
+   "title": "Stolen login exposes data on about 360,000 Quebec teachers",
+   "summary": "The database was entered with a stolen user code and password.",
+   "sector": "Education",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Government of Quebec",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/le-ministere-de-leducation-et-de-lenseignement-superieur-victime-dun-vol-de-donnees"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://montreal.ctvnews.ca/major-data-breach-personal-information-of-360-000-teachersand-former-teachers-in-quebec-exposed-1.4822449"
+    }
+   ]
+  },
+  {
+   "date": "2020-02-17",
+   "org": "Public Services and Procurement Canada",
+   "title": "Pay reports on 69,087 public servants sent to wrong departments",
+   "summary": "Accidental, not a hack; the privacy commissioner found the Privacy Act was breached.",
+   "sector": "Government",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Privacy Commissioner of Canada",
+     "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-federal-institutions/2020-21/pa_20210331_pspc"
     }
    ]
   },
