@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-26",
- "last_added": "2026-12-26T00:30:02-05:00",
+ "last_added": "2026-12-26T00:40:51-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
@@ -987,6 +987,21 @@
   },
   {
    "date": "2026-12-02",
+   "org": "City of Beaumont",
+   "title": "Beaumont website breached through vendor; no resident data taken",
+   "summary": "The vendor's investigation found residents' information was not accessed.",
+   "sector": "Municipal",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Edmonton Journal (Yahoo News)",
+     "url": "https://ca.news.yahoo.com/beaumont-says-information-secure-despite-195750555.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
    "org": "Cape Breton Regional Municipality",
    "title": "CBRM suspends some web services after cyberattack",
    "summary": "Personal-data impact under review.",
@@ -1277,6 +1292,21 @@
     {
      "name": "Region of Durham",
      "url": "https://www.durham.ca/regional-government/departments/corporate-services/icreate/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-10",
+   "org": "Ville de Saint-Pascal",
+   "title": "Saint-Pascal hit by cybersecurity incident",
+   "summary": "City services saw minor effects and are restored; no sign of a data leak so far.",
+   "sector": "Municipal",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Le Placoteux",
+     "url": "https://leplacoteux.com/incident-de-cybersecurite-a-la-ville-de-saint-pascal/"
     }
    ]
   },
@@ -1583,6 +1613,25 @@
    ]
   },
   {
+   "date": "2026-10-02",
+   "org": "Kingston Police",
+   "title": "Kingston Police say 2025 attack exposed records on about 80,000 people",
+   "summary": "About 160 GB of files were taken, including court, ticket and bail records.",
+   "sector": "Justice",
+   "province": "ON",
+   "status": "update",
+   "sources": [
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/12085432/kingston-police-data-breach/"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/ottawa/article/criminal-court-traffic-ticket-info-accessed-in-cyber-attack-targeting-police-in-kingston-ont/"
+    }
+   ]
+  },
+  {
    "date": "2026-09-29",
    "org": "Government of Canada",
    "title": "Cyber Centre assesses reported activity targeting federal websites",
@@ -1594,6 +1643,36 @@
     {
      "name": "Cyber Centre",
      "url": "https://cyber.gc.ca/en/news-events/statement-regarding-reported-activity-targeting-government-canada-websites"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-28",
+   "org": "Health PEI",
+   "title": "Health PEI says intruder accessed a 2011 file of personal information",
+   "summary": "The agency describes the risk as low.",
+   "sector": "Health",
+   "province": "PE",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CTV News",
+     "url": "https://ctvnews.ca/atlantic/prince-edward-island/article/health-pei-says-unauthorized-person-accessed-file-from-2011-in-cybersecurity-incident"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-22",
+   "org": "National Capital Commission",
+   "title": "National Capital Commission website database accessed",
+   "summary": "",
+   "sector": "Government",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/ottawa/article/ncc-says-website-database-accessed-in-privacy-breach/"
     }
    ]
   },
@@ -1696,6 +1775,21 @@
     {
      "name": "Global News",
      "url": "https://globalnews.ca/news/12068230/privacy-commissioner-investigation-drivers-licence-hack/"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-08",
+   "org": "Lakewood Medical Centre",
+   "title": "Ransomware hits old patient-records server at Winnipeg clinic",
+   "summary": "Health numbers, diagnoses and other patient details may have been accessed.",
+   "sector": "Health",
+   "province": "MB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Lakewood Medical Centre",
+     "url": "https://www.lakewoodmedical.ca/lakewoodnews"
     }
    ]
   },
@@ -1870,6 +1964,36 @@
    ]
   },
   {
+   "date": "2026-08-06",
+   "org": "Windsor-Essex Children's Aid Society",
+   "title": "Cyberattack disrupts Windsor-Essex children's aid society",
+   "summary": "Phones were partly down; whether data was taken had not been determined.",
+   "sector": "Social services",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "AM800 CKLW",
+     "url": "https://www.am800cklw.com/news/cyberattack-hits-the-windsor-essex-childrens-aid-society/"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-30",
+   "org": "Coinkite",
+   "title": "Flaw in Coinkite's Coldcard wallets lets thieves drain bitcoin",
+   "summary": "Weak recovery-phrase generation led to an estimated US$116 million in thefts from users' wallets.",
+   "sector": "Technology",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/08/03/bitcoin-owners-116-million-hack-coldcard-coinkite-exploit/"
+    }
+   ]
+  },
+  {
    "date": "2026-07-23",
    "org": "Municipality of Saint-Noël",
    "title": "Cyberattack hits Saint-Noël drinking water station",
@@ -1968,6 +2092,21 @@
    ]
   },
   {
+   "date": "2026-06-20",
+   "org": "London Hydro",
+   "title": "London Hydro customer data downloaded through portal flaw",
+   "summary": "Contact and account details were taken; a London man was charged in October.",
+   "sector": "Utilities",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "London Hydro",
+     "url": "https://www.londonhydro.com/data"
+    }
+   ]
+  },
+  {
    "date": "2026-06-17",
    "org": "Mount Royal University",
    "title": "Mount Royal University hit by ransomware; shared drives copied then deleted",
@@ -2017,6 +2156,36 @@
    ]
   },
   {
+   "date": "2026-06-08",
+   "org": "X-Copper",
+   "title": "Ticket-defence firm X-Copper hacked; client files may have been taken",
+   "summary": "Licence numbers, birth dates and case details may be involved.",
+   "sector": "Legal",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CityNews (SeekYourSounds)",
+     "url": "https://www.seekyoursounds.com/news/toronto/toronto-x-copper-june-data-breach"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-01",
+   "org": "City of Thorold",
+   "title": "Thorold network breach exposes some personal information",
+   "summary": "A limited amount of data was taken; affected people are being offered credit monitoring.",
+   "sector": "Municipal",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "City of Thorold",
+     "url": "https://www.thorold.ca/news/news/update-on-the-cybersecurity-incident/"
+    }
+   ]
+  },
+  {
    "date": "2026-06-01",
    "org": "Central East Correctional Centre",
    "title": "Lindsay jail security-systems breach takes servers offline",
@@ -2028,6 +2197,25 @@
     {
      "name": "Global News",
      "url": "https://globalnews.ca/news/11908099/lindsay-jail-cyber-issues/"
+    }
+   ]
+  },
+  {
+   "date": "2026-05-20",
+   "org": "Kinsmen Foundation of Saskatchewan",
+   "title": "Kinsmen Foundation warns donors after hack",
+   "summary": "Donors' contact information may have been exposed.",
+   "sector": "Non-profit",
+   "province": "SK",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CJWW",
+     "url": "https://www.cjwwradio.com/2026/05/21/kinsmen-foundation-suffers-cyber-incident-donor-data-at-risk/"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/saskatoon/article/think-before-you-click-the-link-kinsmen-warns-hackers-nabbed-donor-data/"
     }
    ]
   },
@@ -2062,6 +2250,21 @@
     {
      "name": "Somerset West CHC",
      "url": "https://www.swchc.on.ca/cyber-incident"
+    }
+   ]
+  },
+  {
+   "date": "2026-04-28",
+   "org": "STELIA Aerospace North America",
+   "title": "STELIA confirms cyber incident on its North American systems",
+   "summary": "The Rhysida group claims to hold 10 TB of data; the company has not confirmed that.",
+   "sector": "Manufacturing",
+   "province": "NS",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Comparitech",
+     "url": "https://www.comparitech.com/news/stelia-aerospace-confirms-cyber-attack-on-north-american-systems-2-07-million-ransom-issued/"
     }
    ]
   },
@@ -2164,6 +2367,21 @@
    ]
   },
   {
+   "date": "2026-03-19",
+   "org": "CarePoint Health",
+   "title": "CarePoint Health confirms patient data theft",
+   "summary": "Names, contact details, birth dates and medical information were involved.",
+   "sector": "Health",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Comparitech",
+     "url": "https://www.comparitech.com/news/cybercriminals-say-they-hacked-carepoint-health-stole-data"
+    }
+   ]
+  },
+  {
    "date": "2026-03-17",
    "org": "Westport Fuel Systems",
    "title": "Westport Fuel Systems discloses intrusion into business systems",
@@ -2213,6 +2431,21 @@
     {
      "name": "OPC",
      "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2026/2026-loblaw-cl/"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-09",
+   "org": "Middlesex-London Health Unit",
+   "title": "Middlesex-London Health Unit restoring systems after cyber incident",
+   "summary": "",
+   "sector": "Health",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/london/article/mlhu-systems-recovering-after-cyber-incident/"
     }
    ]
   },
@@ -2311,6 +2544,25 @@
    ]
   },
   {
+   "date": "2026-02-06",
+   "org": "Waterloo Regional Health Network",
+   "title": "Waterloo hospital network reports incident on report-sharing link",
+   "summary": "The link to a provincial patient-report tool was affected; patients were later warned their data may be involved.",
+   "sector": "Health",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "WRHN",
+     "url": "https://www.wrhn.ca/?p=7628"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/kitchener/article/wrhn-patients-warned-of-security-breach-involving-personal-health-information"
+    }
+   ]
+  },
+  {
    "date": "2026-01-29",
    "org": "Lakelands Public Health",
    "title": "Lakelands Public Health files stolen and encrypted",
@@ -2326,6 +2578,21 @@
     {
      "name": "Global News",
      "url": "https://globalnews.ca/news/11650844/lakelands-public-health-cyberattack/"
+    }
+   ]
+  },
+  {
+   "date": "2026-01-26",
+   "org": "Sleeman Breweries",
+   "title": "Sleeman says January ransomware attack exposed personal information",
+   "summary": "Data may include SINs, financial account numbers and employment records.",
+   "sector": "Manufacturing",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Sleeman Breweries",
+     "url": "https://www.sleemanbreweries.ca/news-and-events/notice-of-january-cybersecurity-incident"
     }
    ]
   },
@@ -2428,6 +2695,21 @@
     {
      "name": "Leduc County",
      "url": "https://www.leduc-county.com/county-government/cybersecurity-incident-updates"
+    }
+   ]
+  },
+  {
+   "date": "2025-12-18",
+   "org": "Eastern Townships School Board",
+   "title": "Eastern Townships School Board shuts network after cyberattack",
+   "summary": "Schools stayed open; the board said at the time that no personal data was taken.",
+   "sector": "Education",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "The Pulse of the Eastern Townships",
+     "url": "https://publisherpt.substack.com/p/breaking-etsb-computer-network-under"
     }
    ]
   },
@@ -6932,6 +7214,21 @@
   },
   {
    "date": "2022-07-20",
+   "org": "Simcoe Muskoka District Health Unit",
+   "title": "Phishing opens Simcoe Muskoka health unit mailbox to intruder",
+   "summary": "About 1,000 emails in the account held health information, Ontario's privacy commissioner found.",
+   "sector": "Health",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "IPC Ontario",
+     "url": "https://decisions.ipc.on.ca/ipc-cipvp/phipa/en/521701/1/document.do"
+    }
+   ]
+  },
+  {
+   "date": "2022-07-20",
    "org": "Town of St. Marys",
    "title": "Town of St. Marys hit by LockBit ransomware; later paid about $290K",
    "summary": "Ontario town's systems encrypted; total cost later put at $1.3M.",
@@ -7295,6 +7592,22 @@
      "url": "https://www.winnipegfreepress.com/local/manufacturing-firm-winpak-brought-to-its-knees-by-hackers-576300482.html"
     }
    ]
+  },
+  {
+   "date": "2022-02-15",
+   "org": "Halton Children's Aid Society",
+   "title": "Ransomware encrypts Halton Children's Aid Society servers",
+   "summary": "The society found no sign data was taken; Ontario's privacy commissioner ordered public notice.",
+   "sector": "Social services",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "IPC Ontario",
+     "url": "https://www.ipc.on.ca/en/node/4664"
+    }
+   ],
+   "approx": 1
   },
   {
    "date": "2022-02-15",
