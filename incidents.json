@@ -1,9 +1,24 @@
 {
  "updated": "2026-12-26",
- "last_added": "2026-12-26T01:01:45-05:00",
+ "last_added": "2026-12-26T03:16:02-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
+  {
+   "date": "2026-12-25",
+   "org": "PointClickCare",
+   "title": "PointClickCare pulls senior-care records platform offline after suspicious activity",
+   "summary": "Toronto-based firm's outage hit care homes in Canada and the U.S.; no confirmation that data was accessed.",
+   "sector": "Technology",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "DysruptionHub",
+     "url": "https://dysruptionhub.com/pointclickcare-senior-care-records-outage/"
+    }
+   ]
+  },
   {
    "date": "2026-12-24",
    "org": "HelloFresh",
