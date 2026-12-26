@@ -274,7 +274,7 @@ function groupView(name){
   Object.keys(g).sort().reverse().map(k=>mhead(k,mname(k))+daysHTML(g[k])).join(''))}`;
 }
 /* Router */
-const SITE='Canadian cyber incidents';
+const SITE='Canadian cyber incidents',HOME_TITLE='Canadian cyber incidents: data breaches and ransomware'; // HOME_TITLE: keep the same as <title> in index.html
 const STATIC={faq:faqView,privacy:privacyView};
 let first=true;
 function route(){
@@ -298,7 +298,7 @@ function route(){
 function shownView(){
   /* Tell screen readers and the tab bar that the view changed. */
   const h1=V.querySelector('h1');
-  document.title=(h1.textContent===SITE?'':h1.textContent+' | ')+SITE;
+  document.title=h1.textContent===SITE?HOME_TITLE:h1.textContent+' | '+SITE;
   scrollTo(0,0);
   if(!first){h1.tabIndex=-1;h1.focus({preventScroll:true})}
   first=false;
