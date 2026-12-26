@@ -2094,7 +2094,7 @@
    "summary": "Not a hack: property details, phone numbers and emails were visible through an online mapping service.",
    "sector": "Municipal",
    "province": "ON",
-   "status": "confirmed",
+   "status": "accidental",
    "sources": [
     {
      "name": "City of Belleville",
@@ -2290,7 +2290,7 @@
    "summary": "Unauthorized disclosure, not a hack. Elections Alberta believes 568 people accessed the list.",
    "sector": "Politics",
    "province": "AB",
-   "status": "confirmed",
+   "status": "accidental",
    "sources": [
     {
      "name": "CTV News",
@@ -2388,7 +2388,7 @@
    "summary": "Passports, licences and selfies exposed; fixed after TechCrunch alert.",
    "sector": "Finance",
    "province": "ON",
-   "status": "confirmed",
+   "status": "accidental",
    "sources": [
     {
      "name": "CanadaBreaches",
@@ -2614,7 +2614,7 @@
    "summary": "Accidental mailing error, not a hack; about 365 households are involved.",
    "sector": "Health",
    "province": "NB",
-   "status": "confirmed",
+   "status": "accidental",
    "sources": [
     {
      "name": "Government of New Brunswick",
@@ -2648,7 +2648,7 @@
    "summary": "Vendor configuration error, not a hack; 33 applicants were notified.",
    "sector": "Municipal",
    "province": "ON",
-   "status": "confirmed",
+   "status": "accidental",
    "sources": [
     {
      "name": "The Public Record",
@@ -5169,7 +5169,7 @@
    "summary": "Accidental disclosure, not a hack.",
    "sector": "Health",
    "province": "ON",
-   "status": "confirmed",
+   "status": "accidental",
    "sources": [
     {
      "name": "City of Hamilton",
@@ -5737,7 +5737,7 @@
    "summary": "Accidental exposure lasting about seven months; no confirmed misuse, and Flair had not commented.",
    "sector": "Transportation",
    "province": "AB",
-   "status": "confirmed",
+   "status": "accidental",
    "sources": [
     {
      "name": "Security Affairs",
@@ -7795,7 +7795,7 @@
    "summary": "Mishandled data, not a hack: names and SINs were on external storage kept against the rules.",
    "sector": "Government",
    "province": "QC",
-   "status": "confirmed",
+   "status": "accidental",
    "sources": [
     {
      "name": "Government of Quebec",
@@ -8496,7 +8496,7 @@
    "summary": "Internal email mistake, not a hack.",
    "sector": "Municipal",
    "province": "ON",
-   "status": "confirmed",
+   "status": "accidental",
    "sources": [
     {
      "name": "INdurham",
@@ -9138,7 +9138,7 @@
    "summary": "Accidental exposure, not a hack: names, emails and programs were visible in a public stream.",
    "sector": "Education",
    "province": "ON",
-   "status": "confirmed",
+   "status": "accidental",
    "sources": [
     {
      "name": "The Fulcrum",
@@ -9394,7 +9394,7 @@
    "summary": "Accidental exposure, not a hack: names and test information could be reached online.",
    "sector": "Health",
    "province": "ON",
-   "status": "confirmed",
+   "status": "accidental",
    "sources": [
     {
      "name": "DataBreaches.net",
@@ -9425,7 +9425,7 @@
    "summary": "",
    "sector": "Government",
    "province": "NS",
-   "status": "confirmed",
+   "status": "accidental",
    "sources": [
     {
      "name": "IAPP",
@@ -9461,7 +9461,7 @@
    "summary": "Accidental exposure, not a hack; the company said the addresses were test data, which researchers disputed.",
    "sector": "Technology",
    "province": "ON",
-   "status": "confirmed",
+   "status": "accidental",
    "sources": [
     {
      "name": "SiliconANGLE",
@@ -9495,7 +9495,7 @@
    "summary": "Rogers notified customers that contact details were in an unsecured vendor database.",
    "sector": "Telecom",
    "province": "ON",
-   "status": "confirmed",
+   "status": "accidental",
    "sources": [
     {
      "name": "MobileSyrup",
@@ -9595,7 +9595,7 @@
    "summary": "Accidental, not a hack; the privacy commissioner found the Privacy Act was breached.",
    "sector": "Government",
    "province": "",
-   "status": "confirmed",
+   "status": "accidental",
    "sources": [
     {
      "name": "Privacy Commissioner of Canada",
