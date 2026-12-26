@@ -1,9 +1,28 @@
 {
  "updated": "2026-12-26",
- "last_added": "2026-12-26T03:16:02-05:00",
+ "last_added": "2026-12-26T09:09:25-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
+  {
+   "date": "2026-12-26",
+   "org": "Rogers",
+   "title": "Rogers says intruder accessed internal system used to serve internet and TV customers",
+   "summary": "Found Dec. 20; contact details and account numbers of some Ontario, New Brunswick and Newfoundland and Labrador customers may be involved, but not payment data or passwords.",
+   "sector": "Telecom",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "The Canadian Press via CKOM",
+     "url": "https://www.ckom.com/2026/12/26/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed/"
+    },
+    {
+     "name": "iNFOnews",
+     "url": "https://infonews.ca/news/8018643/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed/"
+    }
+   ]
+  },
   {
    "date": "2026-12-25",
    "org": "PointClickCare",
