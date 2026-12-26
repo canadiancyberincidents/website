@@ -35,14 +35,27 @@ The site is static files, with no build step on the host and no server code:
 
 | File | Purpose |
 |---|---|
-| `index.html` | Layout and styles, and the template for the group pages. |
+| `index.html` | Layout and icons, and the template for the group pages. |
 | `assets/app.js` | The JavaScript that renders every view from the data. |
-| `assets/icons.js` | Loads the icons. |
+| `assets/site.css` | Generated: the compiled styles. Don't edit by hand. |
+| `tools/site.css` | The Tailwind CSS source for `assets/site.css`. |
 | `incidents.json` | All the data. |
 | `groups/` | Generated: one subdirectory per leak group. Don't edit by hand. |
 | `tools/build-groups.mjs` | Writes `groups/`. |
 
-`index.html` loads Tailwind CSS, Heroicons and the Manrope font from jsDelivr and Google Fonts, then fetches `incidents.json` and draws the page in the browser. Navigation uses URL fragments (`#river`, `#years`, `#year-2026`, `#month-2026-12`, `#stats`, `#submit`, `#faq`, `#privacy`), so every view has its own link.
+`index.html` holds the Heroicons as inline SVG, loads `assets/site.css` and the Manrope font (from Google Fonts), then fetches `incidents.json` and draws the page in the browser. Navigation uses URL fragments (`#river`, `#years`, `#year-2026`, `#month-2026-12`, `#stats`, `#submit`, `#faq`, `#privacy`), so every view has its own link.
+
+### Styles
+
+Styles use Tailwind CSS, compiled ahead of time. After changing `tools/site.css`, or using a new class name in `index.html` or `assets/app.js`, run this and commit the result:
+
+```sh
+cd tools
+npm install
+npm run css
+```
+
+To add an icon, add its `<symbol>` to the list at the top of `<body>` in `index.html`.
 
 ### Group pages
 

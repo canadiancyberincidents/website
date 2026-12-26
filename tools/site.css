@@ -1,0 +1,31 @@
+/* Source of assets/site.css. After changing this file, or class names in index.html or assets/app.js, run in tools/: npm install && npm run css */
+@import "tailwindcss" source(none);
+@source "../index.html";
+@source "../assets/app.js";
+@custom-variant dark (&:where(.dark, .dark *));
+/* dock: room for sticky bars (tablet and up, and not a phone on its side) */
+@custom-variant dock (@media (width >= 48rem) and (height >= 37.5rem));
+@theme{--font-sans:Manrope,system-ui,sans-serif;--breakpoint-3xl:120rem}
+@layer base{
+  a{@apply underline-offset-2}
+  :focus-visible{@apply rounded-sm outline-3 outline-offset-2 outline-sky-700 dark:outline-sky-300}
+  button,summary{cursor:pointer}
+  ::placeholder{@apply text-slate-500 opacity-100 dark:text-slate-400}
+}
+@layer components{
+  .wrap{@apply mx-auto w-full max-w-[80rem] px-4 sm:px-6 lg:px-8 3xl:max-w-[100rem]}
+  .btn{@apply inline-flex min-h-11 items-center justify-center gap-1.5 rounded-full border border-slate-400 bg-white px-4 text-sm font-semibold text-slate-800 no-underline transition hover:border-slate-900 hover:bg-slate-100 disabled:opacity-60 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-slate-300 dark:hover:bg-slate-800}
+  .btn-pri{@apply border-slate-900 bg-slate-900 px-6 text-white hover:bg-slate-700 dark:border-amber-300 dark:bg-amber-300 dark:text-slate-900 dark:hover:bg-amber-200}
+  .chip{@apply px-3.5 aria-pressed:border-slate-900 aria-pressed:bg-slate-900 aria-pressed:text-white dark:aria-pressed:border-amber-300 dark:aria-pressed:bg-amber-300 dark:aria-pressed:text-slate-900}
+  .card{@apply rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900}
+  .field{@apply w-full rounded-lg border border-slate-500 bg-white px-3 py-2.5 text-base text-slate-900 aria-invalid:border-2 aria-invalid:border-red-700 dark:bg-slate-900 dark:text-slate-100 dark:aria-invalid:border-red-400}
+  .lnk{@apply font-semibold text-sky-800 underline decoration-sky-800/40 hover:decoration-current dark:text-sky-300 dark:decoration-sky-300/40}
+  .mute{@apply text-slate-600 dark:text-slate-400}
+  .h1{@apply mt-6 mb-2 text-3xl font-extrabold tracking-tight text-balance outline-none sm:mt-8 sm:text-4xl lg:text-5xl}
+  .h2{@apply mt-8 mb-3 text-xl font-extrabold tracking-tight}
+  .sub{@apply mb-5 max-w-[68ch] text-slate-600 sm:mb-6 lg:text-lg dark:text-slate-400}
+  .empty{@apply py-8 text-slate-600 dark:text-slate-400}
+  .navl{@apply flex min-h-12 flex-col items-center justify-center gap-0.5 rounded-xl px-2 text-[13px] font-semibold whitespace-nowrap text-slate-700 no-underline hover:bg-slate-100 aria-[current=page]:bg-slate-900 aria-[current=page]:text-white md:min-h-11 md:flex-row md:gap-1.5 md:rounded-full md:px-3.5 md:text-[15px] dark:text-slate-200 dark:hover:bg-slate-800 dark:aria-[current=page]:bg-amber-300 dark:aria-[current=page]:text-slate-900}
+  .footh{@apply mb-1 text-base font-extrabold text-white}
+  .footl{@apply inline-flex min-h-11 items-center gap-2 font-semibold text-slate-200 no-underline hover:text-white hover:underline md:min-h-9}
+}
