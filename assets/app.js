@@ -3,7 +3,7 @@ const CONTACT_PLACEHOLDER='contact@example.com'; // replace with the real contac
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const MONL=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const PROV={AB:'Alberta',BC:'British Columbia',MB:'Manitoba',NB:'New Brunswick',NL:'Newfoundland and Labrador',NS:'Nova Scotia',NT:'Northwest Territories',NU:'Nunavut',ON:'Ontario',PE:'Prince Edward Island',QC:'Quebec',SK:'Saskatchewan',YT:'Yukon'};
-const TAG={affects:['Affects Canadians','bg-sky-100 text-sky-800 dark:bg-sky-950 dark:text-sky-300'],update:['Update','bg-amber-100 text-amber-900 dark:bg-amber-950 dark:text-amber-300'],notice:['Gov. notice','bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300']};
+const TAG={accidental:['Accidental / improper','bg-violet-100 text-violet-800 dark:bg-violet-950 dark:text-violet-300'],affects:['Affects Canadians','bg-sky-100 text-sky-800 dark:bg-sky-950 dark:text-sky-300'],update:['Update','bg-amber-100 text-amber-900 dark:bg-amber-950 dark:text-amber-300'],notice:['Gov. notice','bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300']};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safe=u=>/^https:\/\//.test(u||'')?esc(u):'#';
 const $=i=>document.getElementById(i);
@@ -30,7 +30,9 @@ const stamp=d=>{
   return{day:`${p.month} ${p.day}, ${p.year}`,time:`${p.hour}:${p.minute} ${p.timeZoneName}`};
 };
 const isCl=i=>i.status==='claimed';
-const pass=i=>(filter==='all'||(filter==='claim')===isCl(i))&&(!q||[i.org,i.title,i.summary,i.sector,i.province,PROV[i.province],i.group].join(' ').toLowerCase().includes(q));
+/* Accidental leaks count as confirmed; their filter narrows that set. */
+const inFilter=i=>filter==='all'||(filter==='acc'?i.status==='accidental':(filter==='claim')===isCl(i));
+const pass=i=>inFilter(i)&&(!q||[i.org,i.title,i.summary,i.sector,i.province,PROV[i.province],i.group].join(' ').toLowerCase().includes(q));
 
 /* Leak groups. Keep slug() the same as in tools/build-groups.mjs. */
 const slug=g=>g.normalize('NFKD').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
@@ -95,7 +97,7 @@ const figs=(a,side)=>`<dl class="mb-4 grid grid-cols-2 gap-3 max-sm:[&>:last-chi
 /* Overview beside the list on desktops, above it on smaller screens. Same order in both. */
 const split=(over,list)=>`<div class="xl:grid xl:grid-cols-[21rem_minmax(0,1fr)] xl:items-start xl:gap-8 3xl:grid-cols-[23rem_minmax(0,1fr)] 3xl:gap-10"><section aria-label="Overview" class="xl:dock:sticky xl:dock:top-20">${over}</section><section aria-label="Incident list">${list}</section></div>`;
 function tally(list,key){const t={};list.forEach(i=>{const k=key(i);(t[k]??={c:0,k:0})[isCl(i)?'k':'c']++});return t}
-function toolbar(){return `<div class="z-10 mt-5 flex flex-wrap items-center gap-2 bg-slate-50 py-2.5 xl:mt-0 xl:pt-0 dock:sticky dock:top-16 dock:xl:-mt-4 dock:xl:pt-4 dark:bg-slate-950" role="search" aria-label="Filter incidents"><div class="flex flex-wrap gap-2" role="group" aria-label="Show">${[['all','All'],['conf','Confirmed'],['claim','<span class="max-sm:hidden">Leak-site claims</span><span class="sm:hidden">Claims</span>']].map(([f,l])=>`<button type="button" class="btn chip" data-f="${f}" aria-pressed="${filter===f}">${l}</button>`).join('')}</div><div class="relative flex-[1_1_16rem]">${ic('MagnifyingGlassIcon','mute pointer-events-none absolute top-1/2 left-3 -translate-y-1/2')}<label for="q" class="sr-only">Search organization, sector, group or province</label><input id="q" type="search" class="field !py-2 !pl-10" value="${esc(q)}" placeholder="Search organization, sector, group" autocomplete="off"></div><p id="count" role="status" class="mute w-full text-sm"></p></div><div id="list"></div>`}
+function toolbar(){return `<div class="z-10 mt-5 flex flex-wrap items-center gap-2 bg-slate-50 py-2.5 xl:mt-0 xl:pt-0 dock:sticky dock:top-16 dock:xl:-mt-4 dock:xl:pt-4 dark:bg-slate-950" role="search" aria-label="Filter incidents"><div class="flex flex-wrap gap-2" role="group" aria-label="Show">${[['all','All'],['conf','Confirmed'],['acc','<span class="max-sm:hidden">Accidental leaks</span><span class="sm:hidden">Accidental</span>'],['claim','<span class="max-sm:hidden">Leak-site claims</span><span class="sm:hidden">Claims</span>']].map(([f,l])=>`<button type="button" class="btn chip" data-f="${f}" aria-pressed="${filter===f}">${l}</button>`).join('')}</div><div class="relative flex-[1_1_16rem]">${ic('MagnifyingGlassIcon','mute pointer-events-none absolute top-1/2 left-3 -translate-y-1/2')}<label for="q" class="sr-only">Search organization, sector, group or province</label><input id="q" type="search" class="field !py-2 !pl-10" value="${esc(q)}" placeholder="Search organization, sector, group" autocomplete="off"></div><p id="count" role="status" class="mute w-full text-sm"></p></div><div id="list"></div>`}
 let ct;
 function count(n,total){clearTimeout(ct);ct=setTimeout(()=>{if($('count'))$('count').textContent=n===total?`${n.toLocaleString()} items`:`${n.toLocaleString()} of ${total.toLocaleString()} items match`},$('count').textContent?500:0)}
 function wireBar(draw){
@@ -185,7 +187,7 @@ function faqView(){
   const qa=[
     ['What is this site?','An independent list of cyber incidents affecting Canadian organizations since January 2020: cyberattacks, data breaches and ransomware claims. It is not a government service, and it is not run by any of the organizations listed.'],
     ['What is the difference between a confirmed incident and a leak-site claim?','A <b>confirmed or reported</b> incident comes from the organization\u2019s own notice, a regulator or a news report. A <b>leak-site claim</b> is a ransomware or extortion group saying it has attacked someone. Claims can be exaggerated, outdated or false.'],
-    ['What do the labels mean?','<b>Affects Canadians</b>: a foreign company\u2019s breach that reached people in Canada. <b>Update</b>: a significant development in an incident already listed. <b>Gov. notice</b>: a government statement.'],
+    ['What do the labels mean?','<b>Affects Canadians</b>: a foreign company\u2019s breach that reached people in Canada. <b>Update</b>: a significant development in an incident already listed. <b>Gov. notice</b>: a government statement. <b>Accidental / improper</b>: personal information was exposed without a hack, for example records sent or published by mistake, a database left open, or a list shared without permission. These are counted as confirmed.'],
     ['Is the list complete?','No. Many incidents are never made public. Public trackers recorded few Canadian victims before 2023, so early years are under-counted and some early claim dates are approximate. Anonymized victims are left out.'],
     ['What date is shown for an incident?','The day it was discovered or first publicly reported, which can be well after the attack itself. When the day is unknown, the list says so.'],
     ['How do I report an incident that is missing?','Use <a class="lnk" href="/#submit">Submit a tip</a> or email us. A tip is added only if a public source confirms it.'],

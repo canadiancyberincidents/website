@@ -6,7 +6,7 @@ Live site: **https://canadiancyberincidents.com**
 
 ## What the site shows
 
-- **River**: every item, newest first, grouped by month and day, with filters (all, confirmed, leak-site claims) and search by organization, sector, province or threat group.
+- **River**: every item, newest first, grouped by month and day, with filters (all, confirmed, accidental leaks, leak-site claims) and search by organization, sector, province or threat group.
 - **Years and months**: browse any year or month, with a bar chart of items per month.
 - **Stats**: totals and charts by year, sector, province and ransomware group.
 - **Leak groups**: a list of every group at `/groups/`, and a page for each one (such as `/groups/qilin/`) with its claims, dates, sectors and the reported incidents that name it. Group names across the site link to these pages.
@@ -23,6 +23,7 @@ It works on phones, tablets and desktops, with light and dark modes.
 | Update | A significant new development in an incident already listed. |
 | Affects Canadians | A foreign company's breach that reached people in Canada. |
 | Gov. notice | A government statement. |
+| Accidental / improper | Personal information exposed without a hack: sent or published by mistake, left open online, or shared without permission. Counted as confirmed. |
 | Leak-site claim | A ransomware or extortion group says it attacked the organization. Claims can be exaggerated, outdated or false. They are not confirmed breaches. |
 
 Dates are the day an incident was discovered or first publicly reported, which can be well after the attack itself.
@@ -105,7 +106,7 @@ Field rules:
 - `updated`: the date the list was last checked (Toronto time).
 - `last_added`: the date and time new entries were last added, in ISO 8601 with the Toronto UTC offset. The site shows this as "Last updated".
 - `date`: `YYYY-MM-DD`. If only the month is known, use the 15th and add `"approx": 1`.
-- `status` for incidents: `confirmed`, `affects`, `update` or `notice`. Claims always use `claimed`.
+- `status` for incidents: `confirmed`, `affects`, `update`, `notice` or `accidental` (a confirmed exposure of personal information without a hack). Claims always use `claimed`.
 - `sector` for incidents: one of Government, Municipal, Health, Education, Retail, Finance, Insurance, Telecom, Technology, Utilities, Energy, Manufacturing, Transportation, Media, Legal, Professional services, Justice, Social services, Non-profit, Hospitality, Agriculture, Construction, Mining, Politics or Other.
 - `province`: two-letter code (`ON`, `QC`, `BC` …), or `""` for national or foreign organizations.
 - `sources`: `https` links only, to the original article or official notice.
