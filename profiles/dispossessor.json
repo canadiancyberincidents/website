@@ -1,0 +1,194 @@
+{
+ "group": "Dispossessor",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Extortion and ransomware group, disrupted in 2024",
+ "lede": "Also known as Radar. It first drew attention by re-advertising data stolen by other gangs, and the FBI says it also stole data and locked systems itself. Police in the United States, the United Kingdom and Germany disrupted it in August 2024.[[s1]][[fbi]]",
+ "facts": [
+  [
+   "First seen",
+   "Active since August 2023, the FBI says[[fbi]]"
+  ],
+  [
+   "Also called",
+   "Radar[[fbi]]"
+  ],
+  [
+   "Likely base",
+   "Not established. Suspected members were reported in several countries[[register]]"
+  ],
+  [
+   "Common ways in",
+   "Software flaws, weak passwords, accounts with no second login factor[[fbi]]"
+  ],
+  [
+   "Status",
+   "Disrupted by police in August 2024[[fbi]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It stole data and demanded payment, the FBI says[[fbi]]"
+  ]
+ ],
+ "statep": [
+  "The FBI’s announcement describes a criminal ransomware group and mentions no government link.[[fbi]] We found none in the other sources we read. That is a gap in what has been published, not proof that there is no link."
+ ],
+ "findings": [
+  [
+   "What was it?",
+   "A data extortion and ransomware group",
+   "The FBI says a person using the name “Brain” led it, and that it both stole data and encrypted systems.[[fbi]]",
+   4
+  ],
+  [
+   "Did it really attack everyone it listed?",
+   "No, many listings were reused",
+   "SentinelOne found it offering data from about 330 earlier LockBit victims, and reposting data tied to other gangs.[[s1]] A leak-site tracker labels it a data broker, not a ransomware group.[[rlive]]",
+   3
+  ],
+  [
+   "Did it lock systems?",
+   "Yes, the FBI says",
+   "The FBI describes data theft combined with encryption.[[fbi]] BleepingComputer reported that from June 2024 it used a leaked copy of the LockBit encryption tool.[[bleep]]",
+   4
+  ],
+  [
+   "Who did it go after?",
+   "Small and mid-sized organizations",
+   "The FBI named production, development, education, health care, financial services and transportation. It identified 43 victim companies, in countries that included Canada.[[fbi]]",
+   4
+  ],
+  [
+   "Was it part of LockBit?",
+   "Not established",
+   "It described itself as made up of LockBit affiliates, or a former affiliate.[[bleep]][[register]] SentinelOne documented the reused LockBit data.[[s1]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No arrest reported",
+   "German police said an arrest warrant had been issued for one suspected member, The Register reported. The FBI mentioned no arrests.[[register]]",
+   2
+  ]
+ ],
+ "checks": [
+  [
+   "Does every remote login need a second factor?",
+   "The FBI says the group got in where multi-factor authentication was missing, and through weak passwords.[[fbi]]"
+  ],
+  [
+   "Are internet-facing systems patched?",
+   "The FBI also lists vulnerable computer systems as a way in.[[fbi]]"
+  ],
+  [
+   "Do staff know that an extortionist may contact them directly?",
+   "The group emailed and phoned other employees at victim companies, and sent links to videos of stolen files.[[fbi]]"
+  ],
+  [
+   "If a gang lists us, do we check whether the data is from an old breach?",
+   "Many of this group’s listings reused data that other gangs had taken before.[[s1]] Old data can still harm the people in it."
+  ]
+ ],
+ "events": [
+  [
+   "August 2023",
+   "The group is active from this month, according to the FBI.[[fbi]]"
+  ],
+  [
+   "February 2024",
+   "It emerges publicly, advertising previously leaked data for download and possible sale.[[s1]]"
+  ],
+  [
+   "April 2024",
+   "A leak-site tracker records its page on April 19, with many listings at once.[[rlive]] SentinelOne reports on the reused data.[[s1]]"
+  ],
+  [
+   "June 2024",
+   "It begins using a leaked LockBit encryption tool in its own attacks, BleepingComputer reported.[[bleep]]"
+  ],
+  [
+   "August 2024",
+   "Police dismantle 3 servers in the United States, 3 in the United Kingdom and 18 in Germany, and seize nine web domains.[[fbi]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether the Canadian listings were its own attacks.</b> The Canadian listings on this site date from April 19, 2024, when the tracker first recorded the group’s page.[[rlive]] Some carry much earlier estimated attack dates, such as the one for chs.ca, which the tracker also marks as a possible duplicate.[[chs]] Treat them as claims, possibly of older incidents.",
+  "<b>Which Canadians were among the FBI’s victims.</b> The FBI says Canada was one of the countries, but names no organization.[[fbi]]",
+  "<b>When it began.</b> The FBI dates it to August 2023.[[fbi]] SentinelOne says it emerged in February 2024.[[s1]]",
+  "<b>Whether its members are still active.</b> We found no report that the group returned after August 2024, or that anyone has been convicted."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "fbi": [
+   "FBI Cleveland",
+   "International Investigation Leads to Shutdown of Ransomware Group",
+   "August 12, 2024",
+   "Government",
+   "https://www.fbi.gov/contact-us/field-offices/cleveland/news/international-investigation-leads-to-shutdown-of-ransomware-group"
+  ],
+  "s1": [
+   "SentinelOne",
+   "Ransomware Evolution: How Cheated Affiliates Are Recycling Victim Data for Profit",
+   "April 24, 2024",
+   "Research firm",
+   "https://www.sentinelone.com/blog/ransomware-evolution-how-cheated-affiliates-are-recycling-victim-data-for-profit/"
+  ],
+  "bleep": [
+   "BleepingComputer",
+   "FBI disrupts the Dispossessor ransomware operation, seizes servers",
+   "August 12, 2024",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/fbi-disrupts-the-dispossessor-ransomware-operation-seizes-servers/"
+  ],
+  "register": [
+   "The Register",
+   "Report on the Radar/Dispossessor takedown",
+   "August 13, 2024",
+   "News report",
+   "https://www.theregister.com/2024/08/13/feds_bust_minor_league_radardispossessor/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Dispossessor: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/dispossessor"
+  ],
+  "chs": [
+   "Ransomware.live",
+   "Listing for chs.ca",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/Y2hzLmNhQGRpc3Bvc3Nlc3Nvcg"
+  ]
+ }
+}

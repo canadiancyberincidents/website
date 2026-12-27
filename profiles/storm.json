@@ -1,0 +1,267 @@
+{
+ "group": "Storm",
+ "reviewed": "2026-12-27",
+ "level": "New, partly documented",
+ "thin": true,
+ "kind": "Ransomware and data extortion group that appeared in August 2026",
+ "lede": "A new group that steals data, locks systems and demands payment.[[surefire]][[halcyon]] Who runs it is not established. It is the leak-site brand called “Storm”, not every actor that Microsoft labels “Storm-” followed by a number.[[intruvent]]",
+ "facts": [
+  [
+   "First listings",
+   "August 7, 2026[[intruvent]]"
+  ],
+  [
+   "Also called",
+   "No confirmed other names[[intruvent]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Flaws in internet-facing remote management software[[halcyon]][[surefire]]"
+  ]
+ ],
+ "stateh": "State ties: none established",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It steals data and pressures victims to pay[[surefire]][[halcyon]]"
+  ]
+ ],
+ "statep": [
+  "One news report said the leak site appears to belong to the actor Microsoft calls Storm-1175, tying them by name and timing, and noted that Microsoft’s post does not mention the site.[[amban]] The Record has described that actor as financially motivated and linked to China.[[record]] A China link is not a state link, and the tie between Storm-1175 and this leak site is not confirmed.",
+  "We found no government or police statement about the group. That is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Who is behind it?",
+   "Not established",
+   "Halcyon says the group’s encryption program matches one attributed to Storm-1175, but that no formal attribution links the two.[[halcyon]]",
+   3
+  ],
+  [
+   "How does it make money?",
+   "Data theft plus encryption, rented to others",
+   "Security firms describe it as ransomware-as-a-service that uses double extortion: pay to unlock files and to keep stolen data private.[[surefire]][[halcyon]]",
+   3
+  ],
+  [
+   "How does it get in?",
+   "Through remote management tools",
+   "Surefire Cyber describes attacks that exploit a login-bypass flaw in N-able N-central, CVE-2026-18556.[[surefire]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Mostly US organizations",
+   "Halcyon says about three in four listed victims are in the United States, with Canada, Australia and Germany making up most of the rest. Manufacturing and financial services lead.[[halcyon]]",
+   3
+  ],
+  [
+   "Are its claims real?",
+   "Some are",
+   "Sawyer Savings Bank and Insight Credit Union confirmed breaches after being listed. Four other banks it listed had not confirmed anything as of November 2026.[[amban]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Is our remote management software, or our IT provider’s, fully patched?",
+   "Attacks exploited a flaw in N-able N-central, a tool used to manage computers remotely.[[surefire]]"
+  ],
+  [
+   "Would we notice a second remote-access program being installed?",
+   "Surefire Cyber saw SimpleHelp and AnyDesk used to keep access.[[surefire]]"
+  ],
+  [
+   "If our domain password database were stolen, could we reset every credential?",
+   "The attackers take it. Surefire Cyber advises rotating all domain credentials if that happens.[[surefire]]"
+  ],
+  [
+   "Do we have backups that an intruder cannot change or delete?",
+   "Windows shadow copies are deleted before files are encrypted. Surefire Cyber advises backups that cannot be altered.[[surefire]]"
+  ]
+ ],
+ "technote": "Codes are the MITRE ATT&CK technique numbers given by Surefire Cyber in September 2026. They come from one firm’s account, and no single attack need show every row.",
+ "tech": [
+  [
+   "Getting in",
+   "T1190, T1133",
+   "Exploit Public-Facing Application, External Remote Services",
+   "A login bypass in N-able N-central, CVE-2026-18556.[[surefire]]"
+  ],
+  [
+   "Keeping access",
+   "T1219",
+   "Remote Access Software",
+   "SimpleHelp and AnyDesk.[[surefire]]"
+  ],
+  [
+   "Looking around",
+   "T1046",
+   "Network Service Discovery",
+   "Network and port scanners.[[surefire]]"
+  ],
+  [
+   "Taking control",
+   "T1003.003",
+   "OS Credential Dumping: NTDS",
+   "The Windows domain password database is copied.[[surefire]]"
+  ],
+  [
+   "Stealing data",
+   "T1048",
+   "Exfiltration Over Alternative Protocol",
+   "WinSCP and PuTTY.[[surefire]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "A program called StormEncryptor. Renamed files end in .encrypted.[[surefire]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Windows shadow copies, a built-in form of backup, are deleted.[[surefire]]"
+  ]
+ ],
+ "events": [
+  [
+   "August 2026",
+   "First listings appear on August 7.[[intruvent]]"
+  ],
+  [
+   "September 2026",
+   "Nipigon District Memorial Hospital in Ontario reports a cyber security incident. The mayor says it involves ransomware.[[canhealth]] No group is named at the time."
+  ],
+  [
+   "October 2026",
+   "Storm lists the hospital.[[nipiclaim]]"
+  ],
+  [
+   "Early November 2026",
+   "Halcyon reports no new listings for more than two weeks, though the leak site is still online.[[halcyon]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Nipigon District Memorial Hospital, Ontario",
+   "September 2026",
+   "Confirmed. The hospital reported a cyber security incident, closed its outpatient lab and diagnostic imaging, and used manual procedures. The mayor said files that may contain personal health information were encrypted.[[canhealth]]",
+   "Storm listed the hospital on October 4.[[nipiclaim]] The report of the hospital’s statements names no group.[[canhealth]]"
+  ],
+  [
+   "Sawyer Savings Bank, United States",
+   "August 2026",
+   "Confirmed. Names and Social Security numbers of 16,069 people were taken in a breach at the firm running its IT.[[amban]]",
+   "Storm listed the bank on August 7. The bank’s filings, as reported, do not name N-central.[[amban]]"
+  ],
+  [
+   "Insight Credit Union, United States",
+   "Listed September 2026",
+   "Confirmed. It reported a breach exposing Social Security, account and card numbers.[[amban]]",
+   "Storm listed it on September 15.[[amban]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether it is Storm-1175 under another name.</b> The encryption program matches, but Halcyon notes no formal attribution.[[halcyon]] Intruvent treats the leak site as unrelated to Storm-1175.[[intruvent]]",
+  "<b>Whether it is a renamed older group.</b> One news report noted that Storm first posted about five weeks after the last post by a group called Stormous, so a rebrand is possible but unconfirmed.[[cryptika]] Intruvent treats the two as unrelated.[[intruvent]]",
+  "<b>Whether the Canadian claims are real.</b> We found no victim, police or government statement tying a Canadian incident to Storm, including the Nipigon hospital’s. A listing is the group’s own claim.",
+  "<b>Whether it is still active.</b> Halcyon reported a pause in new listings in early November 2026.[[halcyon]] That alone does not show the group has stopped."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "surefire": [
+   "Surefire Cyber",
+   "Threat Actor Deep Dive: Storm",
+   "September 29, 2026",
+   "Research firm",
+   "https://www.surefirecyber.com/threat-actor-deep-dive-storm/"
+  ],
+  "halcyon": [
+   "Halcyon",
+   "Storm: threat group profile",
+   "Updated November 4, 2026",
+   "Research firm",
+   "https://www.halcyon.ai/threat-group/storm"
+  ],
+  "intruvent": [
+   "Intruvent",
+   "Storm: threat actor profile",
+   "September 24, 2026",
+   "Research firm",
+   "https://intruvent.com/threat-intelligence/threat-actors/storm/"
+  ],
+  "amban": [
+   "American Banker, on Yahoo News",
+   "Ransomware crew claims 5 banks and a CU; 2 confirm breaches",
+   "November 11, 2026",
+   "News report",
+   "https://www.yahoo.com/news/us/articles/ransomware-crew-claims-5-banks-120000876.html"
+  ],
+  "record": [
+   "The Record",
+   "Report on Microsoft’s warning about Storm-1175 and StormEncryptor",
+   "August 10, 2026",
+   "News report",
+   "https://therecord.media/china-hackers-ransomware-microsoft"
+  ],
+  "canhealth": [
+   "Canadian Healthcare Technology",
+   "Cyber attack at Nipigon District Hospital",
+   "September 23, 2026",
+   "News report",
+   "https://www.canhealth.com/2026/09/23/cyber-attack-at-nipigon-district-hospital/"
+  ],
+  "nipiclaim": [
+   "Ransomware.live",
+   "Listing for Nipigon District Memorial Hospital",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://ransomware.live/id/TmlwaWdvbiBEaXN0cmljdCBNZW1vcmlhbCBIb3NwaXRhbEBTdG9ybQ=="
+  ],
+  "cryptika": [
+   "Cryptika",
+   "Ransomware Gangs Claim 30% More Victims, but Researchers Warn Some Breaches May Be Fake",
+   "November 4, 2026",
+   "News report",
+   "https://www.cryptika.com/ransomware-gangs-claim-30-more-victims-but-researchers-warn-some-breaches-may-be-fake/"
+  ]
+ }
+}

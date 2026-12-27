@@ -1,0 +1,246 @@
+{
+ "group": "Medusalocker",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Ransomware family, apparently rented to other criminals",
+ "lede": "MedusaLocker is ransomware that locks files and demands payment. US agencies warned about it in 2022 and said it appears to be rented out to partners.[[adv]] It is not the same as the group called Medusa.[[medadv]]",
+ "facts": [
+  [
+   "First seen",
+   "2019, according to a tracker and an independent researcher[[rlive]][[raven]]"
+  ],
+  [
+   "Not the same as",
+   "Medusa, a separate ransomware group[[medadv]]"
+  ],
+  [
+   "Likely base",
+   "Not established"
+  ],
+  [
+   "Common ways in",
+   "Weakly set up remote desktop (RDP) and phishing emails[[adv]]"
+  ],
+  [
+   "Most-hit industry",
+   "Manufacturing, then technology, by one tracker’s count[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none found in what we read",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "US agencies describe ransom demands, with the money appearing to be shared between partner and developer[[adv]]"
+  ]
+ ],
+ "statep": [
+  "The 2022 US advisory describes a developer and partners working for ransom money. It does not tie them to any government.[[adv]] This is a gap in what has been published, not proof that there is no link."
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not established",
+   "A researcher traced a site the group uses for victim messages to a server in Russia.[[raven]] A server’s location does not show where the people are.",
+   1
+  ],
+  [
+   "How does it make money?",
+   "Ransoms, apparently shared with partners",
+   "US agencies say it appears to work as ransomware-as-a-service: the partner who carries out the attack gets 55 to 60% of the ransom and the developer gets the rest.[[adv]]",
+   4
+  ],
+  [
+   "Does it steal data too?",
+   "Its ransom notes can say so",
+   "In an October 2026 case that Guardz assessed, with low to moderate confidence, as most likely MedusaLocker, the note said data had been taken and threatened to publish or sell it. Guardz found no sign of data leaving the computers it could monitor.[[guardz]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Many industries and countries",
+   "One tracker counts manufacturing and technology most often, and the United States most among countries. Canada is also near the top.[[rlive]]",
+   2
+  ],
+  [
+   "Are there variants?",
+   "Yes",
+   "Cisco Talos described one, BabyLockerKZ, that uses the same chat and leak sites. It said the person or group using it had often compromised more than 100 organizations a month, and was likely an access seller or a partner.[[talos]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "We found no report of an arrest or charge.",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Is remote desktop closed to the internet, or protected with a second login factor?",
+   "US agencies say MedusaLocker actors most often get in through weakly set up RDP, and advise multi-factor authentication.[[adv]]"
+  ],
+  [
+   "Are our backups offline and protected from change?",
+   "The ransomware tries to delete backups and shadow copies. US agencies advise separate, offline copies.[[adv]]"
+  ],
+  [
+   "Would we notice a computer we do not manage logging in with an administrator account?",
+   "In a case Guardz tentatively linked to MedusaLocker, the attacker used an IT provider’s administrator account from computers that had no security agent.[[guardz]]"
+  ],
+  [
+   "Can our security tools be kept running if an attacker tries to stop them?",
+   "The ransomware stops security software and restarts computers in Safe Mode.[[adv]] Talos saw the BabyLockerKZ user run a tool that disables antivirus and detection software.[[talos]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed in the 2022 US government advisory, except T1021.002, which Guardz lists for a 2026 case it tentatively linked to MedusaLocker. Tools and methods may have changed since 2022.",
+ "tech": [
+  [
+   "Getting in",
+   "T1133",
+   "External Remote Services",
+   "Weakly set up remote desktop (RDP), the most common way in.[[adv]]"
+  ],
+  [
+   "Getting in",
+   "T1566",
+   "Phishing",
+   "Phishing and spam emails, sometimes with the ransomware attached.[[adv]]"
+  ],
+  [
+   "Spreading",
+   "T1059.001",
+   "PowerShell",
+   "A batch file runs a PowerShell script that helps spread it across the network.[[adv]]"
+  ],
+  [
+   "Spreading",
+   "T1021.002",
+   "SMB/Windows Admin Shares",
+   "In the 2026 case, files on other computers were encrypted through administrative shares.[[guardz]]"
+  ],
+  [
+   "Locking systems",
+   "T1562.009",
+   "Safe Mode Boot",
+   "Computers restarted in Safe Mode before encryption.[[adv]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Files encrypted and a ransom note left.[[adv]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Backups and shadow copies deleted.[[adv]]"
+  ]
+ ],
+ "events": [
+  [
+   "2019",
+   "The ransomware is first seen.[[raven]]"
+  ],
+  [
+   "June 2022",
+   "US agencies publish a joint advisory.[[adv]]"
+  ],
+  [
+   "October 2024",
+   "Talos reports on the BabyLockerKZ variant, used mostly against targets in Europe and then Latin America.[[talos]]"
+  ],
+  [
+   "December 2025",
+   "A researcher reports that the group has no public leak site at that time, though it had one before.[[raven]]"
+  ],
+  [
+   "October 2026",
+   "Guardz investigates an encryption attack it assesses, with low to moderate confidence, as most likely a current MedusaLocker version.[[guardz]]"
+  ]
+ ],
+ "unknown": [
+  "<b>How its claims appear.</b> A researcher said in December 2025 that it ran no public leak site.[[raven]] Trackers list many names under it in 2026.[[rlive]][[socradar]] We did not check where they get them, and we have not confirmed the Canadian ones.",
+  "<b>How many victims.</b> Trackers disagree widely. SOCRadar’s count for the past 12 months is more than double Ransomware.live’s count for all time.[[socradar]][[rlive]]",
+  "<b>Who carried out a given attack.</b> Many versions go by other names, and the researcher warns that several are partners’ own rebrands.[[raven]]",
+  "<b>Confirmed victims.</b> We found no public statement from an organization or authority confirming a named attack, so none is listed here."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "Statements by named victims",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "adv": [
+   "FBI, CISA, US Treasury and FinCEN",
+   "#StopRansomware: MedusaLocker, AA22-181A (PDF)",
+   "June 30, 2022",
+   "Government",
+   "https://ic3.gov/CSA/2022/220630.pdf"
+  ],
+  "medadv": [
+   "CISA, FBI and US Department of Health and Human Services",
+   "#StopRansomware: Medusa Ransomware, AA25-071A (PDF)",
+   "Updated August 18, 2026",
+   "Government",
+   "https://www.ic3.gov/CSA/2026/260818.pdf"
+  ],
+  "talos": [
+   "Cisco Talos",
+   "Threat actor believed to be spreading new MedusaLocker variant since 2022",
+   "October 3, 2024",
+   "Research firm",
+   "https://blog.talosintelligence.com/threat-actor-believed-to-be-spreading-new-medusalocker-variant-since-2022/"
+  ],
+  "raven": [
+   "The Raven File",
+   "Revisiting Medusa Locker ransomware",
+   "December 24, 2025",
+   "Independent researcher",
+   "https://theravenfile.com/2025/12/24/revisiting-medusa-locker-ransomware/"
+  ],
+  "guardz": [
+   "Guardz",
+   "Medusa Locker over the network, uncovered via agentic MDR",
+   "October 31, 2026",
+   "Security firm",
+   "https://guardz.com/blog/medusa-locker-agentic-mdr/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "MedusaLocker leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/medusalocker"
+  ],
+  "socradar": [
+   "SOCRadar",
+   "MedusaLocker group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://ransomware.socradar.io/groups/medusalocker"
+  ]
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "group": "Coinbasecartel",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Data-theft extortion group",
+ "lede": "A group that steals data and threatens to publish it, without locking the victim’s systems.[[ecu]] It appeared in September 2025.[[bit]] Despite the name, it has no connection to the cryptocurrency company Coinbase.[[halcyon]]",
+ "facts": [
+  [
+   "First seen",
+   "September 2025[[bit]][[ecu]]"
+  ],
+  [
+   "Also written",
+   "Coinbase Cartel[[bit]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Stolen passwords, social engineering, access bought from other criminals[[bit]][[hudson]]"
+  ],
+  [
+   "Most-hit industry",
+   "Technology, by one tracker’s count[[rlive]]"
+  ],
+  [
+   "Status",
+   "No new listing after August 23, 2026 on one tracker when checked[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none found in what we read",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It demands payment in Bitcoin to keep stolen data private[[ecu]]"
+  ]
+ ],
+ "statep": [
+  "Some security firms link the group to the criminal circle around ShinyHunters.[[secweek]] That is a tie to other criminals, not to a government. We found no source connecting it to a state, which does not prove there is no link."
+ ],
+ "findings": [
+  [
+   "Does it lock systems?",
+   "No, it steals data",
+   "Ecuador’s national cyber response centre says it extorts victims without encrypting their systems.[[ecu]] Some analysts say an encryption tool may be in development.[[ecu]]",
+   4
+  ],
+  [
+   "Is it part of ShinyHunters?",
+   "Linked, but how closely is unclear",
+   "The Record calls it an offshoot of the Scattered Lapsus$ Hunters collective.[[record]] Halcyon bases the link on similar methods and shared infrastructure, not confirmed people or code.[[halcyon]] Bitdefender said in February 2026 that no connection beyond contacts or infrastructure had yet been validated.[[bit]]",
+   3
+  ],
+  [
+   "How does it get in?",
+   "Mostly with stolen logins",
+   "Hudson Rock found that about 80% of listed victims had earlier infections by password-stealing malware. That does not prove those passwords were the way in.[[hudson]] Bitdefender also reports social engineering and brokers who sell access.[[bit]]",
+   3
+  ],
+  [
+   "How does the extortion work?",
+   "Deadlines, then publication",
+   "Victims get 48 hours to reply and 10 days to pay or negotiate.[[ecu]] It does not rent out ransomware, but it looks for partners who can show they have broken into a company.[[bit]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Many industries",
+   "Healthcare, technology and transportation made up more than half of its 2025 victims.[[bit]] The United States is listed most.[[rlive]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "We found no report of an arrest or charge tied to this group.",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Have we reset passwords stolen by malware, including old ones?",
+   "Hudson Rock found stolen logins, some years old, for many of the victims listed.[[hudson]]"
+  ],
+  [
+   "Do cloud, file-transfer and code accounts all require a second factor?",
+   "EcuCERT advises multi-factor authentication and protecting cloud environments and code stores against exposed keys.[[ecu]]"
+  ],
+  [
+   "When one secret leaks, can we be sure we replaced every related one?",
+   "Grafana said it rotated credentials after a supply-chain attack but missed one, which was used to copy its code.[[grafana]]"
+  ],
+  [
+   "Would we notice a large amount of data leaving?",
+   "EcuCERT advises watching for unusual outbound transfers.[[ecu]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed in Hive Pro’s advisory. Not every attack will show every row.",
+ "tech": [
+  [
+   "Getting in",
+   "T1078",
+   "Valid Accounts",
+   "Logins stolen by password-stealing malware or exposed in cloud code stores.[[hive]]"
+  ],
+  [
+   "Getting in",
+   "T1566.004",
+   "Spearphishing Voice",
+   "Phone calls used to trick people into giving access.[[hive]]"
+  ],
+  [
+   "Taking control",
+   "T1528",
+   "Steal Application Access Token",
+   "Access tokens taken and reused.[[hive]]"
+  ],
+  [
+   "Hiding",
+   "T1070",
+   "Indicator Removal",
+   "Logs tampered with.[[bit]][[hive]]"
+  ],
+  [
+   "Stealing data",
+   "T1213",
+   "Data from Information Repositories",
+   "Data collected from company stores of information.[[hive]]"
+  ],
+  [
+   "Stealing data",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "Data sent out to cloud storage.[[hive]]"
+  ],
+  [
+   "Extortion",
+   "T1657",
+   "Financial Theft",
+   "Payment demanded to prevent publication.[[hive]]"
+  ]
+ ],
+ "events": [
+  [
+   "September 2025",
+   "The group appears and claims 14 victims that month.[[bit]]"
+  ],
+  [
+   "October 2025",
+   "It advertises a budget of more than US$2 million for previously unknown software flaws.[[hive]]"
+  ],
+  [
+   "April 2026",
+   "Ecuador’s national cyber response centre issues an alert.[[ecu]]"
+  ],
+  [
+   "May 2026",
+   "It claims a theft from Grafana Labs, which confirms its code was copied and refuses to pay.[[record]]"
+  ],
+  [
+   "August 2026",
+   "Cognizant notifies customers about an April data breach. Media reports attributed it to the group; Cognizant had not confirmed that.[[sights]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Grafana Labs, United States",
+   "May 2026",
+   "Confirmed. Source code and internal repositories, including business contact names and email addresses, were copied. It did not pay.[[grafana]]",
+   "The group claimed it.[[record]] Grafana’s review ties the incident to the Mini Shai-Hulud campaign and does not name Coinbasecartel.[[grafana]]"
+  ],
+  [
+   "Cognizant, United States",
+   "April 2026",
+   "Confirmed. Customers’ personal information may have been exposed.[[cog]]",
+   "The group claimed it, according to media reports. We found no confirmation from Cognizant.[[cog]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Who runs it.</b> Analysts suspect members may be affiliates of ShinyHunters, Scattered Spider and Lapsus$.[[ecu]] We found no official finding.",
+  "<b>When it started.</b> Firms say September 2025.[[bit]] Ransomware.live dates its earliest listed attack to May 2023, as an estimate.[[rlive]]",
+  "<b>Number of victims.</b> Counts vary widely by tracker.[[halcyon]] A listing is the group’s claim, not proof of a break-in.",
+  "<b>Canada Goose.</b> Hudson Rock says Coinbasecartel listed the company; we could not confirm that claim.[[hudson]] Separately, in February 2026, ShinyHunters claimed to have taken customer records, and Canada Goose said it had no indication of a breach of its own systems.[[goose]] We found no statement from the company about Coinbasecartel.",
+  "<b>Whether it is winding down.</b> Halcyon says new listings slowed after April 2026.[[halcyon]] We found no announcement or police action."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Statements by named victims",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "ecu": [
+   "EcuCERT, Ecuador’s national cyber incident response centre",
+   "Coinbase Cartel ransomware, alert AL-2026-022 (PDF, in Spanish)",
+   "April 20, 2026",
+   "Government",
+   "https://www.ecucert.gob.ec/wp-content/uploads/2026/05/Al-2026-022-Coinbase-Cartel-Ransomware.pdf"
+  ],
+  "bit": [
+   "Bitdefender",
+   "No Encryptors, No Problem: The Coinbase Cartel Ransomware Group",
+   "February 9, 2026",
+   "Research firm",
+   "https://businessinsights.bitdefender.com/coinbase-cartel-ransomware-group-extortion-tactics"
+  ],
+  "halcyon": [
+   "Halcyon",
+   "CoinbaseCartel threat profile",
+   "Checked December 27, 2026",
+   "Research firm",
+   "https://www.halcyon.ai/threat-group/coinbasecartel"
+  ],
+  "hudson": [
+   "Hudson Rock, via InfoStealers",
+   "Inside the Coinbase Cartel: How Infostealer Credentials Fueled a 100+ Company Ransomware Spree",
+   "April 27, 2026",
+   "Research firm",
+   "https://www.infostealers.com/article/inside-the-coinbase-cartel-how-infostealer-credentials-fueled-a-100-company-ransomware-spree/"
+  ],
+  "hive": [
+   "Hive Pro",
+   "Coinbase Cartel: The Encryption-Free Data Extortion Group",
+   "July 10, 2026",
+   "Research firm",
+   "https://www.hivepro.com/threat-advisory/coinbase-cartel-the-encryption-free-data-extortion-group"
+  ],
+  "secweek": [
+   "SecurityWeek",
+   "Grafana Confirms Breach After Hackers Claim They Stole Data",
+   "May 18, 2026",
+   "News report",
+   "https://www.securityweek.com/grafana-confirms-breach-after-hackers-claim-they-stole-data/"
+  ],
+  "record": [
+   "The Record",
+   "Grafana refuses to pay ransom after codebase theft",
+   "May 18, 2026",
+   "News report",
+   "https://therecord.media/grafana-refuses-to-pay-ransom-codebase-theft"
+  ],
+  "grafana": [
+   "Grafana Labs",
+   "Post-incident review for TanStack npm supply chain ransom incident",
+   "2026",
+   "Victim’s notice",
+   "https://grafana.com/blog/post-incident-review-for-tanstack-npm-supply-chain-ransom-incident"
+  ],
+  "cog": [
+   "Outlook Business",
+   "Inside Cognizant’s April data breach: what customer information may have been exposed",
+   "2026",
+   "News report",
+   "https://www.outlookbusiness.com/corporate/inside-cognizants-april-data-breach-what-customer-information-may-have-been-exposed"
+  ],
+  "sights": [
+   "Sightsinplus",
+   "Cognizant begins customer notifications over personal data exposure",
+   "August 21, 2026",
+   "News report",
+   "https://www.sightsinplus.com/news/industry-news/cognizant-begins-customer-notifications-over-personal-data-exposure/"
+  ],
+  "goose": [
+   "The Record",
+   "Canada Goose says leaked customer data was not from company",
+   "February 17, 2026",
+   "News report",
+   "https://therecord.media/canada-goose-says-leaked-customer-data-was-not-from-company"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Coinbasecartel leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/coinbasecartel"
+  ]
+ }
+}

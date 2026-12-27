@@ -1,0 +1,260 @@
+{
+ "group": "Monti",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Ransomware group built on Conti’s leaked code",
+ "lede": "A criminal group that appeared in June 2022, soon after Conti shut down, and copied its name, methods and leaked code.[[trend]][[record23]] Researchers have not shown that the two are run by the same people.[[aut]]",
+ "facts": [
+  [
+   "First seen",
+   "June 2022[[trend]]"
+  ],
+  [
+   "Linked to",
+   "Uses code leaked from Conti[[trend]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Unpatched internet-facing software, including the Log4Shell flaw[[hive]][[secweek]]"
+  ],
+  [
+   "Status",
+   "Appears inactive since May 2025[[secweek]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It demands ransom and lists those who do not pay on its leak site[[record23]]"
+  ]
+ ],
+ "statep": [
+  "We found no government or research report tying Monti to any state. This is a gap in what has been published, not proof that there is no link. Conti’s state ties should not be assumed to carry over to a group that reused its leaked code."
+ ],
+ "findings": [
+  [
+   "Is it Conti under a new name?",
+   "Not established",
+   "It uses Conti’s leaked source code and many of its tools.[[trend]] Experts disagree on whether it is an imitator or a successor.[[aut]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location.",
+   0
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "It asks for ransom, though it has also said its attacks expose security problems.[[record23]] That is its own claim.",
+   2
+  ],
+  [
+   "How does it work?",
+   "It steals data and locks systems",
+   "Victims face both encrypted systems and threats to publish data.[[comparitech]] Its ransomware has Windows and Linux versions.[[hive]][[trend]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Varied; health, legal and government among them",
+   "In 2023 Trend Micro noted a focus on legal and government organizations.[[trend]] Its tracker listings are led by professional services, health care and manufacturing.[[rlive]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Have we patched Log4Shell everywhere, including VMware Horizon?",
+   "In an early reported attack, Monti got in through a VMware Horizon system exposed to the internet by using Log4Shell.[[hive]]"
+  ],
+  [
+   "Would we notice a remote-management tool we did not install?",
+   "That attack used Action1, a commercial remote-management service.[[hive]][[dark]]"
+  ],
+  [
+   "Are our virtual machine hosts protected and backed up separately?",
+   "Monti’s Linux ransomware can shut down VMware virtual machines and encrypt files.[[trend]]"
+  ],
+  [
+   "Do we keep a backup offline or off site?",
+   "Trend Micro advises three copies of data, on two kinds of storage, with one kept off site.[[trend]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers. Those for getting in and locking systems are listed in Hive Pro’s summary of BlackBerry’s case; we matched the other two to the tools reported. Most detail comes from that single 2022 case.",
+ "tech": [
+  [
+   "Getting in",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Log4Shell (CVE-2021-44228) on VMware Horizon.[[hive]]"
+  ],
+  [
+   "Taking control",
+   "T1219",
+   "Remote Access Software",
+   "The Action1 remote-management agent.[[hive]]"
+  ],
+  [
+   "Stealing data",
+   "T1567",
+   "Exfiltration Over Web Service",
+   "File-sharing websites used to bring in tools and take data out.[[hive]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "A Windows locker in 2022.[[hive]] A reworked Linux version for VMware servers in 2023.[[trend]]"
+  ]
+ ],
+ "events": [
+  [
+   "June 2022",
+   "Monti is first discovered.[[trend]]"
+  ],
+  [
+   "July 2022",
+   "Over the US Independence Day weekend, it encrypts 20 user computers and 20 servers in a case studied by BlackBerry.[[dark]]"
+  ],
+  [
+   "August 2023",
+   "After a two-month pause it returns with a new Linux version that shares much less code with Conti.[[trend]][[record23]]"
+  ],
+  [
+   "September 2023",
+   "It claims an attack on Auckland University of Technology in New Zealand.[[aut]]"
+  ],
+  [
+   "May and June 2024",
+   "Attacks hit a hospital and an orthopedics practice in the United States that it later claims.[[secweek]][[excelsior]]"
+  ],
+  [
+   "May 2025",
+   "Monti appears to stop operating.[[secweek]][[rlive]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Wayne Memorial Hospital, United States",
+   "May 2024",
+   "Confirmed. More than 160,000 people notified of stolen data.[[secweek]]",
+   "Monti listed it in June 2024, apparently mistaking it for a Pennsylvania hospital of the same name. The hospital did not name an attacker.[[secweek]]"
+  ],
+  [
+   "Excelsior Orthopaedics, United States",
+   "June 2024",
+   "Confirmed. A data breach; about 357,000 patients and employees notified. The company did not name the type of attack; SecurityWeek read its account as suggesting ransomware.[[excelsior]]",
+   "Monti claimed to have taken 300 GB and published data.[[excelsior]]"
+  ],
+  [
+   "Auckland University of Technology, New Zealand",
+   "September 2023",
+   "Confirmed. The university reported unauthorized access to its IT systems and isolated potentially affected servers.[[aut]]",
+   "Monti claimed it took 60 GB of data.[[aut]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Who runs it.</b> We found no report naming its operators, their location or their language.",
+  "<b>Canadian claims.</b> We found no public statement from any Canadian organization on this site’s list confirming a Monti attack. Treat those listings as claims.",
+  "<b>Whether it is gone.</b> It appears to have been inactive since May 2025.[[secweek]] Ransomware groups can return or change names.",
+  "<b>How it is organized.</b> A leak-site tracker says it experimented with taking on partners (affiliates).[[rlive]] We found little else on this."
+ ],
+ "sources": {
+  "trend": [
+   "Trend Micro",
+   "Monti Ransomware Unleashes a New Encryptor for Linux",
+   "August 14, 2023",
+   "Research firm",
+   "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/monti-ransomware-unleashes-a-new-encryptor-for-linux"
+  ],
+  "record23": [
+   "The Record",
+   "Monti ransomware targets government entities",
+   "August 16, 2023",
+   "News report",
+   "https://therecord.media/monti-ransomware-targets-govt-entities"
+  ],
+  "aut": [
+   "The Record",
+   "Auckland university operating despite cyberattack",
+   "September 22, 2023",
+   "News report",
+   "https://therecord.media/auckland-university-operating-cyberattack"
+  ],
+  "hive": [
+   "Hive Pro",
+   "Monti ransomware infiltrates networks via the well-known Log4Shell vulnerability (PDF)",
+   "September 14, 2022",
+   "Research firm",
+   "https://hivepro.com/wp-content/uploads/2022/09/Monti-ransomware-infiltrates-networks-via-the-well-known-Log4Shell_TA2022202.pdf"
+  ],
+  "dark": [
+   "Dark Reading",
+   "Monti, the New Conti: Ransomware Gang Uses Recycled Code",
+   "September 9, 2022",
+   "News report",
+   "https://darkreading.com/vulnerabilities-threats/monti-conti-ransomware-recycled-code"
+  ],
+  "secweek": [
+   "SecurityWeek",
+   "160,000 Impacted by Wayne Memorial Hospital Data Breach",
+   "2025",
+   "News report",
+   "https://www.securityweek.com/160000-impacted-by-wayne-memorial-hospital-data-breach/"
+  ],
+  "comparitech": [
+   "Comparitech",
+   "Georgia hospital notifies 160,000+ people of year-old data breach",
+   "September 8, 2025",
+   "News report",
+   "https://www.comparitech.com/news/georgia-hospital-notifies-160000-people-of-year-old-data-breach-that-leaked-ssns-credit-cards-and-medical-records/"
+  ],
+  "excelsior": [
+   "SecurityWeek",
+   "Excelsior Orthopaedics Data Breach Impacts 357,000 People",
+   "2025",
+   "News report",
+   "https://www.securityweek.com/excelsior-orthopaedics-data-breach-impacts-357000-people/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Monti leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/monti"
+  ]
+ }
+}

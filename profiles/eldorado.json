@@ -1,0 +1,281 @@
+{
+ "group": "ElDorado",
+ "reviewed": "2026-12-27",
+ "level": "Fairly well documented",
+ "kind": "Ransomware-for-rent group, later called BlackLock",
+ "lede": "A service that rented ransomware to other hackers, first under the name El Dorado and then as BlackLock.[[asec]] One tracker saw no new listing after July 2025 and calls it dormant.[[rnews]]",
+ "facts": [
+  [
+   "First seen",
+   "March 2024, in a forum ad for partners[[groupib]]"
+  ],
+  [
+   "Also called",
+   "El Dorado, Eldorado, BlackLock[[asec]]"
+  ],
+  [
+   "Likely base",
+   "Not established; its representative spoke Russian[[groupib]]"
+  ],
+  [
+   "Common ways in",
+   "Phishing, unpatched software, remote access tools[[groupib]]"
+  ],
+  [
+   "Most-hit industry",
+   "Construction and real estate, as BlackLock[[infosec]]"
+  ]
+ ],
+ "stateh": "State ties: none reported in what we read",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   "Its rules barred attacks on Russia, China and some other countries. That alone does not show protection.[[rese]]"
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It rented out ransomware and threatened to publish stolen data[[helpnet]]"
+  ]
+ ],
+ "statep": [
+  "Resecurity reported that partners were told not to attack BRICS countries, which include Russia and China, or former Soviet states. It also found a recruiting post in Russian and Chinese, and many internet addresses in both countries, which could have been hidden behind proxies. It did not say a state was involved.[[rese]]"
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not established",
+   "Group-IB, which got inside the operation, found its representative was a Russian speaker.[[groupib]] Language does not prove a location.",
+   3
+  ],
+  [
+   "How did it make money?",
+   "It rented out ransomware",
+   "Partners got a tool to build the ransomware for a chosen target.[[groupib]] Stolen data was also used as a threat.[[helpnet]]",
+   3
+  ],
+  [
+   "Is it the same as BlackLock?",
+   "Yes, researchers say",
+   "The group dropped the El Dorado name for BlackLock around September 2024.[[asec]]",
+   3
+  ],
+  [
+   "Who did it go after?",
+   "Many industries, mostly in the United States",
+   "As of June 2024, 13 of its 16 listed victims were in the United States.[[groupib]]",
+   3
+  ],
+  [
+   "Is it still active?",
+   "Apparently not",
+   "Ransomnews has seen no new listing since July 2, 2025, and could not reach its known leak sites.[[rnews]] A rebrand or new name is possible.[[thnglobal]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "We found no report of an arrest or charge.",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Do remote logins need a second factor, and are systems patched?",
+   "Group-IB says the group got in through phishing, unpatched software and remote access tools, and advises both measures.[[groupib]]"
+  ],
+  [
+   "Are our VMware hosts locked down?",
+   "ReliaQuest research advises turning off unused management services and limiting who can reach the hosts.[[helpnet]]"
+  ],
+  [
+   "Would our backups survive if Windows shadow copies were deleted?",
+   "The ransomware deletes them.[[groupib]] Group-IB advises regular backups.[[groupib]]"
+  ],
+  [
+   "Would we notice large uploads to cloud storage?",
+   "The group used Rclone and MEGA to move stolen data.[[thnflaw]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Getting in",
+   "T1566, T1190",
+   "Phishing, Exploit Public-Facing Application",
+   "Phishing and unpatched software.[[groupib]]"
+  ],
+  [
+   "Taking control",
+   "T1550.002",
+   "Pass the Hash",
+   "Stolen password hashes used to move to other machines.[[helpnet]]"
+  ],
+  [
+   "Taking control",
+   "T1021.002, T1135",
+   "SMB/Windows Admin Shares, Network Share Discovery",
+   "Finds and reaches shared folders over the network.[[asec]]"
+  ],
+  [
+   "Stealing data",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "Rclone used to send data to MEGA.[[thnflaw]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Versions for Windows and Linux, including VMware ESXi.[[groupib]] A note named HOW_RETURN_YOUR_DATA.TXT is left behind.[[groupib]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Deletes Windows shadow copies.[[groupib]]"
+  ]
+ ],
+ "technote": "The behaviour comes from the sources cited. The MITRE ATT&CK technique numbers are our own matching. Partners may work differently.",
+ "events": [
+  [
+   "March 2024",
+   "An ad on the RAMP crime forum seeks partners for a new ransomware service.[[groupib]]"
+  ],
+  [
+   "June 2024",
+   "Its leak site comes to public notice.[[asec]]"
+  ],
+  [
+   "About September 2024",
+   "It renames itself BlackLock.[[asec]]"
+  ],
+  [
+   "January 2025",
+   "Resecurity tells the Canadian Centre for Cyber Security about a planned leak of a Canadian victim’s data.[[rese]]"
+  ],
+  [
+   "March 2025",
+   "Researchers reveal they used a flaw in its leak site to see inside. Another group, DragonForce, defaces the site.[[thnflaw]]"
+  ],
+  [
+   "July 2025",
+   "Researchers report that a group called GLOBAL GROUP is believed to be BlackLock under a new name.[[thnglobal]] The last listing tracked under El Dorado is dated July 2.[[rnews]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "City of Pensacola, United States",
+   "March 2024",
+   "Confirmed. The city reported a ransomware attack and said certain personal information could have been exposed.[[pensacola]]",
+   "The group listed the city on its leak site.[[ddw]] The city’s notice does not name a group, and we found no official confirmation of who was responsible.[[pensacola]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Canadian victims.</b> Resecurity’s list of BlackLock victims includes Canadian organizations.[[rese]] We found no public confirmation from them.",
+  "<b>What happened after DragonForce moved in.</b> Resecurity said it was unclear whether the two cooperated or whether DragonForce took over the project and its partners.[[thnflaw]]",
+  "<b>Whether it lives on.</b> The link to GLOBAL GROUP rests on a shared hosting provider and similar code, and is described as a belief, not a proven fact.[[thnglobal]]",
+  "<b>When it began.</b> Group-IB dates the recruiting ad to March 2024.[[groupib]] Ransomware.live estimates a first attack in October 2023.[[rlive]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Victim statements",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "groupib": [
+   "Group-IB",
+   "Eldorado ransomware: analysis",
+   "July 2024",
+   "Research firm",
+   "https://www.group-ib.com/blog/eldorado-ransomware/"
+  ],
+  "asec": [
+   "AhnLab ASEC",
+   "From El Dorado to BlackLock: Inside a Fast-Rising RaaS Threat",
+   "September 16, 2025",
+   "Research firm",
+   "https://asec.ahnlab.com/en/90175/"
+  ],
+  "rese": [
+   "Resecurity",
+   "BlackLock ransomware: intrusion into the threat actor’s infrastructure",
+   "March 25, 2025",
+   "Research firm",
+   "https://www.resecurity.com/blog/article/blacklock-ransomware-a-late-holiday-gift-with-intrusion-into-the-threat-actors-infrastructure"
+  ],
+  "helpnet": [
+   "Help Net Security, quoting ReliaQuest",
+   "BlackLock ransomware: what to expect and how to fight it",
+   "February 18, 2025",
+   "News report",
+   "https://www.helpnetsecurity.com/2025/02/18/blacklock-ransomware-what-to-expect-how-to-fight-it/"
+  ],
+  "infosec": [
+   "Infosecurity Magazine, quoting DarkAtlas",
+   "Researchers Confirm BlackLock as Eldorado Rebrand",
+   "2025",
+   "News report",
+   "https://www.infosecurity-magazine.com/news/researchers-confirm-blacklock/"
+  ],
+  "thnflaw": [
+   "The Hacker News, quoting Resecurity",
+   "BlackLock Ransomware Exposed After Researchers Exploit Leak Site Vulnerability",
+   "March 29, 2025",
+   "News report",
+   "https://thehackernews.com/2025/03/blacklock-ransomware-exposed-after.html"
+  ],
+  "thnglobal": [
+   "The Hacker News",
+   "Newly Emerged GLOBAL GROUP RaaS Expands Operations",
+   "July 2025",
+   "News report",
+   "https://thehackernews.com/2025/07/newly-emerged-global-group-raas-expands.html"
+  ],
+  "pensacola": [
+   "City of Pensacola",
+   "Frequently asked questions about the cyber incident",
+   "2024",
+   "Victim’s notice",
+   "https://www.cityofpensacola.com/DocumentCenter/View/26400/Frequently-Asked-Questions"
+  ],
+  "ddw": [
+   "Daily Dark Web",
+   "New ransomware group El Dorado emerges, publishes list of victims",
+   "June 7, 2024",
+   "News report",
+   "https://dailydarkweb.net/new-ransomware-group-el-dorado-emerges-published-list-of-victims/"
+  ],
+  "rnews": [
+   "Ransomnews",
+   "El Dorado ransomware group: victims, status, activity",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://ransomnews.com/ransomtracker/group/el-dorado/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "ElDorado group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/ElDorado"
+  ]
+ }
+}

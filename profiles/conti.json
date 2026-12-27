@@ -1,0 +1,377 @@
+{
+ "group": "Conti",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Defunct ransomware group",
+ "lede": "A criminal group that stole data, locked systems and demanded payment from 2020 until it shut down in May 2022. The FBI estimated that payments linked to it had passed US$150 million by January 2022.[[acsc]][[govfeb]][[doj26]]",
+ "facts": [
+  [
+   "First seen",
+   "Early 2020[[acsc]]"
+  ],
+  [
+   "Linked names",
+   "The people behind it are also tracked as Wizard Spider, Gold Blackburn, UNC1878 and Trickbot[[govfeb]]"
+  ],
+  [
+   "Likely base",
+   "Linked to Russia; its members used Russian[[acsc]][[checkpoint]]"
+  ],
+  [
+   "Common ways in",
+   "Phishing, stolen or weak remote desktop passwords, unpatched systems[[csa]]"
+  ],
+  [
+   "Status",
+   "Disbanded in May 2022; members moved to other groups[[govfeb]][[bleepshut]]"
+  ]
+ ],
+ "stateh": "State ties: Britain says it took tasking from Russian intelligence",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "part",
+   "Britain says the group received tasking from Russian intelligence; its cyber centre had put this as likely, for key members. Neither statement reports payment[[govsep]][[govfeb]]"
+  ],
+  [
+   "Sheltered by a state",
+   "part",
+   "Britain’s National Crime Agency says Russia offers ransomware actors a permissive environment[[nca]]"
+  ],
+  [
+   "Used by a state",
+   "yes",
+   "Britain says the group maintained links with and received tasking from Russian Intelligence Services[[govsep]]"
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Britain’s cyber security centre assessed it was almost certainly mainly after money[[govfeb]]"
+  ]
+ ],
+ "statep": [
+  "Britain’s National Cyber Security Centre assesses that key members highly likely kept links to Russian intelligence, which likely gave them tasks. It says attacks on some organizations, such as the International Olympic Committee, matched Russian state goals. None of this means the state ran the group.[[govfeb]]",
+  "Conti publicly backed Russia within a day of the 2022 invasion of Ukraine.[[govfeb]] It later posted a softer statement that condemned the war but threatened to hit back if Russian critical infrastructure was targeted.[[rapid7]]"
+ ],
+ "findings": [
+  [
+   "Where was it based?",
+   "Linked to Russia",
+   "Australian authorities link it to Russian-speaking criminals.[[acsc]] The seven people Britain sanctioned over Trickbot, Conti and Ryuk in February 2023 are all described as Russian nationals.[[govfeb]] We found no official statement of where the group as a whole worked from.",
+   4
+  ],
+  [
+   "What did it want?",
+   "Money",
+   "It chose targets based on how much it believed it could extort, Britain’s cyber security centre assessed.[[govfeb]]",
+   4
+  ],
+  [
+   "How did it make money?",
+   "It stole data, then locked systems",
+   "Victims who did not pay faced having their files published.[[acsc]] It was offered as ransomware-as-a-service, but US agencies said its developers likely paid attackers a wage, not a share of ransoms.[[csa]]",
+   4
+  ],
+  [
+   "How was it organized?",
+   "Like a company",
+   "Leaked chats showed managers, hiring, salaries and physical offices.[[checkpoint]]",
+   3
+  ],
+  [
+   "Why did it end?",
+   "It broke up after siding with Russia",
+   "Its support for the invasion was followed by a large leak of internal chats and code.[[bleepshut]] It shut down in May 2022 and members spread to other operations.[[bleepshut]][[govfeb]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "One member sentenced",
+   "A Ukrainian man arrested in Ireland was sentenced in the United States in September 2026 to four years.[[doj26]] Four others were charged in a 2023 indictment over Conti; charges are allegations until proven.[[doj26]][[doj23]]",
+   4
+  ]
+ ],
+ "checks": [
+  [
+   "Does every remote login need a second factor?",
+   "US agencies list stolen or weak remote desktop passwords as a way in, and advise multi-factor authentication for remote access.[[csa]]"
+  ],
+  [
+   "Are Office macros from email blocked?",
+   "Ireland’s health service was infected when a user opened a malicious Excel file sent by email.[[hse]]"
+  ],
+  [
+   "Would we act on warning signs weeks before files are locked?",
+   "At Ireland’s health service, the first infection was on 18 March 2021 and the ransomware was set off on 14 May.[[hse]]"
+  ],
+  [
+   "Can we restore from backups that have been scanned and kept apart?",
+   "Conti deleted Windows shadow copies. US agencies advise keeping backups and checking them before restoring.[[csa]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed in the US advisory on Conti, last updated in March 2022. The group no longer operates, but former members and copies of its code carried on.",
+ "tech": [
+  [
+   "Getting in",
+   "T1566.001, T1566.002",
+   "Spearphishing Attachment, Spearphishing Link",
+   "Emails with malicious files or links, used to plant malware such as TrickBot.[[csa]]"
+  ],
+  [
+   "Getting in",
+   "T1078, T1133",
+   "Valid Accounts, External Remote Services",
+   "Stolen or weak remote desktop logins.[[csa]]"
+  ],
+  [
+   "Taking control",
+   "T1110, T1558.003",
+   "Brute Force, Kerberoasting",
+   "Password guessing against devices, and theft of Windows login tickets to get administrator access.[[csa]]"
+  ],
+  [
+   "Spreading",
+   "T1021.002, T1080",
+   "SMB/Windows Admin Shares, Taint Shared Content",
+   "Moving between computers through Windows file sharing.[[csa]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Files encrypted with a separate key for each.[[csa]]"
+  ],
+  [
+   "Locking systems",
+   "T1489, T1490",
+   "Service Stop, Inhibit System Recovery",
+   "Services stopped and shadow copies deleted.[[csa]]"
+  ]
+ ],
+ "events": [
+  [
+   "Early 2020",
+   "Conti is first detected.[[acsc]]"
+  ],
+  [
+   "December 2020",
+   "Sangoma, a phone-system company, confirms a ransomware attack after Conti publishes its files.[[sangoma]]"
+  ],
+  [
+   "May 2021",
+   "Conti ransomware shuts down the IT systems of Ireland’s health service.[[hse]]"
+  ],
+  [
+   "February 2022",
+   "Conti backs Russia’s invasion of Ukraine, and its internal chats are leaked.[[rapid7]]"
+  ],
+  [
+   "April to May 2022",
+   "Attacks on Costa Rica’s government lead to a national emergency.[[costarica]] The US offers rewards of up to US$10 million for information on Conti’s leaders.[[state]]"
+  ],
+  [
+   "May 2022",
+   "The group disbands.[[govfeb]]"
+  ],
+  [
+   "February and September 2023",
+   "Britain and the United States sanction people tied to Trickbot and Conti, and US charges are unsealed.[[govfeb]][[govsep]][[doj23]]"
+  ],
+  [
+   "December 2026",
+   "The US Justice Department says former Conti leaders led the organization behind later names including Royal and Akira.[[akiradoj]][[dojneg]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Sangoma Technologies",
+   "December 2020",
+   "Confirmed. The company reported a ransomware attack on one of its servers and said private data had been posted online.[[sangoma]]",
+   "Conti published more than 26 GB of files it said were stolen.[[sangoma]]"
+  ],
+  [
+   "Panasonic Canada",
+   "February 2022",
+   "Confirmed. Panasonic said an attack with malware affected only its Canadian operations; The Record reports it was ransomware.[[panasonic]]",
+   "Conti listed the company on its leak site in April 2022.[[panasonic]]"
+  ],
+  [
+   "Elgin County, Ontario",
+   "Spring 2022",
+   "Confirmed. Personal information was accessed and taken.[[elgin]]",
+   "Data said to be the county’s appeared on Conti’s leak site. The county did not name a group.[[gnelgin]][[elgin]]"
+  ],
+  [
+   "Health Service Executive, Ireland",
+   "May 2021",
+   "Confirmed. All IT systems were shut down and recovery took months.[[hse]]",
+   "An independent review commissioned by the health service calls it a Conti attack.[[hse]]"
+  ],
+  [
+   "Government of Costa Rica",
+   "April 2022",
+   "Confirmed. Government services were disrupted and a national emergency declared.[[costarica]]",
+   "Conti claimed the attack.[[costarica]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Number of victims and money taken.</b> The US Justice Department says more than 1,000 victims and more than US$150 million by January 2022.[[doj26]] Britain cites an estimate from the firm Chainalysis of US$180 million in 2021 alone.[[govfeb]] The figures were measured differently.",
+  "<b>How close the state ties were.</b> Britain’s assessment of links and tasking is about key members and uses the words “highly likely” and “likely.”[[govfeb]]",
+  "<b>Where its members went.</b> Reporting names several successor or partner groups.[[bleepshut]][[cyberscoop]] Moving members does not make a later group the same organization.",
+  "<b>Copies of its code.</b> Another group, Monti, used Conti’s leaked code.[[trend]] That alone does not show the same people were involved."
+ ],
+ "sources": {
+  "acsc": [
+   "Australian Cyber Security Centre",
+   "Ransomware Profile: Conti",
+   "2021",
+   "Government",
+   "https://www.cyber.gov.au/about-us/advisories/2021-010-acsc-ransomware-profile-conti"
+  ],
+  "csa": [
+   "CISA, FBI, NSA and US Secret Service",
+   "Conti Ransomware, advisory AA21-265A (PDF)",
+   "Updated March 9, 2022",
+   "Government",
+   "https://media.defense.gov/2021/Sep/22/2002859507/-1/-1/0/CSA_CONTI_RANSOMWARE_20210922.PDF"
+  ],
+  "govfeb": [
+   "UK Government",
+   "UK cracks down on ransomware actors",
+   "February 2023",
+   "Government",
+   "https://www.gov.uk/government/news/uk-cracks-down-on-ransomware-actors"
+  ],
+  "govsep": [
+   "UK Government",
+   "UK sanctions members of Russian cybercrime gang",
+   "September 2023",
+   "Government",
+   "https://www.gov.uk/government/news/uk-sanctions-members-of-russian-cybercrime-gang"
+  ],
+  "nca": [
+   "National Crime Agency (UK)",
+   "Ransomware criminals sanctioned in joint UK/US crackdown on international cyber crime",
+   "February 2023",
+   "Government",
+   "https://www.nationalcrimeagency.gov.uk/news/ransomware-criminals-sanctioned-in-joint-uk-us-crackdown-on-international-cyber-crime"
+  ],
+  "doj26": [
+   "US Department of Justice",
+   "Ukrainian National Sentenced to Four Years in Prison for Wire Fraud Conspiracy in Connection with Conti",
+   "September 10, 2026",
+   "Government",
+   "https://www.justice.gov/opa/pr/ukrainian-national-sentenced-four-years-prison-wire-fraud-conspiracy-connection-conti"
+  ],
+  "doj23": [
+   "US Department of Justice",
+   "Multiple Foreign Nationals Charged in Connection with Trickbot Malware and Conti Ransomware",
+   "September 7, 2023",
+   "Government",
+   "https://www.justice.gov/archives/opa/pr/multiple-foreign-nationals-charged-connection-trickbot-malware-and-conti-ransomware"
+  ],
+  "state": [
+   "US Department of State, via GlobalSecurity.org",
+   "Reward offers for information on Conti",
+   "May 6, 2022",
+   "Government",
+   "https://www.globalsecurity.org/security/library/news/2022/05/sec-220506-state01.htm"
+  ],
+  "akiradoj": [
+   "US Department of Justice",
+   "U.S. and Foreign Partners Disrupt One of the World’s Largest Ransomware Networks",
+   "December 14, 2026",
+   "Government",
+   "https://justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks"
+  ],
+  "dojneg": [
+   "US Department of Justice",
+   "Member of Prolific Russian Ransomware Group Sentenced to Prison",
+   "May 4, 2026",
+   "Government",
+   "https://www.justice.gov/opa/pr/member-prolific-russian-ransomware-group-sentenced-prison"
+  ],
+  "hse": [
+   "Health Service Executive (Ireland)",
+   "Conti cyber attack on the HSE: independent post incident review (PDF)",
+   "December 2021",
+   "Victim’s notice",
+   "https://www.hse.ie/eng/services/publications/conti-cyber-attack-on-the-hse-full-report.pdf"
+  ],
+  "checkpoint": [
+   "Check Point Research",
+   "Leaks of Conti Ransomware Group Paint Picture of a Surprisingly Normal Tech Start-Up… Sort Of",
+   "2022",
+   "Research firm",
+   "https://research.checkpoint.com/2022/leaks-of-conti-ransomware-group-paint-picture-of-a-surprisingly-normal-tech-start-up-sort-of/"
+  ],
+  "rapid7": [
+   "Rapid7",
+   "Conti Ransomware Group Internal Chats Leaked Over Russia-Ukraine Conflict",
+   "March 1, 2022",
+   "Research firm",
+   "https://www.rapid7.com/blog/post/2022/03/01/conti-ransomware-group-internal-chats-leaked-over-russia-ukraine-conflict/"
+  ],
+  "trend": [
+   "Trend Micro",
+   "Monti Ransomware Unleashes a New Encryptor for Linux",
+   "August 14, 2023",
+   "Research firm",
+   "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/monti-ransomware-unleashes-a-new-encryptor-for-linux"
+  ],
+  "bleepshut": [
+   "BleepingComputer",
+   "Conti ransomware shuts down operation, rebrands into smaller units",
+   "May 19, 2022",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/conti-ransomware-shuts-down-operation-rebrands-into-smaller-units/amp/"
+  ],
+  "cyberscoop": [
+   "CyberScoop",
+   "Conti ransomware crew member sentenced to four years in prison",
+   "September 10, 2026",
+   "News report",
+   "https://cyberscoop.com/conti-ransomware-developer-sentenced/"
+  ],
+  "costarica": [
+   "BleepingComputer",
+   "Costa Rica declares national emergency after Conti ransomware attacks",
+   "May 9, 2022",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/costa-rica-declares-national-emergency-after-conti-ransomware-attacks/"
+  ],
+  "sangoma": [
+   "BleepingComputer",
+   "FreePBX developer Sangoma hit with Conti ransomware attack",
+   "December 24, 2020",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/freepbx-developer-sangoma-hit-with-conti-ransomware-attack/"
+  ],
+  "panasonic": [
+   "The Record",
+   "Panasonic: February ransomware attack only affected Canada branch",
+   "April 11, 2022",
+   "News report",
+   "https://therecord.media/panasonic-february-ransomware-attack-only-affected-canada-branch/"
+  ],
+  "elgin": [
+   "County of Elgin",
+   "County Issues Notifications on Cyber Security Incident",
+   "May 13, 2022",
+   "Victim’s notice",
+   "https://elgincounty.ca/?p=34637"
+  ],
+  "gnelgin": [
+   "Global News",
+   "Elgin County data posted by ransomware group, cyber threat expert says",
+   "April 2022",
+   "News report",
+   "https://globalnews.ca/news/8788980/elgin-county-data-ransomeware-crime/"
+  ]
+ }
+}

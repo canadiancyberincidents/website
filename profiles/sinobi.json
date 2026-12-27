@@ -1,0 +1,250 @@
+{
+ "group": "Sinobi",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Ransomware and data-theft group",
+ "lede": "A criminal ransomware operation that appeared in mid-2025. It steals data, locks files and threatens to publish what it took.[[blackpoint]][[barracuda]] Researchers widely see it as a successor to the Lynx ransomware, which is related to an older strain called INC.[[barracuda]][[esentire]]",
+ "facts": [
+  [
+   "First seen",
+   "June 2025[[blackpoint]][[halcyon]]"
+  ],
+  [
+   "Linked names",
+   "Lynx and INC ransomware[[barracuda]][[esentire]]"
+  ],
+  [
+   "Likely base",
+   "Russia or Eastern Europe, one firm assesses[[barracuda]]"
+  ],
+  [
+   "Common ways in",
+   "Stolen VPN passwords and SonicWall VPN flaws[[esentire]][[blackpoint]]"
+  ],
+  [
+   "Most-hit industry",
+   "Manufacturing[[blackpoint]][[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It encrypts and steals data to demand payment[[blackpoint]][[halcyon]]"
+  ]
+ ],
+ "statep": [
+  "Barracuda assesses the operators as likely Russian or Eastern European and says there is no evidence of state affiliation.[[barracuda]] A likely location does not show that a government protects or directs a group."
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Possibly Russia or Eastern Europe",
+   "This is Barracuda’s assessment, despite the Japanese-sounding name.[[barracuda]] We found no government or police statement.",
+   3
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "It demands payment to unlock files and to keep stolen data private.[[blackpoint]][[halcyon]]",
+   3
+  ],
+  [
+   "How does it work?",
+   "With a closed circle of partners",
+   "A core team keeps control and vetted partners, called affiliates, carry out attacks.[[barracuda]][[blackpoint]] Halcyon calls it a suspected ransomware-for-rent service.[[halcyon]]",
+   3
+  ],
+  [
+   "Is it Lynx under a new name?",
+   "Suspected",
+   "eSentire points to overlapping code and similar leak sites.[[esentire]] Halcyon notes that both operated side by side for a time.[[halcyon]] Shared code does not show the same people run both.",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Mostly U.S. mid-sized organizations",
+   "Manufacturing leads, with construction, health care and professional services also common.[[blackpoint]] Halcyon puts most targets at about US$10 million to US$50 million in yearly revenue.[[halcyon]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "We found no report of anyone arrested or charged over this group.",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Is our SonicWall VPN patched against CVE-2024-53704, and does it require a second sign-in step?",
+   "The flaw lets an attacker bypass sign-in and take over active VPN sessions. Sinobi has been linked to its use.[[blackpoint]][[halcyon]]"
+  ],
+  [
+   "Do outside IT providers have more access than they need?",
+   "In one attack eSentire investigated, the way in was a service provider’s VPN account that had full domain administrator rights.[[esentire]]"
+  ],
+  [
+   "Would we be alerted if our security software were removed?",
+   "In that attack, the intruder uninstalled the Carbon Black security tool.[[esentire]]"
+  ],
+  [
+   "Would we notice a new administrator account or a large upload?",
+   "The same intruder created an administrator account and copied data out with the Rclone tool.[[esentire]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed by SOCRadar. The descriptions draw on the other reports cited. Different affiliates work differently, so no single attack will show every row.",
+ "tech": [
+  [
+   "Getting in",
+   "T1078",
+   "Valid Accounts",
+   "Stolen VPN passwords, including a service provider’s.[[socradar]][[esentire]]"
+  ],
+  [
+   "Getting in",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "SonicWall VPN flaws such as CVE-2024-53704.[[socradar]][[blackpoint]]"
+  ],
+  [
+   "Getting in",
+   "T1566",
+   "Phishing",
+   "Phishing is also listed as a way in.[[socradar]][[barracuda]]"
+  ],
+  [
+   "Taking control",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Security software uninstalled.[[socradar]][[esentire]]"
+  ],
+  [
+   "Taking control",
+   "T1083",
+   "File and Directory Discovery",
+   "Searching for files and drives, including hidden ones.[[socradar]][[esentire]]"
+  ],
+  [
+   "Locking systems",
+   "T1489",
+   "Service Stop",
+   "Backup, database and email programs shut down.[[socradar]][[esentire]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Files are encrypted and a ransom note called README.txt is left.[[socradar]][[esentire]]"
+  ]
+ ],
+ "events": [
+  [
+   "June 2025",
+   "Sinobi is first identified.[[blackpoint]]"
+  ],
+  [
+   "August 2025",
+   "eSentire investigates an attack through a service provider’s VPN account.[[esentire]] Halcyon puts the group’s peak this month, behind only Qilin and Akira.[[halcyon]]"
+  ],
+  [
+   "September 2025",
+   "Activity begins to decline, by Halcyon’s count.[[halcyon]]"
+  ],
+  [
+   "Spring 2026",
+   "The group goes largely quiet, by Halcyon’s account.[[halcyon]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Central Jersey Medical Center, United States",
+   "August 2025",
+   "Confirmed. A dental server was accessed and files encrypted. The provider reported 88,000 people affected.[[cjmc]]",
+   "The group claimed it and listed the provider on its leak site.[[cjmc]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Its relationship to Lynx and INC.</b> Blackpoint says it is unclear whether the three work together or separately on shared code.[[blackpoint]]",
+  "<b>Whether it is still operating.</b> Halcyon describes activity falling to dormancy in the second quarter of 2026, while also listing some attacks from May.[[halcyon]] A quiet spell does not mean a group has ended.",
+  "<b>Where it is run from.</b> The location rests on research-firm judgment, not on a police finding.[[barracuda]]",
+  "<b>Whether listings are accurate.</b> Sinobi’s postings are its own claims. We found no public confirmation of its attacks on the Canadian organizations it has named."
+ ],
+ "looked": [
+  "Arrests or charges",
+  "Government advisories",
+  "State ties",
+  "Confirmed Canadian attacks"
+ ],
+ "sources": {
+  "blackpoint": [
+   "Blackpoint Cyber",
+   "Sinobi ransomware: threat profile",
+   "Checked December 27, 2026",
+   "Research firm",
+   "https://blackpointcyber.com/threat-profile/sinobi-ransomware/"
+  ],
+  "barracuda": [
+   "Barracuda",
+   "Sinobi: the bougie-exclusive ransomware group that wants to be a ninja",
+   "November 17, 2025, updated September 3, 2026",
+   "Research firm",
+   "https://blog.barracuda.com/2025/11/17/sinobi--the-bougie-exclusive-ransomware-group-that-wants-to-be-a"
+  ],
+  "esentire": [
+   "eSentire",
+   "Threat actors deploy Sinobi ransomware via compromised SonicWall SSL VPN credentials",
+   "August 27, 2025",
+   "Research firm",
+   "https://www.esentire.com/blog/threat-actors-deploy-sinobi-ransomware-via-compromised-sonicwall-ssl-vpn-credentials"
+  ],
+  "halcyon": [
+   "Halcyon",
+   "Sinobi threat profile",
+   "Updated July 27, 2026",
+   "Research firm",
+   "https://www.halcyon.ai/threat-group/sinobi"
+  ],
+  "socradar": [
+   "SOCRadar",
+   "Dark web profile: Sinobi ransomware",
+   "February 17, 2026",
+   "Research firm",
+   "https://socradar.io/blog/dark-web-profile-sinobi-ransomware/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Sinobi: group profile",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://ransomware.live/group/sinobi"
+  ],
+  "cjmc": [
+   "HIPAA Journal",
+   "New Jersey medical center suffers ransomware attack",
+   "November 5, 2025",
+   "News report",
+   "https://www.hipaajournal.com/central-jersey-medical-center-ransomware/"
+  ]
+ }
+}

@@ -1,0 +1,338 @@
+{
+ "group": "Blacksuit",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Ransomware group, earlier Royal, later Chaos",
+ "lede": "A criminal group that stole data, locked systems and demanded payment. The FBI and CISA call it the evolution of Royal ransomware.[[csa24]] Police seized its servers and websites in July 2025.[[doj]] German investigators believe the same group then ran Chaos ransomware.[[polde]] An early US health warning listed Canada among the countries where it had victims.[[hhs]]",
+ "facts": [
+  [
+   "First seen",
+   "Early May 2023[[hhs]]"
+  ],
+  [
+   "Also called",
+   "Royal before it, Chaos after it[[csa24]][[polde]]"
+  ],
+  [
+   "Likely base",
+   "Described as a Russian cybercrime group[[scoop]]"
+  ],
+  [
+   "Common ways in",
+   "Phishing, then exposed remote desktop[[csa24]]"
+  ],
+  [
+   "Most-hit industry",
+   "Professional services, on leak-site listings[[rlive]]"
+  ],
+  [
+   "Status",
+   "Disrupted by police in July 2025; Chaos sites that German investigators tie to the same group were seized in 2026[[doj]][[polde]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "The FBI and CISA describe data extortion and ransom demands[[csa24]]"
+  ]
+ ],
+ "statep": [
+  "A news report calls the group Russian.[[scoop]] We found no official statement that the Russian government runs, pays or shields it. That is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Where did it come from?",
+   "It is Royal under a new name",
+   "The FBI and CISA call BlackSuit the evolution of Royal, which was used from about September 2022 to June 2023.[[csa24]] CyberScoop traces the line back to Conti, a defunct ransomware group.[[scoop]]",
+   4
+  ],
+  [
+   "What did it want?",
+   "Money",
+   "The FBI and CISA said demands usually ran from about US$1 million to US$10 million in Bitcoin. Royal and BlackSuit together had demanded more than US$500 million, the largest single demand being US$60 million.[[csa24]]",
+   4
+  ],
+  [
+   "Did it rent out its tools?",
+   "Not as far as seen in 2023",
+   "US health officials said in November 2023 that it was a private operation with no known affiliates.[[hhs]]",
+   4
+  ],
+  [
+   "Who did it go after?",
+   "Manufacturing, government, health care and others",
+   "The US Justice Department names critical manufacturing, government facilities, health care and commercial facilities.[[doj]]",
+   4
+  ],
+  [
+   "Does it still exist?",
+   "Not under this name",
+   "German investigators say the group behind Royal and BlackSuit went on to run Chaos. They seized Chaos sites in 2026 and said at least three further suspects were not yet within reach.[[polde]]",
+   4
+  ],
+  [
+   "Has anyone been caught?",
+   "Four suspects arrested in Ukraine",
+   "German police and prosecutors announced the arrests in the Chaos investigation in December 2026.[[polde]] The Record reports they were made in November, and that the suspects were not identified.[[chaosrec]] An arrest is not a conviction.",
+   4
+  ]
+ ],
+ "checks": [
+  [
+   "Do staff know to report emails with unexpected PDF files or links?",
+   "Phishing was BlackSuit’s most common way in, including malicious PDF files and malicious ads.[[csa24]]"
+  ],
+  [
+   "Is remote desktop closed to the internet?",
+   "Compromised remote desktop was the second most common way in.[[csa24]]"
+  ],
+  [
+   "Would we know if staff passwords had been stolen by malware?",
+   "The advisory says the group used VPN logins taken from the logs of password-stealing malware.[[csa24]]"
+  ],
+  [
+   "Do administrators use a second login factor that resists phishing?",
+   "The FBI and CISA recommend it in their advisory on BlackSuit.[[csa24]]"
+  ],
+  [
+   "Do we keep offline backups that cannot be altered?",
+   "The same advisory recommends offline, encrypted backups that cannot be changed.[[csa24]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed in the joint FBI and CISA advisory, updated August 2024. Parts of the advisory draw on the earlier Royal period.",
+ "tech": [
+  [
+   "Getting in",
+   "T1566.001, T1566.002",
+   "Spearphishing Attachment, Spearphishing Link",
+   "Malicious PDF files and links to malicious ads. Phishing was the most common way in.[[csa24]]"
+  ],
+  [
+   "Getting in",
+   "T1190, T1133",
+   "Exploit Public-Facing Application, External Remote Services",
+   "Flaws in internet-facing software, and remote management software.[[csa24]]"
+  ],
+  [
+   "Getting in",
+   "T1650",
+   "Acquire Access",
+   "Access that may be bought from brokers who had already broken in.[[csa24]]"
+  ],
+  [
+   "Taking control",
+   "T1078, T1078.002",
+   "Valid Accounts, Domain Accounts",
+   "Real administrator accounts used, and new ones created.[[csa24]]"
+  ],
+  [
+   "Taking control",
+   "T1021.001, T1572",
+   "Remote Desktop Protocol, Protocol Tunneling",
+   "Movement between computers by remote desktop, and hidden SSH tunnels back to the attackers.[[csa24]]"
+  ],
+  [
+   "Avoiding detection",
+   "T1562.001, T1484.001",
+   "Disable or Modify Tools, Group Policy Modification",
+   "Antivirus weakened or switched off, including through Windows group policy.[[csa24]]"
+  ],
+  [
+   "Avoiding detection",
+   "T1070.001",
+   "Clear Windows Event Logs",
+   "Logs and Windows backup copies deleted.[[csa24]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Data is taken first, then files are encrypted. Only part of a file may be encrypted, which is faster and harder to spot.[[csa24]]"
+  ]
+ ],
+ "events": [
+  [
+   "Early May 2023",
+   "BlackSuit is first discovered.[[hhs]]"
+  ],
+  [
+   "May 2023",
+   "Trend Micro finds its code nearly identical in places to Royal’s, including a version that targets Linux-based VMware ESXi servers.[[trend]]"
+  ],
+  [
+   "June 2024",
+   "BlackSuit is reported to be behind the CDK Global outage, which affects car dealers in Canada and the US.[[axios]][[global]]"
+  ],
+  [
+   "August 2024",
+   "The FBI and CISA update their Royal advisory to cover BlackSuit.[[csa24]]"
+  ],
+  [
+   "July 2025",
+   "Police from several countries, including the RCMP and Delta Police, take part in seizing servers and domains.[[doj]]"
+  ],
+  [
+   "August 2025",
+   "US investigators say Royal and BlackSuit had more than 450 known US victims and received more than US$370 million, at current cryptocurrency values.[[ice]]"
+  ],
+  [
+   "December 2026",
+   "German police announce a takedown of Chaos, which they say is the same group.[[polde]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "CDK Global, United States and Canada",
+   "June 2024",
+   "Confirmed cyberattack. The car dealership software supplier said it shut down systems, and that dealers in Canada and the US were affected. The Canadian Automobile Dealers Association put the number of Canadian dealerships affected in the hundreds.[[global]]",
+   "Reported, not confirmed. A security researcher and news outlets attributed it to BlackSuit; CDK had not acknowledged ransomware or commented on the attribution at the time.[[axios]]"
+  ],
+  [
+   "Town of Orangeville, Ontario",
+   "February 2025",
+   "Confirmed. A cyberattack disrupted town services, the library and theatre.[[orange1]] Personal information of some former police and town staff was compromised.[[orange2]]",
+   "Claim only. Trackers list the town under BlackSuit. The town said it knew of the claim but did not confirm who was responsible.[[orange2]]"
+  ],
+  [
+   "Kadokawa, Japan",
+   "June 2024",
+   "Confirmed. The publishing and media company said data was leaked in a ransomware attack, including information on business partners and staff of a subsidiary.[[kadokawa]]",
+   "Claim only. BlackSuit claimed the attack; the company’s statement as reported names no group.[[kadokawa]][[chaosrec]]"
+  ]
+ ],
+ "unknown": [
+  "<b>How many Canadians were hit.</b> We found no official count. Leak-site listings are claims by the group, not confirmed attacks.",
+  "<b>Where members went.</b> One researcher told CyberScoop in 2025 that former members had mainly been using another group’s ransomware, INC, that year.[[scoop]] German investigators point to Chaos.[[polde]]",
+  "<b>Whether Chaos is the same people.</b> German investigators believe so, but nothing has been tested in court.[[polde]]",
+  "<b>Whether it took affiliates later.</b> The statement that it had none dates from November 2023.[[hhs]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "Victim notices",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "csa24": [
+   "FBI and CISA",
+   "#StopRansomware: BlackSuit (Royal) Ransomware (PDF)",
+   "Updated August 2024",
+   "Government",
+   "https://ic3.gov/CSA/2024/240807.pdf"
+  ],
+  "doj": [
+   "US Department of Justice",
+   "Justice Department Announces Coordinated Disruption Actions Against BlackSuit (Royal) Ransomware Operations",
+   "August 11, 2025",
+   "Government",
+   "https://justice.gov/opa/pr/justice-department-announces-coordinated-disruption-actions-against-blacksuit-royal"
+  ],
+  "ice": [
+   "US Immigration and Customs Enforcement",
+   "ICE Washington, D.C. leads international takedown of BlackSuit ransomware infrastructure",
+   "August 2025",
+   "Government",
+   "https://www.ice.gov/news/releases/ice-washington-dc-leads-international-takedown-blacksuit-ransomware-infrastructure"
+  ],
+  "hhs": [
+   "US Department of Health and Human Services",
+   "BlackSuit Ransomware, analyst note (PDF)",
+   "November 6, 2023",
+   "Government",
+   "https://www.hhs.gov/sites/default/files/blacksuit-ransomware-analyst-note-tlpclear.pdf"
+  ],
+  "polde": [
+   "Lower Saxony police and prosecutors",
+   "Joint press release on Operation Checkmate, in German (copy on meinestadt.de)",
+   "December 8, 2026",
+   "Government",
+   "https://aktuell.meinestadt.de/niedersachsen/polizeimeldungen/851722879"
+  ],
+  "chaosrec": [
+   "The Record",
+   "German police dismantle Chaos ransomware network, four arrested in Ukraine",
+   "December 10, 2026",
+   "News report",
+   "https://therecord.media/germany-ransomware-blacksuit-chaos"
+  ],
+  "trend": [
+   "Trend Micro",
+   "Investigating BlackSuit Ransomware’s Similarities to Royal",
+   "May 31, 2023",
+   "Research firm",
+   "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/investigating-blacksuit-ransomwares-similarities-to-royal"
+  ],
+  "scoop": [
+   "CyberScoop",
+   "BlackSuit, Royal ransomware group hit over 450 US victims before last month’s takedown",
+   "August 7, 2025",
+   "News report",
+   "https://cyberscoop.com/blacksuit-royal-ransomware-450-us-victims/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Blacksuit: group profile",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/blacksuit"
+  ],
+  "axios": [
+   "Axios",
+   "BlackSuit ransomware linked to auto dealers’ outages",
+   "June 24, 2024",
+   "News report",
+   "https://www.axios.com/2024/06/24/blacksuit-ransomware-cdk-global"
+  ],
+  "global": [
+   "Global News",
+   "Cyberattacks force ‘hundreds’ of car dealers offline in Canada as thousands hit in U.S.",
+   "June 25, 2024",
+   "News report",
+   "https://globalnews.ca/news/10584899/car-dealerships-problems-cdk-global-cyberattacks"
+  ],
+  "orange1": [
+   "Orangeville Citizen",
+   "Town of Orangeville continues to address fallout from cyber-attack",
+   "March 6, 2025",
+   "News report",
+   "https://citizen.on.ca/town-of-orangeville-continues-to-address-fallout-from-cyber-attack/"
+  ],
+  "orange2": [
+   "Orangeville Citizen",
+   "Former Town of Orangeville employees’ personal information impacted by cyber-attack",
+   "April 3, 2025",
+   "News report",
+   "https://citizen.on.ca/former-town-of-orangeville-employees-personal-information-impacted-by-cyber-attack/"
+  ],
+  "kadokawa": [
+   "The Record",
+   "Japanese anime and gaming giant admits data leak following ransomware attack",
+   "July 1, 2024",
+   "News report",
+   "https://therecord.media/japan-anime-giant-data-leak-ransomware"
+  ]
+ }
+}
