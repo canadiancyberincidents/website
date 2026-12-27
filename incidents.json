@@ -1,9 +1,28 @@
 {
- "updated": "2026-12-26",
- "last_added": "2026-12-26T21:15:02-05:00",
+ "updated": "2026-12-27",
+ "last_added": "2026-12-27T14:18:14-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
+  {
+   "date": "2026-12-26",
+   "org": "PointClickCare",
+   "title": "PointClickCare says senior-care records platform is back online",
+   "summary": "Care homes were told late on Dec. 26 to resume normal work, though several connected services were still disrupted; the company has not said whether data was accessed.",
+   "sector": "Technology",
+   "province": "ON",
+   "status": "update",
+   "sources": [
+    {
+     "name": "PointClickCare status page",
+     "url": "https://status.pointclickcare.com/"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://hacked.com/news/pointclickcare-christmas-outage-senior-care-records/"
+    }
+   ]
+  },
   {
    "date": "2026-12-26",
    "org": "PointClickCare",
@@ -9713,6 +9732,19 @@
   }
  ],
  "claims": [
+  {
+   "date": "2026-12-27",
+   "org": "CITIM (Clef pour l'intégration au travail des immigrants)",
+   "group": "Qilin",
+   "sector": "Professional Services",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/Q0lUSU0gKENsZWYgcG91ciBsJ2ludMOpZ3JhdGlvbiBhdSB0cmF2YWlsIGRlcyBpbW1pZ3JhbnRzKUBxaWxpbg"
+    }
+   ]
+  },
   {
    "date": "2026-12-26",
    "org": "mantiscan",
