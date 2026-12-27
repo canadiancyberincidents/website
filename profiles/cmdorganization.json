@@ -1,0 +1,178 @@
+{
+ "group": "Cmdorganization",
+ "reviewed": "2026-12-27",
+ "level": "Little known",
+ "thin": true,
+ "kind": "Ransomware and data-auction group",
+ "lede": "CMD Organization, which appeared in 2026, steals data, locks files and offers the stolen data to the highest bidder.[[bz]] Mount Royal University in Calgary confirmed an attack that the group claimed, though the university’s notice names no group.[[bcm]][[mru]]",
+ "facts": [
+  [
+   "First seen",
+   "Infrastructure set up in late March 2026; first listings in early April[[bz]]"
+  ],
+  [
+   "Also called",
+   "CMD Organization, CMD Org.[[bcm]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "In one case, a fake document download that installed malware[[bz]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Demands payment and auctions stolen data[[bz]][[bcm]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not known",
+   "Beazley Security gives no location.[[bz]]",
+   0
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "It asked Mount Royal University for 30 bitcoin, about US$1.9 million by press account.[[bcm]]",
+   2
+  ],
+  [
+   "Does it lock systems?",
+   "Yes, in a case studied",
+   "Beazley Security found data theft followed by encryption, about 25 days after first access.[[bz]]",
+   3
+  ],
+  [
+   "Do its auctions work?",
+   "Unclear",
+   "Beazley’s test bid got no follow-up, and the firm suggested the feature may be unfinished.[[bz]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Several sectors, mostly US",
+   "On Ransomware.live, the United States has the most listings, and health care is the largest sector.[[rl]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "April 2026",
+   "First victims appear on its leak site.[[bz]]"
+  ],
+  [
+   "May 2026",
+   "Beazley Security publishes an analysis.[[bz]]"
+  ],
+  [
+   "July 2026",
+   "It claims the Mount Royal University attack.[[bcm]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Mount Royal University, Alberta",
+   "June 2026",
+   "Confirmed. Data in some folders of a shared drive was taken and files were deleted.[[mru]]",
+   "CMD Organization claimed it and posted samples.[[bcm]] The university’s notice names no group.[[mru]]"
+  ],
+  [
+   "Collège du Mont Notre-Dame, Quebec",
+   "Reported September 2026",
+   "Confirmed. The college said it was the victim of a cyberattack. The radio station reported that personal data was compromised.[[fm]]",
+   "The group listed the college.[[rlm]] The radio report of the college’s statement names no group.[[fm]]"
+  ]
+ ],
+ "unknown": [
+  "<b>When it started.</b> Beazley dates the first listings to early April 2026.[[bz]] Ransomware.live has an earlier estimated attack date, in January.[[rl]]",
+  "<b>Whether it rents its tools to others.</b> We found no firm research that settles this."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Victim notices",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "bz": [
+   "Beazley Security",
+   "CMD Organization: New ransomware operator moves to place public bidding wars on ransomed data",
+   "May 14, 2026",
+   "Research firm",
+   "https://labs.beazley.security/articles/cmd-organization-new-ransomware-operator-moves-to-place-public-bidding-wars-on-ransomed-data"
+  ],
+  "bcm": [
+   "BleepingComputer",
+   "Mount Royal University confirms breach as hackers claim attack",
+   "July 8, 2026",
+   "News report",
+   "https://bleepingcomputer.com/news/security/mount-royal-university-confirms-breach-as-hackers-claim-attack"
+  ],
+  "mru": [
+   "Mount Royal University",
+   "2026 Cyber incident",
+   "Checked December 27, 2026",
+   "Victim’s notice",
+   "https://www.mtroyal.ca/CyberIncident/index.htm"
+  ],
+  "fm": [
+   "FM 107.7",
+   "Le Collège du Mont Notre-Dame visé par une cyberattaque",
+   "September 2, 2026",
+   "News report",
+   "https://www.fm1077.ca/audio/799203/le-college-du-mont-notre-dame-vise-par-une-cyberattaque"
+  ],
+  "rl": [
+   "Ransomware.live",
+   "cmdorganization: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/cmdorganization"
+  ],
+  "rlm": [
+   "Ransomware.live",
+   "Listing for Collège Mont Notre-Dame de Sherbrooke",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://ransomware.live/id/Q29sbGdlIE1vbnQgTm90cmUtRGFtZSBkZSBTaGVyYnJvb2tlQGNtZG9yZ2FuaXphdGlvbg=="
+  ]
+ }
+}

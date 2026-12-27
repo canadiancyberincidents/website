@@ -1,0 +1,151 @@
+{
+ "group": "Noescape",
+ "reviewed": "2026-12-27",
+ "level": "Fairly well documented",
+ "kind": "Ransomware-for-rent group, offline since late 2023",
+ "lede": "NoEscape rented ransomware to affiliates, who stole data and locked systems. A US health department note says it is believed to be a rebrand of the older Avaddon operation.[[hhs]] Its sites went offline in December 2023, and affiliates accused its operators of running off with ransom money.[[poach]]",
+ "facts": [
+  [
+   "First seen",
+   "May 2023[[hhs]]"
+  ],
+  [
+   "Likely base",
+   "Not established"
+  ],
+  [
+   "Common ways in",
+   "Remote access services and valid account logins[[hhs]]"
+  ],
+  [
+   "Status",
+   "Sites went offline in December 2023[[poach]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Ransomware and extortion for payment[[hhs]]"
+  ]
+ ],
+ "statep": [
+  "Affiliates were barred from attacking former Soviet countries, and the malware had checks to avoid running there.[[hhs]] Such a rule alone does not show that any state directs or protects a group.",
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not established",
+   "It avoided former Soviet countries, but the note gives no base.[[hhs]]",
+   0
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "Demands ranged from hundreds of thousands of dollars to more than US$10 million.[[hhs]]",
+   4
+  ],
+  [
+   "How did it make money?",
+   "Renting ransomware and extortion",
+   "Victims faced locked files and threats to leak stolen data. An add-on for knocking websites offline was sold to affiliates.[[hhs]]",
+   4
+  ],
+  [
+   "Who did it go after?",
+   "Professional services, manufacturing, information",
+   "It mostly targeted the United States and several European countries, and also hit health care.[[hhs]]",
+   4
+  ],
+  [
+   "Is it Avaddon renamed?",
+   "Believed so, not proven",
+   "The encryption programs are nearly identical. Whether former Avaddon members joined is unconfirmed.[[hhs]]",
+   4
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "May 2023",
+   "The affiliate program is announced.[[hhs]]"
+  ],
+  [
+   "October 2023",
+   "The US health department’s cyber centre issues a warning.[[hhs]]"
+  ],
+  [
+   "December 2023",
+   "Sites go offline. Affiliates allege an exit scam, and the LockBit group tries to recruit them.[[poach]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "International Joint Commission, Canada and United States",
+   "September 2023",
+   "Confirmed. The water commission said it had experienced a cyber security incident.[[ijc]]",
+   "NoEscape claimed the attack and 80 GB of data. The commission’s statement, as reported, names no group.[[ijc]]"
+  ]
+ ],
+ "unknown": [
+  "<b>What happened at the end.</b> The exit scam is the affiliates’ allegation.[[poach]] We found no official account.",
+  "<b>Where affiliates went.</b> It was unclear whether any moved to LockBit.[[poach]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Victim notices",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "hhs": [
+   "US Department of Health and Human Services (HC3)",
+   "NoEscape Ransomware analyst note (PDF)",
+   "October 12, 2023",
+   "Government",
+   "https://www.hhs.gov/sites/default/files/noescape-ransomware-analyst-note-tlpclear.pdf"
+  ],
+  "poach": [
+   "BleepingComputer",
+   "LockBit ransomware now poaching BlackCat, NoEscape affiliates",
+   "December 13, 2023",
+   "News report",
+   "https://bleepingcomputer.com/news/security/lockbit-ransomware-now-poaching-blackcat-noescape-affiliates/?web_view=true"
+  ],
+  "ijc": [
+   "The Record",
+   "US-Canada water commission investigating cyberattack",
+   "September 13, 2023",
+   "News report",
+   "https://therecord.media/us-canada-water-commission-investigating-cyberattack"
+  ]
+ }
+}

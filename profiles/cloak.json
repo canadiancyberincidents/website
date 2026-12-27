@@ -1,0 +1,206 @@
+{
+ "group": "Cloak",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Ransomware and data extortion group",
+ "lede": "A criminal group that locks systems, steals data and demands payment. It surfaced in late 2022 and has mainly targeted small and mid-sized organizations in Europe, especially Germany.[[halblog]]",
+ "facts": [
+  [
+   "First seen",
+   "Late 2022[[halblog]]"
+  ],
+  [
+   "Also called",
+   "No other names found; linked to the Good Day operation[[halblog]]"
+  ],
+  [
+   "Likely base",
+   "Not established[[halpage]]"
+  ],
+  [
+   "Common ways in",
+   "Access bought from other criminals, phishing, fake updates[[halblog]]"
+  ]
+ ],
+ "stateh": "State ties: none reported in what we read",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It uses data theft and encryption to pressure victims to pay[[comparitech]]"
+  ]
+ ],
+ "statep": [
+  "Halcyon calls the operator’s location uncertain, while noting possible Russian-speaking elements.[[halpage]] It reports no state link."
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not established",
+   "Halcyon notes some signs of Russian speakers and calls the location uncertain.[[halpage]]",
+   3
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "Stolen data and encrypted files are used to press for payment.[[comparitech]]",
+   2
+  ],
+  [
+   "Does it lock systems?",
+   "Yes",
+   "Its ransomware appears to be built from the leaked code of Babuk, an older group.[[halblog]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Mostly smaller organizations in Europe",
+   "Germany is a key focus.[[halblog]] Halcyon reports expansion into North America and Asia.[[halpage]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "We found no report of an arrest or charge.",
+   0
+  ]
+ ],
+ "tech": [
+  [
+   "Getting in",
+   "T1078, T1566",
+   "Valid Accounts, Phishing",
+   "Access bought from brokers, or phishing, malicious ads and fake Windows update installers.[[halblog]]"
+  ],
+  [
+   "Avoiding detection",
+   "T1562.001",
+   "Impair Defenses: Disable or Modify Tools",
+   "Security, backup and database services stopped. The ransomware runs from a virtual disk to help avoid antivirus.[[halblog]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Encrypted files get the .crYpt extension.[[halblog]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Windows shadow copies are deleted.[[halblog]]"
+  ]
+ ],
+ "technote": "The behaviour comes from Halcyon’s analysis. The MITRE ATT&CK technique numbers are our own matching.",
+ "events": [
+  [
+   "Late 2022",
+   "Cloak surfaces.[[halblog]]"
+  ],
+  [
+   "August 2023",
+   "It first claims attacks publicly.[[comparitech]]"
+  ],
+  [
+   "March 2024",
+   "The Town of Ponoka, Alberta, learns of a breach of its network.[[ponokanews]]"
+  ],
+  [
+   "December 2024",
+   "Halcyon publishes an analysis of its ransomware.[[halblog]]"
+  ],
+  [
+   "March 2025",
+   "It claims an attack on the office of Virginia’s Attorney General.[[secaff]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Town of Ponoka, Alberta",
+   "March 2024",
+   "Confirmed. Several systems were encrypted. The town said some personal and banking information may have been accessed or copied, with no evidence of misuse.[[ponoka]]",
+   "Cloak claimed it.[[comparitech]] The town’s notice refers only to an unauthorized third party.[[ponoka]]"
+  ],
+  [
+   "Virginia Attorney General’s Office, United States",
+   "February 2025",
+   "Confirmed cyberattack. The office shut down email, VPN and other systems.[[secaff]]",
+   "Cloak claimed it and 134 GB of data.[[secaff]] The office had not verified the claim when Comparitech reported it.[[comparitech]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Who runs it.</b> We found no public identification of its operators, and no police or government notice about it.",
+  "<b>How often victims pay.</b> Halcyon reports a very high payment rate,[[halpage]] but we could not check how it was measured."
+ ],
+ "sources": {
+  "halblog": [
+   "Halcyon",
+   "Cloak ransomware variant exhibits advanced persistence, evasion and VHD extraction capabilities",
+   "December 12, 2024",
+   "Research firm",
+   "https://halcyon.ai/blog/cloak-ransomware-variant-exhibits-advanced-persistence-evasion-and-vhd-extraction-capabilities"
+  ],
+  "halpage": [
+   "Halcyon",
+   "Threat group profile: Cloak",
+   "Checked December 27, 2026",
+   "Research firm",
+   "https://halcyon.ai/threat-group/cloak"
+  ],
+  "comparitech": [
+   "Comparitech",
+   "Ransomware gang says it hacked the Virginia Attorney General",
+   "March 2025",
+   "News report",
+   "https://comparitech.com/news/ransomware-gang-says-it-hacked-the-virginia-attorney-general"
+  ],
+  "secaff": [
+   "Security Affairs",
+   "Cloak ransomware group hacked the Virginia Attorney General’s Office",
+   "March 24, 2025",
+   "News report",
+   "https://securityaffairs.com/175751/data-breach/cloak-group-hacked-virginia-attorney-generals-office.html"
+  ],
+  "ponoka": [
+   "Town of Ponoka",
+   "Update on Cybersecurity Incident",
+   "February 25, 2025",
+   "Victim’s notice",
+   "https://ponoka.ca/index.asp?DE=1A0F9775-CFEF-453D-9599-31BEA9FC98D7&SEC=29E711CA-B31F-49A1-9E92-668B0FEF67F6"
+  ],
+  "ponokanews": [
+   "Ponoka News",
+   "Town of Ponoka update on cyber breach last year",
+   "March 5, 2025",
+   "News report",
+   "https://ponokanews.com/2025/03/05/town-of-ponoka-update-on-cyber-breach-last-year/"
+  ]
+ },
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Victim statements",
+  "Leak-site trackers"
+ ]
+}

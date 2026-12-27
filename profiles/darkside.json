@@ -1,0 +1,244 @@
+{
+ "group": "Darkside",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Former ransomware-for-rent group",
+ "lede": "DarkSide rented its ransomware to other criminals. Its attack on the Colonial Pipeline in the United States in May 2021 drew worldwide attention, and it announced it was closing days later.[[doj]][[krebs]]",
+ "facts": [
+  [
+   "First seen",
+   "August 2020[[mandiant]]"
+  ],
+  [
+   "Also called",
+   "DARKSIDE[[mandiant]]"
+  ],
+  [
+   "Likely base",
+   "Russia, according to President Biden in May 2021[[biden]]"
+  ],
+  [
+   "Ways in",
+   "Phishing, internet-facing software, remote access accounts[[csa]]"
+  ],
+  [
+   "Status",
+   "Announced closure in May 2021[[mandiant]][[krebs]]"
+  ]
+ ],
+ "stateh": "State ties: actors reportedly in Russia, no government role shown",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Affiliates and operators shared ransom payments[[mandiant]]"
+  ]
+ ],
+ "statep": [
+  "President Biden said on May 11, 2021 that US intelligence had no evidence Russia was involved, that the ransomware actors were in Russia, and that Russia had some responsibility to deal with it.[[biden]]",
+  "Mandiant reported that affiliates were barred from targeting organizations in the Commonwealth of Independent States, a group of former Soviet countries.[[mandiant]] That does not show state control."
+ ],
+ "findings": [
+  [
+   "What did it want?",
+   "Money",
+   "It encrypted and stole data, then threatened to publish it.[[csa]]",
+   4
+  ],
+  [
+   "How did it make money?",
+   "Ransomware-as-a-service",
+   "Operators supplied the ransomware and took a share: 25% of smaller ransoms, falling to 10% of the largest, according to criminal forum advertisements that Mandiant reported.[[mandiant]]",
+   3
+  ],
+  [
+   "Who did it go after?",
+   "Large, high-revenue organizations",
+   "A US advisory, citing public reporting, said so of attacks since August 2020.[[csa]] Mandiant said most victims were in the United States.[[mandiant]]",
+   4
+  ],
+  [
+   "Was money recovered?",
+   "Part of one ransom",
+   "The US Justice Department seized about US$2.3 million in bitcoin from Colonial Pipeline’s payment.[[doj]]",
+   4
+  ],
+  [
+   "Has anyone been caught?",
+   "No leader reported arrested",
+   "In November 2021 the US offered up to US$10 million for information locating its leaders.[[cyberscoop]]",
+   2
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers from the CISA and FBI advisory of May 2021. Some details come from Mandiant, which found that different affiliates worked differently.",
+ "tech": [
+  [
+   "Getting in",
+   "T1566, T1190, T1133",
+   "Phishing, Exploit Public-Facing Application, External Remote Services",
+   "Phishing, software flaws and remote access.[[csa]] One affiliate used a SonicWall flaw, CVE-2021-20016.[[mandiant]]"
+  ],
+  [
+   "Stealing data",
+   "Not listed",
+   "Data theft",
+   "Rclone and similar methods used to copy data out before encryption.[[mandiant]]"
+  ],
+  [
+   "Hiding",
+   "T1090.003",
+   "Multi-hop Proxy",
+   "Traffic routed through relays to hide its source.[[csa]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Files encrypted with the Salsa20 and RSA methods.[[csa]]"
+  ]
+ ],
+ "events": [
+  [
+   "August 2020",
+   "The ransomware first appears.[[mandiant]]"
+  ],
+  [
+   "May 7, 2021",
+   "Colonial Pipeline is attacked and takes parts of its system out of service.[[doj]]"
+  ],
+  [
+   "May 13 and 14, 2021",
+   "DarkSide tells affiliates it has lost its servers and is closing. Mandiant could not verify this, and some observers suspected an exit scam.[[mandiant]][[krebs]]"
+  ],
+  [
+   "June 2021",
+   "US officials announce the seizure of part of the Colonial ransom.[[doj]]"
+  ],
+  [
+   "November 2021",
+   "The US offers rewards. CyberScoop noted that a group called BlackMatter may have links to DarkSide.[[cyberscoop]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Colonial Pipeline, United States",
+   "May 2021",
+   "Confirmed. The company paid about 75 bitcoins; about US$2.3 million was later seized back.[[doj]]",
+   "The US Justice Department names DarkSide.[[doj]]"
+  ],
+  [
+   "Brookfield Residential",
+   "August 2020",
+   "Confirmed. The company said a limited set of files was accessed and believed the exposed information was limited to internal employees.[[brook]]",
+   "DarkSide claimed an attack under the name of Brookfield Asset Management; DataBreaches.net concluded the target was Brookfield Residential, which runs a separate network. The company’s statement as reported names no group.[[brook]]"
+  ],
+  [
+   "Discount Car and Truck Rentals",
+   "February 2021",
+   "Confirmed. The company said ransomware hit its headquarters office.[[discount]]",
+   "DarkSide claimed 120 GB of data, which was not verified.[[discount]]"
+  ],
+  [
+   "Home Hardware",
+   "April 2021",
+   "Confirmed. The company said dealer retail systems and consumer payment data appeared unaffected.[[hardware]]",
+   "DarkSide claimed the attack and published what it said was company data.[[hardware]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Why it closed.</b> The group blamed lost servers and missing money. That account is unverified.[[mandiant]]",
+  "<b>Where its people went.</b> A link to BlackMatter was reported as possible, not proven.[[cyberscoop]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers",
+  "Victims’ own notices"
+ ],
+ "sources": {
+  "csa": [
+   "CISA and FBI",
+   "DarkSide Ransomware: Best Practices, AA21-131A (PDF)",
+   "May 11, 2021",
+   "Government",
+   "https://www.cisa.gov/sites/default/files/publications/AA21-131A_Darkside_Ransomware.pdf"
+  ],
+  "doj": [
+   "US Department of Justice",
+   "Department of Justice Seizes $2.3 Million in Cryptocurrency Paid to the Ransomware Extortionists DarkSide",
+   "June 7, 2021",
+   "Government",
+   "https://www.justice.gov/archives/opa/pr/department-justice-seizes-23-million-cryptocurrency-paid-ransomware-extortionists-darkside"
+  ],
+  "mandiant": [
+   "Mandiant (Google Cloud)",
+   "Shining a Light on DARKSIDE Ransomware Operations",
+   "May 11, 2021; updated May 14",
+   "Research firm",
+   "https://cloud.google.com/blog/topics/threat-intelligence/shining-a-light-on-darkside-ransomware-operations"
+  ],
+  "biden": [
+   "The Record",
+   "Biden: No evidence Russian government is involved in Colonial ransomware attack",
+   "May 11, 2021",
+   "News report",
+   "https://therecord.media/biden-no-evidence-russian-government-is-involved-in-colonial-ransomware-attack/"
+  ],
+  "krebs": [
+   "KrebsOnSecurity",
+   "DarkSide Ransomware Gang Quits After Servers, Bitcoin Stash Seized",
+   "May 14, 2021",
+   "News report",
+   "https://krebsonsecurity.com/2021/05/darkside-ransomware-gang-quits-after-servers-bitcoin-stash-seized/"
+  ],
+  "cyberscoop": [
+   "CyberScoop",
+   "State Department offers $10 million reward for help identifying DarkSide ringleaders",
+   "November 4, 2021",
+   "News report",
+   "https://www.cyberscoop.com/state-department-offers-10-million-reward-for-help-identifying-darkside-ringleaders/"
+  ],
+  "brook": [
+   "DataBreaches.net",
+   "Brookfield Residential confirms ransomware attack",
+   "August 24, 2020",
+   "News report",
+   "https://databreaches.net/2020/08/24/ca-brookfield-residential-confirms-ransomware-attack"
+  ],
+  "discount": [
+   "BleepingComputer",
+   "Leading Canadian rental car company hit by DarkSide ransomware",
+   "February 13, 2021",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/leading-canadian-rental-car-company-hit-by-darkside-ransomware/amp/"
+  ],
+  "hardware": [
+   "Insurance Business",
+   "Canadian hardware store chain gets slammed by ransomware attack",
+   "April 5, 2021",
+   "News report",
+   "https://insurancebusinessmag.com/ca/news/cyber/canadian-hardware-store-chain-gets-slammed-by-ransomware-attack-251259.aspx"
+  ]
+ }
+}

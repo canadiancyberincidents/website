@@ -1,0 +1,152 @@
+{
+ "group": "Toufan",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Hacktivist group, suspected ties to Iran",
+ "lede": "Trackers list Toufan, better known as Cyber Toufan, as a pro-Palestinian group.[[rlive]] It steals and publishes data and has wiped systems, mainly at Israeli organizations and firms doing business with Israel.[[dark]][[secweek]]",
+ "facts": [
+  [
+   "First seen",
+   "November 2023[[record]]"
+  ],
+  [
+   "Also called",
+   "Cyber Toufan, Cyber Toufan al-Aqsa[[dark]]"
+  ],
+  [
+   "Likely base",
+   "Not established. It presents itself as Palestinian;[[secweek]] Check Point calls it Iranian.[[record]]"
+  ],
+  [
+   "Ways in",
+   "Notably, through a web hosting company that served many clients[[dark]]"
+  ]
+ ],
+ "stateh": "State ties: Iran is suspected, not proven",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "part",
+   "Suspected, not proven. Check Point calls it an Iranian threat actor;[[record]] others point to likely government backing.[[secweek]]"
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "none",
+   "No money demands were reported in the first wave[[record]]"
+  ]
+ ],
+ "statep": [
+  "Check Point cited evidence of possible Iranian involvement, and the International Institute for Counter-Terrorism pointed to Iran as the likely supporter.[[secweek]] A Check Point official pointed to the scale of the attacks, the wiping software and overlaps in methods.[[dark]]",
+  "This is researchers’ assessment. We found no government statement attributing the group to Iran."
+ ],
+ "findings": [
+  [
+   "Is it a ransomware gang?",
+   "No, it behaves as a hacktivist group",
+   "Researcher Kevin Beaumont said it was not doing financial extortion and was wiping many organizations’ systems.[[record]] It appears on ransomware trackers because it posts victims.[[rlive]]",
+   3
+  ],
+  [
+   "Who is behind it?",
+   "Possibly Iran",
+   "The group claims to be Palestinian. Researchers suspect Iranian backing.[[secweek]]",
+   3
+  ],
+  [
+   "What did it do?",
+   "Stole data, leaked it and wiped servers",
+   "SecurityWeek reported wiping of Linux systems, leaks of databases and emails sent to victims’ clients to spread its message.[[secweek]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Israel and firms linked to it",
+   "Named victims included Israeli government bodies, retailers and security firms.[[secweek]][[dark]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "November 2023",
+   "The group compromises Signature-IT, an Israeli web hosting company, on November 16, then publishes leaks daily.[[dark]]"
+  ],
+  [
+   "December 2023",
+   "It claims data from dozens of sites. Check Point says the leaks seem genuine and appear to stem largely from the Signature-IT attack, which the group disputes.[[record]]"
+  ],
+  [
+   "October 2025",
+   "It claims to have breached 17 defence-related organizations and posts material on an Australian army vehicle program. This is the group’s claim.[[defcon]]"
+  ]
+ ],
+ "unknown": [
+  "<b>What happened to the Canadian entries.</b> The tracker lists them in December 2023. Two of them are .ca addresses under the Caesarstone name, which also appears with other countries’ endings.[[rlive]] A listed web address does not show that a Canadian office or Canadians’ data was affected.",
+  "<b>Whether listed organizations were hacked directly.</b> Many victims were probably reached through a hosting or service company.[[secweek]][[record]]",
+  "<b>Who runs it.</b> Iranian involvement has not been confirmed.[[secweek]][[defcon]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers",
+  "Victims’ own notices"
+ ],
+ "sources": {
+  "rlive": [
+   "Ransomware.live",
+   "Toufan: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/toufan"
+  ],
+  "record": [
+   "The Record",
+   "Pro-Palestinian operation claims dozens of data breaches against Israeli firms",
+   "December 29, 2023",
+   "News report",
+   "https://therecord.media/cyber-toufan-data-breaches-israel-iran-palestinians"
+  ],
+  "dark": [
+   "Dark Reading",
+   "‘Cyber Toufan’ Hacktivists Leaked 100-Plus Israeli Orgs in One Month",
+   "January 4, 2024",
+   "News report",
+   "https://www.darkreading.com/cyberattacks-data-breaches/-cyber-toufan-hacktivists-leaked-100-plus-israeli-orgs-in-one-month"
+  ],
+  "secweek": [
+   "SecurityWeek",
+   "Palestinian Hackers Hit 100 Israeli Organizations in Destructive Attacks",
+   "January 3, 2024",
+   "News report",
+   "https://www.securityweek.com/palestinian-hackers-hit-100-israeli-organizations-in-destructive-attacks/"
+  ],
+  "defcon": [
+   "Defence Connect",
+   "Iran-linked hackers post details of multibillion-dollar ADF defence program",
+   "November 10, 2025",
+   "News report",
+   "https://www.defenceconnect.com.au/land/17160-iran-linked-hackers-post-details-of-multi-billion-dollar-adf-defence-program"
+  ]
+ }
+}

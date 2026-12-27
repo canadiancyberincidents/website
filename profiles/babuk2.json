@@ -1,0 +1,152 @@
+{
+ "group": "Babuk2",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Leak group using an older gang’s name",
+ "lede": "A leak site that appeared in January 2025 under the name of Babuk, a ransomware group from 2021. Researchers found that many of its claimed victims had already been listed by other groups.[[guidepoint]] It should not be confused with the original Babuk.",
+ "facts": [
+  [
+   "First seen",
+   "January 27, 2025[[guidepoint]]"
+  ],
+  [
+   "Also called",
+   "Babuk 2.0, Babuk Locker 2.0[[rapid7]]"
+  ],
+  [
+   "Likely base",
+   "Not established[[spider]]"
+  ],
+  [
+   "Common ways in",
+   "Not known"
+  ]
+ ],
+ "stateh": "State ties: none reported in what we read",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "A ransom note and data offered for sale point to a money motive[[guidepoint]][[spider]]"
+  ]
+ ],
+ "statep": [
+  "The research we read describes recycled claims and data sales, and reports no state link.[[rapid7]][[spider]]"
+ ],
+ "findings": [
+  [
+   "Is it the original Babuk?",
+   "No, researchers say",
+   "Rapid7 concluded it is not a revival. A sample shared under its name was LockBit 3.0 ransomware with a new label.[[rapid7]]",
+   3
+  ],
+  [
+   "Are its claims real?",
+   "Many are recycled",
+   "GuidePoint found that at least 90% of its early victims had already been claimed by other groups, and assessed that it was almost certainly inflating its history.[[guidepoint]]",
+   3
+  ],
+  [
+   "Who is behind it?",
+   "Actors using the names Bjorka and Skywave, researchers suggest",
+   "Rapid7 says its analysis suggests they play a major role, but does not confirm it.[[rapid7]] SpiderLabs also links it to Bjorka.[[spider]]",
+   3
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "SpiderLabs reported a first demand of about US$500,000, with data offered to other buyers for about US$50,000.[[spider]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not established",
+   "SpiderLabs noted activity during Asian business hours, which it said may point to an operator in Asia.[[spider]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "We found no report of an arrest or charge of anyone for running this site.",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "2021",
+   "The original Babuk operates early in the year. Its builder leaks that June.[[guidepoint]]"
+  ],
+  [
+   "January 2025",
+   "The new site appears, copying the old Babuk design, and quickly lists dozens of alleged victims.[[guidepoint]][[spider]]"
+  ],
+  [
+   "March 2025",
+   "Halcyon researchers report extortion demands built on unverified claims and data from earlier breaches.[[csn]]"
+  ],
+  [
+   "April 2025",
+   "Rapid7 counts at least 100 alleged victims since January.[[rapid7]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether it has breached anyone itself.</b> A listing may repeat another group’s claim.[[guidepoint]] It is not proof that an organization was attacked by Babuk2.",
+  "<b>Who runs it.</b> The names used online have not been tied to identified people in anything we read.[[rapid7]]"
+ ],
+ "sources": {
+  "guidepoint": [
+   "GuidePoint Security",
+   "Ongoing report: Babuk2 (Babuk-Bjorka)",
+   "January 29, 2025",
+   "Research firm",
+   "https://www.guidepointsecurity.com/blog/ongoing-report-babuk2-babuk-bjorka/"
+  ],
+  "rapid7": [
+   "Rapid7",
+   "A Rebirth of a Cursed Existence? The Babuk Locker 2.0",
+   "April 2, 2025",
+   "Research firm",
+   "https://www.rapid7.com/blog/post/2025/04/02/a-rebirth-of-a-cursed-existence-the-babuk-locker-2-0/"
+  ],
+  "spider": [
+   "LevelBlue SpiderLabs",
+   "Babuk2 (Bjorka): the evolution of ransomware for data commoditization",
+   "April 1, 2025",
+   "Research firm",
+   "https://www.levelblue.com/blogs/spiderlabs-blog/babuk2-bjorka-the-evolution-of-ransomware-for-data-commoditization"
+  ],
+  "csn": [
+   "Cyber Security News, quoting Halcyon",
+   "Babuk2 ransomware issuing fake extortion demands",
+   "March 20, 2025",
+   "News report",
+   "https://cybersecuritynews.com/babuk2-ransomware-issuing-fake-extortion/"
+  ]
+ },
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ]
+}

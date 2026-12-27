@@ -1,0 +1,156 @@
+{
+ "group": "Devman",
+ "reviewed": "2026-12-27",
+ "level": "Some public research",
+ "kind": "Ransomware-for-rent group",
+ "lede": "A criminal ransomware operation, also written DevMan. It began as a partner of other ransomware groups and then launched its own rental service, according to analyses summarized by The Hacker News.[[thn]]",
+ "facts": [
+  [
+   "First seen",
+   "April 2025[[thn]]"
+  ],
+  [
+   "Also called",
+   "Funky Mantis, PRODAFT’s name for it[[thn]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Stolen passwords and exposed remote services[[intel]]"
+  ],
+  [
+   "Status",
+   "No new victims listed since February 2026, as of July 2026[[thn]]"
+  ]
+ ],
+ "stateh": "State ties: none found in the sources we read",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Takes a share of ransoms paid to its partners[[thn]]"
+  ]
+ ],
+ "statep": [
+  "The operation’s own stated policy, as reported by The Hacker News, lets partners attack only outside the Commonwealth of Independent States, a group of former Soviet countries, and Serbia.[[thn]] Such a rule does not show that any government directs or protects it."
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not established",
+   "The targeting rule is a clue, not proof of a location.[[thn]]",
+   0
+  ],
+  [
+   "How does it make money?",
+   "Renting out ransomware",
+   "Ransom money was split 80-20 between partners and the program, The Hacker News reports.[[thn]]",
+   3
+  ],
+  [
+   "Is it linked to an older group?",
+   "Its code draws on DragonForce",
+   "An early sample was mostly DragonForce code, which in turn builds on Conti.[[anyrun]] The actor had said by July 2025 that it had stopped using DragonForce.[[anyrun]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Yes",
+   "There are versions for Windows, Linux and VMware ESXi.[[thn]] It also steals data and threatens to publish it.[[intel]]",
+   3
+  ],
+  [
+   "Is it still operating?",
+   "Its own brand appears to have stopped",
+   "PRODAFT found no clear reason. It assessed with moderate confidence that the person behind it now works with other ransomware services.[[thn]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "April 2025",
+   "Appears as a partner of Qilin, DragonForce and other groups.[[thn]]"
+  ],
+  [
+   "July 2025",
+   "ANY.RUN analyzes a sample built largely from DragonForce code.[[anyrun]]"
+  ],
+  [
+   "January 2026",
+   "A new version of its partner portal is released.[[thn]]"
+  ],
+  [
+   "February 2026",
+   "New victim listings stop.[[thn]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Its industrial claim.</b> In an October 2025 interview, DevMan claimed to have built a tool to lock industrial control systems, aimed at an unnamed gas company.[[thn]] We found no confirmation.",
+  "<b>Where it targeted.</b> Intel 471 described activity mainly in Asia.[[intel]] Tracker data lists the United States first.[[rlive]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "thn": [
+   "The Hacker News",
+   "DevMan RaaS Portal Centralizes Payload Builds, Victim Management and Payouts",
+   "July 25, 2026",
+   "News report",
+   "https://thehackernews.com/2026/07/devman-raas-portal-centralizes-payload.html?m=1"
+  ],
+  "anyrun": [
+   "ANY.RUN",
+   "DEVMAN Ransomware: Analysis of New DragonForce Variant",
+   "July 1, 2025",
+   "Research firm",
+   "https://any.run/cybersecurity-blog/devman-ransomware-analysis/"
+  ],
+  "intel": [
+   "Intel 471",
+   "Emerging Threat: DevMan Ransomware (PDF)",
+   "January 21, 2026",
+   "Research firm",
+   "https://go.intel471.com/hubfs/Emerging%20Threats/2026%20Emerging%20Threats/Intel%20471%20%7C%20Emerging%20Threat%20-%20DevMan%20Ransomware.pdf"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Devman: group profile",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/devman"
+  ]
+ }
+}

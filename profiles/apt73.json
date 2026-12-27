@@ -1,0 +1,135 @@
+{
+ "group": "Apt73",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Extortion group that also calls itself Bashe",
+ "lede": "A leak-site group that appeared in April 2024 and gave itself the name APT73.[[cloudsek]] “APT” usually suggests a state hacking team, but we found no source linking this group to any state. One security firm found it passing off old or public data as new breaches.[[cloudsek]]",
+ "facts": [
+  [
+   "First seen",
+   "April 2024[[cloudsek]]"
+  ],
+  [
+   "Also called",
+   "Bashe, Eraleig[[socradar]]"
+  ],
+  [
+   "Likely base",
+   "Not established"
+  ],
+  [
+   "Common ways in",
+   "Not established"
+  ]
+ ],
+ "stateh": "State ties: the name suggests one, the evidence does not",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Financial gain is its main motive, CloudSEK says[[cloudsek]]"
+  ]
+ ],
+ "statep": [
+  "The group chose the APT label itself.[[cloudsek]] The research we read reports no state sponsor.[[cloudsek]][[socradar]]"
+ ],
+ "findings": [
+  [
+   "Is it a state hacking group?",
+   "Nothing shows that it is",
+   "The name is self-given, and CloudSEK describes a financially motivated operation.[[cloudsek]]",
+   3
+  ],
+  [
+   "Are its claims real?",
+   "Several were not",
+   "CloudSEK examined claims about five organizations. It tied four to old leaks, forum data or public documents, and found the data offered in the fifth did not fit the named bank.[[cloudsek]]",
+   3
+  ],
+  [
+   "Is it linked to LockBit?",
+   "It copies LockBit’s style",
+   "SOCRadar found leak-site sections matching LockBit’s, and said the group may be copying it or sharing resources.[[socradar]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Many countries and industries",
+   "CloudSEK describes mid-sized organizations, with finance, IT, banking and manufacturing among the targets.[[cloudsek]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Not established",
+   "SOCRadar describes encryption combined with leak threats.[[socradar]] CloudSEK’s account centres on claims and recycled data.[[cloudsek]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "We found no report of an arrest or charge.",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "April 2024",
+   "The group emerges under the name APT73, or Eraleig.[[socradar]]"
+  ],
+  [
+   "Late 2024",
+   "Now calling itself Bashe, it claims 63 victims as of December 23.[[socradar]]"
+  ],
+  [
+   "January 2025",
+   "CloudSEK reports that a number of its claims rest on recycled data.[[cloudsek]]"
+  ]
+ ],
+ "unknown": [
+  "<b>How many of its claims are genuine.</b> CloudSEK’s examples do not show that every claim is false.[[cloudsek]] Each listing should be treated as unproven.",
+  "<b>How it gets in.</b> SOCRadar names phishing and attacks on internet-facing applications,[[socradar]] but we found no incident investigation that confirms it.",
+  "<b>Who runs it and from where.</b> We found no public answer."
+ ],
+ "sources": {
+  "cloudsek": [
+   "CloudSEK",
+   "Unmasking media-hungry ransomware groups: Bashe (APT73)",
+   "January 29, 2025",
+   "Research firm",
+   "https://cloudsek.com/blog/unmasking-media-hungry-ransomware-groups-bashe-apt73"
+  ],
+  "socradar": [
+   "SOCRadar",
+   "Dark web profile: Bashe (APT73)",
+   "Updated January 3, 2025",
+   "Research firm",
+   "https://socradar.io/blog/dark-web-profile-bashe-apt73/"
+  ]
+ },
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ]
+}

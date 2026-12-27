@@ -1,0 +1,131 @@
+{
+ "group": "Bravox",
+ "reviewed": "2026-12-27",
+ "level": "Limited information",
+ "kind": "Ransomware-for-rent group",
+ "lede": "A newer criminal service that surfaced publicly in January 2026. It recruits affiliates who steal data and encrypt systems.[[socradar]][[infoguard]]",
+ "facts": [
+  [
+   "First seen",
+   "January 2026[[socradar]]"
+  ],
+  [
+   "Also called",
+   "BravoX[[socradar]]"
+  ],
+  [
+   "Likely base",
+   "Possibly a former Soviet country, one firm suggests[[infoguard]]"
+  ],
+  [
+   "Common ways in",
+   "A VPN with no second login factor and a weak password, in the intrusion one firm described[[infoguard]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "An extortion service that shares work with affiliates[[socradar]]"
+  ]
+ ],
+ "statep": [
+  "The group says it does not target organizations in the Commonwealth of Independent States, a group of former Soviet countries.[[infoguard]] That is a common criminal rule and does not show a government tie."
+ ],
+ "findings": [
+  [
+   "What is it?",
+   "A selective affiliate service",
+   "SOCRadar says applicants had to show access to a large target, pay a deposit or be vouched for.[[socradar]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Yes, in an intrusion one firm described",
+   "InfoGuard reports encrypted virtual and physical servers.[[infoguard]] Red Piranha had found no malware sample as of February 2026.[[rp]]",
+   3
+  ],
+  [
+   "How does it get in and move around?",
+   "Weak remote access, then remote desktop",
+   "InfoGuard describes a VPN login, password theft from memory, movement by remote desktop, a tool that disables security software and data copied out with Rclone.[[infoguard]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not confirmed",
+   "Its statements resemble those of Russian-speaking groups, SOCRadar says.[[socradar]] InfoGuard stresses that the clue does not prove origin.[[infoguard]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Who runs it.</b> No source we read identifies anyone behind it.",
+  "<b>How typical the described attack is.</b> InfoGuard’s account is of the intrusion method it observed, and affiliates may work differently.[[infoguard]]",
+  "<b>Whether listed Canadian organizations were attacked.</b> Listings are the group’s claims. Our searches did not turn up a public confirmation from the organizations, which does not show whether an attack happened.",
+  "<b>Dates.</b> Ransomware.live shows an estimated attack date from 2025, before the group surfaced publicly.[[rlive]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Victim notices",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "socradar": [
+   "SOCRadar",
+   "Dark Web Profile: BravoX Ransomware",
+   "January 26, 2026",
+   "Research firm",
+   "https://socradar.io/blog/dark-web-profile-bravox-ransomware/"
+  ],
+  "infoguard": [
+   "InfoGuard Labs",
+   "BravoX",
+   "April 17, 2026",
+   "Research firm",
+   "https://labs.infoguard.ch/posts/bravox/bravox/"
+  ],
+  "rp": [
+   "Red Piranha",
+   "Threat Intelligence Report, February 17 to 23, 2026",
+   "February 2026",
+   "Research firm",
+   "https://redpiranha.net/news/threat-intelligence-report-february-17-february-23-2026"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Bravox: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/bravox"
+  ]
+ }
+}

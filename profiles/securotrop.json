@@ -1,0 +1,116 @@
+{
+ "group": "Securotrop",
+ "reviewed": "2026-12-27",
+ "level": "Little known",
+ "thin": true,
+ "kind": "Extortion group reported to use Qilin ransomware",
+ "lede": "Little is known about Securotrop. A security firm reports that it works within the Qilin ransomware-for-rent network while running its own leak site.[[rp]] We found no government or police statement about it.",
+ "facts": [
+  [
+   "First seen",
+   "Early 2025[[rp]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not established for Securotrop itself"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "A security firm describes a ransomware group with an extortion leak site[[rp]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Is it part of Qilin?",
+   "Reported as a Qilin affiliate",
+   "Red Piranha says it operates within the Qilin affiliate network, and that the group itself says it uses Qilin’s software unchanged.[[rp]]",
+   3
+  ],
+  [
+   "What does it want?",
+   "Money, through extortion",
+   "It runs a public leak site.[[rp]] We found no published ransom figure.",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Mostly manufacturers and service firms",
+   "A tracker’s listings are led by manufacturing and professional services, mostly in the United States, with Canada second.[[rlive]] These are the group’s claims.",
+   2
+  ],
+  [
+   "How does it get in?",
+   "Not established",
+   "Red Piranha’s technique list draws partly on Qilin analysis generally, so we do not attribute it to this group.[[rp]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Whether the Canadian claims are true.</b> We did not find a victim notice tying an incident to Securotrop.",
+  "<b>Who is behind it.</b> We found no source that gives a location or identity."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers",
+  "Victims’ own notices"
+ ],
+ "sources": {
+  "rp": [
+   "Red Piranha",
+   "Threat Intelligence Report, June 2 to 8, 2026",
+   "June 2026",
+   "Research firm",
+   "https://redpiranha.net/news/threat-intelligence-report-jun-2-jun-8-2026"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Securotrop: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/securotrop"
+  ]
+ }
+}

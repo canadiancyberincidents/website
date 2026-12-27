@@ -1,0 +1,192 @@
+{
+ "group": "Abyss",
+ "reviewed": "2026-12-27",
+ "level": "Fairly well documented",
+ "kind": "Ransomware and data extortion group",
+ "lede": "A criminal group, also called Abyss Locker, that steals data, locks systems and threatens to publish what it took. It emerged in 2023 and often targets the servers that run virtual machines.[[sygnia]]",
+ "facts": [
+  [
+   "First seen",
+   "March 2023[[bleepc]]"
+  ],
+  [
+   "Also called",
+   "Abyss Locker[[blackpoint]]"
+  ],
+  [
+   "Likely base",
+   "Not established"
+  ],
+  [
+   "Common ways in",
+   "Unpatched VPN appliances[[sygnia]]"
+  ]
+ ],
+ "stateh": "State ties: none reported in what we read",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It encrypts files and threatens to publish stolen data for a ransom[[bleepc]][[sygnia]]"
+  ]
+ ],
+ "statep": [
+  "The research we read gives no origin for the group and reports no state link.[[blackpoint]][[sygnia]]"
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not established",
+   "Blackpoint gives no origin and describes it as likely a private operation, unverified.[[blackpoint]]",
+   3
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "Victims get a ransom note with a private chat link, and stolen data is posted on a leak site.[[bleepc]]",
+   2
+  ],
+  [
+   "Does it lock systems?",
+   "Yes",
+   "It has tools for both Windows and VMware ESXi.[[sygnia]] The Linux version is derived from the source code of an older ransomware, Babuk, and its encryption resembles that of another, HelloKitty.[[blackpoint]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Mainly organizations in North America, above all the United States",
+   "In the year to March 2025, Blackpoint counted 30 incidents in North America, against four in Europe.[[blackpoint]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "We found no report of an arrest or charge.",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Are our VPN appliances patched, including older ones?",
+   "Sygnia says intrusions typically begin with unpatched VPN appliances.[[sygnia]]"
+  ],
+  [
+   "Would we notice SSH being switched on for a VMware host or storage device?",
+   "The group enables SSH on these systems to tunnel out.[[sygnia]]"
+  ],
+  [
+   "Are backup server passwords protected?",
+   "The group uses a modified script to collect credentials from Veeam backup systems.[[sygnia]]"
+  ],
+  [
+   "Would we notice large uploads to cloud storage?",
+   "It has used a renamed copy of Rclone to send data to services such as AWS and Backblaze.[[sygnia]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Getting in",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Flaws in unpatched VPN appliances, such as CVE-2021-20038 in SonicWall.[[sygnia]]"
+  ],
+  [
+   "Taking control",
+   "T1003.002",
+   "Security Account Manager",
+   "Passwords and secrets copied from Windows registry files.[[sygnia]]"
+  ],
+  [
+   "Taking control",
+   "T1572",
+   "Protocol Tunneling",
+   "Chisel and SSH tunnels from Windows, ESXi and storage devices.[[sygnia]]"
+  ],
+  [
+   "Avoiding detection",
+   "T1562.001",
+   "Impair Defenses: Disable or Modify Tools",
+   "Vulnerable drivers and other tools used to switch off security software.[[sygnia]]"
+  ],
+  [
+   "Stealing data",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "Rclone, renamed to look ordinary.[[sygnia]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Encrypted files end in .Abyss on Windows and .crypt on ESXi.[[sygnia]]"
+  ]
+ ],
+ "technote": "The behaviour comes from Sygnia’s analysis. The MITRE ATT&CK technique numbers are our own matching.",
+ "events": [
+  [
+   "March 2023",
+   "The group is believed to have started attacking companies.[[bleepc]]"
+  ],
+  [
+   "July 2023",
+   "A version that targets VMware ESXi is reported.[[bleepc]]"
+  ],
+  [
+   "February 2025",
+   "Sygnia publishes an analysis of its intrusions, including its use of network devices to stay hidden.[[sygnia]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Who runs it.</b> We found no public identification of its operators, and no police or government notice about it.",
+  "<b>How it is organized.</b> Whether outside partners carry out attacks is not established; Blackpoint calls it likely a private operation.[[blackpoint]]"
+ ],
+ "sources": {
+  "sygnia": [
+   "Sygnia",
+   "Abyss Locker ransomware: attack flow and defense strategies",
+   "February 4, 2025",
+   "Research firm",
+   "https://www.sygnia.co/blog/abyss-locker-ransomware-attack-analysis/"
+  ],
+  "blackpoint": [
+   "Blackpoint Cyber",
+   "Abyss threat profile (PDF)",
+   "April 2025",
+   "Research firm",
+   "https://blackpointcyber.com/wp-content/uploads/2025/04/Abyss.pdf"
+  ],
+  "bleepc": [
+   "BleepingComputer",
+   "Linux version of Abyss Locker ransomware targets VMware ESXi servers",
+   "July 29, 2023",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/linux-version-of-abyss-locker-ransomware-targets-vmware-esxi-servers/?web_view=true"
+  ]
+ },
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ]
+}

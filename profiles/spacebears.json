@@ -1,0 +1,153 @@
+{
+ "group": "Spacebears",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Data-extortion leak site linked to Phobos ransomware",
+ "lede": "Space Bears is a leak site used to pressure victims into paying. The security firm S-RM found it in April 2024 being used by an affiliate team of the Phobos ransomware-for-rent operation.[[srm]]",
+ "facts": [
+  [
+   "First seen",
+   "April 2024[[srm]]"
+  ],
+  [
+   "Also called",
+   "SpaceBears[[srm]]"
+  ],
+  [
+   "Likely base",
+   "Not established"
+  ],
+  [
+   "Common ways in",
+   "Not known for Space Bears itself"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Used to extort victims for ransom[[srm]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not established",
+   "No source we read gives a confirmed location.",
+   0
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "S-RM saw the site used to extort a ransom payment.[[srm]]",
+   3
+  ],
+  [
+   "Who runs it?",
+   "Linked to Phobos affiliates",
+   "S-RM saw a team called Faust use it, and said it was not yet clear whether it would be exclusive to Phobos teams.[[srm]] Ransomware.live also describes it as using Phobos.[[rl]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Phobos does; not shown for every listing",
+   "Phobos is file-locking ransomware that also turned to data theft.[[srm]] SOCRadar found no ransomware traces tied to the site itself.[[soc]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Professional services, manufacturing, technology",
+   "Those lead its tracker listings, with the United States first by country.[[rl]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found naming Space Bears",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "April 2024",
+   "S-RM finds the new leak site.[[srm]]"
+  ],
+  [
+   "December 2024",
+   "The site lists the French technology company Atos, which denies that its systems were breached.[[atos]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Atos, France",
+   "December 2024 to January 2025",
+   "Not confirmed. Atos said none of the infrastructure it manages was breached. It said outside systems not managed by Atos, holding data that mentioned its name, had been accessed.[[atos]]",
+   "Space Bears claimed to have compromised an Atos database.[[atos]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether its listings are accurate.</b> In one case, Atos said the listing was wrong about whose systems were breached.[[atos]]",
+  "<b>Who operates the site today.</b> The link to Phobos comes from early research and tracker descriptions.[[srm]][[rl]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Victim notices",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "srm": [
+   "S-RM",
+   "Phobos ransomware launches new leak site and pivots towards extortion",
+   "May 21, 2024",
+   "Research firm",
+   "https://www.s-rminform.com/latest-insights/cyber-threat-advisory-phobos-ransomware-launches-new-leak-site-and-pivots-towards-extortion"
+  ],
+  "soc": [
+   "SOCRadar",
+   "Dark Web Profile: SpaceBears",
+   "Updated April 17, 2025",
+   "Research firm",
+   "https://socradar.io/blog/dark-web-profile-spacebears/"
+  ],
+  "rl": [
+   "Ransomware.live",
+   "Space Bears: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/spacebears"
+  ],
+  "atos": [
+   "TechRadar",
+   "Atos now says its systems weren’t hit by a ransomware attack after all",
+   "January 6, 2025",
+   "News report",
+   "https://www.techradar.com/pro/security/atos-now-says-its-systems-werent-hit-by-a-ransomware-attack-after-all"
+  ]
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "group": "Killsec",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Ransomware and data-extortion group, raided by police in 2026",
+ "lede": "A criminal group that stole data and threatened to publish it unless paid.[[ej]] It also rented ransomware to affiliates.[[gib]] Police seized its leak site and servers on September 30, 2026.[[europol]]",
+ "facts": [
+  [
+   "First seen",
+   "Police date it to 2024[[ej]]; Rapid7 traces it to at least 2021 as a hacktivist group[[r7]]"
+  ],
+  [
+   "Also called",
+   "KillSecurity, Kill Security[[r7]]"
+  ],
+  [
+   "Likely base",
+   "Not established"
+  ],
+  [
+   "Common ways in",
+   "Poorly secured access points, especially cloud storage[[ej]]"
+  ],
+  [
+   "Status",
+   "Disrupted by police in September 2026[[ej]]"
+  ]
+ ],
+ "stateh": "State ties: none shown; one firm calls it Russia-aligned",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Ransom demands and sale of stolen data[[ej]][[gib]]"
+  ]
+ ],
+ "statep": [
+  "Rapid7 described KillSec in 2025 as Russia-aligned. It did not report that any state runs, pays or directs it.[[r7]]"
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not established",
+   "Police searched homes in Greece, Romania, Spain and the United Kingdom.[[ej]] That shows where searches happened, not where the group was based.",
+   0
+  ],
+  [
+   "What did it want?",
+   "Money",
+   "Police say it received substantial payments in some cases.[[ej]]",
+   4
+  ],
+  [
+   "How did it make money?",
+   "Extortion, affiliates and data sales",
+   "Stolen files were posted for download if victims did not pay.[[ej]] Affiliates shared ransoms with the group, and data was also sold outright.[[gib]]",
+   4
+  ],
+  [
+   "Does it lock systems?",
+   "Its affiliate kit could",
+   "Group-IB describes encryption tools for Windows and VMware ESXi. Many victims had data taken from exposed cloud storage with no network break-in.[[gib]]",
+   3
+  ],
+  [
+   "Who did it go after?",
+   "Finance and health care most",
+   "The United States accounted for about 35% of identified victims and India about 17%.[[gib]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "Yes, arrests in 2026",
+   "Police arrested three suspects, including a teenager suspected of being the main operator.[[ej]] The United States has indicted a Dutch national who was arrested in the United Kingdom.[[doj]] These are allegations, not convictions.",
+   4
+  ]
+ ],
+ "events": [
+  [
+   "October 2023",
+   "It moves from website attacks and defacements to ransomware, Rapid7 says.[[r7]]"
+  ],
+  [
+   "June 2024",
+   "An affiliate program starts.[[r7]]"
+  ],
+  [
+   "November 2024",
+   "A version that targets VMware ESXi servers is added.[[gib]]"
+  ],
+  [
+   "September 30, 2026",
+   "Police seize five servers and the group’s domains, securing at least 110 TB of stolen data.[[ej]][[europol]]"
+  ],
+  [
+   "October 1, 2026",
+   "The US Justice Department announces an indictment.[[doj]]"
+  ]
+ ],
+ "unknown": [
+  "<b>When it began.</b> Police say 2024.[[ej]] Rapid7 says it was active from at least 2021, before turning to ransomware.[[r7]]",
+  "<b>How many victims.</b> Police suspect about 1,000 attacks, of which about 500 are confirmed successful so far.[[doj]]",
+  "<b>Who else is involved.</b> Police identified other suspected roles, including a negotiator and an affiliate.[[ej]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Victim notices",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "ej": [
+   "Eurojust",
+   "Teenagers suspected of leading ransomware group arrested during international operation",
+   "October 1, 2026",
+   "Government",
+   "https://www.eurojust.europa.eu/news/teenagers-suspected-leading-ransomware-group-arrested-during-international-operation"
+  ],
+  "europol": [
+   "Europol",
+   "Teenager suspected of leading KillSec ransomware group as law enforcement seizes servers and leak site",
+   "October 2026",
+   "Government",
+   "https://www.europol.europa.eu/media-press/newsroom/news/teenager-suspected-of-leading-killsec-ransomware-group-law-enforcement-seizes-servers-and-leak-site"
+  ],
+  "doj": [
+   "US Attorney’s Office, District of Puerto Rico",
+   "Dutch National Indicted and Arrested for Unauthorized Computer Access Conspiracy",
+   "October 1, 2026",
+   "Government",
+   "https://www.justice.gov/usao-pr/pr/dutch-national-indicted-and-arrested-unauthorized-computer-access-conspiracy"
+  ],
+  "gib": [
+   "Group-IB",
+   "Group-IB supports international Operation KillSwitch targeting the KillSec ransomware-as-a-service group",
+   "October 1, 2026",
+   "Research firm",
+   "https://www.group-ib.com/media-center/press-releases/operation-killswitch-killsec/"
+  ],
+  "r7": [
+   "Rapid7",
+   "From Ideology to Financial Gain: Exploring the Convergence from Hacktivism to Cybercrime",
+   "June 3, 2025",
+   "Research firm",
+   "https://rapid7.com/blog/post/2025/06/03/from-ideology-to-financial-gain-exploring-the-convergence-from-hacktivism-to-cybercrime/"
+  ]
+ }
+}

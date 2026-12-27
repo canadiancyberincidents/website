@@ -1,0 +1,249 @@
+{
+ "group": "Fog",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Ransomware and data extortion group",
+ "lede": "Ransomware first tracked in May 2024, when it was hitting US schools through stolen VPN passwords.[[aw]] It later stole data as well as locking systems, and spread to other sectors.[[awsw]][[symantec]]",
+ "facts": [
+  [
+   "First seen",
+   "May 2024[[aw]]"
+  ],
+  [
+   "Also called",
+   "FOG; no other names found"
+  ],
+  [
+   "Likely base",
+   "Not established"
+  ],
+  [
+   "Common ways in",
+   "Stolen VPN passwords, unpatched systems, email[[aw]][[symantec]]"
+  ],
+  [
+   "Activity",
+   "Lower public profile since early 2025[[triskele]]"
+  ]
+ ],
+ "stateh": "State ties: none established",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Arctic Wolf judged its users financially motivated[[aw]]"
+  ]
+ ],
+ "statep": [
+  "Symantec said one May 2025 intrusion at a financial institution in Asia may have been espionage, with the ransomware as a decoy. It named no state.[[symantec]]"
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not established",
+   "Arctic Wolf said the organization behind it was unknown.[[aw]]",
+   3
+  ],
+  [
+   "What does it want?",
+   "Money, in most cases seen",
+   "Arctic Wolf judged the motive financial.[[aw]] Symantec raised espionage as a possibility in one case.[[symantec]]",
+   3
+  ],
+  [
+   "Does it steal data as well as lock it?",
+   "Yes, in later attacks",
+   "Early cases showed no data theft.[[aw]] By October 2024, Arctic Wolf reported files being taken before encryption.[[awsw]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Education first, then wider",
+   "About 80% of early cases were in education.[[aw]] Later intrusions looked opportunistic.[[awsw]]",
+   3
+  ],
+  [
+   "Is it still active?",
+   "Much quieter",
+   "Triskele Labs noted a lower public profile since early 2025, and warned this does not mean it has stopped.[[triskele]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "We found no report of an arrest or charge.",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Does every VPN account need a second factor, including accounts stored on the firewall itself?",
+   "In SonicWall intrusions, the accounts were local to the device and Arctic Wolf could not confirm a second factor on any.[[awsw]]"
+  ],
+  [
+   "Is the firmware on our VPN and firewall devices current?",
+   "None of the affected SonicWall devices had the fix for CVE-2024-40766, though exploitation was not proven.[[awsw]]"
+  ],
+  [
+   "Are our backups offline or otherwise out of an attacker’s reach?",
+   "Attackers deleted Veeam backups from storage.[[aw]]"
+  ],
+  [
+   "Would staff recognize a ZIP file posing as a pay notice?",
+   "One campaign used a file called Pay Adjustment.zip.[[trend]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Getting in",
+   "T1078, T1133",
+   "Valid Accounts, External Remote Services",
+   "Compromised VPN credentials.[[aw]]"
+  ],
+  [
+   "Getting in",
+   "T1566",
+   "Phishing",
+   "A shortcut file disguised as a PDF inside a ZIP archive.[[trend]]"
+  ],
+  [
+   "Taking control",
+   "T1550.002",
+   "Pass the Hash",
+   "Stolen password hashes and stuffed credentials used to move around.[[aw]]"
+  ],
+  [
+   "Taking control",
+   "T1068",
+   "Exploitation for Privilege Escalation",
+   "A vulnerable Intel driver used to gain higher rights.[[trend]]"
+  ],
+  [
+   "Stealing data",
+   "T1560",
+   "Archive Collected Data",
+   "7-Zip, FreeFileSync and MegaSync seen in the 2025 case in Asia.[[symantec]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Virtual machine disks encrypted; files end in .FOG or .FLOCKED.[[aw]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Windows shadow copies and Veeam backups deleted.[[aw]]"
+  ]
+ ],
+ "technote": "The behaviour comes from the sources cited. The MITRE ATT&CK technique numbers are our own matching. Different attackers work differently.",
+ "events": [
+  [
+   "May 2024",
+   "Arctic Wolf begins tracking Fog in attacks on US organizations.[[aw]]"
+  ],
+  [
+   "August to October 2024",
+   "Fog and Akira are used in at least 30 intrusions through SonicWall VPN accounts, Fog in about a quarter.[[awsw]]"
+  ],
+  [
+   "April 2025",
+   "Trend Micro reports ransom notes mocking the US Department of Government Efficiency (DOGE). The leak site had listed 100 victims since January.[[trend]]"
+  ],
+  [
+   "June 2025",
+   "Symantec reports unusual tools, including employee monitoring software, in an attack in Asia.[[symantec]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "City of Cold Lake, Alberta",
+   "July 2024",
+   "Confirmed. A cyber attack encrypted some city systems and held them for ransom. The city said personal and sensitive information was not affected.[[coldlake]]",
+   "Fog listed the city and claimed 10 GB of data.[[rlcold]] The city’s notice names no group.[[coldlake]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Who is behind it.</b> Arctic Wolf found the group structure unknown, and we found no later public identification.[[aw]]",
+  "<b>Whether everyone using it is one team.</b> Shared code may point to a common source, but Arctic Wolf did not consider that conclusive.[[aw]]"
+ ],
+ "sources": {
+  "aw": [
+   "Arctic Wolf",
+   "Lost in the Fog: a new ransomware threat",
+   "June 4, 2024",
+   "Research firm",
+   "https://arcticwolf.com/resources/blog/lost-in-the-fog-a-new-ransomware-threat"
+  ],
+  "awsw": [
+   "Arctic Wolf",
+   "Increased Fog and Akira ransomware activity linked to SonicWall SSL VPN",
+   "October 24, 2024",
+   "Research firm",
+   "https://arcticwolf.com/resources/blog-uk/arctic-wolf-labs-observes-increased-fog-akira-ransomware-activity-linked-to-sonicwall-ssl-vpn/"
+  ],
+  "trend": [
+   "Trend Micro",
+   "FOG ransomware concealed within binary loaders linking themselves",
+   "April 21, 2025",
+   "Research firm",
+   "https://www.trendaisecurity.com/en/resources-insights/trendai-security-blog/fog-ransomware-concealed-within-binary-loaders-linking-themselve"
+  ],
+  "symantec": [
+   "Symantec",
+   "Fog ransomware: unusual toolset used in recent attack",
+   "June 12, 2025",
+   "Research firm",
+   "https://www.security.com/threat-intelligence/fog-ransomware-attack"
+  ],
+  "triskele": [
+   "Triskele Labs",
+   "FOG threat profile",
+   "June 30, 2026",
+   "Research firm",
+   "https://www.triskelelabs.com/resources/fog"
+  ],
+  "coldlake": [
+   "City of Cold Lake",
+   "City begins recovery after cyber attack",
+   "2024",
+   "Victim’s notice",
+   "https://coldlake.com/en/news/city-begins-recovery-after-cyber-attack.aspx"
+  ],
+  "rlcold": [
+   "Ransomware.live",
+   "Listing for City of Cold Lake",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/Q2l0eSBvZiBDb2xkIExha2VAZm9n"
+  ]
+ },
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Victim statements",
+  "Leak-site trackers"
+ ]
+}

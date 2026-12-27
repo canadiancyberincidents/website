@@ -1,0 +1,138 @@
+{
+ "group": "Kraken",
+ "reviewed": "2026-12-27",
+ "level": "Limited information",
+ "kind": "Ransomware group",
+ "lede": "A Russian-speaking ransomware group that appeared in 2025, steals data and encrypts systems.[[talos]] It should not be confused with the Kraken cryptocurrency exchange, which is a separate business.",
+ "facts": [
+  [
+   "First seen",
+   "February 2025[[talos]]"
+  ],
+  [
+   "Likely base",
+   "Not established; its members are described as Russian-speaking[[talos]]"
+  ],
+  [
+   "Common ways in",
+   "Flaws in internet-facing file-sharing (SMB) services, in one case studied[[talos]]"
+  ],
+  [
+   "Status",
+   "A leak-site tracker lists it as inactive[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none found in the sources we read",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Double extortion for payment[[talos]]"
+  ]
+ ],
+ "statep": [
+  "Speaking Russian does not show a tie to the Russian government. The Talos research we read does not report one.[[talos]]"
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not established",
+   "Talos calls the group Russian-speaking but does not place it in a country.[[talos]]",
+   3
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "In one case the demand was about US$1 million in bitcoin, with a threat to leak data.[[talos]]",
+   3
+  ],
+  [
+   "Is it linked to an older group?",
+   "Possibly to HelloKitty",
+   "Its leak site names HelloKitty and both use the same ransom note file name. Talos reports that it may have grown out of that group or been started by former members.[[talos]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Yes",
+   "It has encryptors for Windows, Linux and VMware ESXi, and tests a machine’s speed before choosing how much of each file to encrypt.[[talos]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "No particular industry",
+   "Talos describes its targeting as opportunistic, with victims in countries including Canada and the United States, based on its leak site.[[talos]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "February 2025",
+   "The group emerges.[[talos]]"
+  ],
+  [
+   "August 2025",
+   "Talos observes the intrusions it later describes.[[talos]]"
+  ],
+  [
+   "September 2025",
+   "The group announces a criminal forum called The Last Haven.[[talos]]"
+  ],
+  [
+   "November 2025",
+   "Talos publishes its analysis.[[talos]]"
+  ]
+ ],
+ "unknown": [
+  "<b>How it usually gets in.</b> The access method described comes from a single intrusion.[[talos]]",
+  "<b>Whether it has stopped or renamed.</b> A tracker lists it as inactive.[[rlive]] We found no explanation."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "talos": [
+   "Cisco Talos",
+   "Kraken ransomware group",
+   "November 13, 2025",
+   "Research firm",
+   "https://blog.talosintelligence.com/kraken-ransomware-group/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Kraken: group profile",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/kraken"
+  ]
+ }
+}

@@ -1,0 +1,217 @@
+{
+ "group": "Snatch",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Ransomware and data-extortion group",
+ "lede": "A criminal group that stole data, locked systems and demanded payment, known for restarting computers in Safe Mode to get around security software.[[csa]] A data leak site using the name “Snatch Team” later said it has nothing to do with the ransomware, although it uses the same web addresses.[[krebs]]",
+ "facts": [
+  [
+   "First seen",
+   "2018[[csa]]"
+  ],
+  [
+   "Also called",
+   "First known as Team Truniger[[csa]]"
+  ],
+  [
+   "Likely base",
+   "Not stated officially"
+  ],
+  [
+   "Common ways in",
+   "Guessing passwords on exposed Remote Desktop, and bought logins[[csa]]"
+  ],
+  [
+   "Status",
+   "A tracker lists it as inactive[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none found",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "The FBI and CISA describe extortion for ransom[[csa]]"
+  ]
+ ],
+ "statep": [
+  "The FBI and CISA say the group’s command servers were on a Russian bulletproof hosting service, a provider that tolerates criminal use.[[csa]] That does not show that Russia directs or protects the group."
+ ],
+ "findings": [
+  [
+   "What does it want?",
+   "Money",
+   "It takes data before encrypting and threatens to publish it if the ransom is not paid.[[csa]]",
+   4
+  ],
+  [
+   "How does it make money?",
+   "Ransoms, with affiliates",
+   "The FBI and CISA describe it as ransomware-as-a-service. They also say it bought data stolen by other groups to pressure victims.[[csa]]",
+   4
+  ],
+  [
+   "Where is it based?",
+   "Not established officially",
+   "The advisory reports servers on a Russian hosting service but states no base for the group.[[csa]]",
+   4
+  ],
+  [
+   "Is “Snatch Team” the same group?",
+   "Unclear",
+   "The leak-site operators deny it.[[krebs]] The Record reported that both use the same leak-site address and that the link is unclear.[[cna]]",
+   2
+  ],
+  [
+   "Does it still lock systems?",
+   "The leak site says it does not",
+   "Snatch told reporters it steals data and extorts without ransomware.[[cna]] That is the group’s own account.",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Is Remote Desktop closed to the internet, or protected by a second login factor?",
+   "The group mainly got in by guessing passwords on exposed Remote Desktop.[[csa]]"
+  ],
+  [
+   "Would we notice a computer restarting into Safe Mode?",
+   "The ransomware did this so that antivirus was less likely to run.[[csa]]"
+  ],
+  [
+   "How long could an intruder stay unnoticed?",
+   "Some intruders spent up to three months inside networks.[[csa]]"
+  ],
+  [
+   "Do we keep offline backups?",
+   "The advisory recommends offline, encrypted copies; the group deletes Windows shadow copies.[[csa]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed in the FBI and CISA advisory of September 2023. It describes the ransomware activity, not the later leak site.",
+ "tech": [
+  [
+   "Getting in",
+   "T1133, T1110.001, T1078",
+   "External Remote Services, Password Guessing, Valid Accounts",
+   "Exposed Remote Desktop and logins bought from criminal forums.[[csa]]"
+  ],
+  [
+   "Taking control",
+   "T1021.001, T1569.002",
+   "Remote Desktop Protocol, Service Execution",
+   "Movement through the network, with Metasploit and Cobalt Strike also used.[[csa]]"
+  ],
+  [
+   "Avoiding detection",
+   "T1562.001, T1562.009",
+   "Disable or Modify Tools, Safe Mode Boot",
+   "Antivirus disabled, or the machine restarted in Safe Mode.[[csa]]"
+  ],
+  [
+   "Locking systems",
+   "T1486, T1490",
+   "Data Encrypted for Impact, Inhibit System Recovery",
+   "Files encrypted and shadow copies deleted.[[csa]]"
+  ]
+ ],
+ "events": [
+  [
+   "2018",
+   "The group appears.[[csa]]"
+  ],
+  [
+   "2019",
+   "First claimed US victim.[[csa]]"
+  ],
+  [
+   "September 2023",
+   "The FBI and CISA publish a joint advisory.[[csa]]"
+  ],
+  [
+   "September 2023",
+   "KrebsOnSecurity examines the Snatch Team leak site and its denial.[[krebs]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Canadian Nurses Association",
+   "April 2023",
+   "Confirmed. The association reported a security incident that hit some systems without affecting operations.[[cna]]",
+   "Snatch and another group, Nokoyawa, both claimed it. Snatch published 37 GB in September 2023.[[cna]] Snatch told a news site no encryption was involved.[[db]]"
+  ]
+ ],
+ "unknown": [
+  "<b>When, or whether, the ransomware crew and the leak site parted ways.</b> DataBreaches.net could not find a date or an announcement.[[db]]",
+  "<b>Who carried out the intrusions behind leak-site posts.</b> Some data on the site came from other groups’ attacks.[[csa]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers",
+  "Victims’ own notices"
+ ],
+ "sources": {
+  "csa": [
+   "FBI and CISA",
+   "#StopRansomware: Snatch Ransomware (PDF)",
+   "September 20, 2023",
+   "Government",
+   "https://ic3.gov/CSA/2023/230920.pdf"
+  ],
+  "krebs": [
+   "KrebsOnSecurity",
+   "A closer look at the Snatch data ransom group",
+   "September 30, 2023",
+   "News report",
+   "https://krebsonsecurity.com/2023/09/a-closer-look-at-the-snatch-data-ransom-group/"
+  ],
+  "cna": [
+   "The Record",
+   "Canadian Nurses Association confirms data theft after group dumps stolen info",
+   "September 2023",
+   "News report",
+   "https://therecord.media/cna-confirms-data-incident"
+  ],
+  "db": [
+   "DataBreaches.net",
+   "At some point, SNAtch Team stopped being the Snatch ransomware gang",
+   "September 1, 2023",
+   "News report",
+   "https://databreaches.net/2023/09/01/at-some-point-snatch-team-stopped-being-the-snatch-ransomware-gang-were-journalists-the-last-to-know/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Snatch: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/snatch"
+  ]
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "group": "Avaddon",
+ "reviewed": "2026-12-27",
+ "level": "Fairly well documented",
+ "kind": "Ransomware-for-rent group, shut down in 2021",
+ "lede": "A criminal operation that rented its ransomware to others, stole data and demanded payment. Australia’s cyber agency issued a warning about it in May 2021, listing Canada among the targeted countries.[[acsc]] It shut down the next month and released decryption keys.[[sa]]",
+ "facts": [
+  [
+   "First detected",
+   "February 2019, by the Australian Cyber Security Centre’s account[[acsc]]"
+  ],
+  [
+   "Likely base",
+   "Not established"
+  ],
+  [
+   "Common ways in",
+   "Malicious email attachments and valid account logins[[acsc]]"
+  ],
+  [
+   "Status",
+   "Shut down in June 2021[[sa]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Ransomware and extortion for payment[[acsc]]"
+  ]
+ ],
+ "statep": [
+  "The Australian advisory says the malware checked a computer’s language and location before deciding whether to attack, but names no excluded country.[[acsc]] That is not proof of any state link.",
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not established",
+   "The sources we read give no location.",
+   0
+  ],
+  [
+   "What did it want?",
+   "Money",
+   "The Australian Cyber Security Centre put the average demand at about US$40,000.[[acsc]] A ransom-negotiation firm’s chief, as quoted in the press, put it at about US$600,000.[[sa]]",
+   4
+  ],
+  [
+   "How did it make money?",
+   "Renting its ransomware to affiliates",
+   "Affiliates paid developers a share of profits. Victims were threatened with data leaks and, from February 2021, with attacks to knock their websites offline.[[acsc]]",
+   4
+  ],
+  [
+   "Who did it go after?",
+   "Many sectors and countries",
+   "The advisory lists government, health, finance, manufacturing, retail and others, in countries including Canada.[[acsc]]",
+   4
+  ],
+  [
+   "Did it come back?",
+   "Possibly, as NoEscape",
+   "A US health department note says NoEscape is believed to be a rebrand. Their encryption programs are nearly identical.[[hhs]]",
+   4
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "June 2020",
+   "The operation launches, according to press accounts. This is later than the first detection reported by Australia.[[sa]][[acsc]]"
+  ],
+  [
+   "May 2021",
+   "Australia’s cyber agency publishes an advisory.[[acsc]] The FBI also issues a warning.[[sa]]"
+  ],
+  [
+   "June 2021",
+   "The group shuts down and 2,934 victim decryption keys are released. Emsisoft publishes a free decryption tool.[[sa]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "AXA, Asia assistance business",
+   "May 2021",
+   "Confirmed. AXA reported a targeted ransomware attack on operations in Thailand, Malaysia, Hong Kong and the Philippines, and said some data may have been stolen.[[axa]]",
+   "Avaddon claimed the attack and 3 TB of data.[[axa]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Why it shut down.</b> The closure came about a month after the warnings, and some experts speculated it could be rebranding.[[sa]] We found no confirmed reason.",
+  "<b>Whether NoEscape was the same people.</b> Shared code could also mean the code changed hands.[[meet]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Victim notices",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "acsc": [
+   "Australian Cyber Security Centre",
+   "Ongoing campaign using Avaddon ransomware (2021-003)",
+   "May 8, 2021",
+   "Government",
+   "https://www.cyber.gov.au/acsc/view-all-content/advisories/2021-003-ongoing-campaign-using-avaddon-ransomware"
+  ],
+  "sa": [
+   "Security Affairs",
+   "Avaddon ransomware gang shuts down their operations and releases decryption keys",
+   "June 11, 2021",
+   "News report",
+   "https://securityaffairs.com/118872/cyber-crime/avaddon-ransomware-shuts-down-operations.html"
+  ],
+  "hhs": [
+   "US Department of Health and Human Services (HC3)",
+   "NoEscape Ransomware analyst note (PDF)",
+   "October 12, 2023",
+   "Government",
+   "https://www.hhs.gov/sites/default/files/noescape-ransomware-analyst-note-tlpclear.pdf"
+  ],
+  "meet": [
+   "BleepingComputer",
+   "Meet NoEscape: Avaddon ransomware gang’s likely successor",
+   "July 17, 2023",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/meet-noescape-avaddon-ransomware-gangs-likely-successor/amp/"
+  ],
+  "axa": [
+   "SecurityWeek",
+   "AXA Confirms Ransomware Attack Impacted Operations in Asia",
+   "May 2021",
+   "News report",
+   "https://www.securityweek.com/axa-confirms-ransomware-attack-impacted-operations-asia/amp/"
+  ]
+ }
+}

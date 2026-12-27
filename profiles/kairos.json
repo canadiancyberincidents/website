@@ -1,0 +1,148 @@
+{
+ "group": "Kairos",
+ "reviewed": "2026-12-27",
+ "level": "Some public research",
+ "kind": "Data-theft extortion group",
+ "lede": "A criminal group that steals files and demands payment not to publish them. Researchers describe it as extortion without ransomware.[[soc]][[thn]]",
+ "facts": [
+  [
+   "First seen",
+   "2024[[soc]][[rlive]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Access bought from other criminals; weak passwords[[soc]][[triskele]]"
+  ],
+  [
+   "Main targets",
+   "Health care, business services and manufacturing[[soc]]"
+  ]
+ ],
+ "stateh": "State ties: none found in the sources we read",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Charges victims to keep stolen files unpublished[[thn]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not proof that there is no link."
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not known",
+   "SOCRadar’s profile lists where victims are, not where the operators are.[[soc]]",
+   0
+  ],
+  [
+   "Does it lock systems?",
+   "No encryption seen",
+   "A researcher found no encryption tool or decryption-key demand in the case studied.[[thn]] SOCRadar also describes data theft only.[[soc]]",
+   3
+  ],
+  [
+   "How does it get in?",
+   "Bought access or weak logins",
+   "SOCRadar says it mainly buys access from brokers.[[soc]] In a 2024 case, Triskele Labs found an exposed remote desktop gateway, a guessable password and no second login factor.[[triskele]]",
+   3
+  ],
+  [
+   "Do victims pay?",
+   "At least one reportedly did",
+   "A US government body paid about US$1 million in June 2025, according to a Ransom-ISAC study of a leaked negotiation chat and payment records. The body was not confirmed.[[thn]]",
+   3
+  ],
+  [
+   "Was the data deleted?",
+   "Not proven",
+   "The group sent a “proof of deletion” that only listed file names.[[thn]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "2024",
+   "Activity begins.[[soc]][[rlive]]"
+  ],
+  [
+   "June 2025",
+   "The reported US$1 million payment is made.[[thn]]"
+  ],
+  [
+   "July 2026",
+   "The Hacker News reports that the leak site is down.[[thn]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether it is still active.</b> The leak site was reported down in July 2026,[[thn]] but a tracker later listed the group as active.[[rlive]]",
+  "<b>Who runs it.</b> We found no authority that has identified its members or linked it to another group."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "soc": [
+   "SOCRadar",
+   "Dark Web Profile: Kairos Extortion Group",
+   "Checked December 27, 2026",
+   "Research firm",
+   "https://socradar.io/blog/dark-web-profile-kairos-extortion-group/"
+  ],
+  "thn": [
+   "The Hacker News",
+   "U.S. Government Entity Paid Kairos $1 Million in Data-Theft Extortion Case",
+   "July 4, 2026",
+   "News report",
+   "https://thehackernews.com/2026/07/us-government-entity-paid-kairos-group.html"
+  ],
+  "triskele": [
+   "Triskele Labs",
+   "Kairos: changing the ransomware playbook",
+   "Updated 2026",
+   "Research firm",
+   "https://www.triskelelabs.com/blog/kairos-changing-the-ransomware-playbook"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Kairos: group profile",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/kairos"
+  ]
+ }
+}

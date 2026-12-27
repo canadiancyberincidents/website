@@ -1,0 +1,177 @@
+{
+ "group": "Hive",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Ransomware-for-rent group, disrupted in 2023",
+ "lede": "A ransomware service that the US Justice Department says hit more than 1,500 victims in over 80 countries before police seized its servers and websites in January 2023.[[doj]]",
+ "facts": [
+  [
+   "First seen",
+   "June 2021[[doj]]"
+  ],
+  [
+   "Also called",
+   "No other names found in the official sources we read"
+  ],
+  [
+   "Likely base",
+   "Not established"
+  ],
+  [
+   "Common ways in",
+   "Remote logins with no second factor, FortiOS and Microsoft Exchange flaws, phishing[[csa]]"
+  ],
+  [
+   "Status",
+   "Servers and websites seized in January 2023[[doj]]"
+  ]
+ ],
+ "stateh": "State ties: none found in what we read",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Ransom payments split between affiliates and administrators[[doj]]"
+  ]
+ ],
+ "statep": [
+  "The US announcement and the joint advisory we read describe a profit-making criminal service and do not tie it to a government.[[doj]][[csa]]"
+ ],
+ "findings": [
+  [
+   "How did it work?",
+   "Rented out, with profits shared",
+   "Administrators built the software and recruited affiliates, who carried out attacks. Ransoms were split 80/20.[[doj]]",
+   4
+  ],
+  [
+   "What did it do to victims?",
+   "Stole data, then encrypted systems",
+   "Affiliates threatened to publish the stolen data.[[doj]] Some victims who restored without paying were infected again.[[csa]]",
+   4
+  ],
+  [
+   "How much did it take?",
+   "More than US$100 million",
+   "Payments received since June 2021.[[doj]]",
+   4
+  ],
+  [
+   "What did police do?",
+   "Got inside, then took it offline",
+   "The FBI had been inside Hive’s network since July 2022 and handed out decryption keys. German and Dutch police helped seize servers; Canadian police were among those assisting.[[doj]]",
+   4
+  ],
+  [
+   "Has anyone been arrested?",
+   "Arrests in a related investigation",
+   "In November 2023 police detained a suspected ringleader and four others in Ukraine, in a case about a network that used several ransomware strains, including Hive.[[eurojust]]",
+   4
+  ],
+  [
+   "Did it come back under a new name?",
+   "Its code resurfaced",
+   "Bitdefender found that Hunters International’s software shared code with Hive’s. Hunters said it had bought the code and was a separate group.[[bitdefender]]",
+   3
+  ]
+ ],
+ "events": [
+  [
+   "June 2021",
+   "Hive begins operating.[[doj]]"
+  ],
+  [
+   "September 2022",
+   "Hive lists Bell Technical Solutions, a Bell subsidiary.[[record]]"
+  ],
+  [
+   "November 2022",
+   "US agencies warn that Hive has hit more than 1,300 organizations.[[csa]]"
+  ],
+  [
+   "January 2023",
+   "US, German and Dutch authorities announce the takedown.[[doj]]"
+  ],
+  [
+   "October and November 2023",
+   "Hunters International appears with similar code; related arrests are made in Ukraine.[[bitdefender]][[eurojust]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Bell Technical Solutions, Canada",
+   "August 2022",
+   "Confirmed. Bell said servers holding company and employee information were accessed and some customers’ names, addresses and phone numbers were exposed. The RCMP was contacted.[[record]]",
+   "Hive claimed it and gave August 20 as the attack date. Bell would not say whether it was ransomware.[[record]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Who ran it.</b> The takedown announcement names no administrators.[[doj]]",
+  "<b>Victim count.</b> US agencies gave over 1,300 in November 2022[[csa]] and over 1,500 in January 2023.[[doj]]",
+  "<b>Hunters International.</b> Shared code does not show that the same people were involved.[[bitdefender]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Victim notices",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "doj": [
+   "US Department of Justice",
+   "U.S. Department of Justice Disrupts Hive Ransomware Variant",
+   "January 26, 2023",
+   "Government",
+   "https://www.justice.gov/archives/opa/pr/us-department-justice-disrupts-hive-ransomware-variant"
+  ],
+  "csa": [
+   "FBI, CISA and US Department of Health and Human Services",
+   "#StopRansomware: Hive Ransomware (PDF)",
+   "November 17, 2022",
+   "Government",
+   "https://www.ic3.gov/CSA/2022/221117.pdf"
+  ],
+  "eurojust": [
+   "Eurojust",
+   "Ransomware group dismantled in Ukraine in major operation",
+   "November 28, 2023",
+   "Government",
+   "https://www.eurojust.europa.eu/news/ransomware-group-dismantled-ukraine-major-operation-supported-eurojust-europol"
+  ],
+  "bitdefender": [
+   "Bitdefender",
+   "Hive Ransomware’s Offspring: Hunters International Takes the Stage",
+   "November 9, 2023",
+   "Research firm",
+   "https://www.bitdefender.com/en-gb/blog/businessinsights/hive-ransomwares-offspring-hunters-international-takes-the-stage"
+  ],
+  "record": [
+   "The Record",
+   "Canadian police investigating ransomware attack on Bell subsidiary",
+   "September 16, 2022",
+   "News report",
+   "https://therecord.media/canadian-police-investigating-ransomware-attack-on-bell-subsidiary-after-employee-data-stolen/"
+  ]
+ }
+}

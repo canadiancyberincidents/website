@@ -1,0 +1,190 @@
+{
+ "group": "Karakurt",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Data-theft extortion group",
+ "lede": "A criminal brand that stole data and threatened to publish or auction it unless paid.[[cisa]] The US Justice Department says it was one of several names used by an organization led by former leaders of the Conti ransomware group.[[dojopa]]",
+ "facts": [
+  [
+   "First seen",
+   "June 2021[[insbiz]]"
+  ],
+  [
+   "Also called",
+   "TommyLeaks, SchoolBoys Ransomware[[dojoh]]"
+  ],
+  [
+   "Likely base",
+   "Members of the wider organization were Russian or based in Russia, US officials say[[dojopa]]"
+  ],
+  [
+   "Common ways in",
+   "Bought or stolen logins, outdated SonicWall and Fortinet devices, phishing[[cisa]]"
+  ],
+  [
+   "Status",
+   "A negotiator was sentenced in May 2026;[[dojoh]] one tracker marks the group inactive[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: corruption is alleged, state control is not",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "part",
+   "The wider organization paid bribes to keep members out of military service, US officials say[[dojopa]]"
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Extortion for ransom, according to US agencies[[cisa]]"
+  ]
+ ],
+ "statep": [
+  "The US Justice Department says members of the wider organization included former Russian law enforcement officers and used Russian government databases.[[dojopa]] It does not say that Russia directed Karakurt."
+ ],
+ "findings": [
+  [
+   "What did it do?",
+   "Stole data and demanded payment to keep it private",
+   "US agencies said victims had not reported any files being encrypted. Demands ran from US$25,000 to US$13 million.[[cisa]]",
+   4
+  ],
+  [
+   "Who was behind it?",
+   "An organization led by former Conti leaders",
+   "The Justice Department says the same organization also used the Conti, Royal and Akira names, among others.[[dojopa]] Researchers had linked Karakurt to Conti in April 2022.[[arctic]]",
+   4
+  ],
+  [
+   "How did it pressure victims?",
+   "By contacting people directly",
+   "Staff, business partners and clients received emails and calls with samples of stolen data.[[cisa]]",
+   4
+  ],
+  [
+   "Has anyone been caught?",
+   "A negotiator was convicted",
+   "A negotiator was sentenced in the United States to 102 months in prison.[[dojoh]]",
+   4
+  ],
+  [
+   "How much harm did it do?",
+   "Tens of millions of dollars at least",
+   "US prosecutors cite at least 53 victims and more than US$56 million in actual losses during the negotiator’s time with the group.[[dojoh]]",
+   4
+  ]
+ ],
+ "events": [
+  [
+   "June 2021",
+   "First signs of the group appear.[[insbiz]]"
+  ],
+  [
+   "December 2021",
+   "It lists several Canadian organizations in one batch of claims.[[insbiz]]"
+  ],
+  [
+   "April 2022",
+   "Arctic Wolf’s research reports ties to Conti.[[arctic]]"
+  ],
+  [
+   "June 2022",
+   "US agencies publish a joint warning.[[cisa]]"
+  ],
+  [
+   "May 2026",
+   "A Karakurt negotiator is sentenced.[[dojoh]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Weldco-Beales Manufacturing, Alberta",
+   "Reported early 2022",
+   "Confirmed. The Edmonton company acknowledged a breach and said it did not believe data was taken but could not prove it either way.[[itwc]]",
+   "Karakurt listed it among its victims.[[itwc]]"
+  ],
+  [
+   "Tourisme Montréal, Quebec",
+   "December 2021",
+   "Confirmed. The agency reported a cyber incident and hired security experts.[[insbiz]]",
+   "Karakurt claimed it later that month. The agency’s statement, as reported, did not say how it was compromised.[[insbiz]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether it still operates.</b> Ransomware.live marks it inactive.[[rlive]] We found no official statement that it has shut down.",
+  "<b>Whether it ever locked files.</b> The 2022 US advisory said victims had reported no encryption,[[cisa]] while the wider organization used ransom notes under several brand names.[[dojopa]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Victim notices",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "cisa": [
+   "FBI, CISA, US Treasury and FinCEN",
+   "Karakurt Data Extortion Group (PDF)",
+   "June 1, 2022",
+   "Government",
+   "https://ic3.gov/CSA/2023/231212.pdf"
+  ],
+  "dojopa": [
+   "US Department of Justice",
+   "Member of Prolific Russian Ransomware Group Sentenced to Prison",
+   "May 4, 2026",
+   "Government",
+   "https://www.justice.gov/opa/pr/member-prolific-russian-ransomware-group-sentenced-prison"
+  ],
+  "dojoh": [
+   "US Attorney’s Office, Southern District of Ohio",
+   "Global ransomware group negotiator involved in $56 million in cyberattacks sentenced to 8.5 years",
+   "May 4, 2026",
+   "Government",
+   "https://www.justice.gov/usao-sdoh/pr/global-ransomware-group-negotiator-involved-56-million-cyberattacks-sentenced-85-years"
+  ],
+  "arctic": [
+   "Arctic Wolf",
+   "The Karakurt Web: Threat Intel and Blockchain Analysis Reveals Extension of Conti Business Model",
+   "April 15, 2022",
+   "Research firm",
+   "https://arcticwolf.com/resources/blog/karakurt-web/"
+  ],
+  "insbiz": [
+   "Insurance Business Canada",
+   "New hacking group Karakurt attacks six Canadian organizations",
+   "January 10, 2022",
+   "News report",
+   "https://insurancebusinessmag.com/ca/news/cyber/new-hacking-group-karakurt-attacks-six-canadian-organizations-321491.aspx"
+  ],
+  "itwc": [
+   "IT World Canada",
+   "Canadian heavy equipment maker confirms cyber attack by Karakurt",
+   "2022",
+   "News report",
+   "https://www.itworldcanada.com/article/canadian-heavy-equipment-maker-confirms-cyber-attack-by-karakurt/469984"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Karakurt: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/karakurt"
+  ]
+ }
+}

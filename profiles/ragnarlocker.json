@@ -1,0 +1,152 @@
+{
+ "group": "Ragnarlocker",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Ransomware group, taken down by police",
+ "lede": "Ragnar Locker stole data, locked systems and demanded payment. Police took down its servers and leak site in October 2023.[[euro]][[bleep]]",
+ "facts": [
+  [
+   "First seen",
+   "December 2019[[thn]]; known to the FBI from April 2020[[fbi]]"
+  ],
+  [
+   "Also called",
+   "Ragnar Locker, RagnarLocker[[fbi]]"
+  ],
+  [
+   "Likely base",
+   "Not established"
+  ],
+  [
+   "Status",
+   "Taken down in October 2023[[euro]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It demanded payment to unlock files and keep stolen data private[[thn]]"
+  ]
+ ],
+ "statep": [
+  "The FBI found that the ransomware stops running on computers set to Russian, Ukrainian, Belarusian and several other languages of former Soviet countries.[[fbi]] That is a clue about who it avoids, not proof of where it is based or of any state link."
+ ],
+ "findings": [
+  [
+   "What did it want?",
+   "Money",
+   "It used double extortion: one demand to unlock files, backed by the threat to publish stolen data.[[thn]]",
+   2
+  ],
+  [
+   "How did it hide?",
+   "It ran inside its own virtual computer",
+   "The FBI said attackers installed a custom Windows XP virtual machine on the victim’s system to run the ransomware.[[fbi]]",
+   4
+  ],
+  [
+   "Who did it go after?",
+   "Companies and critical infrastructure",
+   "By January 2022 the FBI had identified at least 52 affected organizations across 10 critical infrastructure sectors.[[fbi]] Police cite 168 international companies since 2020.[[euro]]",
+   4
+  ],
+  [
+   "Was it rented to other criminals?",
+   "Reportedly not",
+   "BleepingComputer reported that it was semi-private and worked with outside penetration testers instead of running an open affiliate program.[[bleep]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "Yes, a suspected developer and others",
+   "The main suspected developer was brought before magistrates in Paris in October 2023. Six suspects in all were heard in four countries.[[euro]]",
+   4
+  ]
+ ],
+ "events": [
+  [
+   "December 2019",
+   "The group emerges.[[thn]]"
+  ],
+  [
+   "September 2021",
+   "Police arrest two suspects in Ukraine.[[euro]]"
+  ],
+  [
+   "March 2022",
+   "The FBI publishes technical warning signs.[[fbi]]"
+  ],
+  [
+   "October 2022",
+   "Police arrest one suspect in Canada.[[euro]]"
+  ],
+  [
+   "October 2023",
+   "An action led by France, with Eurojust and Europol, takes down nine servers in the Netherlands, Germany and Sweden and seizes cryptocurrency.[[euro]]"
+  ]
+ ],
+ "unknown": [
+  "<b>What the arrest in Canada was about.</b> Eurojust mentions it in its account of the case but does not say which ransomware the suspect was linked to.[[euro]]",
+  "<b>Outcome of the court cases.</b> We found no report of a trial result for the suspected developer.",
+  "<b>The Canadian claims.</b> Our searches did not turn up a public notice from the organizations we looked up. A listing is a claim, not proof of an attack."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers",
+  "Victims’ own notices"
+ ],
+ "sources": {
+  "euro": [
+   "Eurojust",
+   "Major international operation against Ragnar Locker ransomware group",
+   "October 20, 2023",
+   "Government",
+   "https://www.eurojust.europa.eu/news/major-international-operation-against-ragnar-locker-ransomware-group-eurojust-support"
+  ],
+  "fbi": [
+   "FBI",
+   "FLASH: RagnarLocker Ransomware Indicators of Compromise (PDF)",
+   "March 7, 2022",
+   "Government",
+   "https://ic3.gov/CSA/2022/220307.pdf"
+  ],
+  "bleep": [
+   "BleepingComputer",
+   "Police arrest Ragnar Locker ransomware developer in France",
+   "October 2023",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/police-arrests-ragnar-locker-ransomware-developer-in-france/"
+  ],
+  "thn": [
+   "The Hacker News",
+   "Europol Dismantles Ragnar Locker Ransomware Infrastructure, Nabs Key Developer",
+   "October 2023",
+   "News report",
+   "https://thehackernews.com/2023/10/europol-dismantles-ragnar-locker.html"
+  ]
+ }
+}

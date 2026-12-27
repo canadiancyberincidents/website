@@ -1,0 +1,182 @@
+{
+ "group": "Anubis",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Ransomware-for-rent group that can also destroy files",
+ "lede": "A criminal service active since December 2024. Besides stealing and encrypting data, its software has an option that wipes file contents so they cannot be recovered.[[trend]]",
+ "facts": [
+  [
+   "First seen",
+   "December 2024[[trend]]"
+  ],
+  [
+   "Also called",
+   "Its early software was called Sphinx[[trend]]"
+  ],
+  [
+   "Likely base",
+   "Not known; its representatives have posted in Russian[[trend]]"
+  ],
+  [
+   "Common ways in",
+   "VPN logins, the CitrixBleed 2 flaw, phishing[[arctic]][[trend]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Affiliate programs with negotiable revenue shares[[trend]]"
+  ]
+ ],
+ "statep": [
+  "Posting in Russian on criminal forums does not show a government tie, and the research we read reports none.[[trend]]"
+ ],
+ "findings": [
+  [
+   "What makes it unusual?",
+   "A built-in file wiper",
+   "In Trend Micro’s test, wiped files stayed listed but were emptied to zero bytes.[[trend]]",
+   3
+  ],
+  [
+   "How does it make money?",
+   "Several affiliate programs",
+   "Trend Micro describes ransomware, data-extortion and access-selling programs.[[trend]]",
+   3
+  ],
+  [
+   "How does it get in?",
+   "Stolen logins, unpatched Citrix, phishing",
+   "Arctic Wolf saw valid VPN accounts and CitrixBleed 2 (CVE-2025-5777) used in 2026.[[arctic]] Trend Micro had reported targeted phishing in 2025.[[trend]]",
+   3
+  ],
+  [
+   "What happens inside?",
+   "Remote-management tools, then data theft",
+   "Arctic Wolf reports legitimate remote tools, password theft, disabled defences, data copied out with cloud-transfer tools and encryption of Windows and Linux systems.[[arctic]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Healthcare leads its listings",
+   "Followed by professional services and manufacturing. These are the group’s own claims.[[rlive]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "December 2024",
+   "Anubis appears, with software first built as Sphinx.[[trend]]"
+  ],
+  [
+   "February 2025",
+   "It advertises a new set of affiliate programs.[[trend]]"
+  ],
+  [
+   "June 2025",
+   "Trend Micro reports the wiper.[[trend]]"
+  ],
+  [
+   "June 2026",
+   "Arctic Wolf details intrusions by several affiliates.[[arctic]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Markham Stouffville Hospital, Ontario",
+   "December 2025",
+   "Disputed. Oak Valley Health said the hospital and its foundation were wrongly identified in online reports and that a partner organization was the actual target.[[mshf]]",
+   "Anubis listed the hospital.[[mclaim]] The notice names no group or partner.[[mshf]]"
+  ],
+  [
+   "Singing River Health System, United States",
+   "December 2025",
+   "Confirmed. The health system reported unauthorized access to patient files affecting 53,888 people.[[hipaa]]",
+   "Anubis claimed it. The report does not say the health system named a group.[[hipaa]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Same name, different things.</b> An Android banking trojan is also called Anubis. Nothing here is about it.",
+  "<b>How often the wiper is used.</b> The sources we read show what it can do, not how often victims have lost files that way.[[trend]]",
+  "<b>Who was actually hit in the Markham listing.</b> Oak Valley Health did not name the partner organization.[[mshf]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Victim notices",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "trend": [
+   "Trend Micro",
+   "Anubis: A Closer Look at an Emerging Ransomware",
+   "June 13, 2025",
+   "Research firm",
+   "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/anubis-a-closer-look-at-an-emerging-ransomware"
+  ],
+  "arctic": [
+   "Arctic Wolf",
+   "From CitrixBleed 2 to Cloudflared: The Tools and Techniques Behind Anubis Ransomware Attacks",
+   "June 30, 2026",
+   "Research firm",
+   "https://arcticwolf.com/?p=133342"
+  ],
+  "mshf": [
+   "Markham Stouffville Hospital Foundation",
+   "Cyber security incident",
+   "December 17, 2025",
+   "Victim’s notice",
+   "https://www.mshf.on.ca/news-releases/cyber-security-incident"
+  ],
+  "mclaim": [
+   "Ransomware.live",
+   "Listing for Markham Stouffville Hospital",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/TWFya2hhbSBTdG91ZmZ2aWxsZSBIb3NwaXRhbEBhbnViaXM"
+  ],
+  "hipaa": [
+   "HIPAA Journal",
+   "Singing River Health System: 54K individuals affected by December cyberattack",
+   "June 3, 2026",
+   "News report",
+   "https://www.hipaajournal.com/singing-river-health-system-54k-individuals-affected-by-december-cyberattack/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Anubis: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/anubis"
+  ]
+ }
+}

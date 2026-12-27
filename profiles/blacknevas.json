@@ -1,0 +1,142 @@
+{
+ "group": "Blacknevas",
+ "reviewed": "2026-12-27",
+ "level": "Limited information",
+ "kind": "Ransomware group",
+ "lede": "A criminal group, also written BlackNevas, that encrypts files and threatens to leak stolen data.[[asec]] It is described as a variation of the older Trigona ransomware.[[s1]]",
+ "facts": [
+  [
+   "First seen",
+   "November 2024[[asec]][[s1]]"
+  ],
+  [
+   "Also called",
+   "“Trial Recovery,” after its file names[[s1]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not confirmed; phishing and known flaws are named[[s1]]"
+  ]
+ ],
+ "stateh": "State ties: none found in the sources we read",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Demands payment under threat of leaking data[[asec]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not proof that there is no link."
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not known",
+   "The research we read gives no location.[[asec]][[s1]]",
+   0
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "Its ransom note gives seven days and threatens to leak or auction data.[[asec]]",
+   3
+  ],
+  [
+   "Is it linked to an older group?",
+   "To Trigona, by its code family",
+   "SentinelOne calls it a derivative of the Trigona ransomware.[[s1]] That concerns the software and does not show the same people run both.",
+   3
+  ],
+  [
+   "Does it rent out its tools?",
+   "Not officially",
+   "AhnLab says it does not openly run a ransomware-for-rent program.[[asec]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Businesses and critical infrastructure",
+   "AhnLab saw targets in Asia, North America and Europe, about half of them in Asia-Pacific.[[asec]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "November 2024",
+   "First observed.[[s1]]"
+  ],
+  [
+   "April 2025",
+   "SentinelOne reports versions for Windows, Linux, network storage and VMware ESXi.[[s1]]"
+  ],
+  [
+   "September 2025",
+   "AhnLab publishes an analysis of its encryption and ransom note.[[asec]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Its partners.</b> The group claimed partnerships with several other leak sites to publish data.[[s1]] We found no independent confirmation of this.",
+  "<b>How it gets in.</b> SentinelOne names targeted phishing and known software flaws,[[s1]] but we found no incident investigation that confirms how it gets into networks.",
+  "<b>When it began.</b> Researchers date it to November 2024,[[asec]] while one tracker attributes an earlier victim date to it.[[rlive]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "asec": [
+   "AhnLab (ASEC)",
+   "Trigona Rebranding Suspicions and Global Threats, and BlackNevas Ransomware Analysis",
+   "September 10, 2025",
+   "Research firm",
+   "https://asec.ahnlab.com/en/90080/"
+  ],
+  "s1": [
+   "SentinelOne",
+   "BlackNevas Ransomware: analysis, detection and mitigation",
+   "April 30, 2025",
+   "Research firm",
+   "https://www.sentinelone.com/anthology/blacknevas/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "BlackNevas: group profile",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/blacknevas"
+  ]
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "group": "Termite",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Ransomware and data-theft group",
+ "lede": "A criminal group that emerged in late 2024 and is best known for claiming the attack on supply-chain software firm Blue Yonder.[[bleep]] Researchers say its software is a reworked version of the leaked Babuk ransomware.[[cyble]]",
+ "facts": [
+  [
+   "First seen",
+   "Mid-October 2024[[bleep]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Flaws in Cleo file-transfer software have been linked to it[[splunk]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Ransom note and data-leak extortion[[cyble]][[bleep]]"
+  ]
+ ],
+ "statep": [
+  "The research and news reports we read do not tie Termite to any government.[[cyble]][[bleep]]"
+ ],
+ "findings": [
+  [
+   "What does its software do?",
+   "Encrypts files and blocks easy recovery",
+   "It adds a .termite extension, deletes Windows shadow copies, stops backup services and can spread across network shares.[[cyble]]",
+   3
+  ],
+  [
+   "Is it linked to older malware?",
+   "It reuses Babuk code",
+   "Cyble calls it essentially a rebranding of Babuk.[[cyble]] Reused leaked code does not show the same people are behind it.",
+   3
+  ],
+  [
+   "Does it also steal data?",
+   "Yes",
+   "In the Genea case, a court order described about 940 GB taken.[[tcleak]]",
+   2
+  ],
+  [
+   "How does it get in?",
+   "Cleo software flaws are one reported route",
+   "Splunk says researchers linked Termite to a surge in attacks on Cleo software (CVE-2024-50623).[[splunk]] MalBeacon researchers saw another crew, Velvet Tempest, using infrastructure tied to Termite, but no Termite ransomware was deployed in what they watched.[[clickfix]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "October 2024",
+   "The group emerges.[[bleep]]"
+  ],
+  [
+   "November 2024",
+   "Blue Yonder is breached, disrupting customers including Starbucks.[[bleep]]"
+  ],
+  [
+   "February 2025",
+   "Australian fertility provider Genea reports an intrusion; patient data is later published.[[genea]][[tcleak]]"
+  ],
+  [
+   "March 2026",
+   "Researchers report an intrusion by another crew using infrastructure linked to Termite.[[clickfix]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Conseil scolaire Viamonde, Ontario",
+   "October 2024",
+   "Confirmed. The French-language school board reported that personal information of staff and students was stolen.[[viamonde]]",
+   "Termite listed the board in November.[[vclaim]] The board’s notice names no group.[[viamonde]]"
+  ],
+  [
+   "Blue Yonder, United States",
+   "November 2024",
+   "Confirmed. The company reported a ransomware-related outage and said it was investigating a claim that data was taken.[[bleep]]",
+   "Termite claimed it and about 680 GB of files.[[bleep]]"
+  ],
+  [
+   "Genea, Australia",
+   "February 2025",
+   "Confirmed. The company said data taken from its systems had been published.[[tcleak]]",
+   "Termite listed the company on its leak site.[[tcleak]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Who runs it and from where.</b> No source we read says.",
+  "<b>How it usually gets in.</b> The reports cover particular cases, not every attack.[[splunk]][[clickfix]]",
+  "<b>Names.</b> Termite here is the ransomware group, not the insect-named tools or other malware that may share the word."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Victim notices",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "cyble": [
+   "Cyble",
+   "New “Termite” Ransomware Hits Blue Yonder: A Technical Look",
+   "December 6, 2024",
+   "Research firm",
+   "https://cyble.com/blog/technical-look-at-termite-ransomware-blue-yonder/"
+  ],
+  "splunk": [
+   "Splunk",
+   "Breaking Down Termite Ransomware: Infection Methods and Detections",
+   "May 15, 2025",
+   "Research firm",
+   "https://www.splunk.com/en_us/blog/security/termite-ransomware-analysis.html"
+  ],
+  "bleep": [
+   "BleepingComputer",
+   "Blue Yonder SaaS giant breached by Termite ransomware gang",
+   "December 6, 2024",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/blue-yonder-saas-giant-breached-by-termite-ransomware-gang/"
+  ],
+  "clickfix": [
+   "BleepingComputer",
+   "Termite ransomware breaches linked to ClickFix CastleRAT attacks",
+   "March 7, 2026",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/termite-ransomware-breaches-linked-to-clickfix-castlerat-attacks/?web_view=true"
+  ],
+  "genea": [
+   "TechCrunch",
+   "Australian IVF giant Genea confirms hackers accessed data during cyberattack",
+   "February 19, 2025",
+   "News report",
+   "https://techcrunch.com/2025/02/19/australian-ivf-giant-genea-confirms-hackers-accessed-data-during-cyberattack"
+  ],
+  "tcleak": [
+   "TechCrunch",
+   "Hackers publish sensitive patient data allegedly stolen from Australian IVF provider Genea",
+   "February 26, 2025",
+   "News report",
+   "https://techcrunch.com/2025/02/26/hackers-publish-sensitive-patient-data-allegedly-stolen-from-australian-ivf-provider-genea"
+  ],
+  "viamonde": [
+   "Conseil scolaire Viamonde",
+   "Cyberincident",
+   "Updated December 18, 2024",
+   "Victim’s notice",
+   "https://csviamonde.ca/cyberincident"
+  ],
+  "vclaim": [
+   "Ransomware.live",
+   "Listing for Conseil scolaire Viamonde",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/Q29uc2VpbCBzY29sYWlyZSBWaWFtb25kZUB0ZXJtaXRl"
+  ]
+ }
+}

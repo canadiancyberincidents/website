@@ -1,0 +1,141 @@
+{
+ "group": "Direwolf",
+ "reviewed": "2026-12-27",
+ "level": "Some public research",
+ "kind": "Ransomware group",
+ "lede": "A criminal group, usually written Dire Wolf, that steals data, encrypts systems and threatens to publish what it took. It appeared in 2025.[[lb]][[csasg]]",
+ "facts": [
+  [
+   "First seen",
+   "May 2025[[lb]][[csasg]]"
+  ],
+  [
+   "Likely base",
+   "Not known[[barracuda]]"
+  ],
+  [
+   "Common ways in",
+   "No standard method established[[barracuda]]"
+  ],
+  [
+   "Most-hit industries",
+   "Manufacturing and technology, early on[[csasg]]"
+  ]
+ ],
+ "stateh": "State ties: none found in the sources we read",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Double extortion for payment[[csasg]][[barracuda]]"
+  ]
+ ],
+ "statep": [
+  "Barracuda found no evidence of state sponsorship or hacktivism.[[barracuda]] The group says it is financially motivated and takes no political side, which is its own claim.[[lb]]"
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not known",
+   "The group has claimed to be in New York, which LevelBlue researchers did not find credible.[[lb]]",
+   3
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "It gives victims about a month to pay before releasing data. One demand seen was about US$500,000.[[lb]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Yes",
+   "It encrypts files, adds a “.direwolf” ending, and deletes backup copies Windows keeps.[[lb]][[barracuda]]",
+   3
+  ],
+  [
+   "How does it get in?",
+   "Not established",
+   "In the one detailed case, IT administrators had run tampered cracked software, and cached administrator passwords were exposed. That may not be typical.[[barracuda]]",
+   3
+  ],
+  [
+   "Is it a rebrand of another group?",
+   "No link established",
+   "",
+   0
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "May 2025",
+   "First observed.[[lb]]"
+  ],
+  [
+   "August 2025",
+   "Singapore’s Cyber Security Agency issues an alert.[[csasg]]"
+  ],
+  [
+   "November 2026",
+   "Barracuda reports the group is still active.[[barracuda]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Who is behind it.</b> Its operators have not been publicly identified.[[barracuda]]",
+  "<b>How many claims are real.</b> Barracuda reported in November 2026 that only a small share of listed organizations had been verified through public sources.[[barracuda]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "lb": [
+   "LevelBlue SpiderLabs",
+   "Dire Wolf Strikes: New Ransomware Group Targeting Global Sectors",
+   "June 24, 2025",
+   "Research firm",
+   "https://levelblue.com/blogs/spiderlabs-blog/dire-wolf-strikes-new-ransomware-group-targeting-global-sectors"
+  ],
+  "csasg": [
+   "Cyber Security Agency of Singapore",
+   "Ongoing Dire Wolf Ransomware Campaign",
+   "August 18, 2025",
+   "Government",
+   "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2025-082/"
+  ],
+  "barracuda": [
+   "Barracuda",
+   "Dire Wolf ransomware: An apex predator stalking your data",
+   "November 10, 2026",
+   "Research firm",
+   "https://blog.barracuda.com/2026/11/10/dire-wolf-ransomware--the-apex-predator-stalking-your-data"
+  ]
+ }
+}

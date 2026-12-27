@@ -1,0 +1,219 @@
+{
+ "group": "Avoslocker",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Ransomware-for-rent group, no longer seen",
+ "lede": "A criminal operation that rented its ransomware to partners, who stole data, locked systems and demanded payment.[[csa]] One security firm reports it was active until May 2023 and that its sites have since gone offline.[[zscaler]]",
+ "facts": [
+  [
+   "First seen",
+   "Mid-2021[[zscaler]]"
+  ],
+  [
+   "Also called",
+   "Avos, AvosLocker[[rlive]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Flaws in internet-facing servers, and stolen remote-access logins[[zscaler]]"
+  ],
+  [
+   "Status",
+   "Leak site down since July 2023[[zscaler]]"
+  ]
+ ],
+ "stateh": "State ties: none found",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "The FBI and CISA describe data-theft extortion for ransom[[csa]]"
+  ]
+ ],
+ "statep": [
+  "We found no government or research statement linking AvosLocker to a state."
+ ],
+ "findings": [
+  [
+   "What does it want?",
+   "Money",
+   "It stole data and threatened to publish it, as well as encrypting files.[[csa]]",
+   4
+  ],
+  [
+   "How did it make money?",
+   "Renting out its ransomware",
+   "The FBI and CISA describe it as ransomware-as-a-service run through affiliates.[[csa]]",
+   4
+  ],
+  [
+   "Did it target Canada?",
+   "Canadian victims were listed",
+   "Reporting on a March 2022 FBI and Treasury advisory says Canada was among the countries of victims named on the leak site.[[bis]] Zscaler counted Canada second after the United States, at about 9%.[[zscaler]]",
+   3
+  ],
+  [
+   "How did it pressure victims?",
+   "Calls and attacks on websites",
+   "The same advisory reporting says staff sometimes phoned victims, and in some cases threatened or launched denial-of-service floods.[[bis]]",
+   2
+  ],
+  [
+   "Is it still active?",
+   "Not seen since 2023",
+   "Zscaler saw no new samples of one of its backdoor tools after August 2023.[[zscaler]] We found no statement explaining why it stopped.",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Do we know every remote-access tool running on our network?",
+   "Affiliates used ordinary tools such as AnyDesk, Splashtop and Atera as back doors.[[csa]]"
+  ],
+  [
+   "Are public-facing servers patched quickly?",
+   "Intrusions used flaws including ProxyShell in Microsoft Exchange and one in Zoho ManageEngine.[[zscaler]]"
+  ],
+  [
+   "Would we notice a server restarting in Safe Mode?",
+   "Trend Micro saw a script set Safe Mode so that security products would not load.[[trend]]"
+  ],
+  [
+   "Is large outbound file copying monitored?",
+   "Affiliates used FileZilla and Rclone to take data.[[csa]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed in the FBI and CISA advisory updated October 2023. The Safe Mode and driver details come from Trend Micro. Affiliates worked differently.",
+ "tech": [
+  [
+   "Getting in",
+   "T1133",
+   "External Remote Services",
+   "Remote administration tools used as back doors.[[csa]]"
+  ],
+  [
+   "Taking control",
+   "T1059.001, T1047",
+   "PowerShell, Windows Management Instrumentation",
+   "Scripts and built-in Windows tools used to spread and disable antivirus.[[csa]]"
+  ],
+  [
+   "Taking control",
+   "T1505.003, T1555",
+   "Web Shell, Credentials from Password Stores",
+   "Web shells for access; LaZagne and Mimikatz for passwords.[[csa]]"
+  ],
+  [
+   "Taking control",
+   "T1572",
+   "Protocol Tunneling",
+   "Ligolo and Chisel used for hidden connections.[[csa]]"
+  ],
+  [
+   "Avoiding detection",
+   "Not listed",
+   "Safe Mode and a vulnerable driver",
+   "A legitimate Avast driver was abused to shut down security software, and Safe Mode was used.[[trend]]"
+  ]
+ ],
+ "events": [
+  [
+   "Mid-2021",
+   "AvosLocker comes to prominence.[[zscaler]]"
+  ],
+  [
+   "March 2022",
+   "US agencies publish a first advisory.[[bis]]"
+  ],
+  [
+   "May 2022",
+   "Trend Micro reports a variant that disables antivirus through a driver.[[trend]]"
+  ],
+  [
+   "October 2023",
+   "The FBI and CISA update their advisory.[[csa]]"
+  ],
+  [
+   "2023",
+   "Activity ends and the group’s sites go offline.[[zscaler]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Why it stopped.</b> Zscaler records the sites going offline in July and August 2023 but we found no announcement or police action.[[zscaler]]",
+  "<b>Which Canadian listings were real attacks.</b> We did not find a victim notice tying an incident to AvosLocker."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers",
+  "Victims’ own notices"
+ ],
+ "sources": {
+  "csa": [
+   "FBI and CISA",
+   "#StopRansomware: AvosLocker Ransomware (Update) (PDF)",
+   "October 11, 2023",
+   "Government",
+   "https://ic3.gov/CSA/2023/231011.pdf"
+  ],
+  "bis": [
+   "BankInfoSecurity",
+   "Ransomware alert: AvosLocker hits critical infrastructure",
+   "March 21, 2022",
+   "News report",
+   "https://www.bankinfosecurity.com/ransomware-alert-avoslocker-hits-critical-infrastructure-a-18763"
+  ],
+  "zscaler": [
+   "Zscaler",
+   "Retrospective: AvosLocker",
+   "Checked December 27, 2026",
+   "Research firm",
+   "https://www.zscaler.com/blogs/security-research/retrospective-avoslocker"
+  ],
+  "trend": [
+   "Trend Micro",
+   "AvosLocker variant abuses driver file to disable antivirus, scans for Log4Shell",
+   "May 2, 2022",
+   "Research firm",
+   "https://www.trendmicro.com/en_us/research/22/e/avoslocker-ransomware-variant-abuses-driver-file-to-disable-anti-Virus-scans-log4shell.html"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "AvosLocker: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/avoslocker"
+  ]
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "group": "Ciphbit",
+ "reviewed": "2026-12-27",
+ "level": "Very little known",
+ "thin": true,
+ "kind": "Ransomware and data-leak group",
+ "lede": "Little has been published about CiphBit. Leak-site trackers describe a group that steals data, encrypts files and threatens to publish what it took.[[rlook]][[rlive]]",
+ "facts": [
+  [
+   "First seen",
+   "April 2023[[rlook]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not established"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Double extortion, as trackers describe it[[rlook]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "What does it do?",
+   "Encrypts and threatens to leak",
+   "Trackers describe double extortion through a leak site.[[rlook]][[rlive]]",
+   2
+  ],
+  [
+   "Is it rented to affiliates?",
+   "Reported, not shown",
+   "Ransomware.live calls it a ransomware service.[[rlive]] We found no security firm’s research showing how affiliates work.",
+   2
+  ],
+  [
+   "Who does it go after?",
+   "Professional services and manufacturing lead",
+   "Its listings are mostly in North America and Europe. These are claims.[[rlive]]",
+   2
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "Druva notes the operator has not been publicly attributed.[[druva]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Technical details.</b> Druva says the file extension, encryption method and ransom note have not been publicly reported.[[druva]]",
+  "<b>Whether its claims are accurate.</b> Our searches did not turn up a victim publicly confirming an attack by CiphBit."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Victim notices",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "rlook": [
+   "RansomLook",
+   "Ciphbit",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomlook.io/group/ciphbit"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Ciphbit: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/ciphbit"
+  ],
+  "druva": [
+   "Druva",
+   "Ciphbit Ransomware",
+   "Checked December 27, 2026",
+   "Security vendor page",
+   "https://www.druva.com/reconx-labs/knowledge-base/ciphbit"
+  ]
+ }
+}

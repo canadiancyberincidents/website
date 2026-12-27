@@ -1,0 +1,203 @@
+{
+ "group": "Cuba",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Ransomware group, unconnected to the country",
+ "lede": "Cuba is the name of a criminal ransomware operation. US agencies say there is no indication it has any connection to the Republic of Cuba.[[csa]]",
+ "facts": [
+  [
+   "First seen",
+   "The ransomware surfaced in December 2019[[unit42]]"
+  ],
+  [
+   "Also called",
+   "Tropical Scorpius, UNC2596[[unit42]]"
+  ],
+  [
+   "Likely base",
+   "Not established. Some members may speak Russian, Kaspersky says.[[kasp]]"
+  ],
+  [
+   "Ways in",
+   "Software flaws, phishing, stolen passwords, remote desktop[[csa]]"
+  ]
+ ],
+ "stateh": "State ties: none reported, despite the name",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "US agencies report ransom demands and payments[[csa]]"
+  ]
+ ],
+ "statep": [
+  "The FBI and CISA say there is no indication that Cuba ransomware actors have any connection or affiliation with the Republic of Cuba.[[csa]]",
+  "Kaspersky found Russian words in file paths left in two of the group’s tools, which suggests some members may speak Russian.[[kasp]] A language clue is not a state link."
+ ],
+ "findings": [
+  [
+   "What does it want?",
+   "Money",
+   "As of August 2022 the FBI had counted 101 compromised organizations, US$145 million demanded and US$60 million received.[[csa]]",
+   4
+  ],
+  [
+   "How does it make money?",
+   "It steals data and locks systems",
+   "It uses double extortion with a leak site.[[unit42]] Kaspersky describes it as ransomware-as-a-service, with partners taking a share.[[kasp]]",
+   3
+  ],
+  [
+   "Is it linked to other groups?",
+   "Possibly to RomCom and Industrial Spy",
+   "US agencies cite outside research suggesting a link, including use of a backdoor called RomCom and of the Industrial Spy market to sell stolen data.[[csa]]",
+   4
+  ],
+  [
+   "Who does it go after?",
+   "Many industries, often in the US",
+   "Kaspersky says most victims are in the United States, Canada and Europe.[[kasp]] Of the organizations the FBI counted, 65 were American and 36 were not.[[csa]]",
+   4
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers from the FBI and CISA advisory of December 2022. Some details come from Unit 42. Different attackers work differently, so no single attack will show every row.",
+ "tech": [
+  [
+   "Getting in",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Known flaws in commercial software.[[csa]] Unit 42 saw the Microsoft Exchange flaws known as ProxyShell and ProxyLogon.[[unit42]]"
+  ],
+  [
+   "Getting in",
+   "T1566, T1078",
+   "Phishing, Valid Accounts",
+   "Phishing emails and stolen credentials.[[csa]]"
+  ],
+  [
+   "Taking control",
+   "T1558.003, T1003.001",
+   "Kerberoasting, LSASS Memory",
+   "Passwords and login tickets harvested from the network.[[csa]][[unit42]]"
+  ],
+  [
+   "Taking control",
+   "T1068",
+   "Exploitation for Privilege Escalation",
+   "Flaws used to gain higher rights, including CVE-2022-24521 in Windows.[[unit42]]"
+  ],
+  [
+   "Avoiding detection",
+   "T1562.001",
+   "Impair Defenses: Disable or Modify Tools",
+   "A malicious driver used to shut down security software.[[unit42]]"
+  ],
+  [
+   "Moving around",
+   "T1563.002",
+   "RDP Hijacking",
+   "Remote desktop sessions taken over.[[csa]]"
+  ]
+ ],
+ "events": [
+  [
+   "December 2019",
+   "The ransomware surfaces.[[unit42]]"
+  ],
+  [
+   "May 2022",
+   "Unit 42 begins tracking a new campaign with new tools, including the RomCom backdoor.[[unit42]]"
+  ],
+  [
+   "December 2022",
+   "The FBI and CISA publish a joint warning.[[csa]]"
+  ],
+  [
+   "September 2023",
+   "Kaspersky reports updated malware and tools.[[kasp]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Town of Halton Hills, Ontario",
+   "March 2022",
+   "Confirmed. The Town shut down systems after a cyber incident and later notified people whose sensitive information may have been affected. It said it did not believe it was specifically targeted.[[insauga]]",
+   "This site records a claim by Cuba. The news report we read names no group.[[insauga]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether it is still operating.</b> We found no police action or announced shutdown. Ransomware.live’s newest listing is from early 2024.[[rlive]]",
+  "<b>The other Canadian claims.</b> Our searches did not turn up a public notice from Squamish Nation or Regulvar about the claims naming them. A listing is a claim, not proof of an attack.",
+  "<b>Who is in charge.</b> No member has been publicly identified in what we read."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers",
+  "Victims’ own notices"
+ ],
+ "sources": {
+  "csa": [
+   "FBI and CISA",
+   "#StopRansomware: Cuba Ransomware, AA22-335A (PDF)",
+   "December 1, 2022; updated December 12, 2022",
+   "Government",
+   "https://ic3.gov/CSA/2022/221201-2.pdf"
+  ],
+  "unit42": [
+   "Palo Alto Networks Unit 42",
+   "Novel News on Cuba Ransomware: Greetings From Tropical Scorpius",
+   "August 2022",
+   "Research firm",
+   "https://unit42.paloaltonetworks.com/cuba-ransomware-tropical-scorpius/"
+  ],
+  "kasp": [
+   "Kaspersky (Securelist)",
+   "Kaspersky crimeware report: Cuba ransomware",
+   "September 11, 2023",
+   "Research firm",
+   "https://securelist.com/cuba-ransomware/110533/"
+  ],
+  "insauga": [
+   "insauga",
+   "Town of Halton Hills still dealing with aftermath of cybersecurity incident",
+   "August 19, 2022",
+   "News report",
+   "https://www.insauga.com/town-of-halton-hills-still-dealing-with-aftermath-of-cybersecurity-incident/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Cuba: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/cuba"
+  ]
+ }
+}

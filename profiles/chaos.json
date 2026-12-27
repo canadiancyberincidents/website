@@ -1,0 +1,262 @@
+{
+ "group": "Chaos",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Ransomware-for-rent group, earlier Royal and BlackSuit",
+ "lede": "A criminal group that steals data, locks systems and demands payment. German investigators believe it is the group that earlier ran Royal and BlackSuit.[[polde]] It is not the same thing as the older Chaos ransomware builder, a kit whose name it shares.[[talos]]",
+ "facts": [
+  [
+   "First seen",
+   "February or March 2025[[polde]][[talos]]"
+  ],
+  [
+   "Also called",
+   "Royal, then BlackSuit, before this name[[polde]]"
+  ],
+  [
+   "Likely base",
+   "Not stated by police"
+  ],
+  [
+   "Common ways in",
+   "Spam floods followed by phone calls from fake IT support[[talos]][[secaff]]"
+  ],
+  [
+   "Status",
+   "Sites seized and four suspects arrested in 2026; investigation open[[polde]][[record]]"
+  ]
+ ],
+ "stateh": "State ties: none found",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "German officials describe extortion for ransom[[polde]]"
+  ]
+ ],
+ "statep": [
+  "We found no government or research statement that a state runs, pays or uses Chaos.",
+  "Cisco Talos reported that the group said it would not work with targets in BRICS or CIS countries, a list that includes Russia.[[talos]] That is the group’s own rule and does not by itself show a state tie."
+ ],
+ "findings": [
+  [
+   "Is it Royal and BlackSuit again?",
+   "German investigators believe so",
+   "The police statement says Chaos is the same group.[[polde]] In 2025 Talos said, with moderate confidence, that it was a rebrand or run by former members.[[talos]] Nothing has been tested in court.",
+   4
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "Police say it steals and encrypts data, and may add pressure by targeting victims’ customers and partners or with denial-of-service attacks.[[polde]] Talos saw a demand of US$300,000 in one case.[[talos]]",
+   4
+  ],
+  [
+   "How big is it?",
+   "More than 670 victims under its names",
+   "German police link more than 670 victims worldwide to the group, with estimated losses of about US$370 million.[[polde]] The Record reports the count covers its various names.[[record]]",
+   4
+  ],
+  [
+   "Has anyone been caught?",
+   "Four suspects arrested",
+   "Ukrainian police arrested four suspects in November 2026.[[polde]] At least three others remain at large.[[record]] An arrest is not a conviction.",
+   4
+  ],
+  [
+   "Has money been seized?",
+   "Some bitcoin",
+   "US prosecutors filed to forfeit about 20 bitcoin that the FBI seized in April 2025, traced to an address allegedly tied to a Chaos member.[[usao]]",
+   4
+  ]
+ ],
+ "checks": [
+  [
+   "Would staff hang up on an unexpected “IT support” call?",
+   "Talos saw callers talk people into opening Microsoft Quick Assist, which gives remote control.[[talos]]"
+  ],
+  [
+   "Can staff install or run remote-access tools on their own?",
+   "News reporting on the police findings says the group posed as IT support to get passwords or have remote-access software installed.[[secaff]]"
+  ],
+  [
+   "Would we notice large uploads to cloud storage?",
+   "Talos observed data being taken to cloud storage before encryption.[[talos]]"
+  ],
+  [
+   "Are backups kept where network access cannot reach them?",
+   "The ransomware targets local drives and network storage, and blocks system recovery.[[talos]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed by Cisco Talos in July 2025. Different attacks vary, so no single one will show every row.",
+ "tech": [
+  [
+   "Getting in",
+   "T1598.004, T1078",
+   "Spearphishing Voice, Valid Accounts",
+   "Email spam, then a phone call leading the victim to open Quick Assist.[[talos]]"
+  ],
+  [
+   "Taking control",
+   "T1219, T1547.001",
+   "Remote Access Software, Registry Run Keys",
+   "Remote management tools and startup entries keep access.[[talos]]"
+  ],
+  [
+   "Avoiding detection",
+   "T1562.001",
+   "Impair Defenses: Disable or Modify Tools",
+   "Security software interfered with.[[talos]]"
+  ],
+  [
+   "Stealing data",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "Data copied out to cloud storage.[[talos]]"
+  ],
+  [
+   "Locking systems",
+   "T1486, T1490",
+   "Data Encrypted for Impact, Inhibit System Recovery",
+   "Files are encrypted with a .chaos extension and recovery is blocked.[[talos]]"
+  ]
+ ],
+ "events": [
+  [
+   "February 2025",
+   "Chaos appears.[[talos]]"
+  ],
+  [
+   "April 2025",
+   "The FBI in Dallas seizes about 20 bitcoin linked by investigators to a Chaos member.[[usao]]"
+  ],
+  [
+   "July 2025",
+   "Police disrupt BlackSuit, the group’s earlier name.[[record]]"
+  ],
+  [
+   "April 2026",
+   "German authorities seize some Chaos extortion sites.[[record]]"
+  ],
+  [
+   "November 2026",
+   "Four suspects are arrested in Ukraine and more sites are shut down.[[polde]][[record]]"
+  ],
+  [
+   "December 8, 2026",
+   "German police and prosecutors announce the operation.[[polde]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Air Creebec, Quebec",
+   "Disclosed November 2026",
+   "Confirmed. The airline reported an intrusion into administrative systems and said files were copied, possibly including information on employees and some passengers. Flights were not affected.[[aircreebec]]",
+   "Chaos listed the airline in July 2026 and claimed 70 GB.[[aclist]] The airline’s notice names no group.[[aircreebec]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether the takedown ends it.</b> At least three suspects are still at large and the investigation continues.[[record]]",
+  "<b>What the Sleeman Breweries listing refers to.</b> Chaos listed the Ontario brewer in July 2026 and claimed 420 GB.[[slist]] Sleeman’s notice of July 2026 describes a ransomware attack discovered in January, in which some personal information was accessed, and names no group.[[sleeman]] Its parent company reported suspected unauthorized access in June.[[sapporo]] We cannot tie the claim to either.",
+  "<b>Who the suspects are.</b> Authorities had not released their identities or nationalities.[[record]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers",
+  "Victims’ own notices"
+ ],
+ "sources": {
+  "polde": [
+   "Lower Saxony police and prosecutors",
+   "Joint press release on Operation Checkmate, in German (copy on meinestadt.de)",
+   "December 8, 2026",
+   "Government",
+   "https://aktuell.meinestadt.de/niedersachsen/polizeimeldungen/851722879"
+  ],
+  "talos": [
+   "Cisco Talos",
+   "Unmasking the new Chaos RaaS group attacks",
+   "July 24, 2025",
+   "Research firm",
+   "https://blog.talosintelligence.com/new-chaos-ransomware/"
+  ],
+  "record": [
+   "The Record",
+   "German police dismantle Chaos ransomware network, four arrested in Ukraine",
+   "December 2026",
+   "News report",
+   "https://therecord.media/germany-ransomware-blacksuit-chaos"
+  ],
+  "secaff": [
+   "Security Affairs",
+   "Operation Checkmate disrupts Chaos ransomware network linked to 670 victims",
+   "December 2026",
+   "News report",
+   "https://securityaffairs.com/205293/cyber-crime/operation-checkmate-disrupts-chaos-ransomware-network-linked-to-670-victims.html"
+  ],
+  "usao": [
+   "US Attorney’s Office, Northern District of Texas",
+   "Civil complaint seeking forfeiture of cryptocurrency",
+   "July 28, 2025",
+   "Government",
+   "https://www.justice.gov/usao-ndtx/pr/united-states-files-civil-complaint-northern-district-texas-seeking-forfeiture-over-17"
+  ],
+  "aircreebec": [
+   "Air Creebec",
+   "Air Creebec confirms cybersecurity intrusion affecting some of its administrative systems (Newswire)",
+   "November 4, 2026",
+   "Victim’s notice",
+   "https://www.newswire.ca/news-releases/air-creebec-confirms-cybersecurity-intrusion-affecting-some-of-its-administrative-systems-880065062.html"
+  ],
+  "aclist": [
+   "Ransomware.live",
+   "Listing for aircreebec.ca",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/YWlyY3JlZWJlYy5jYUBjaGFvcw"
+  ],
+  "slist": [
+   "Ransomware.live",
+   "Listing for sleemanbreweries.ca",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/c2xlZW1hbmJyZXdlcmllcy5jYUBjaGFvcw"
+  ],
+  "sleeman": [
+   "Sleeman Breweries",
+   "Notice of January cybersecurity incident",
+   "July 20, 2026",
+   "Victim’s notice",
+   "https://www.sleemanbreweries.ca/news-and-events/notice-of-january-cybersecurity-incident"
+  ],
+  "sapporo": [
+   "The Record",
+   "Japanese insurer, brewer, manufacturer and telecom disclose cyber breaches",
+   "July 1, 2026",
+   "News report",
+   "https://therecord.media/japan-cyber-breaches-aflac-sapporo-nidec-kddi"
+  ]
+ }
+}

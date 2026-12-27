@@ -1,0 +1,209 @@
+{
+ "group": "Quantum",
+ "reviewed": "2026-12-27",
+ "level": "Some public research",
+ "kind": "Ransomware group, later run by former Conti members",
+ "lede": "A criminal group that stole data, locked systems and demanded payment. It was a rebrand of an earlier ransomware, MountLocker.[[intel]] Researchers at AdvIntel reported that members of the Conti group took it over in 2022.[[callback]]",
+ "facts": [
+  [
+   "First seen",
+   "August or September 2021[[intel]][[callback]]"
+  ],
+  [
+   "Also called",
+   "Quantum Locker; earlier MountLocker, AstroLocker, XingLocker[[intel]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Malicious email attachments and phone-based phishing[[dfir]][[callback]]"
+  ],
+  [
+   "Status",
+   "A tracker dates its activity to 2021 and 2022[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none found",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Researchers report ransom demands from US$150,000 to millions[[intel]]"
+  ]
+ ],
+ "statep": [
+  "We found no government or research statement linking Quantum to a state."
+ ],
+ "findings": [
+  [
+   "What does it want?",
+   "Money",
+   "Intel 471 reported ransom demands from US$150,000 to several million.[[intel]]",
+   3
+  ],
+  [
+   "Is it new or a rebrand?",
+   "A rebrand of MountLocker",
+   "Intel 471 and reporting by BleepingComputer both say so.[[intel]][[callback]]",
+   3
+  ],
+  [
+   "Is it linked to Conti?",
+   "Researchers say yes",
+   "AdvIntel reported that a Conti team took over Quantum as Conti shut down in April 2022.[[callback]] This is a private firm’s assessment.",
+   3
+  ],
+  [
+   "How fast can it move?",
+   "Under four hours",
+   "In one case studied, encryption began 3 hours and 44 minutes after the first infection.[[dfir]]",
+   3
+  ],
+  [
+   "Does it steal data?",
+   "Yes, in later campaigns",
+   "Reporting on AdvIntel’s research says Quantum typically stole data and encrypted systems.[[callback]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Can staff open disk image (ISO) files from email?",
+   "One intrusion began when a user opened a shortcut inside an ISO file.[[dfir]]"
+  ],
+  [
+   "Do staff know that an email may ask them to phone a fake help line?",
+   "Quantum ran email campaigns that led people to call the attackers.[[callback]]"
+  ],
+  [
+   "Could we respond within a few hours, at any time of day?",
+   "One attack went from infection to encryption in under four hours.[[dfir]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers from The DFIR Report’s study of one intrusion, published April 2022.",
+ "tech": [
+  [
+   "Getting in",
+   "T1204",
+   "User Execution",
+   "A user ran a shortcut in an ISO file, which loaded the IcedID malware.[[dfir]]"
+  ],
+  [
+   "Taking control",
+   "T1055, T1003.001",
+   "Process Injection, LSASS Memory",
+   "Code hidden inside other programs; passwords taken from memory.[[dfir]]"
+  ],
+  [
+   "Taking control",
+   "T1021.002, T1047",
+   "SMB Admin Shares, Windows Management Instrumentation",
+   "Movement between computers.[[dfir]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Ransomware copied to each computer and run.[[dfir]]"
+  ]
+ ],
+ "events": [
+  [
+   "2021",
+   "Quantum appears as a rebrand of MountLocker.[[intel]]"
+  ],
+  [
+   "April 2022",
+   "Former Conti members take over the operation, AdvIntel reports.[[callback]] The DFIR Report publishes its fast-attack study.[[dfir]]"
+  ],
+  [
+   "June 2022",
+   "A phone-phishing campaign begins.[[callback]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Professional Finance Company, United States",
+   "February 2022",
+   "Confirmed. The accounts receivable firm said attackers accessed files and encrypted some systems, in an incident involving data from hundreds of healthcare organizations.[[pfc]]",
+   "The company did not name the ransomware. AdvIntel attributed it to Quantum.[[pfc]]"
+  ]
+ ],
+ "unknown": [
+  "<b>What became of it.</b> A tracker records no activity after 2022.[[rlive]] We found no official account of why.",
+  "<b>Which Canadian listings were real attacks.</b> We did not find a victim notice tying an incident to Quantum."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers",
+  "Victims’ own notices"
+ ],
+ "sources": {
+  "intel": [
+   "Intel 471",
+   "Quantum ransomware",
+   "May 10, 2022",
+   "Research firm",
+   "https://www.intel471.com/blog/quantum-ransomware"
+  ],
+  "callback": [
+   "BleepingComputer",
+   "Ransomware gangs move to “callback” social engineering attacks",
+   "August 10, 2022",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/ransomware-gangs-move-to-callback-social-engineering-attacks/"
+  ],
+  "dfir": [
+   "The DFIR Report",
+   "Quantum Ransomware",
+   "April 25, 2022",
+   "Research firm",
+   "https://thedfirreport.com/2022/04/25/quantum-ransomware/"
+  ],
+  "pfc": [
+   "BleepingComputer",
+   "Quantum ransomware attack affects 657 healthcare orgs",
+   "July 7, 2022",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/quantum-ransomware-attack-affects-657-healthcare-orgs/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Quantum: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/quantum"
+  ]
+ }
+}

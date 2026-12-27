@@ -1,0 +1,202 @@
+{
+ "group": "Blacklock",
+ "reviewed": "2026-12-27",
+ "level": "Fairly well documented",
+ "kind": "Ransomware-for-rent group, formerly El Dorado",
+ "lede": "A service that rented ransomware to other hackers. It began as El Dorado and took the BlackLock name around September 2024.[[asec]] In March 2025 researchers revealed they had got inside its systems, and a rival group defaced its leak site.[[register]]",
+ "facts": [
+  [
+   "First seen",
+   "March 2024, under the El Dorado name[[asec]]"
+  ],
+  [
+   "Also called",
+   "El Dorado[[asec]]"
+  ],
+  [
+   "Likely base",
+   "Not established; Russia or China suggested[[register]]"
+  ],
+  [
+   "Common ways to spread",
+   "Stolen password hashes and shared network folders[[helpnet]][[asec]]"
+  ],
+  [
+   "Status",
+   "Leak site breached and defaced in March 2025[[register]]"
+  ]
+ ],
+ "stateh": "State ties: none shown",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   "Its rules reportedly barred targeting BRICS and former Soviet (CIS) countries, which include Russia and China. That alone does not show protection.[[register]]"
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It stole data and threatened to publish it unless paid[[helpnet]]"
+  ]
+ ],
+ "statep": [
+  "The Register reported that BlackLock likely operated from Russia or China, citing forum posts in both languages, internet addresses in both countries and the countries it avoided.[[register]] Resecurity saw internet addresses in both countries but noted they could have been hidden behind proxies.[[rese]] Neither reported state direction."
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not established",
+   "Russia or China has been suggested, based on language and behaviour.[[register]]",
+   2
+  ],
+  [
+   "Is it the same as El Dorado?",
+   "Yes, researchers say",
+   "El Dorado rebranded as BlackLock around September 2024.[[asec]]",
+   3
+  ],
+  [
+   "How did it make money?",
+   "Ransomware for rent and data theft",
+   "It recruited affiliates and people selling network access, and threatened to publish stolen data.[[helpnet]]",
+   3
+  ],
+  [
+   "Who did it go after?",
+   "Organizations in many countries",
+   "Resecurity counted 46 victims as of February 10, 2025, with Canada among the countries.[[rese]] AhnLab found most confirmed victims in the United States.[[asec]]",
+   3
+  ],
+  [
+   "Does it live on?",
+   "Possibly as GLOBAL GROUP",
+   "A researcher at EclecticIQ found that the person who controls BlackLock promoted a new service called GLOBAL GROUP.[[thnglobal]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "We found no report of an arrest or charge.",
+   0
+  ]
+ ],
+ "tech": [
+  [
+   "Taking control",
+   "T1550.002",
+   "Pass the Hash",
+   "Stolen password hashes used to reach other machines.[[helpnet]]"
+  ],
+  [
+   "Stealing data",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "Rclone and MEGA cloud storage.[[thnflaw]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Code that can be built for Windows, Linux and VMware ESXi, though the ESXi option was not working in the sample AhnLab studied.[[asec]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Windows shadow copies, a built-in form of backup, are deleted.[[asec]]"
+  ]
+ ],
+ "technote": "The behaviour comes from the sources cited. The MITRE ATT&CK technique numbers are our own matching. Partners may work differently.",
+ "events": [
+  [
+   "March 2024",
+   "The group is believed to have formed, as El Dorado.[[asec]]"
+  ],
+  [
+   "About September 2024",
+   "It renames itself BlackLock.[[asec]]"
+  ],
+  [
+   "January 2025",
+   "Resecurity warns the Canadian Centre for Cyber Security that a Canadian victim’s data is about to be published.[[rese]]"
+  ],
+  [
+   "March 2025",
+   "Resecurity reveals it used a flaw in the leak site to get inside. The DragonForce group defaces the site and leaks internal chats.[[thnflaw]]"
+  ],
+  [
+   "July 2025",
+   "A new service, GLOBAL GROUP, is linked to BlackLock’s operator.[[thnglobal]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Who defaced it, and why.</b> Resecurity said it was unclear whether BlackLock began cooperating with DragonForce, which may have taken over the project and its partners.[[thnflaw]]",
+  "<b>Whether it lives on.</b> The GLOBAL GROUP link rests on forum activity, a shared hosting provider and code similar to Mamona, another brand previously run by the same person.[[thnglobal]]",
+  "<b>Canadian victims.</b> Resecurity’s list includes Canadian organizations.[[rese]] A listing by a criminal group is not confirmation of an attack."
+ ],
+ "sources": {
+  "asec": [
+   "AhnLab ASEC",
+   "From El Dorado to BlackLock: Inside a Fast-Rising RaaS Threat",
+   "September 2025",
+   "Research firm",
+   "https://asec.ahnlab.com/en/90175/"
+  ],
+  "rese": [
+   "Resecurity",
+   "BlackLock ransomware: intrusion into the threat actor’s infrastructure",
+   "March 25, 2025",
+   "Research firm",
+   "https://www.resecurity.com/blog/article/blacklock-ransomware-a-late-holiday-gift-with-intrusion-into-the-threat-actors-infrastructure"
+  ],
+  "helpnet": [
+   "Help Net Security, quoting ReliaQuest",
+   "BlackLock ransomware: what to expect and how to fight it",
+   "February 18, 2025",
+   "News report",
+   "https://www.helpnetsecurity.com/2025/02/18/blacklock-ransomware-what-to-expect-how-to-fight-it/"
+  ],
+  "register": [
+   "The Register",
+   "Security shop pwns ransomware gang",
+   "March 27, 2025",
+   "News report",
+   "https://www.theregister.com/2025/03/27/security_shop_pwns_ransomware_gang/"
+  ],
+  "thnflaw": [
+   "The Hacker News, quoting Resecurity",
+   "BlackLock Ransomware Exposed After Researchers Exploit Leak Site Vulnerability",
+   "March 2025",
+   "News report",
+   "https://thehackernews.com/2025/03/blacklock-ransomware-exposed-after.html"
+  ],
+  "thnglobal": [
+   "The Hacker News, quoting EclecticIQ",
+   "Newly Emerged GLOBAL GROUP RaaS Expands Operations",
+   "July 15, 2025",
+   "News report",
+   "https://thehackernews.com/2025/07/newly-emerged-global-group-raas-expands.html"
+  ]
+ },
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ]
+}

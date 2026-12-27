@@ -1,0 +1,193 @@
+{
+ "group": "Blackbyte",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Ransomware-for-rent group",
+ "lede": "A criminal ransomware operation, also written BlackByte, that steals data, encrypts files and threatens to publish what it took. The FBI and US Secret Service warned about it in 2022.[[fbi]]",
+ "facts": [
+  [
+   "First seen",
+   "July 2021[[unit42]]"
+  ],
+  [
+   "Business model",
+   "Ransomware-as-a-service: other criminals can use its software[[fbi]][[talos22]]"
+  ],
+  [
+   "Common ways in",
+   "Unpatched internet-facing systems, phishing, stolen or guessed VPN passwords[[talos22]][[talos24]]"
+  ],
+  [
+   "Most-hit industry",
+   "Manufacturing, in Cisco Talos’s 2024 data[[talos24]]"
+  ],
+  [
+   "Status",
+   "A leak-site tracker lists it as inactive[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none found in the sources we read",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Extortion through ransomware, per US authorities[[fbi]]"
+  ]
+ ],
+ "statep": [
+  "The ransomware quits on computers set to Russian and several other Eastern European languages.[[unit42]] That is a design choice by its makers. It does not show that any government directs or protects them.",
+  "The FBI and Secret Service advisory does not attribute the group to a country or government.[[fbi]]"
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not established",
+   "The sources we read do not name a country. The language check is a clue, not proof.[[unit42]]",
+   3
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "It takes data before encrypting it, and uses a leak site to threaten publication.[[fbi]][[talos22]]",
+   4
+  ],
+  [
+   "Is it linked to an older group?",
+   "Believed to be an offshoot of Conti",
+   "Cisco Talos describes it that way. This is a security firm’s assessment.[[talos24]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Organizations in many sectors",
+   "By late 2021 victims included US government facilities, finance, and food and agriculture, as well as foreign businesses.[[fbi]]",
+   4
+  ],
+  [
+   "Does the leak site show all its victims?",
+   "No",
+   "Talos estimated in 2024 that only about 20 to 30% of successful attacks led to a public post.[[talos24]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "July 2021",
+   "BlackByte emerges.[[unit42]]"
+  ],
+  [
+   "October 2021",
+   "Trustwave releases a free decryptor for the version of the time.[[decrypt]] It should not be assumed to work on later versions."
+  ],
+  [
+   "February 2022",
+   "The FBI and Secret Service publish a warning.[[fbi]]"
+  ],
+  [
+   "August 2024",
+   "Talos reports a new encryptor and quick use of a newly disclosed VMware ESXi flaw.[[talos24]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "San Francisco 49ers, United States",
+   "February 2022",
+   "Confirmed. The team reported a breach of its corporate network.[[sa49]] It later notified more than 20,000 people whose Social Security numbers were involved.[[rec49]]",
+   "BlackByte listed the team on its leak site.[[sa49]] The team statements quoted in the reporting we read name no group.[[rec49]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Who runs it.</b> We found no charges against or identification of its operators by any authority.",
+  "<b>Whether it still operates.</b> A tracker marks it inactive,[[rlive]] and Talos showed that its leak site understated its activity.[[talos24]] Silence there does not prove it has stopped."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "fbi": [
+   "FBI and US Secret Service",
+   "Indicators of Compromise Associated with BlackByte Ransomware (PDF)",
+   "February 11, 2022",
+   "Government",
+   "https://ic3.gov/CSA/2022/220211.pdf"
+  ],
+  "unit42": [
+   "Palo Alto Networks Unit 42",
+   "Threat Assessment: BlackByte Ransomware",
+   "April 21, 2022",
+   "Research firm",
+   "https://unit42.paloaltonetworks.com/blackbyte-ransomware/"
+  ],
+  "talos22": [
+   "Cisco Talos",
+   "The BlackByte ransomware group is striking users all over the globe",
+   "May 11, 2022",
+   "Research firm",
+   "https://blog.talosintelligence.com/1590135691685557989/"
+  ],
+  "talos24": [
+   "Cisco Talos",
+   "BlackByte blends tried-and-true tradecraft with newly disclosed vulnerabilities to support ongoing attacks",
+   "August 28, 2024",
+   "Research firm",
+   "https://blog.talosintelligence.com/blackbyte-blends-tried-and-true-tradecraft-with-newly-disclosed-vulnerabilities-to-support-ongoing-attacks"
+  ],
+  "decrypt": [
+   "SecurityWeek",
+   "Free Decryptor Released for BlackByte Ransomware",
+   "October 18, 2021",
+   "News report",
+   "https://www.securityweek.com/free-decryptor-released-blackbyte-ransomware/"
+  ],
+  "sa49": [
+   "Security Affairs",
+   "BlackByte ransomware hit San Francisco 49ers",
+   "February 13, 2022",
+   "News report",
+   "https://securityaffairs.com/127961/cyber-crime/blackbyte-ransomware-hit-san-francisco-49ers.html"
+  ],
+  "rec49": [
+   "The Record",
+   "More than 20,000 SSNs stolen during ransomware attack on San Francisco 49ers",
+   "September 2, 2022",
+   "News report",
+   "https://therecord.media/more-than-20000-ssns-stolen-during-ransomware-attack-on-san-francisco-49ers"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "BlackByte: group profile",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/blackbyte"
+  ]
+ }
+}

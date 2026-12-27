@@ -1,0 +1,158 @@
+{
+ "group": "Meow",
+ "reviewed": "2026-12-27",
+ "level": "Some public research",
+ "kind": "Ransomware, then data-selling site; possibly two groups",
+ "lede": "The name covers a 2022 ransomware built from leaked Conti code and a later “Meow Leaks” site that sold stolen data. Whether one group ran both is debated.[[bitdefender]] Neither should be confused with the 2020 “meow” attack, which wiped exposed databases and demanded no ransom.[[meow2020]]",
+ "facts": [
+  [
+   "First seen",
+   "Late 2022[[cyberint]]"
+  ],
+  [
+   "Also called",
+   "Meow Corp, Meow2022, Meow Leaks[[bitdefender]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Phishing and exposed Remote Desktop, per one firm[[cyberint]]"
+  ],
+  [
+   "Status",
+   "A tracker lists it as inactive[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none found",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It sold stolen data for money[[cyberint]]"
+  ]
+ ],
+ "statep": [
+  "We found no government or research statement linking Meow to a state."
+ ],
+ "findings": [
+  [
+   "Is Meow Leaks the same group as the ransomware?",
+   "Debated",
+   "Bitdefender says it is not settled. Meow Leaks itself denied any tie to Meow Corp or Conti.[[bitdefender]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "The 2022 strain did",
+   "Its code came from the Conti leak. A free decryptor was released in March 2023.[[record]][[cyberint]]",
+   3
+  ],
+  [
+   "What does it want?",
+   "Money from stolen data",
+   "In 2024 the site offered stolen data for sale, at prices reported from about US$3,000 to US$60,000.[[cyberint]]",
+   3
+  ],
+  [
+   "Did it really break into every organization it listed?",
+   "Not established",
+   "Bitdefender says it is unclear how much came from its own attacks and how much was bought or obtained elsewhere.[[bitdefender]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "December 2022",
+   "A Conti-based strain, which experts identify as Meow, hits dozens of organizations.[[record]]"
+  ],
+  [
+   "March 2023",
+   "Kaspersky releases a free decryptor.[[record]]"
+  ],
+  [
+   "August 2023",
+   "Meow Leaks emerges.[[bitdefender]]"
+  ],
+  [
+   "July to September 2024",
+   "Listings surge, with 68 victims posted in three months.[[cyberint]]"
+  ]
+ ],
+ "unknown": [
+  "<b>One group or two.</b> Researchers have not settled it.[[bitdefender]]",
+  "<b>Whether the Canadian listings reflect real intrusions.</b> They date from 2024, when the site was selling data. We did not find a victim notice tying an incident to Meow."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers",
+  "Victims’ own notices"
+ ],
+ "sources": {
+  "bitdefender": [
+   "Bitdefender",
+   "Meow, Meow Leaks, and the chaos of ransomware attribution",
+   "September 29, 2024",
+   "Research firm",
+   "https://www.bitdefender.com/en-us/blog/businessinsights/meow-meow-leaks-and-the-chaos-of-ransomware-attribution"
+  ],
+  "cyberint": [
+   "Cyberint",
+   "Is MEOW ransomware getting its claws out?",
+   "October 2, 2024",
+   "Research firm",
+   "https://cyberint.com/blog/research/meow-ransomware/"
+  ],
+  "record": [
+   "The Record",
+   "Kaspersky releases decryptor for Conti-based ransomware",
+   "March 2023",
+   "News report",
+   "https://therecord.media/kaspersky-decryptor-meow-ransomware-conti"
+  ],
+  "meow2020": [
+   "BleepingComputer",
+   "New Meow attack has wiped over 1,800 unsecured databases",
+   "July 2020",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/new-meow-attack-has-wiped-over-1-800-unsecured-databases/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Meow: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/meow"
+  ]
+ }
+}

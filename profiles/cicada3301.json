@@ -1,0 +1,146 @@
+{
+ "group": "Cicada3301",
+ "reviewed": "2026-12-27",
+ "level": "Fairly well documented",
+ "kind": "Ransomware-for-rent group",
+ "lede": "A criminal operation, first seen in 2024, that rents ransomware to affiliates who steal data and lock systems.[[tru]] It borrowed its name from an online puzzle, Cicada 3301, whose organizers say they have no connection to it.[[bc]]",
+ "facts": [
+  [
+   "First seen",
+   "June 2024[[tru]]"
+  ],
+  [
+   "Likely base",
+   "Not established. Its recruitment posts were in Russian[[gib]]"
+  ],
+  [
+   "Common ways in",
+   "Stolen or guessed passwords for remote access tools[[tru]][[sw]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "An affiliate program built on shares of ransom payments[[gib]]"
+  ]
+ ],
+ "statep": [
+  "Affiliates are forbidden to attack Commonwealth of Independent States countries, a group of former Soviet states.[[gib]] Such a rule alone does not show that any state directs or protects a group.",
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not established",
+   "Group-IB reports posts in Russian and a ban on attacking former Soviet states, but names no location.[[gib]]",
+   0
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "Data is stolen and systems are locked to force payment.[[tru]]",
+   3
+  ],
+  [
+   "How does it make money?",
+   "Affiliate program",
+   "Its affiliate offer cites a commission of 20% of each payment.[[gib]]",
+   3
+  ],
+  [
+   "Is it BlackCat renamed?",
+   "Similar, not proven",
+   "Truesec found shared design features with the defunct ALPHV/BlackCat ransomware and said Cicada3301 seems less sophisticated.[[tru]] Researchers suggest it may be a rebrand or use the same code or developers.[[sw]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Small and mid-sized businesses",
+   "Health care, hospitality, manufacturing and retail in North America and the United Kingdom featured early on.[[sw]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "June 2024",
+   "First attacks and a call for affiliates.[[bc]][[tru]]"
+  ],
+  [
+   "August 2024",
+   "Truesec publishes an analysis of the version that targets VMware ESXi servers.[[tru]]"
+  ],
+  [
+   "October 2024",
+   "Group-IB reports on the affiliate panel.[[gib]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Link to BlackCat.</b> The overlaps are technical and do not show who is behind it.[[tru]][[sw]]",
+  "<b>Link to the Brutus botnet.</b> One login came from an address tied to it, which Truesec says could be coincidence.[[tru]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Victim notices",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "tru": [
+   "Truesec",
+   "Dissecting the Cicada",
+   "August 30, 2024",
+   "Research firm",
+   "https://www.truesec.com/hub/blog/dissecting-the-cicada"
+  ],
+  "gib": [
+   "Group-IB",
+   "Encrypted Symphony: Infiltrating the Cicada3301 Ransomware-as-a-Service Group",
+   "October 17, 2024",
+   "Research firm",
+   "https://www.group-ib.com/blog/cicada3301/"
+  ],
+  "sw": [
+   "SecurityWeek",
+   "BlackCat Ransomware Successor Cicada3301 Emerges",
+   "October 22, 2024",
+   "News report",
+   "https://www.securityweek.com/blackcat-ransomware-successor-cicada3301-emerges/"
+  ],
+  "bc": [
+   "BleepingComputer",
+   "Linux version of new Cicada ransomware targets VMware ESXi servers",
+   "September 1, 2024",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/linux-version-of-new-cicada-ransomware-targets-vmware-esxi-servers/"
+  ]
+ }
+}
