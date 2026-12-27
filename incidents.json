@@ -1,9 +1,24 @@
 {
  "updated": "2026-12-26",
- "last_added": "2026-12-26T18:14:17-05:00",
+ "last_added": "2026-12-26T21:15:02-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
+  {
+   "date": "2026-12-26",
+   "org": "PointClickCare",
+   "title": "PointClickCare confirms security incident and begins phased restoration",
+   "summary": "The company has not said what happened or whether residents' data was reached; care homes in Canada and the U.S. have been without the records platform since Dec. 25.",
+   "sector": "Technology",
+   "province": "ON",
+   "status": "update",
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/pointclickcare-security-incident-nursing-homes-records"
+    }
+   ]
+  },
   {
    "date": "2026-12-26",
    "org": "Rogers",
