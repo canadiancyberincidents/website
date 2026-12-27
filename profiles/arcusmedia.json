@@ -1,0 +1,173 @@
+{
+ "group": "Arcusmedia",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "thin": true,
+ "kind": "Ransomware-for-rent group, also written Arcus Media",
+ "lede": "Arcus Media is a ransomware group first seen in May 2024. It steals data, encrypts files and threatens to publish what it took.[[hal]] We found no government or police statement about it.",
+ "facts": [
+  [
+   "First seen",
+   "May 2024[[hal]][[rlive]]"
+  ],
+  [
+   "Also called",
+   "Arcus Media[[rlive]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Phishing, or logins bought from access brokers[[hal]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "part",
+   "A closed partner program that splits ransom payments[[hal]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "What does it do?",
+   "Double extortion",
+   "It takes data, encrypts files and uses a leak site to press victims.[[hal]]",
+   3
+  ],
+  [
+   "Does it rent out its tools?",
+   "Yes, to vetted partners",
+   "Halcyon says joining needs a referral and vetting, and partners keep about 70% of payments.[[hal]]",
+   3
+  ],
+  [
+   "How does it get in?",
+   "Phishing or bought logins",
+   "[[hal]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "Halcyon gives no country of origin and says it is not tied to any older ransomware brand.[[hal]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Businesses in many countries",
+   "Professional services and technology lead its listings; Brazil and the United States are the most listed countries.[[rlive]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "technote": "Based on Halcyon’s analysis of the group’s software and methods.[[hal]][[sa]]",
+ "tech": [
+  [
+   "Getting in",
+   "T1566",
+   "Phishing",
+   "Phishing messages, or credentials bought from brokers.[[hal]]"
+  ],
+  [
+   "Gaining control",
+   "T1003",
+   "Credential dumping",
+   "Harvests passwords with the Mimikatz tool.[[hal]]"
+  ],
+  [
+   "Gaining control",
+   "T1548",
+   "Raising privileges",
+   "Restarts itself asking for administrator rights if it lacks them.[[sa]]"
+  ],
+  [
+   "Avoiding defences",
+   "T1562",
+   "Impairing defences",
+   "Disables endpoint protection.[[hal]]"
+  ],
+  [
+   "Staying in",
+   "T1547",
+   "Autostart entries",
+   "Adds registry entries so it runs again.[[sa]]"
+  ],
+  [
+   "Damage",
+   "T1490",
+   "Blocking recovery",
+   "Deletes Windows shadow copies and disables recovery before encrypting.[[sa]]"
+  ],
+  [
+   "Damage",
+   "T1486",
+   "Encryption",
+   "Encrypts files, only partly for large ones, and protects the keys with RSA.[[sa]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Which encryption it uses.</b> A January 2025 account of Halcyon’s research names ChaCha20; Halcyon’s July 2025 post says AES. Both say RSA protects the keys.[[sa]][[hal]] The group may have changed its software.",
+  "<b>Whether each listing is real.</b> A listing on a tracker is the group’s claim, not a confirmed attack.[[rlive]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "hal": [
+   "Halcyon",
+   "Emerging Threat Actor: Arcus Media Ransomware",
+   "July 14, 2025",
+   "Security firm research",
+   "https://halcyon.ai/blog/emerging-threat-actor-arcus-media-ransomware"
+  ],
+  "sa": [
+   "SiliconANGLE",
+   "Report warns of techniques used by ransomware group Arcus Media (reporting Halcyon research)",
+   "January 28, 2025",
+   "Trade press",
+   "https://siliconangle.com/2025/01/28/new-report-warns-sophisticated-techniques-used-ransomware-group-arcus-media"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Arcus Media: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/arcusmedia"
+  ]
+ }
+}

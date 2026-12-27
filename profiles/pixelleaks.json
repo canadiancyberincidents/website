@@ -1,0 +1,135 @@
+{
+ "group": "PixelLeaks",
+ "reviewed": "2026-12-27",
+ "level": "Very little known",
+ "thin": true,
+ "kind": "New data extortion group",
+ "lede": "PixelLeaks is a data extortion group that appeared in November 2026. It lists organizations on a leak site with deadlines. Security firm CyberXTRON saw data-theft claims but no encrypting software or ransom note.[[cx]]",
+ "facts": [
+  [
+   "First seen",
+   "November 2026[[cx]][[wg]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not known"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "part",
+   "An extortion site with deadlines; no ransom amount seen[[cx]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "What does it do?",
+   "Threatens to publish data",
+   "It posts upcoming disclosures with deadlines. CyberXTRON saw it publish one archive hours after a deadline passed.[[cx]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Not seen",
+   "CyberXTRON found no encryptor or ransom note.[[cx]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "CyberXTRON says who runs it is unknown.[[cx]]",
+   3
+  ],
+  [
+   "How does it get in?",
+   "Not known",
+   "CyberXTRON observed no way in.[[cx]] One tracker maps techniques, including encryption, without showing evidence for them.[[soc]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Many sectors and countries",
+   "Technology and financial services lead its listings, with the United States and India listed most.[[rlive]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Whether the claims are real.</b> CyberXTRON says they come from the group’s own site and are unverified, and many early listings did not name the organization.[[cx]]",
+  "<b>Whether it is connected to another group.</b> The sources we read report no link."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "cx": [
+   "CyberXTRON",
+   "PixelLeaks ransomware reveals growing leak activity",
+   "November 11, 2026",
+   "Security firm research",
+   "https://cyberxtron.com/resources/blogs/pixelleaks-ransomware-reveals-growing-leak-activity-8312"
+  ],
+  "wg": [
+   "WatchGuard",
+   "PixelLeaks: ransomware tracker entry",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/pixelleaks"
+  ],
+  "soc": [
+   "SOCRadar",
+   "PixelLeaks: group profile",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://ransomware.socradar.io/groups/pixelleaks"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "PixelLeaks: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/pixelleaks"
+  ]
+ }
+}

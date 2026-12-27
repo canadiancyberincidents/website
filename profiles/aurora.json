@@ -1,0 +1,148 @@
+{
+ "group": "Aurora",
+ "reviewed": "2026-12-27",
+ "level": "New, partly documented",
+ "thin": true,
+ "kind": "Ransomware group with affiliates",
+ "lede": "A criminal ransomware operation reported in 2026, also written Aur0ra. Researchers found that an operator used an AI coding tool to help break into victims.[[cloudsek]][[gambit]] It should not be confused with older malware of the same name, such as Aurora ransomware from 2018 or the Aurora Stealer password thief.[[old]][[stealer]]",
+ "facts": [
+  [
+   "First seen",
+   "About April 2026[[gambit]]"
+  ],
+  [
+   "Also called",
+   "Aur0ra[[thn]]"
+  ],
+  [
+   "Likely base",
+   "Not known; Russian-speaking[[cloudsek]]"
+  ],
+  [
+   "Common ways in",
+   "Varies: stolen or supplied logins, and fake IT help desk calls[[gambit]][[thn]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "CloudSEK traced a ransom payment and found affiliates sharing proceeds[[cloudsek]]"
+  ]
+ ],
+ "statep": [
+  "CloudSEK assessed with high confidence that the operator it studied was Russian-speaking and avoided targets in the Commonwealth of Independent States, a group of former Soviet countries.[[cloudsek]] Neither fact shows that a government runs, pays or protects the group. We found no source that says one does."
+ ],
+ "findings": [
+  [
+   "Does it lock systems?",
+   "Yes",
+   "It has versions for Windows and for Linux and VMware ESXi. The Windows one deletes built-in backups; the other shuts down virtual machines.[[cloudsek]][[thn]]",
+   3
+  ],
+  [
+   "How does it use AI?",
+   "To plan and carry out intrusions",
+   "CloudSEK found the operator used the Cursor coding assistant to plan attacks.[[cloudsek]] Gambit Security reported that the operator used Cursor Agent, running Claude Sonnet, to carry out exploitation inside victim networks.[[gambit]] The Hacker News describes the model as Anthropic’s Claude Sonnet.[[thn]]",
+   3
+  ],
+  [
+   "How does it get in?",
+   "Several ways",
+   "In one case Black Hills Information Security saw a flood of email followed by calls posing as the IT help desk.[[thn]] Gambit saw cases where the operator already had credentials or a way in.[[gambit]]",
+   3
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "CloudSEK saw one negotiation end in payment. Affiliate shares varied from one victim to another.[[cloudsek]]",
+   3
+  ],
+  [
+   "How wide is it?",
+   "More than 20 organizations in one set of files",
+   "CloudSEK saw activity against more than 20 organizations in nine countries from April to July 2026, with the United States the largest share. Manufacturing led.[[cloudsek]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "The operator wrote in Russian,[[gambit]] but a language does not show where someone is.",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>How big the whole operation is.</b> The research covers files and activity from particular operators, not necessarily everyone using the name.[[cloudsek]][[gambit]]",
+  "<b>How many attacks became public.</b> CloudSEK said only about one in five confirmed victims reached public extortion.[[cloudsek]] Leak-site listings are therefore an incomplete count."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "cloudsek": [
+   "CloudSEK",
+   "Inside an Aurora ransomware affiliate: AI attack planning and crypto payments",
+   "August 27, 2026",
+   "Research firm",
+   "https://www.cloudsek.com/blog/aurora-ransomware-affiliate-ai-attack-planning-crypto-payments"
+  ],
+  "gambit": [
+   "Gambit Security",
+   "Aurora ransomware targets ESXi, abuses Cursor Agent for exploitation",
+   "August 27, 2026",
+   "Research firm",
+   "https://gambit.security/blog-posts/aurora-ransomware-targets-esxi-abuses-cursor-agent-for-exploitation"
+  ],
+  "thn": [
+   "The Hacker News",
+   "Aurora ransomware operators use Cursor AI in attacks",
+   "August 31, 2026",
+   "News report",
+   "https://thehackernews.com/2026/08/aurora-ransomware-operators-use-cursor.html"
+  ],
+  "old": [
+   "BleepingComputer",
+   "Aurora / Zorro ransomware actively being distributed",
+   "November 22, 2018",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/aurora-zorro-ransomware-actively-being-distributed/"
+  ],
+  "stealer": [
+   "Cyble",
+   "Aurora: a stealer using shapeshifting tactics",
+   "January 18, 2023",
+   "Research firm",
+   "https://cyble.com/blog/aurora-a-stealer-using-shapeshifting-tactics/"
+  ]
+ }
+}

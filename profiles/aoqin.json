@@ -1,0 +1,129 @@
+{
+ "group": "Aoqin",
+ "reviewed": "2026-12-27",
+ "level": "Very little known",
+ "thin": true,
+ "kind": "Extortion group",
+ "lede": "A new name that appeared on leak-site trackers in late 2026. Little has been published about who is behind it or how it operates. It is not the same as Aoqin Dragon, a cyberespionage group that researchers described in 2022.[[thn]]",
+ "facts": [
+  [
+   "First seen",
+   "September 2026 by one tracker, November 2026 by another[[wg]][[hf]]"
+  ],
+  [
+   "Also called",
+   "Aoqin Leaks[[wg]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not known"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "part",
+   "Listed by one vendor’s tracker as a data broker that extorts[[wg]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link.",
+  "Aoqin Dragon is a Chinese-speaking espionage group that SentinelOne traced back to 2013.[[thn]] We found no source linking it to this extortion group. A similar name is not a link."
+ ],
+ "findings": [
+  [
+   "Does it lock systems?",
+   "Not established",
+   "We found no researched account showing that it encrypts files.",
+   0
+  ],
+  [
+   "How is it classed?",
+   "Extortion and data leaks",
+   "WatchGuard lists it as a data broker using direct extortion, double extortion and free data leaks.[[wg]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Many industries",
+   "Manufacturing has the most listings on one tracker, and the United States the most by country.[[hf]] These are the group’s own claims.",
+   2
+  ],
+  [
+   "How does it get in?",
+   "Not known",
+   "We found no researched account of an intrusion.",
+   0
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location.",
+   0
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>When it started.</b> WatchGuard gives September 2026 as first seen,[[wg]] while HackerFeeds records listings from November 4, 2026.[[hf]]",
+  "<b>Whether its listings are accurate.</b> HackerFeeds says it has not independently verified them.[[hf]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "wg": [
+   "WatchGuard",
+   "Ransomware Tracker: AOQIN Leaks (in French)",
+   "Checked December 27, 2026",
+   "Research firm",
+   "https://www.watchguard.com/fr/wgrd-security-hub/ransomware-tracker/aoqin-leaks"
+  ],
+  "hf": [
+   "HackerFeeds",
+   "Aoqin ransomware group: victims and activity",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://hackerfeeds.com/ransomware/group/aoqin"
+  ],
+  "thn": [
+   "The Hacker News",
+   "A decade-long Chinese espionage campaign targets Southeast Asia and Australia",
+   "June 2022",
+   "News report",
+   "https://thehackernews.com/2022/06/a-decade-long-chinese-espionage.html"
+  ]
+ }
+}

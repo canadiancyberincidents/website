@@ -1,0 +1,155 @@
+{
+ "group": "Deadlock",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "thin": true,
+ "kind": "Ransomware and data-theft operation",
+ "lede": "DeadLock is a money-driven ransomware operation first seen in July 2025. Microsoft says it locks victims’ systems and threatens to publish stolen data, and that more than one set of attackers deploys it.[[ms]] It is known for using a public blockchain to keep its contact channel working.[[gib]][[ms]]",
+ "facts": [
+  [
+   "First seen",
+   "July 2025[[ms]][[talos]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Likely stolen account passwords, in one case[[talos]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Microsoft and Cisco Talos describe it as financially motivated[[ms]][[talos]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "What does it want?",
+   "Money",
+   "Ransom notes ask for Bitcoin or Monero.[[gib]] Microsoft describes pressure both to unlock systems and to keep data private.[[ms]]",
+   3
+  ],
+  [
+   "Does it have a leak site?",
+   "Yes, by mid-2026",
+   "Reports in December 2025 and January 2026 said it had none.[[talos]][[gib]] Microsoft later reported a leak site listing more than 80 organizations as of July 2026, over half in Europe.[[ms]]",
+   3
+  ],
+  [
+   "Who uses it?",
+   "More than one group",
+   "Microsoft has seen it used by several sets of attackers, including an affiliate linked to the Lynx and INC ransomware operations.[[ms]]",
+   3
+  ],
+  [
+   "How does it get in?",
+   "Not well established",
+   "Talos suspected stolen but valid accounts in the intrusion it studied. The attacker was inside for five days before locking systems.[[talos]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "The program stops itself on computers set to Russian, several other former Soviet languages and some others.[[ms]] That alone does not show where its makers are.",
+   0
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed by Cisco Talos in December 2025 for the intrusion it studied. Other attackers may work differently.",
+ "tech": [
+  [
+   "Getting in",
+   "T1078",
+   "Valid Accounts",
+   "Stolen but working accounts, suspected.[[talos]]"
+  ],
+  [
+   "Taking control",
+   "T1021.001, T1219.002",
+   "Remote Desktop Protocol, Remote Desktop Software",
+   "Remote desktop, and AnyDesk installed a day before encryption.[[talos]]"
+  ],
+  [
+   "Avoiding detection",
+   "T1211, T1562.001",
+   "Exploitation for Defense Evasion, Disable or Modify Tools",
+   "A flaw in a Baidu antivirus driver (CVE-2024-51324) used to shut down security software.[[talos]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Windows shadow copies, a built-in form of backup, are deleted.[[talos]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Who attacked whom.</b> Because more than one group deploys DeadLock, a listing does not show which attackers were involved.[[ms]]",
+  "<b>Canadian claims.</b> We found no confirmation linking DeadLock to the Canadian organizations listed below."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "ms": [
+   "Microsoft",
+   "DeadLock ransomware: Breaking down a Rust-based encryptor with decentralized recovery infrastructure",
+   "August 10, 2026",
+   "Research firm",
+   "https://www.microsoft.com/en-us/security/blog/2026/08/10/deadlock-ransomware-breaking-down-a-rust-based-encryptor-with-decentralized-recovery-infrastructure/"
+  ],
+  "talos": [
+   "Cisco Talos",
+   "New BYOVD loader behind DeadLock ransomware attack",
+   "December 9, 2025",
+   "Research firm",
+   "https://blog.talosintelligence.com/byovd-loader-deadlock-ransomware/"
+  ],
+  "gib": [
+   "Group-IB",
+   "DeadLock ransomware: Smart Contracts for Malicious Purposes",
+   "January 15, 2026",
+   "Research firm",
+   "https://www.group-ib.com/blog/deadlock-ransomware-polygon-smart-contracts"
+  ]
+ }
+}

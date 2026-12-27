@@ -1,0 +1,121 @@
+{
+ "group": "2027 Dataleaks",
+ "reviewed": "2026-12-27",
+ "level": "New, partly documented",
+ "thin": true,
+ "kind": "New data-theft extortion group",
+ "lede": "2027 Dataleaks is a data-theft extortion group that began listing organizations on December 6, 2026. The name does not mean it has any link to the year 2027.[[cx]] Some organizations it named have confirmed incidents.[[cx]]",
+ "facts": [
+  [
+   "First listing",
+   "December 6, 2026[[cx]]"
+  ],
+  [
+   "Also called",
+   "No other names confirmed"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Phone calls posing as IT support[[cx]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Described as data-theft extortion with countdown deadlines[[cx]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "How does it get in?",
+   "Mostly by talking staff into giving access",
+   "CyberXTron says callers posing as IT support persuade staff to install remote-access tools. It also lists fake Microsoft Teams contacts, web application weaknesses and compromised staff accounts.[[cx]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "No encryption seen",
+   "CyberXTron found no encryption tool. The pressure comes from stolen data and countdowns of 72 to 168 hours.[[cx]]",
+   3
+  ],
+  [
+   "Is it linked to an earlier group?",
+   "Possibly Silent Ransom Group",
+   "CyberXTron found shared hosting and similar methods and targets. It assesses with moderate confidence that this is a new brand of that group or run by closely tied people. No police agency has confirmed this.[[cx]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Health care and legal services",
+   "Of 43 organizations listed by December 14, health care and legal services made up most. The United States and Australia led, and one was in Canada.[[cx]]",
+   3
+  ],
+  [
+   "Are the claims true?",
+   "Some incidents confirmed, figures not",
+   "CyberXTron reports that several Australian health organizations, including Estia Health and Monash IVF, confirmed incidents. It also says some named organizations report narrower exposure, and some posted data may be old or recycled.[[cx]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>The Canadian claim.</b> We found no statement about the claim naming Connective, listed by trackers as Connective.ca, so it is unverified.",
+  "<b>Who runs it.</b> The link to Silent Ransom Group is one firm’s assessment.[[cx]] Ransomware.live treats the group as new and says its claims need independent checking.[[rl]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "cx": [
+   "CyberXTron",
+   "2027 Dataleaks ransomware: victimology, TTPs and infrastructure",
+   "December 14, 2026",
+   "Security firm",
+   "https://cyberxtron.com/resources/blogs/2027-dataleaks-ransomware-victimology-ttps-and-infrastructure-8489"
+  ],
+  "rl": [
+   "Ransomware.live",
+   "2027 Dataleaks group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/2027%20Dataleaks"
+  ]
+ }
+}

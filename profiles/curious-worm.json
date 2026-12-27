@@ -1,0 +1,129 @@
+{
+ "group": "Curious Worm",
+ "reviewed": "2026-12-27",
+ "level": "Very little known",
+ "thin": true,
+ "kind": "Data-leak extortion group",
+ "lede": "Curious Worm is a new leak site that drew notice in November 2026, mostly for claims against health-care organizations.[[cx]] Who runs it and how it gets data are not known.",
+ "facts": [
+  [
+   "First listing",
+   "October or November 2026; trackers differ[[wg]][[cx]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not known[[cx]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "part",
+   "Publishes claimed data on a leak site; no ransom demand has been reported[[cx]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Are the claims true?",
+   "One intrusion confirmed, not the link",
+   "InterDent, a United States dental firm the group listed, confirmed that data was copied from its network in late October and early November 2026. It did not name the attackers or confirm the amount the group claims.[[wl]]",
+   2
+  ],
+  [
+   "Does it lock systems?",
+   "Not seen",
+   "CyberXtron found no encryption software, ransom note or negotiation site.[[cx]]",
+   3
+  ],
+  [
+   "Is it an older group renamed?",
+   "Not established",
+   "CyberXtron noted one victim that the Lynx group had claimed earlier, and rated any link to Lynx or others as low confidence.[[cx]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Mostly health care",
+   "Seven of the first nine victims CyberXtron studied were tied to health care.[[cx]] CYFIRMA also found health care in the United States most common.[[cy]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Where one Canadian claim belongs.</b> This site lists sacheminc.com as Canadian. CyberXtron studied a listing for the chemical maker SACHEM and judged all nine victims in that batch to be United States based.[[cx]]",
+  "<b>When it started.</b> WatchGuard dates entries from October 21, 2026.[[wg]] CyberXtron first saw the leak site post on November 11.[[cx]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "cx": [
+   "CyberXtron",
+   "Emerging Curious Worm ransomware surfaces targeting hospitals and professional services",
+   "November 14, 2026",
+   "Research firm",
+   "https://cyberxtron.com/resources/blogs/emerging-curious-worm-ransomware-surfaces-targeting-hospitals-and-professional-services-8329"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Ransomware tracker: Curious Worm",
+   "Checked December 27, 2026",
+   "Security firm tracker",
+   "https://www.watchguard.com/wgrd-red-cell/ransomware-tracker/curious-worm"
+  ],
+  "cy": [
+   "CYFIRMA",
+   "Ransom Watch: tracking ransomware, November 2026",
+   "2026",
+   "Research firm",
+   "https://www.cyfirma.com/research/ransom-watch-tracking-ransomware-november-2026/"
+  ],
+  "wl": [
+   "Wasteland",
+   "InterDent: Curious Worm claims 850 GB stolen from dental support firm",
+   "Checked December 27, 2026",
+   "Incident tracker",
+   "https://wasteland.me/intel/interdent-curious-worm-data-breach"
+  ]
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "group": "Kazu",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "thin": true,
+ "kind": "Data-theft extortion group, disrupted in December 2026",
+ "lede": "Kazu is an extortion group that steals data and threatens to publish it. In December 2026 New Zealand Police said a Moroccan suspected of running it had been arrested in Morocco, and that the police operation had also seized infrastructure.[[nzp]]",
+ "facts": [
+  [
+   "First seen",
+   "Leak-site listings from November 2025[[rnews]]; one firm says mid-2025[[rp]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not established; a suspected operator was arrested in Morocco[[nzp]]"
+  ],
+  [
+   "Common ways in",
+   "Exposed remote access, unpatched web applications and stolen passwords, one firm reports[[rp]]"
+  ],
+  [
+   "Status",
+   "Disrupted by police, announced December 12, 2026[[nzp]][[itnews]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Police describe ransom demands made under threat of publishing data[[nzp]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Has anyone been caught?",
+   "One suspect arrested",
+   "The person is a Moroccan national whom police have not named. The case is before Moroccan courts, and police are still looking into others.[[nzp]] An arrest is not a conviction.",
+   4
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "Police linked it to at least 42 victims worldwide in a year, with demands of about NZ$74,000 to NZ$925,000.[[nzp]]",
+   4
+  ],
+  [
+   "Was it shut down?",
+   "Disrupted",
+   "Police say the arrest and seizures significantly disrupted the group.[[itnews]] US Homeland Security Investigations says it seized a domain and servers.[[record]]",
+   4
+  ],
+  [
+   "Does it lock systems?",
+   "Unclear",
+   "Red Piranha cites reports of an encryption program with technical links to LockBit.[[rp]] We found no official statement that it locks files.",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Government and health bodies, among others",
+   "Red Piranha lists government, healthcare and financial targets, with early victims including insurers and non-profits.[[rp]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not established",
+   "The arrest was in Morocco, but no source we read says where the whole group operates.[[nzp]]",
+   4
+  ]
+ ],
+ "attacks": [
+  [
+   "ManageMyHealth, New Zealand",
+   "December 2025",
+   "Confirmed. Police say about 100,000 current and former patients were affected.[[nzp]]",
+   "New Zealand Police link the group to the attack. It had claimed it and demanded about NZ$111,000.[[nzp]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether others will carry on.</b> Police said their inquiries into other people involved are continuing.[[nzp]]",
+  "<b>Its origin.</b> One tracker lists Russia as its source country without saying why.[[socradar]] We do not treat that as established."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "nzp": [
+   "New Zealand Police",
+   "International arrest made in ManageMyHealth cyber-attack",
+   "December 12, 2026",
+   "Government",
+   "https://www.police.govt.nz/news/release/international-arrest-made-managemyheath-cyber-attack"
+  ],
+  "itnews": [
+   "iTnews",
+   "Morocco arrests suspected KAZU operator over ManageMyHealth breach",
+   "December 14, 2026",
+   "News report",
+   "https://www.itnews.com.au/news/morocco-arrests-suspected-kazu-operator-over-managemyhealth-breach-631073"
+  ],
+  "record": [
+   "The Record",
+   "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+   "December 2026",
+   "News report",
+   "https://therecord.media/ransomware-kazu-morocco-arrest"
+  ],
+  "rp": [
+   "Red Piranha",
+   "Threat Intelligence Report, December 9 to 15, 2025",
+   "December 2025",
+   "Research firm",
+   "https://redpiranha.net/news/threat-intelligence-report-december-9-december-15-2025"
+  ],
+  "rnews": [
+   "Ransomnews",
+   "Kazu: victims, status, activity",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://ransomnews.com/ransomtracker/group/kazu/"
+  ],
+  "socradar": [
+   "SOCRadar",
+   "Kazu: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://ransomware.socradar.io/groups/kazu"
+  ]
+ }
+}

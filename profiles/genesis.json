@@ -1,0 +1,149 @@
+{
+ "group": "Genesis",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "thin": true,
+ "kind": "Data-theft extortion group",
+ "lede": "A group that says it steals data and demands payment to keep it private. It began posting victims in October 2025, and most of its claims are against organizations in the United States.[[halcyon]][[rlive]] An Ontario clinic operator that it later named has confirmed that data was stolen.[[carepoint]]",
+ "facts": [
+  [
+   "First seen",
+   "Leak site opened October 2025; intrusions from September 2025[[halcyon]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not established; one phishing campaign is the only corroborated route[[halcyon]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Demands payment for stolen data[[halcyon]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Does it lock systems?",
+   "Sources disagree",
+   "Halcyon found no forensic evidence that it encrypts files.[[halcyon]] Comparitech describes malware that both steals data and locks systems.[[carepoint]]",
+   3
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "Halcyon reports Bitcoin demands, short deadlines and higher prices when deadlines are missed. Stolen data is posted if the ransom goes unpaid.[[halcyon]]",
+   3
+  ],
+  [
+   "How does it get in?",
+   "Mostly not known",
+   "Halcyon could corroborate only one route: a phishing email campaign in December 2025 at a California healthcare practice.[[halcyon]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Mostly smaller US organizations",
+   "Healthcare, professional services and manufacturing feature often.[[halcyon]][[rlive]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location.",
+   0
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "attacks": [
+  [
+   "CarePoint Health, Mississauga, Ontario",
+   "Reported March 2026",
+   "Confirmed. The clinic operator said data was stolen, including names, contact details, dates of birth and medical information.[[carepoint]]",
+   "Genesis claimed 70 GB of data in May 2026. CarePoint did not acknowledge that claim.[[carepoint]]"
+  ],
+  [
+   "IMA, United States",
+   "December 2025",
+   "Confirmed. The finance firm notified 525,306 people that files had been taken.[[ima]]",
+   "Genesis claimed the attack and 700 GB of data. IMA did not acknowledge the claim.[[ima]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether it encrypts.</b> Accounts differ, and the victim notices summarised by Comparitech that we read do not settle it.[[halcyon]][[carepoint]][[ima]]",
+  "<b>When it started.</b> Halcyon dates the first claims to October 2025.[[halcyon]] Ransomware.live estimates that its earliest listed attack dates to May 2024.[[rlive]] An older attack date does not show the group existed then."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "halcyon": [
+   "Halcyon",
+   "Genesis: threat group profile",
+   "Updated May 22, 2026",
+   "Research firm",
+   "https://www.halcyon.ai/threat-group/genesis"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Genesis: statistics",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/genesis"
+  ],
+  "carepoint": [
+   "Comparitech",
+   "Cybercriminals say they hacked CarePoint Health, stole data",
+   "May 11, 2026",
+   "News report",
+   "https://www.comparitech.com/news/cybercriminals-say-they-hacked-carepoint-health-stole-data/"
+  ],
+  "ima": [
+   "Comparitech",
+   "Finance firm IMA warns 525,000+ people of data breach",
+   "Checked December 27, 2026",
+   "News report",
+   "https://www.comparitech.com/news/finance-firm-ima-warns-525000-people-of-data-breach/"
+  ]
+ }
+}

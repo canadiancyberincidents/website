@@ -1,0 +1,121 @@
+{
+ "group": "Mimori",
+ "reviewed": "2026-12-27",
+ "level": "Little known",
+ "thin": true,
+ "kind": "Data theft and extortion group",
+ "lede": "Mimori is a new extortion group that began naming victims in October 2026.[[zh]] The firm Atos examined files from infrastructure it tied to the group and judged the operators unlikely to be beginners.[[atos]]",
+ "facts": [
+  [
+   "First listing",
+   "October 20, 2026[[zh]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known. Internal notes were partly in Russian[[atos]]"
+  ],
+  [
+   "Common ways in",
+   "Not confirmed[[atos]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Collects data for extortion[[atos]][[zh]]"
+  ]
+ ],
+ "statep": [
+  "Atos found Russian in internal notes and tool output. It says this suggests Russian-speaking operators but does not show their nationality or location, and it confirmed no link to any known group.[[atos]] Language is not evidence of a state tie."
+ ],
+ "findings": [
+  [
+   "How does it operate?",
+   "Targets core servers and backups",
+   "Atos found tools aimed at login systems, VMware servers and backup platforms, and scripts that send data to online storage.[[atosb]]",
+   3
+  ],
+  [
+   "How does it get in?",
+   "Not confirmed",
+   "A draft ransom note claims flaws in VPN and virtualization products. Atos found code for a VMware vCenter flaw, CVE-2026-59310, but could not show it was the way in.[[atos]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "No encryptor found",
+   "Atos found no Mimori encryption program. It did find a script that shuts down key servers and renames their disk files.[[atos]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Large firms",
+   "Listings include several United States law firms, financial firms and technology companies.[[zh]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Whether the other claims are true.</b> Listings on a leak site are not confirmed intrusions.[[zh]] We did not find a named victim that has confirmed an attack by Mimori."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "atos": [
+   "Atos Threat Research Center",
+   "Mimori ransomware: full research report",
+   "2026",
+   "Research firm",
+   "https://www.atos.ai/sites/default/files/2026-10/atos-trc-mimori-ransomware_0.pdf"
+  ],
+  "atosb": [
+   "Atos Threat Research Center",
+   "Mimori ransomware is new. Its operators probably are not.",
+   "October 26, 2026",
+   "Research firm",
+   "https://www.atos.ai/en/news-insights/blog/TRC-mimori-ransomware-new-its-operators-probably-are-not"
+  ],
+  "zh": [
+   "ZeroHour",
+   "mimori: group profile",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://zerohour.day/group/mimori"
+  ]
+ }
+}

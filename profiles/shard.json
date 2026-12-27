@@ -1,0 +1,143 @@
+{
+ "group": "Shard",
+ "reviewed": "2026-12-27",
+ "level": "Very little known",
+ "thin": true,
+ "kind": "New extortion group",
+ "lede": "Shard is an extortion group whose listings trackers began recording in December 2026, many of them at once.[[bn]] We found no government statement or security firm analysis about it.",
+ "facts": [
+  [
+   "First seen",
+   "December 2026 on leak-site trackers; WatchGuard records September[[bn]][[wg]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not known"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "part",
+   "It says it steals data before demanding payment[[bn]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "What does it say it does?",
+   "Steals data and demands payment",
+   "Its own FAQ, as described by BreachNews, says data is taken first and mentions a decryption tool “if needed”.[[bn]]",
+   2
+  ],
+  [
+   "Does it lock systems?",
+   "Not established",
+   "The FAQ suggests it may, but BreachNews says it is unknown whether the systems of the agency it reported on were encrypted.[[bn]]",
+   2
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location.",
+   0
+  ],
+  [
+   "How does it get in?",
+   "Not known",
+   "No source we read describes its methods.",
+   0
+  ],
+  [
+   "Who does it go after?",
+   "Mostly in the United States",
+   "Government, manufacturing and professional services are among the sectors listed; some are in Canada.[[rlive]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "attacks": [
+  [
+   "Texas Commission on Environmental Quality",
+   "December 2026",
+   "The agency confirmed a cyber incident after a December 2 attack took systems down.[[tx]][[bn]] Its December 9 bulletin, as reported, did not mention ransomware or data theft.[[bn]]",
+   "Shard’s claim of 692 GB stolen. Its involvement had not been independently confirmed,[[tx]] and BreachNews did not download or verify the files.[[bn]]"
+  ]
+ ],
+ "unknown": [
+  "<b>When it started.</b> WatchGuard dates activity from September 2026, while BreachNews says trackers first recorded listings on December 11.[[wg]][[bn]] Listings posted together may cover older intrusions, or may not be genuine.",
+  "<b>Whether the claims are real.</b> The group has no track record to check them against.[[bn]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "bn": [
+   "BreachNews",
+   "Shard claims 692 GB data theft from Texas environmental agency TCEQ",
+   "December 13, 2026",
+   "News report",
+   "https://breachnews.com/ransomware/tceq-shard-ransomware-data-leak-claim/"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Shard: ransomware tracker entry",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://www.watchguard.com/node/126881"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Shard: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/shard"
+  ],
+  "tx": [
+   "The Texan",
+   "After two weeks, Texas environmental commission still recovering from cyberattack",
+   "December 15, 2026",
+   "News report",
+   "https://thetexan.news/state/texas-state-news/after-two-weeks-texas-environmental-commission-still-recovering-from-cyberattack/article_1fc678fb-e50b-49f2-9f37-0b41879e5378.html"
+  ]
+ }
+}

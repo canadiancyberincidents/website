@@ -1,0 +1,114 @@
+{
+ "group": "Booba Project",
+ "reviewed": "2026-12-27",
+ "level": "New, partly documented",
+ "thin": true,
+ "kind": "Ransomware and data-extortion group",
+ "lede": "A criminal group that appeared in mid-2026. It steals data, locks files and threatens to publish what it took. Palo Alto Networks’ Unit 42 found Canada second only to the United States among claimed victims whose location could be identified.[[u42]]",
+ "facts": [
+  [
+   "First seen",
+   "Leak site found in late June 2026; intrusions may date to May 28[[u42]]"
+  ],
+  [
+   "Also called",
+   "Booba Team, Booba[[u42]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Stolen logins, exposed remote desktop or compromised VPNs[[u42]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Unit 42 says it appears to be strictly a criminal operation[[u42]]"
+  ]
+ ],
+ "statep": [
+  "Unit 42 reported no indicators linking the group to a government.[[u42]] That is not proof that there is none."
+ ],
+ "findings": [
+  [
+   "Does it lock systems?",
+   "Yes",
+   "It copies data, then encrypts files, adds a .booba extension and leaves a note called booba.txt. It mainly targets Windows, and a Linux version has been reported.[[u42]]",
+   3
+  ],
+  [
+   "How does it get in?",
+   "Through remote access",
+   "Unit 42 lists stolen passwords, often from information-stealing malware, exposed remote desktop and compromised VPN access. Attackers then move around using remote desktop and Windows management tools.[[u42]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Health care most of all",
+   "About 30% of claimed targets are in health care. It has also named more than a dozen municipal and county bodies, school districts and law firms.[[u42]]",
+   3
+  ],
+  [
+   "Does it rent out its tools?",
+   "No sign of it",
+   "Unit 42 found no affiliate recruitment or forum presence.[[u42]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "Unit 42 does not say where the operators are.[[u42]]",
+   0
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>How many victims it really has.</b> Unit 42 reported 95 listings on the leak site and 114 claims counted by another firm, both as of December 9, 2026.[[u42]] These are claims, not confirmed attacks.",
+  "<b>Who runs it.</b> Unit 42 names no earlier group that it grew out of.[[u42]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "u42": [
+   "Palo Alto Networks Unit 42",
+   "Booba Project extortion",
+   "December 14, 2026",
+   "Research firm",
+   "https://unit42.paloaltonetworks.com/booba-project-extortion/"
+  ]
+ }
+}

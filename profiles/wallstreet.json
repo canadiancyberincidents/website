@@ -1,0 +1,157 @@
+{
+ "group": "Wallstreet",
+ "reviewed": "2026-12-27",
+ "level": "New, partly documented",
+ "thin": true,
+ "kind": "Extortion group that appeared in mid-2026",
+ "lede": "A leak-site group that became publicly visible in June 2026.[[rp]][[tm]] It threatens to publish data it says it took. Little is established about who runs it or how it works.[[tm]]",
+ "facts": [
+  [
+   "First seen",
+   "June 2026[[rp]][[tm]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not established[[tl]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Lists victims with deadlines and threatens to release their data[[tm]][[rp]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "What does it want?",
+   "Payment, under threat of a leak",
+   "Its leak site posts countdown deadlines and lists the kinds of data it says it holds.[[tm]] Green Clinic in Louisiana later confirmed it paid a ransom after its attack, without disclosing the amount or details.[[lpj2]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Reported in one case",
+   "Green Clinic said ransomware encrypted its files, including a backup of patient information, and at first linked the attack to an actor using the name Wall Street, or an affiliate of it.[[knoe]][[lpj]] Red Piranha had earlier found encryption unconfirmed.[[rp]]",
+   2
+  ],
+  [
+   "How does it get in?",
+   "Not known",
+   "No confirmed way in, malware family or tools have been reported.[[tl]]",
+   2
+  ],
+  [
+   "Who does it go after?",
+   "A mix, often in the United States",
+   "Healthcare, manufacturing and professional services lead. ThreatMon also noted a batch of Swedish organizations posted in October 2026.[[tm]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "The sources we read give no reliable location.[[tm]][[tl]]",
+   0
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "attacks": [
+  [
+   "Green Clinic, Louisiana",
+   "October 2026",
+   "Confirmed. The clinic said ransomware struck on October 2 and encrypted patient records. It later said it had found no evidence that information was viewed or copied, but could not rule it out.[[lpj]] It also confirmed that a ransom was paid.[[lpj2]]",
+   "On October 8 the clinic said the attacker was an actor identifying itself as “Wall Street,” or an affiliate of it.[[knoe]] Its December notice, as reported, did not confirm who was behind the attack.[[lpj]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether its claims are accurate.</b> ThreatMon says the listings are unverified.[[tm]]",
+  "<b>Links to older groups.</b> Red Piranha found no confirmed code, affiliate or rebrand link to an earlier operation.[[rp]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "rp": [
+   "Red Piranha",
+   "Threat Intelligence Report, July 7 to 13, 2026",
+   "July 2026",
+   "Research firm",
+   "https://redpiranha.net.au/news/threat-intelligence-report-jul-7-jul-13-2026"
+  ],
+  "tm": [
+   "ThreatMon",
+   "Wallstreet Ransomware: A Closer Look at Sweden’s Unusual Victim Cluster",
+   "October 15, 2026",
+   "Research firm",
+   "https://threatmon.io/wallstreet-ransomware-a-closer-look-at-swedens-unusual-victim-cluster/"
+  ],
+  "tl": [
+   "Threadlinqs",
+   "Green Clinic ransomware attack, claimed by Wallstreet",
+   "December 2026",
+   "Research firm",
+   "https://intel.threadlinqs.com/threat/TL-2026-7286"
+  ],
+  "lpj": [
+   "Lincoln Parish Journal",
+   "Green Clinic issues public notice on cyberattack; historical patient records remain unavailable",
+   "December 2, 2026",
+   "News report",
+   "https://lincolnparishjournal.com/2026/12/02/green-clinic-issues-public-notice-on-cyberattack-historical-patient-records-remain-unavailable/"
+  ],
+  "knoe": [
+   "KNOE",
+   "Green Clinic provides update following recent cybersecurity incident",
+   "October 8, 2026",
+   "News report",
+   "https://www.knoe.com/2026/10/08/green-clinic-provides-update-following-recent-cybersecurity-incident/"
+  ],
+  "lpj2": [
+   "Lincoln Parish Journal",
+   "Green Clinic confirms ransom paid, outstanding vendor debt delayed recovery of patient records",
+   "December 16, 2026",
+   "News report",
+   "https://lincolnparishjournal.com/2026/12/16/green-clinic-confirms-ransom-paid-outstanding-vendor-debt-delayed-recovery-of-patient-records/"
+  ]
+ }
+}

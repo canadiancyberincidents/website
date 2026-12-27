@@ -1,0 +1,128 @@
+{
+ "group": "Iah6477",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "thin": true,
+ "kind": "Data-extortion group, known as Cinder",
+ "lede": "Iah6477 is a tracker label for the leak site of a group called Cinder. The label comes from the start of the site’s address.[[cx]] It steals data and threatens to publish it.[[rp]]",
+ "facts": [
+  [
+   "First listing",
+   "August 20, 2026[[rp]]"
+  ],
+  [
+   "Also called",
+   "Cinder; Iah647[[rp]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not confirmed for this group"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Lists organizations with a countdown and offers their data for download if unpaid[[rp]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Does it lock systems?",
+   "No encryption tool known",
+   "Red Piranha describes data extortion, with no known encryption program or ransom note.[[rp]]",
+   3
+  ],
+  [
+   "How does it get in?",
+   "Possibly by phone calls posing as IT support",
+   "Red Piranha says there is no incident report specific to Cinder. It applies methods seen in a wider cluster of attackers: fake help-desk calls and fake Microsoft 365 sign-in pages.[[rp]]",
+   3
+  ],
+  [
+   "Is it a rebrand?",
+   "Possibly of a group called Pink",
+   "Red Piranha reports that Arctic Wolf assesses this with moderate confidence.[[rp]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Mostly U.S. organizations",
+   "Red Piranha says manufacturing and food production lead.[[rp]]",
+   3
+  ],
+  [
+   "Are the claims true?",
+   "Not confirmed",
+   "As of mid-October, Red Piranha found no victim, regulator or police confirmation, and had not tested the claimed data volumes.[[rp]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Which company “rogers-group” is.</b> A leak-site tracker identifies it as Rogers Group, a construction materials company in Tennessee, and has not verified the group’s claim.[[bsr]] Do not confuse it with Rogers Communications, the Canadian telecom company. We found nothing showing that the listing concerns a Canadian organization.",
+  "<b>Who runs it.</b> We found no location or named operator."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "cx": [
+   "CyberXTron",
+   "Cinder ransomware and the extortion pipeline",
+   "Checked December 27, 2026",
+   "Security firm",
+   "https://cyberxtron.com/resources/blogs/cinder-ransomware-and-the-extortion-pipeline-8184"
+  ],
+  "rp": [
+   "Red Piranha",
+   "Threat Intelligence Report, October 13 to 19, 2026",
+   "October 2026",
+   "Security firm",
+   "https://www.redpiranha.net/news/threat-intelligence-report-oct-13-oct-19-2026"
+  ],
+  "bsr": [
+   "Breachsense",
+   "Rogers Group listing",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.breachsense.com/breaches/rogers-group-data-breach/"
+  ]
+ }
+}

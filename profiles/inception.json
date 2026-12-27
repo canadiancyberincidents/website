@@ -1,0 +1,143 @@
+{
+ "group": "Inception",
+ "reviewed": "2026-12-27",
+ "level": "New, partly documented",
+ "thin": true,
+ "kind": "New data-extortion group",
+ "lede": "Inception is a data-extortion leak site that appeared in November 2026 and has named large companies.[[bn]] It is not the much older Inception espionage group, also called Cloud Atlas, which only shares the name.[[dc]]",
+ "facts": [
+  [
+   "First listing",
+   "Mid-November 2026[[bn]]"
+  ],
+  [
+   "Also called",
+   "Linked by Okta to the activity it tracks as O-UNC-053[[thn]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Phone calls that trick staff into handing over sign-ins[[thn]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Threatens to release stolen data for extortion[[thn]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Who is behind it?",
+   "Linked to a voice-phishing crew",
+   "Okta says the crew it tracks as O-UNC-053 very likely changed its brand from ShinyHunters to Inception, but it cannot say whether the crew runs the site or partners with it.[[bn]] Inception denies being ShinyHunters.[[bn]]",
+   3
+  ],
+  [
+   "How does it get in?",
+   "Voice phishing",
+   "According to Okta, callers steer staff to fake sign-in pages and capture passwords and one-time codes, then reach connected cloud services. Passkeys and similar methods resist the kit.[[thn]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Described as theft, not ransomware",
+   "One firm calls it a data-extortion group rather than a traditional ransomware gang, with deadlines of 24 to 48 hours.[[dc]]",
+   3
+  ],
+  [
+   "Are the claims true?",
+   "Not confirmed",
+   "Okta could not validate the published data.[[bn]] As of December 12, BreachNews had found no confirmation from several restaurant and drug companies listed.[[bn2]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>The Restaurant Brands International claim.</b> The group says it took about 234 GB, including data on about 126,000 U.S. Burger King customers.[[rl]] Restaurant Brands, which also owns Tim Hortons, had issued no statement when the reports we read were written, and the claim is unverified.[[wl]]",
+  "<b>Where its operators are.</b> We found no location."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "bn": [
+   "BreachNews",
+   "INCEPTION leak site claims AMD, PepsiCo and Cigna as Okta links it to former ShinyHunters vishing crew",
+   "November 2026",
+   "News report",
+   "https://breachnews.com/breaches/inception-extortion-leak-site-okta-shinyhunters-vishing/"
+  ],
+  "dc": [
+   "DC CyberTech",
+   "Inside Inception: profiling the emerging data-extortion group",
+   "December 2026",
+   "Security firm",
+   "https://www.dccybertech.com/post/inside-inception-profiling-the-emerging-data-extortion-group-targeting-global-enterprises"
+  ],
+  "thn": [
+   "The Hacker News",
+   "Okta links ShinyHunters-associated vishing group to new INCEPTION data leak site",
+   "November 2026",
+   "News report",
+   "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html"
+  ],
+  "bn2": [
+   "BreachNews",
+   "Inception lists Taco Bell, KFC, AstraZeneca and AbbVie",
+   "Updated December 12, 2026",
+   "News report",
+   "https://breachnews.com/breaches/taco-bell-kfc-astrazeneca-abbvie-inception-leak-site-claim/"
+  ],
+  "rl": [
+   "Ransomware.live",
+   "Listing for Restaurant Brands International",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/UmVzdGF1cmFudCBCcmFuZHMgSW50ZXJuYXRpb25hbCwgSW5jLkBJbmNlcHRpb24"
+  ],
+  "wl": [
+   "Wasteland",
+   "Restaurant Brands International: Inception extortion group claims 800,000 stolen files",
+   "Checked December 27, 2026",
+   "Threat-intelligence site",
+   "https://wasteland.me/intel/restaurant-brands-international-inception-ransomware"
+  ]
+ }
+}

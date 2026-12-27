@@ -1,0 +1,142 @@
+{
+ "group": "Scarlettgroup",
+ "reviewed": "2026-12-27",
+ "level": "Very little known",
+ "thin": true,
+ "kind": "Data-leak extortion group",
+ "lede": "Scarlettgroup, also written ScarlettGroup, is a new extortion group that threatens to publish data after a countdown.[[cp]] Its claims are largely unchecked and nothing reliable says who runs it.",
+ "facts": [
+  [
+   "First listing",
+   "September or October 2026[[cp]][[wg]][[soc]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not known[[cp]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "part",
+   "Uses deadlines to push victims to negotiate; no ransom figure has been reported[[cp]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "How does it pressure victims?",
+   "Public listing and a countdown",
+   "Reporting on research by the firm Foresiet says it posts a claimed breach, opens a timed window to negotiate, then threatens to publish.[[cp]]",
+   2
+  ],
+  [
+   "Does it lock systems?",
+   "Not established",
+   "The same reporting found no solid evidence that it uses ransomware.[[cp]] WatchGuard classes it as a data broker.[[wg]]",
+   3
+  ],
+  [
+   "Where is it active?",
+   "Online crime forums and Telegram",
+   "WatchGuard lists BreachForums, PwnForums, Telegram and the Session messaging app.[[wg]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Many sectors",
+   "A tracker shows health care and education near the top, with victims in the United States, the United Kingdom, India, France and Canada.[[soc]]",
+   2
+  ],
+  [
+   "Are the claims true?",
+   "One incident confirmed, not the link",
+   "Sunnybrook, a Toronto hospital, has confirmed that data including some personal health information was stolen in an incident it learned of on October 29, 2026. It did not name an attacker.[[sb]] The group listed the hospital that day.[[rls]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Whether Scarlettgroup was behind the Sunnybrook theft.</b> The hospital’s notice does not name the group, and we found nothing that confirms the link.[[sb]]",
+  "<b>Whether the group does what it says.</b> Its promise to delete data after a settlement is unverified.[[cp]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "cp": [
+   "Cyber Press",
+   "ScarlettGroup cyber extortion gang uses Tor leak site and disclosure deadlines to pressure victims",
+   "October 22, 2026",
+   "News report",
+   "https://cyberpress.org/scarlettgroup-threatens-victim-exposure/"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Ransomware tracker: Scarlettgroup",
+   "Checked December 27, 2026",
+   "Security firm tracker",
+   "https://www.watchguard.com/fr/wgrd-security-hub/ransomware-tracker/scarlettgroup"
+  ],
+  "soc": [
+   "SOCRadar",
+   "ScarlettGroup ransomware group",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://ransomware.socradar.io/groups/scarlettgroup"
+  ],
+  "sb": [
+   "Sunnybrook Health Sciences Centre",
+   "Cyber investigation",
+   "November 12, 2026, updated",
+   "Organization notice",
+   "https://sunnybrook.ca/2026/11/cyber-investigation/"
+  ],
+  "rls": [
+   "Ransomware.live",
+   "Listing for sunnybrook.ca",
+   "October 29, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/c3Vubnlicm9vay5jYUBTY2FybGV0dGdyb3Vw"
+  ]
+ }
+}

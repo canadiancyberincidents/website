@@ -1,0 +1,133 @@
+{
+ "group": "ShadowByt3$",
+ "reviewed": "2026-12-27",
+ "level": "New, partly documented",
+ "thin": true,
+ "kind": "Data-extortion group recruiting affiliates and insiders",
+ "lede": "A criminal extortion group that threatens to publish or sell data it says it has taken.[[sm]] It says it operates as a service that others can join, including people with access inside their employer’s systems.[[sm]]",
+ "facts": [
+  [
+   "First seen",
+   "October 2025, by its own account and one tracker’s[[bc]][[rlive]]"
+  ],
+  [
+   "Also called",
+   "The forum handle BlackVortex1 has been tied to it[[sm]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not established. It seeks insiders with corporate access[[sm]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Extortion demands and paid affiliate access[[bc]][[sm]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "What does it want?",
+   "Money",
+   "In the Nintendo case it claimed to demand US$2 million with a 48-hour deadline.[[bc]]",
+   2
+  ],
+  [
+   "How does it work?",
+   "As a service with affiliates",
+   "A forum post describing the programme said insiders could join free and others for about US$250, with affiliates keeping 70%.[[sm]] StealthMole could not independently verify this.[[sm]]",
+   3
+  ],
+  [
+   "Are its claims real?",
+   "At least some data was real",
+   "Nintendo of America confirmed in June 2026 that survey data was stolen from TinyPulse, an outside service it used. It said its own systems were not breached. The group’s description of the data was much broader than Nintendo’s. The report does not say Nintendo named who took it.[[bc]]",
+   2
+  ],
+  [
+   "Does it lock systems?",
+   "No report found",
+   "The accounts we read describe data theft and leak threats, not encryption.[[sm]][[bc]]",
+   3
+  ],
+  [
+   "Is it still active?",
+   "It was listing claims late in 2026",
+   "Ransomware.live records claims as recently as November 2026.[[rlive]]",
+   2
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location.",
+   0
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>What it can really do.</b> StealthMole says most of what is known comes from spaces the group or its affiliates control.[[sm]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "sm": [
+   "StealthMole",
+   "From BlackVortex1 to ShadowByt3$: tracing a RaaS infrastructure and leak operations",
+   "April 23, 2026",
+   "Research firm",
+   "https://stealthmole-intelligence-hub.blogspot.com/2026/04/from-blackvortex1-to-shadowbyt3-tracing_23.html"
+  ],
+  "bc": [
+   "BleepingComputer",
+   "Nintendo confirms data stolen in WebMD subsidiary cyberattack",
+   "June 18, 2026",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/nintendo-confirms-data-stolen-in-webmd-subsidiary-cyberattack/amp/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "ShadowByt3$: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://ransomware.live/group/ShadowByt3$"
+  ]
+ }
+}

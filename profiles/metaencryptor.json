@@ -1,0 +1,140 @@
+{
+ "group": "Metaencryptor",
+ "reviewed": "2026-12-27",
+ "level": "Very little known",
+ "thin": true,
+ "kind": "Ransomware and data extortion group",
+ "lede": "Little has been published about who runs Metaencryptor. In 2023 it appeared to have re-emerged as LostTrust. Trackers list it as active in 2026, but we found nothing explaining how today’s activity connects to the earlier group.[[bleep]][[rlive]]",
+ "facts": [
+  [
+   "First seen",
+   "Believed to be August 2022[[bleep]]"
+  ],
+  [
+   "Also called",
+   "LostTrust, a likely rebrand in 2023[[bleep]]"
+  ],
+  [
+   "Likely base",
+   "Not established"
+  ],
+  [
+   "Common ways in",
+   "Not established"
+  ],
+  [
+   "Most-listed industry",
+   "Manufacturing[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Described as stealing and encrypting data to extort victims[[soc]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Is it the same as LostTrust?",
+   "Probably related",
+   "LostTrust’s leak site reused Metaencryptor’s template and description, and BleepingComputer found the two encryptors nearly identical.[[bleep]]",
+   2
+  ],
+  [
+   "Where did its encryptor come from?",
+   "An older ransomware, SFile2",
+   "A researcher team, MalwareHunterTeam, said both encryptors are based on it.[[bleep]]",
+   2
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "One security firm describes double extortion: data is stolen, files are encrypted and publication is threatened.[[soc]]",
+   2
+  ],
+  [
+   "Where is it based?",
+   "Not established",
+   "",
+   0
+  ],
+  [
+   "Who does it go after?",
+   "Manufacturing and technology lead",
+   "The United States is the most common country on its list.[[rlive]] These are the group’s own listings, not confirmed attacks.",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Whether the current group is the original one.</b> BleepingComputer reported in October 2023 that no victims had been added after July 2023.[[bleep]] Tracker listings have continued since, including in 2026.[[rlive]]",
+  "<b>Its location.</b> SOCRadar’s profile gives Ukraine as a source country without saying why, so we do not treat it as established.[[soc]]",
+  "<b>Whether the Canadian claims are true.</b> They are the group’s own listings. SOCRadar described its listing of EllisDon as unconfirmed.[[ellis]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "bleep": [
+   "BleepingComputer",
+   "Meet LostTrust ransomware, a likely rebrand of the MetaEncryptor gang",
+   "October 1, 2023",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/meet-losttrust-ransomware-a-likely-rebrand-of-the-metaencryptor-gang/amp/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Metaencryptor: group profile",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/metaencryptor"
+  ],
+  "soc": [
+   "SOCRadar",
+   "Metaencryptor: threat actor profile",
+   "Checked December 27, 2026",
+   "Security firm tracker",
+   "https://ransomware.socradar.io/groups/metaencryptor"
+  ],
+  "ellis": [
+   "SOCRadar",
+   "EllisDon Corporation data breach listing",
+   "September 2026",
+   "Security firm tracker",
+   "https://socradar.io/blog/data-breach/ellisdon-corporation-metaencryptor-ransomware-2026/"
+  ]
+ }
+}

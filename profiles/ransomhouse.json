@@ -1,0 +1,234 @@
+{
+ "group": "Ransomhouse",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Data extortion and ransomware-for-rent group",
+ "lede": "A criminal group that steals data and threatens to publish it. It first presented itself as not using ransomware, but researchers at Palo Alto Networks now describe a rented-out operation that also encrypts victims’ systems.[[amd]][[u42]]",
+ "facts": [
+  [
+   "First seen",
+   "December 2021[[tdown]]"
+  ],
+  [
+   "Also called",
+   "Jolly Scorpius, the name Palo Alto Networks uses[[u42]]"
+  ],
+  [
+   "Likely base",
+   "Not established"
+  ],
+  [
+   "Common ways in",
+   "Phishing and unpatched or vulnerable systems[[u42]]"
+  ],
+  [
+   "Known for",
+   "Attacks on VMware ESXi, which runs virtual servers[[u42]]"
+  ]
+ ],
+ "stateh": "State ties: Iranian hackers have worked with it, which is not the same as state control",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It steals data and pressures victims to pay[[u42]]"
+  ]
+ ],
+ "statep": [
+  "A 2024 US government advisory says a group of Iran-based hackers, whom the FBI associates with Iran’s government, collaborated with RansomHouse and other ransomware affiliates, providing access to victim networks for a share of ransoms.[[cisa]] The FBI also assessed that those hackers’ ransomware activity was likely not sanctioned by the Iranian government.[[cisa]]",
+  "That is why the rows above do not show RansomHouse as run, paid, sheltered or used by a state. We found no source saying a government directs it."
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not established",
+   "We found no government or security-firm statement we could rely on that places the group in a country.",
+   0
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "It steals data and threatens to leak it, and can also encrypt systems.[[u42]] In 2022 it said selling AMD’s data was worth more to it than demanding a ransom.[[amd]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Yes, despite early denials",
+   "In 2022 it said it did not encrypt devices.[[amd]] Palo Alto Networks describes its own encryption tools, a management tool called MrAgent and an encryptor called Mario, and says the encryptor has been upgraded.[[u42]]",
+   3
+  ],
+  [
+   "How is it organized?",
+   "Operators and affiliates",
+   "The operators build the tools, run the leak site and handle negotiations. Affiliates carry out the break-ins.[[u42]]",
+   3
+  ],
+  [
+   "Is it linked to other groups?",
+   "Reported ties to White Rabbit",
+   "RansomHouse was mentioned in a White Rabbit ransom note, and one analyst suspected the same people run both.[[tdown]] We found no official confirmation.",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Are our virtual server hosts and their management tools locked down and monitored?",
+   "Its MrAgent tool is built to manage attacks on VMware ESXi hosts, and can turn off their firewall.[[u42]]"
+  ],
+  [
+   "Do we patch internet-facing systems quickly and teach staff to spot phishing?",
+   "Both are ways in that researchers describe.[[u42]]"
+  ],
+  [
+   "Would we notice large amounts of data leaving, even if nothing stops working?",
+   "Data theft alone is enough for this group to extort a victim.[[amd]]"
+  ],
+  [
+   "Do we delete personal information we no longer need?",
+   "After the Saskatchewan liquor authority breach, the privacy commissioner found that far fewer people might have been affected had old records not been kept.[[slga]]"
+  ]
+ ],
+ "events": [
+  [
+   "December 2021",
+   "The group is believed to have appeared. A breach at the Saskatchewan Liquor and Gaming Authority was among its first listings.[[tdown]]"
+  ],
+  [
+   "June 2022",
+   "It lists AMD and Shoprite.[[amd]][[shoprite]]"
+  ],
+  [
+   "August 2024",
+   "US agencies name it as one of the ransomware affiliates Iran-based hackers worked with.[[cisa]]"
+  ],
+  [
+   "October 2025",
+   "It claims an attack on the Japanese retailer Askul.[[record]]"
+  ],
+  [
+   "December 2025",
+   "Palo Alto Networks reports an upgraded encryptor.[[u42]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Saskatchewan Liquor and Gaming Authority, Saskatchewan",
+   "December 2021",
+   "Confirmed. Personal information of about 40,000 people was compromised. The privacy commissioner found an unpatched critical flaw opened the way in.[[slga]]",
+   "The group listed it.[[tdown]] The news report on the commissioner’s findings names no group.[[slga]]"
+  ],
+  [
+   "Askul, Japan",
+   "October 2025",
+   "Confirmed. Data was stolen and files encrypted, and more than 700,000 records were compromised. Attackers used stolen login details.[[secweek]]",
+   "RansomHouse claimed the attack and later published data it said came from it.[[secweek]]"
+  ],
+  [
+   "Shoprite Group, southern Africa",
+   "June 2022",
+   "Confirmed. The retailer reported a suspected data compromise, including names and ID numbers of some money-transfer customers.[[shoprite]]",
+   "RansomHouse claimed it and posted a sample.[[shoprite]]"
+  ],
+  [
+   "AMD, United States",
+   "June 2022",
+   "Claimed. AMD said it was investigating a claim that someone held its data.[[amd]]",
+   "The group said it had 450 GB, taken by its “partners.”[[amd]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Who is behind it.</b> We found no charges, arrests or government statement identifying its operators.",
+  "<b>Whether it breaks in itself.</b> In 2022 it spoke of “partners” who breached AMD.[[amd]] One analyst said at the time that it probably carried out attacks itself.[[shoprite]] Palo Alto Networks now describes separate operators and affiliates.[[u42]]",
+  "<b>When it started.</b> Some accounts say December 2021[[tdown]] and others March 2022.[[record]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "u42": [
+   "Palo Alto Networks Unit 42",
+   "From linear to complex: An upgrade in RansomHouse encryption",
+   "December 17, 2025",
+   "Research firm",
+   "https://unit42.paloaltonetworks.com/ransomhouse-encryption-upgrade/"
+  ],
+  "tdown": [
+   "ThreatDown by Malwarebytes",
+   "Threat profile: RansomHouse makes extortion work without ransomware",
+   "May 31, 2022",
+   "Research firm",
+   "https://www.threatdown.com/blog/threat-profile-ransomhouse-makes-extortion-work-without-ransomware/"
+  ],
+  "cisa": [
+   "CISA, FBI and DC3",
+   "Iran-based Cyber Actors Enabling Ransomware Attacks on US Organizations",
+   "August 28, 2024",
+   "Government",
+   "https://cisa.gov/news-events/cybersecurity-advisories/aa24-241a"
+  ],
+  "amd": [
+   "BleepingComputer",
+   "AMD investigates claims of network hack and theft of 450GB data",
+   "June 28, 2022",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/amd-investigates-claims-of-network-hack-and-theft-of-450gb-data/"
+  ],
+  "shoprite": [
+   "The Record",
+   "Large supermarket chain in southern Africa hit with ransomware",
+   "June 14, 2022",
+   "News report",
+   "https://therecord.media/large-supermarket-chain-in-southern-africa-hit-with-ransomware"
+  ],
+  "record": [
+   "The Record",
+   "Askul confirms data breach ransomware incident",
+   "November 3, 2025",
+   "News report",
+   "https://therecord.media/askul-confirms-data-breach-ransomware-incident"
+  ],
+  "secweek": [
+   "SecurityWeek",
+   "700,000 records compromised in Askul ransomware attack",
+   "December 16, 2025",
+   "News report",
+   "https://www.securityweek.com/700000-records-compromised-in-askul-ransomware-attack/amp/"
+  ],
+  "slga": [
+   "Global News",
+   "SLGA cyberattack investigation report and recommendations",
+   "November 2022",
+   "News report",
+   "https://globalnews.ca/news/9302790/slga-cyberattack-investigation-report-recommendations"
+  ]
+ }
+}

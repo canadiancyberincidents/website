@@ -1,0 +1,200 @@
+{
+ "group": "BYOD",
+ "reviewed": "2026-12-27",
+ "level": "New, partly documented",
+ "thin": true,
+ "kind": "Extortion group tied to attacks on universities and a hospital system",
+ "lede": "BYOD is an extortion group first seen in September 2026. It has been tied to disruption at universities and a hospital system, including ransom messages played aloud on victims’ computers.[[tai]][[sn]] Here “BYOD” is the group’s name, not the workplace term “bring your own device”.",
+ "facts": [
+  [
+   "First seen",
+   "September 2026[[tai]][[wg]]"
+  ],
+  [
+   "Also called",
+   "No other names established"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Possibly stolen logins, in one case[[tai]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "part",
+   "Extortion through a leak site and private negotiation[[tai]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "What does it do?",
+   "Steals data and pressures victims",
+   "It lists victims, publishes data, negotiates over the Session messenger and plays audio messages on infected computers.[[tai]]",
+   3
+  ],
+  [
+   "Does it encrypt systems?",
+   "Claimed, not confirmed",
+   "TrendAI saw indirect signs at one victim and a claim at another. No sample of the software has been published.[[tai]]",
+   3
+  ],
+  [
+   "How does it get in?",
+   "Mostly not known",
+   "Michigan State University reported a possible credential compromise. TrendAI says no exploited software flaw has been reported in any of the attacks.[[tai]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "TrendAI found nothing public linking BYOD to a known actor.[[tai]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Education and health care stand out",
+   "Technology, education and health care lead its listings, mostly in the United States.[[rlive]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "technote": "From TrendAI’s research. Several stages rest only on what the group claims, and each is marked.[[tai]]",
+ "tech": [
+  [
+   "Getting in",
+   "T1078",
+   "Valid accounts",
+   "Stolen credentials: possible, in one victim’s case.[[tai]]"
+  ],
+  [
+   "Gaining control",
+   "T1078.002",
+   "Domain accounts",
+   "Control of domain controllers and accounts (claimed).[[tai]]"
+  ],
+  [
+   "Gaining control",
+   "T1484.001",
+   "Group Policy changes",
+   "Control of Group Policy (claimed).[[tai]]"
+  ],
+  [
+   "Staying in",
+   "T1078.004",
+   "Cloud accounts",
+   "Hold on a cloud identity system (claimed).[[tai]]"
+  ],
+  [
+   "Taking data",
+   "T1213",
+   "Data from repositories",
+   "Theft from databases and file stores (claimed).[[tai]]"
+  ],
+  [
+   "Damage",
+   "T1486",
+   "Encryption",
+   "Encryption at two universities (claimed or indirect).[[tai]]"
+  ],
+  [
+   "Damage",
+   "T1491.001",
+   "Internal defacement",
+   "Audio ransom messages, reported by staff and students.[[tai]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "University of New Mexico Health Sciences Center",
+   "October 2026",
+   "Disrupted: ambulances were diverted for about two hours and more than 30 clinics cancelled appointments. The university said only some end-user devices were affected.[[sn]]",
+   "BYOD listed the university the day of the disruption and claimed far wider access, including data theft, which is not confirmed.[[tai]][[sn]] The university’s statements, as reported, do not name the group.[[tai]]"
+  ],
+  [
+   "Vanderbilt University",
+   "November 2026",
+   "An active incident was confirmed; staff and students heard an audio message naming BYOD.[[tai]][[sn]]",
+   "The university had not confirmed the group’s involvement or its theft claims when TrendAI and SecNews reported.[[tai]][[sn]]"
+  ],
+  [
+   "Michigan State University",
+   "October to November 2026",
+   "Warned of a potential credential breach and asked users to reset passwords; it found no evidence its central directory was breached.[[sn]]",
+   "BYOD claimed data on about 1.3 million people, which is not confirmed.[[sn]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Links to another group.</b> WatchGuard associates BYOD with a group called UmBra, citing similar operations and timing.[[wg]] TrendAI found nothing public linking BYOD to a known actor.[[tai]]",
+  "<b>What software it uses and whether it has partners.</b> Neither is known.[[tai]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "tai": [
+   "TrendAI Research",
+   "BYOD Ransomware: An Identity-First Extortion Campaign Moving Into Hospitals and Universities",
+   "November 18, 2026",
+   "Security firm research",
+   "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/byod-ransomware-hospitals-universities"
+  ],
+  "sn": [
+   "SecNews",
+   "BYOD ransomware attacks on universities",
+   "November 20, 2026",
+   "News report",
+   "https://www.secnews.gr/en/752852/byod-ransomware-panepistimia-ixitika/"
+  ],
+  "wg": [
+   "WatchGuard",
+   "BYOD: ransomware tracker entry",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://www.watchguard.com/wgrd-red-cell/ransomware-tracker/byod"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "BYOD: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/byod"
+  ]
+ }
+}

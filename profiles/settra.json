@@ -1,0 +1,127 @@
+{
+ "group": "Settra",
+ "reviewed": "2026-12-27",
+ "level": "New, partly documented",
+ "thin": true,
+ "kind": "Ransomware and data-extortion group",
+ "lede": "A criminal group first reported in June 2026. It steals data, locks files and threatens to publish what it took.[[sc]]",
+ "facts": [
+  [
+   "First seen",
+   "June 2026[[sc]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Compromised logins, including VPN, and unpatched software[[sc]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Double extortion with ransom talks[[sc]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Does it lock systems?",
+   "Yes",
+   "In two cases studied by Huntress, files were encrypted and a note called RESTORE_FILES.txt was left. The attackers also disabled Windows recovery and cleared event logs.[[huntress]]",
+   3
+  ],
+  [
+   "How does it get in?",
+   "Logins and unpatched software",
+   "SC Media reports these as the usual routes.[[sc]] Huntress could not confirm how its two victims were entered, and cites MoxFive’s report of compromised VPNs and already-obtained credentials.[[huntress]]",
+   3
+  ],
+  [
+   "What tools does it use?",
+   "Remote management software",
+   "Huntress saw MeshAgent, a legitimate remote management tool, used to keep access. In one case there were signs of a vulnerable driver being used to get around security software.[[huntress]][[sc]]",
+   3
+  ],
+  [
+   "Does it rent out its tools?",
+   "Nothing shows it",
+   "MoxFive found no evidence of a ransomware-for-rent model.[[sc]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Opportunistic targets",
+   "MoxFive, as reported by SC Media, lists retail, hospitality, manufacturing, construction, professional services and food businesses among claimed victims, and says the group appears to target those with unpatched systems or exposed credentials.[[sc]]",
+   2
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location.",
+   0
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Whether it has an earlier history.</b> Huntress saw a computer name from one Settra case in incidents going back to December 2024.[[huntress]] It does not say those were Settra attacks, and a shared computer name alone does not identify a group.",
+  "<b>How many victims are real.</b> Public victim totals come from the group’s claims.[[sc]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "huntress": [
+   "Huntress",
+   "Ready, Settra, go: new Settra ransomware variant deploys MeshAgent RMM",
+   "September 2026",
+   "Research firm",
+   "https://www.huntress.com/blog/new-settra-ransomware-variant"
+  ],
+  "sc": [
+   "SC Media",
+   "Settra ransomware group uses MeshAgent RMM in recent attacks",
+   "September 18, 2026",
+   "News report",
+   "https://www.scworld.com/news/settra-ransomware-group-uses-meshagent-rmm-in-recent-attacks"
+  ]
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "group": "Secp0",
+ "reviewed": "2026-12-27",
+ "level": "New, partly documented",
+ "thin": true,
+ "kind": "Ransomware group",
+ "lede": "A ransomware group seen since February 2025. Early reports said it demanded money to keep software flaws secret, but the security firm Lexfo concluded that was a misreading: it steals data and encrypts systems like other ransomware groups.[[lexfo]]",
+ "facts": [
+  [
+   "First seen",
+   "February 2025[[lexfo]]"
+  ],
+  [
+   "Also called",
+   "SecP0[[early]]"
+  ],
+  [
+   "Likely base",
+   "Not established"
+  ],
+  [
+   "Common ways in",
+   "Compromised accounts and a Cisco VPN flaw, CVE-2023-20269, says one tracker[[soc]]"
+  ],
+  [
+   "Targets",
+   "Linux and VMware ESXi systems[[soc]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It runs double extortion: theft and encryption for payment[[lexfo]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Does it extort over software flaws?",
+   "Apparently not",
+   "In March 2025 it was reported to demand payment to keep flaws private, after a post about the password manager Passwordstate.[[early]] Lexfo later said this reading was wrong.[[lexfo]]",
+   3
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "It encrypts files and threatens to publish stolen data.[[lexfo]]",
+   3
+  ],
+  [
+   "How does it lock files?",
+   "Strong encryption",
+   "Lexfo analyzed a Linux version and said files cannot be recovered without the attacker’s help.[[lexfo]]",
+   3
+  ],
+  [
+   "Is it linked to another group?",
+   "To World Leaks, in at least one case",
+   "Lexfo assessed with high confidence that Secp0 ransomware was used on one victim claimed by World Leaks, a data extortion group. It also believed Secp0 planned to use World Leaks’ platform to publish data.[[lexfo]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not established",
+   "",
+   0
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>How many victims it has.</b> Trackers show only a handful of listings, which are the group’s own claims.[[soc]]",
+  "<b>Its location.</b> SOCRadar’s profile gives Russia as a source country without saying why.[[soc]] Lexfo gives no location.[[lexfo]]",
+  "<b>Its relationship with World Leaks.</b> Using one group’s ransomware on another’s victim does not show they are the same people.[[lexfo]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "lexfo": [
+   "Lexfo",
+   "Analysis of Secp0 ransomware",
+   "July 15, 2025",
+   "Research firm",
+   "https://blog.lexfo.fr/analysis-of-secp0-ransomware.html"
+  ],
+  "early": [
+   "Cyber Security News",
+   "SecP0 ransomware threatens organizations",
+   "March 6, 2025",
+   "News report",
+   "https://cybersecuritynews.com/secp0-ransomware-threatens-organizations/"
+  ],
+  "soc": [
+   "SOCRadar",
+   "Secp0: threat actor profile",
+   "Checked December 27, 2026",
+   "Security firm tracker",
+   "https://ransomware.socradar.io/groups/secp0"
+  ]
+ }
+}

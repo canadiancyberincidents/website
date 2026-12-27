@@ -1,0 +1,135 @@
+{
+ "group": "Majinahanashi",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "thin": true,
+ "kind": "Ransomware and data-theft group",
+ "lede": "Majinahanashi is a ransomware group that appeared in mid-2026. It encrypts files and also posts stolen data.[[cy]] Its Japanese-style name is not evidence of where its operators are.[[cy]]",
+ "facts": [
+  [
+   "First listing",
+   "June 27, 2026[[rf]]"
+  ],
+  [
+   "Also called",
+   "Majin Ransom, after an October 2026 leak-site rebrand[[rf]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not established"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Encrypts files and demands payment; one reported demand was US$15,000[[rf]][[cy]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Does it lock systems?",
+   "Yes",
+   "Cynet analyzed a Windows encryption program that stops many security tools and disables recovery features. Encrypted files get a .majin extension.[[cy]]",
+   3
+  ],
+  [
+   "Does it steal data?",
+   "It says so",
+   "The ransom note says data was copied, and the leak site publishes victim archives. Cynet found that the encryption program cannot take data itself, so any theft happens earlier.[[cy]]",
+   3
+  ],
+  [
+   "How does it get in?",
+   "Not established",
+   "The group claimed access through an internet provider and a USB device. The Raven File did not consider that account trustworthy.[[rf]]",
+   1
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "The program quits on computers set to the locales of former Soviet states, a safeguard common in Russian-speaking operations. Cynet did not attribute the group to anyone.[[cy]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Mid-sized businesses",
+   "Cynet lists retailers, manufacturers, hotels, jewellers and food producers among those named.[[cy]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>The Canadian claim.</b> The group says it took 9.9 GB from NetX, an IT and telecommunications company in Markham, Ontario. Reports of the claim show no confirmation from NetX and have not verified it.[[qp]][[bsn]]",
+  "<b>Who runs it.</b> We found no firm attribution.[[rf]][[cy]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "cy": [
+   "Cynet",
+   "All green on the dashboard while Majinahanashi ransomware gets to work",
+   "October 21, 2026",
+   "Security firm",
+   "https://www.cynet.com/blog/majinahanashi-ransomware-analysis/"
+  ],
+  "rf": [
+   "The Raven File",
+   "Majinahanashi ransomware: yet another Japanese locker",
+   "August 14, 2026, later updated",
+   "Independent researcher",
+   "https://theravenfile.com/2026/08/14/majinahanashi-ransomware-another-japanese-locker/"
+  ],
+  "qp": [
+   "QPulse",
+   "Majinahanashi ransomware group claims data theft from NetX Inc.",
+   "December 2026",
+   "News summary",
+   "https://qpulse.quasarcybertech.com/news/9883/majinahanashi-ransomware-group-claims-data-theft-from-netx-inc"
+  ],
+  "bsn": [
+   "Breachsense",
+   "NetX listing",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.breachsense.com/breaches/netx-data-breach/"
+  ]
+ }
+}

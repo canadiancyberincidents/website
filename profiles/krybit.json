@@ -1,0 +1,141 @@
+{
+ "group": "Krybit",
+ "reviewed": "2026-12-27",
+ "level": "New, partly documented",
+ "thin": true,
+ "kind": "Ransomware-for-rent group",
+ "lede": "A criminal group that appeared in 2026. It rents its ransomware to other attackers, who steal data, lock files and threaten to publish what they took.[[fortra]] It drew attention in April 2026 when it and a rival group, 0APT, leaked each other’s internal data.[[infosec]]",
+ "facts": [
+  [
+   "First seen",
+   "Late March 2026[[cyble]][[rlive]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Stolen or existing logins, including remote desktop[[cyble]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Takes a share of ransoms paid to its affiliates[[fortra]]"
+  ]
+ ],
+ "statep": [
+  "Cyble reported no confirmed ties to another gang or to a government.[[cyble]] That is not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "How does it make money?",
+   "It rents out ransomware",
+   "Affiliates keep 80% of a ransom and the operators 20%.[[fortra]][[rlive]] Demands seen in leaked data ran from US$40,000 to US$100,000, according to the security firm Halcyon.[[infosec]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Yes",
+   "Encrypted files are given a .KRYBIT extension, and data is stolen first so it can be used as leverage.[[fortra]] It targets Windows, Linux, VMware ESXi and network storage devices.[[fortra]][[rlive]]",
+   3
+  ],
+  [
+   "How does it get in?",
+   "It depends on the affiliate",
+   "Cyble tracks valid accounts and remote desktop as common entry points.[[cyble]] Fortra says phishing and passwords taken by information-stealing malware are believed to be common.[[fortra]]",
+   3
+  ],
+  [
+   "What happened with 0APT?",
+   "They exposed each other",
+   "In April 2026, 0APT leaked data about Krybit’s operation, which then showed two administrators, five affiliates and 20 potential victims. Krybit broke into 0APT in return, defaced its leak site and leaked its data.[[infosec]]",
+   3
+  ],
+  [
+   "Is it built on older code?",
+   "Possibly on Babuk",
+   "Cyble describes it as derived from Babuk, a ransomware whose code leaked in 2021.[[cyble]] Fortra says some antivirus products make that link.[[fortra]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location or language.",
+   0
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Where its victims are.</b> Sources differ. Fortra names Germany, Italy and Taiwan as the largest groups,[[fortra]] Cyble names India and Thailand,[[cyble]] and Ransomware.live puts Mexico and India first.[[rlive]] All count claims, not confirmed attacks.",
+  "<b>How the feud changed it.</b> Halcyon expected Krybit would need to replace what was exposed.[[infosec]] We found no account of whether it did."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "fortra": [
+   "Fortra",
+   "KryBit ransomware: what you need to know",
+   "October 16, 2026",
+   "Research firm",
+   "https://www.fortra.com/blog/krybit-ransomware-what-you-need-know"
+  ],
+  "cyble": [
+   "Cyble",
+   "Krybit ransomware threat actor profile",
+   "Checked December 27, 2026",
+   "Research firm",
+   "https://cyble.com/threat-actor-profiles/krybit-ransomware-threat-actor/"
+  ],
+  "infosec": [
+   "Infosecurity Magazine",
+   "Ransomware turf war as 0APT and KryBit groups trade blows",
+   "April 2026",
+   "News report",
+   "https://infosecurity-magazine.com/news/ransomware-turf-war-0apt-krybit"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Krybit: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://ransomware.live/group/krybit"
+  ]
+ }
+}

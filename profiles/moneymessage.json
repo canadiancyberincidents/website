@@ -1,0 +1,209 @@
+{
+ "group": "Moneymessage",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "thin": true,
+ "kind": "Ransomware and data-theft group",
+ "lede": "Money Message, listed on this site as Moneymessage, is a criminal ransomware operation first seen in March 2023. It steals data, locks files and threatens to publish what it took.[[bleepnew]][[cyble]] It drew attention that year for claims against computer maker MSI and pharmacy company PharMerica.[[bleepmsi]][[pharm]]",
+ "facts": [
+  [
+   "First seen",
+   "March 2023[[cyble]]"
+  ],
+  [
+   "Also called",
+   "Money Message[[bleepnew]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "A VPN account with no second login step, in one case Sophos studied[[sophos]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Demands ransoms for stolen and locked data[[bleepnew]][[bleepmsi]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "What does it want?",
+   "Money",
+   "It threatens to publish stolen data.[[bleepnew]] It reportedly asked MSI for US$4 million.[[bleepmsi]]",
+   2
+  ],
+  [
+   "Does it lock systems?",
+   "Yes",
+   "Researchers have analysed its encryption program.[[cyble]][[bleepnew]] Sophos also found a version that deletes virtual disks on VMware ESXi servers.[[sophos]]",
+   3
+  ],
+  [
+   "How does it get in?",
+   "One documented case",
+   "In an attack on an Australian organization, the intruder used a VPN account protected only by a password.[[sophos]]",
+   3
+  ],
+  [
+   "Is it still active?",
+   "It still posts claims",
+   "Ransomnews marked it active when we checked.[[rnews]]",
+   2
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location.",
+   0
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers from a single case that Sophos investigated in Australia and reported in 2023. Other attacks may differ.",
+ "tech": [
+  [
+   "Getting in",
+   "T1078",
+   "Valid Accounts",
+   "A VPN account without multi-factor authentication.[[sophos]]"
+  ],
+  [
+   "Avoiding detection",
+   "T1562.001",
+   "Impair Defenses: Disable or Modify Tools",
+   "Microsoft Defender protection turned off through Group Policy.[[sophos]]"
+  ],
+  [
+   "Taking control",
+   "T1021.001",
+   "Remote Services: Remote Desktop Protocol",
+   "Remote desktop enabled and used to move between machines.[[sophos]]"
+  ],
+  [
+   "Taking control",
+   "T1003.002",
+   "OS Credential Dumping: Security Account Manager",
+   "Password data pulled from Windows.[[sophos]]"
+  ],
+  [
+   "Stealing data",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "MEGAsync used to copy files out.[[sophos]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Files encrypted and a ransom note left behind.[[sophos]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "MSI, Taiwan",
+   "April 2023",
+   "Confirmed. MSI said it suffered a cyberattack on part of its information systems.[[msi]]",
+   "The group claimed the attack and about 1.5 TB of data. MSI’s statement, as reported, does not confirm that figure.[[bleepmsi]][[msi]]"
+  ],
+  [
+   "PharMerica, United States",
+   "March 2023",
+   "Confirmed. The company notified 5.8 million people about exposed personal and health data.[[pharm]]",
+   "The group claimed the attack and posted files it said were patient data.[[pharm]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Who runs it.</b> We found no government notice, charge or arrest naming the group.",
+  "<b>How it usually gets in.</b> The Sophos case is one intrusion and may not be typical.[[sophos]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "bleepnew": [
+   "BleepingComputer",
+   "New Money Message ransomware demands million dollar ransoms",
+   "April 2, 2023",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/new-money-message-ransomware-demands-million-dollar-ransoms/?web_view=true"
+  ],
+  "cyble": [
+   "Cyble",
+   "Demystifying Money Message Ransomware",
+   "2023",
+   "Research firm",
+   "https://cyble.com/blog/demystifying-money-message-ransomware/"
+  ],
+  "bleepmsi": [
+   "BleepingComputer",
+   "Money Message ransomware gang claims MSI breach, demands $4 million",
+   "April 6, 2023",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/money-message-ransomware-gang-claims-msi-breach-demands-4-million/?web_view=true"
+  ],
+  "pharm": [
+   "BankInfoSecurity",
+   "PharMerica Reports Breach Affecting Nearly 6 Million People",
+   "May 15, 2023",
+   "News report",
+   "https://www.bankinfosecurity.com/pharmerica-reports-breach-affecting-nearly-6-million-people-a-22073"
+  ],
+  "msi": [
+   "Security Affairs",
+   "MSI confirms security breach",
+   "April 2023",
+   "News report",
+   "https://securityaffairs.com/144546/data-breach/msi-confirms-security-breach.html"
+  ],
+  "sophos": [
+   "Sophos",
+   "Step-by-step through the Money Message ransomware",
+   "2023",
+   "Research firm",
+   "https://www.sophos.com/en-us/blog/step-by-step-through-the-money-message-ransomware"
+  ],
+  "rnews": [
+   "Ransomnews",
+   "Money Message: victims, status, activity",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://ransomnews.com/ransomtracker/group/money-message/"
+  ]
+ }
+}

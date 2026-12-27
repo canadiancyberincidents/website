@@ -1,0 +1,133 @@
+{
+ "group": "M3rx",
+ "reviewed": "2026-12-27",
+ "level": "New, partly documented",
+ "thin": true,
+ "kind": "Ransomware group",
+ "lede": "A ransomware group that appeared in late April 2026. It encrypts files and threatens to publish stolen data. Researchers have examined its ransomware, but we found nothing reliable on who runs it.[[broadcom]][[rlook]]",
+ "facts": [
+  [
+   "First seen",
+   "Late April 2026[[broadcom]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not established"
+  ],
+  [
+   "Common ways in",
+   "Not known"
+  ],
+  [
+   "Most-listed industry",
+   "Professional services[[soc]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "The ransom note demands payment in bitcoin[[rlook]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "What does it want?",
+   "Money",
+   "Its ransom note threatens to publish stolen files and share them with the victim’s competitors, and asks for bitcoin.[[rlook]]",
+   3
+  ],
+  [
+   "What does it do to files?",
+   "Encrypts them",
+   "RansomLook’s analysis found a Windows program that by default encrypts only part of each file, deletes Windows backup snapshots and then removes itself.[[rlook]]",
+   3
+  ],
+  [
+   "How does it get in?",
+   "Not known",
+   "The encryptor expects the attacker to already have high-level rights. The analysis does not say how access is gained.[[rlook]]",
+   3
+  ],
+  [
+   "Does it spare any country?",
+   "No check found",
+   "RansomLook found no language or country check in the sample it examined.[[rlook]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not established",
+   "",
+   0
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Its location.</b> SOCRadar’s profile gives Russia as a source country without saying why.[[soc]] RansomLook’s analysis states no origin.[[rlook]] We do not treat it as established.",
+  "<b>How the data is taken.</b> The encryptor RansomLook examined does not copy data out, so theft would rely on a separate tool that it did not identify.[[rlook]]",
+  "<b>Whether the Canadian claims are true.</b> They are the group’s own listings, gathered by trackers.[[soc]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "broadcom": [
+   "Broadcom (Symantec)",
+   "M3rx ransomware protection bulletin",
+   "2026",
+   "Research firm",
+   "https://www.broadcom.com/support/security-center/protection-bulletin/m3rx-ransomware"
+  ],
+  "rlook": [
+   "RansomLook",
+   "M3rx: technical analysis",
+   "Checked December 27, 2026",
+   "Research project",
+   "https://www.ransomlook.io/group/m3rx/analysis/v1"
+  ],
+  "soc": [
+   "SOCRadar",
+   "M3rx: threat actor profile",
+   "Checked December 27, 2026",
+   "Security firm tracker",
+   "https://ransomware.socradar.io/groups/m3rx"
+  ]
+ }
+}

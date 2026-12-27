@@ -1,0 +1,122 @@
+{
+ "group": "Memory Hole",
+ "reviewed": "2026-12-27",
+ "level": "Very little known",
+ "thin": true,
+ "kind": "New data-extortion group",
+ "lede": "Memory Hole is a leak site that began listing organizations in December 2026. Very little is known about who runs it, and we found no victim statement confirming any of its claims.",
+ "facts": [
+  [
+   "First listing",
+   "December 16, 2026[[rnews]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not known"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "part",
+   "Described as financially motivated; publishes data to pressure those it names[[mallory]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "What does it do?",
+   "Claims data theft and publishes files",
+   "Mallory, a threat-intelligence service, says the group posts internal data and uses public exposure as pressure.[[mallory]] These rest largely on the group’s own postings.",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Not established",
+   "Mallory calls it a ransomware and extortion actor but links no malware to it.[[mallory]]",
+   3
+  ],
+  [
+   "Who does it name?",
+   "Mostly European organizations",
+   "Mallory lists several sectors and countries, mostly in Europe, and also Canada, Australia and the United States.[[mallory]]",
+   3
+  ],
+  [
+   "Are the claims true?",
+   "Not confirmed",
+   "Ransomnews lists claims only, with no confirmed incidents.[[rnews]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>The Canadian claim.</b> The group says it published a full archive from mikadomtl.com, which the listing on Ransomware.live describes as a Montreal general contractor. The claim has not been verified.[[ca]]",
+  "<b>Who is behind it.</b> We found no location, language or link to an earlier group."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "rnews": [
+   "Ransomnews",
+   "Memory Hole ransomware group: victims, status, activity",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://ransomnews.com/ransomtracker/group/memory-hole/"
+  ],
+  "mallory": [
+   "Mallory",
+   "Memory Hole (threat actor profile)",
+   "Checked December 27, 2026",
+   "Threat-intelligence service",
+   "https://mallory.ai/actors/01a280f8-748f-7dee-8f77-627fa6634953"
+  ],
+  "ca": [
+   "Ransomware.live",
+   "Listing for mikadomtl.com",
+   "December 16, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/bWlrYWRvbXRsLmNvbUBNZW1vcnkgSG9sZQ"
+  ]
+ }
+}

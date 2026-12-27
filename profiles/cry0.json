@@ -1,0 +1,128 @@
+{
+ "group": "Cry0",
+ "reviewed": "2026-12-27",
+ "level": "Little known",
+ "thin": true,
+ "kind": "Ransomware rented to affiliates",
+ "lede": "Cry0 is a ransomware service that began seeking partners on crime forums, described by the firm Flare in January 2026.[[fl]] Trackers list only a few victims.[[rlive]] Who runs it is not known.",
+ "facts": [
+  [
+   "First listing",
+   "About April 2026[[rlive]][[bs]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known. It recruits in Russian and English[[fl]]"
+  ],
+  [
+   "Common ways in",
+   "Not known"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Offers affiliates 90 per cent of payments[[fl]]"
+  ]
+ ],
+ "statep": [
+  "Flare reports that the group uses Russian and English.[[fl]] Language alone does not show where someone is or who they work for."
+ ],
+ "findings": [
+  [
+   "How does it work?",
+   "Ransomware for rent",
+   "The operators keep 10 per cent and affiliates 90 per cent. Decrypting a victim’s files needs a key from each.[[fl]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "It says so; not independently checked",
+   "The group says its program is written in Rust and encrypts quickly. Flare said outside researchers had not verified this.[[fl]]",
+   3
+  ],
+  [
+   "What is unusual about it?",
+   "Blockchain payment pages",
+   "It says its payment pages sit on decentralized storage so they cannot easily be taken down.[[fl]]",
+   3
+  ],
+  [
+   "Can its boasts be trusted?",
+   "At least one looked false",
+   "An advertisement showed a supposed US$12 million payment from a manufacturer. Flare found the transaction did not exist and judged the image likely fabricated.[[fl]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Too few to say",
+   "Ransomware.live lists five victims, in the United States, Canada and Italy, each in a different sector.[[rlive]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Whether the Anaergia claim is true.</b> Trackers record the listing.[[bs]] We found no public statement from the company.",
+  "<b>Whether it is still active.</b> Ransomware.live marks it inactive, with no listing since October 2026, while Breachsense still lists it as active.[[rlive]][[bs]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "fl": [
+   "Flare",
+   "Cry0: a new RaaS emerges with blockchain-based extortion",
+   "January 7, 2026",
+   "Research firm",
+   "https://flare.io/learn/resources/blog/cry0-raas-ransomware-blockchain-extortion"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Cry0: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://ransomware.live/group/cry0"
+  ],
+  "bs": [
+   "Breachsense",
+   "Cry0 ransomware group",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.breachsense.com/ransomware-groups/cry0/"
+  ]
+ }
+}

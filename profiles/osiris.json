@@ -1,0 +1,143 @@
+{
+ "group": "Osiris",
+ "reviewed": "2026-12-27",
+ "level": "Little known",
+ "thin": true,
+ "kind": "Ransomware and extortion group",
+ "lede": "A security firm documented a new ransomware called Osiris in an attack from November 2025.[[sym]] Trackers also list a leak site under the name. It is not certain that every listing there comes from the same attackers as that case. It is not the 2016 ransomware also called Osiris.[[sym]]",
+ "facts": [
+  [
+   "First listing",
+   "December 2025 on trackers[[rlive]][[bs]]"
+  ],
+  [
+   "Also called",
+   "WatchGuard tracks it as Osiris2026[[wg]]"
+  ],
+  [
+   "Likely base",
+   "Not known[[cyble]]"
+  ],
+  [
+   "Common ways in",
+   "Not established. In the one studied attack, the attackers used remote-access tools and a malicious driver to switch off security software[[sym]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Its ransom note claims data theft and points victims to a negotiation chat[[sym]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Does it lock systems?",
+   "Yes, in the studied case",
+   "Symantec found that Osiris encrypts files, deletes Windows backup snapshots and leaves a ransom note. Data had first been copied to cloud storage.[[sym]]",
+   3
+  ],
+  [
+   "Is it linked to another group?",
+   "Possible, not shown",
+   "Symantec saw tools and habits used before by INC ransomware, and said this could be copying or a former INC affiliate.[[sym]] Ransomware.live goes further and files Osiris under INC.[[rlive]]",
+   3
+  ],
+  [
+   "Is this the same Osiris as the 2016 one?",
+   "No",
+   "Symantec found no sign of a link to the 2016 ransomware of that name, a version of Locky.[[sym]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Several sectors and countries",
+   "Trackers list victims in health care, manufacturing and other sectors, with the United States first.[[rlive]][[bs]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Whether the leak site and the studied attack are one operation.</b> Symantec’s case was a food-service company in Southeast Asia and its report describes no leak site.[[sym]] WatchGuard dates the group it calls Osiris2026 from October 2026.[[wg]] Trackers do not agree on this.",
+  "<b>Whether the Aurora Cannabis claim is true.</b> SOCRadar treats the listing as alleged and says how anyone got in is not confirmed.[[aur]] We found no public statement from the company."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "sym": [
+   "Symantec",
+   "Osiris: New Ransomware, Experienced Attackers?",
+   "January 22, 2026",
+   "Research firm",
+   "https://www.security.com/threat-intelligence/new-ransomware-osiris"
+  ],
+  "cyble": [
+   "Cyble",
+   "Osiris ransomware group profile",
+   "Checked December 27, 2026",
+   "Research firm",
+   "https://cyble.com/threat-actor-profiles/osiris-ransomware-group/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Osiris: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://ransomware.live/group/osiris"
+  ],
+  "bs": [
+   "Breachsense",
+   "OSIRIS ransomware group",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.breachsense.com/ransomware-groups/osiris/"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Ransomware tracker: Osiris2026",
+   "Checked December 27, 2026",
+   "Security firm tracker",
+   "https://www.watchguard.com/fr/wgrd-security-hub/ransomware-tracker/osiris2026"
+  ],
+  "aur": [
+   "SOCRadar",
+   "Aurora Cannabis: alleged breach listed by Osiris",
+   "Checked December 27, 2026",
+   "Security firm",
+   "https://socradar.io/data-breach/aurora-cannabis-osiris-2026/"
+  ]
+ }
+}

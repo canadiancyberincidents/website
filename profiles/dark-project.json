@@ -1,0 +1,137 @@
+{
+ "group": "Dark Project",
+ "reviewed": "2026-12-27",
+ "level": "Very little known",
+ "thin": true,
+ "kind": "Ransomware and data extortion group",
+ "lede": "Dark Project is a new group that runs a leak site. Security firm Gurucul, as reported in the trade press, describes it as stealing data, encrypting systems and renting its tools to partners. We found no government or police statement about it.",
+ "facts": [
+  [
+   "First seen",
+   "Trackers and firms give different months, from April to August 2026[[wg]][[csn]][[soc]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not established"
+  ],
+  [
+   "Common ways in",
+   "Phishing, exposed remote desktop, stolen passwords and VPN logins[[csn]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "part",
+   "Described as financially motivated, with a share of payments for partners[[csn]]"
+  ]
+ ],
+ "statep": [
+  "SOCRadar’s tracker lists Russia as the group’s source country but the page we read gives no basis for it.[[soc]] A country of origin would not by itself show a state link.",
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "What does it do?",
+   "Steals data, then encrypts",
+   "Gurucul’s account, relayed by Cyber Security News, describes double extortion: files are copied and encrypted, and the group threatens to publish them.[[csn]]",
+   2
+  ],
+  [
+   "Does it rent out its tools?",
+   "Yes, it advertises to partners",
+   "Partners are offered most of each payment. The advertised terms do not show that anyone has been paid.[[csn]]",
+   2
+  ],
+  [
+   "How does it get in?",
+   "Common routes reported",
+   "Phishing, exposed remote desktop, compromised passwords and VPN access bought from others or taken by password-stealing malware.[[csn]]",
+   2
+  ],
+  [
+   "Where is it based?",
+   "Not established",
+   "One tracker lists Russia without explaining why.[[soc]]",
+   2
+  ],
+  [
+   "Who does it go after?",
+   "Many sectors",
+   "Manufacturing and health care lead its listings, and most listed organizations are in the United States.[[rlive]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>When it started.</b> WatchGuard records April 2026, Gurucul June, and SOCRadar August.[[wg]][[csn]][[soc]] The dates may measure different things.",
+  "<b>Whether the listings are real.</b> They are the group’s own claims. Gurucul’s account does not treat them as verified compromises.[[csn]]",
+  "<b>Which software it uses.</b> The report we read gives no file samples or other technical markers.[[csn]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "csn": [
+   "Cyber Security News",
+   "New Dark Project ransomware group (reporting Gurucul research)",
+   "November 6, 2026",
+   "Trade press",
+   "https://cybersecuritynews.com/new-dark-project-ransomware-group/"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Dark Project: ransomware tracker entry",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://www.watchguard.com/wgrd-red-cell/ransomware-tracker/dark-project"
+  ],
+  "soc": [
+   "SOCRadar",
+   "Dark Project: group profile",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://ransomware.socradar.io/groups/dark-project"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Dark Project: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/dark%20project"
+  ]
+ }
+}

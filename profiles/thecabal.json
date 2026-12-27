@@ -1,0 +1,176 @@
+{
+ "group": "Thecabal",
+ "reviewed": "2026-12-27",
+ "level": "New, partly documented",
+ "thin": true,
+ "kind": "New data-extortion group",
+ "lede": "The Cabal is a data-theft extortion group that began posting in late November 2026 and has named large companies, including Bell Canada.[[gis]] Several companies it named have reported incidents, but that does not confirm everything the group says it took.",
+ "facts": [
+  [
+   "First listing",
+   "Late November 2026[[gis]]"
+  ],
+  [
+   "Also called",
+   "The Cabal[[gis]]"
+  ],
+  [
+   "Likely base",
+   "Not publicly confirmed"
+  ],
+  [
+   "Common ways in",
+   "AI attack tools and bought access, according to KELA[[kela]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Described as a data-extortion group[[kela]][[gis]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Who is behind it?",
+   "Not publicly confirmed",
+   "KELA has published its own assessment of the operators.[[kela]] We have not seen it independently verified, and we found no charges against anyone for this group.",
+   1
+  ],
+  [
+   "Does it use AI?",
+   "Reported",
+   "KELA says AI attack frameworks, along with purchased access, helped the group reach much larger targets.[[kela]]",
+   3
+  ],
+  [
+   "Is it linked to an earlier group?",
+   "Claimed successor to TeamPCP",
+   "KELA says the group presents itself as a successor to TeamPCP, a hacking group.[[gis]] A researcher’s account reported by the same outlet also describes a tie through one early member.[[gis]]",
+   3
+  ],
+  [
+   "How does it extort?",
+   "Leak site, free leaks and data sales",
+   "WatchGuard describes direct and double extortion, free data leaks and data brokering.[[gis]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found for this group",
+   "Arrests reported in August 2026 were of alleged TeamPCP members, before The Cabal appeared.[[gis]]",
+   2
+  ]
+ ],
+ "attacks": [
+  [
+   "Bell Canada",
+   "Intrusion of November 17, 2026",
+   "Bell reported unauthorized access to an internal system holding some customer information, and said credit card and bank details were not affected.[[bell]]",
+   "The Cabal claims 31.9 GB from Bell and Bell Media.[[bn]] Bell later said it believes a threat actor posted a sample of the stolen data, without naming the group.[[ms]]"
+  ],
+  [
+   "United States Postal Service",
+   "December 2026",
+   "USPS said it found suspicious activity and contained it. It did not say whether data was taken.[[usps]]",
+   "The group listed USPS three days before that statement.[[usps]] It offered to sell what it called a data sample; its claims are unverified.[[gis]][[usps]]"
+  ],
+  [
+   "Nestlé",
+   "December 2026",
+   "On December 10, Nestlé acknowledged a security incident in which employee, customer and partner data was stolen.[[gis]]",
+   "The group published what it said were Nestlé records. BleepingComputer found they matched data leaked by another group, so who took them is unclear.[[bc]]"
+  ],
+  [
+   "DoorDash",
+   "October to November 2026",
+   "DoorDash said unauthorized people used AI tools to access user information.[[gis]]",
+   "The group claims the breach. DoorDash has not commented on that claim.[[bn]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether it took all it claims from Bell.</b> BreachNews could not verify the listing, and noted that Bell had not reported stolen login credentials or Bell Media data, both of which the group claims.[[bn]]",
+  "<b>State ties.</b> We found none reported."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "gis": [
+   "GovInfoSecurity",
+   "USPS hit by emerging data extortion group",
+   "December 2026",
+   "News report",
+   "https://www.govinfosecurity.com/usps-hit-by-emerging-data-extortion-group-a-33790"
+  ],
+  "kela": [
+   "KELA",
+   "The Cabal threat actor profile",
+   "December 2026",
+   "Security firm",
+   "https://www.kelacyber.com/resources/research/the-cabal-threat-actor-profile/"
+  ],
+  "bell": [
+   "Bell",
+   "Important cyber security update",
+   "Checked December 27, 2026",
+   "Company notice",
+   "https://www.bell.ca/Residential_services/cybernotice"
+  ],
+  "bn": [
+   "BreachNews",
+   "New extortion group The Cabal claims DoorDash, Komatsu and Bell Canada data thefts",
+   "December 2026",
+   "News report",
+   "https://breachnews.com/breaches/the-cabal-doordash-komatsu-bell-canada-leak-claims/"
+  ],
+  "ms": [
+   "MobileSyrup",
+   "Hacker group claims responsibility for Bell data breach",
+   "December 11, 2026",
+   "News report",
+   "https://mobilesyrup.com/2026/12/11/hacker-group-claims-responsibility-bell-data-breach/"
+  ],
+  "usps": [
+   "Daily Security Review",
+   "USPS confirms contained cyberattack after The Cabal lists it",
+   "December 23, 2026",
+   "News report",
+   "https://dailysecurityreview.com/cyber-security/usps-confirms-contained-cyberattack-after-the-cabal-lists-it/"
+  ],
+  "bc": [
+   "BleepingComputer",
+   "Nestlé investigates cyberattack claimed by two hacking groups",
+   "December 2026",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
+  ]
+ }
+}

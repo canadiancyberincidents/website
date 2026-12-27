@@ -1,0 +1,193 @@
+{
+ "group": "Azur",
+ "reviewed": "2026-12-27",
+ "level": "New, partly documented",
+ "thin": true,
+ "kind": "Data theft and extortion group, also called Azur Group",
+ "lede": "Azur is an extortion group that surfaced in December 2026. It claimed a theft from the Government of Alberta.[[rn]] Alberta has confirmed that data was stolen and some of it published, but the province’s incident page does not name a group.[[ab]]",
+ "facts": [
+  [
+   "First seen",
+   "December 2026[[rn]]"
+  ],
+  [
+   "Also called",
+   "Azur Group[[rlive]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not known"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "part",
+   "The group says it is driven only by money and has no political ties[[rlive]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Did it breach the Alberta government?",
+   "Breach confirmed, group not named",
+   "Alberta says someone got into its systems, stole information and published some of it.[[ab]] Azur listed the province on December 12; the official statements we read do not name Azur.[[rn]][[ab]]",
+   4
+  ],
+  [
+   "Does it lock systems?",
+   "Not seen",
+   "Its listings describe stolen data. Ransomnews found no mention of encryption.[[rn]]",
+   2
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location.",
+   0
+  ],
+  [
+   "How does it get in?",
+   "Not established",
+   "Listings described by Ransomnews named different cloud services, but that is the group’s own claim and says nothing certain about how it got access.[[rn]]",
+   2
+  ],
+  [
+   "Who does it go after?",
+   "Too early to say",
+   "Its few listings include government bodies, a retailer, a technology company and a health care organization, in the United States and Canada. It says it leaves out schools and health care, although one listing is classed as health care.[[rlive]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "December 8, 2026",
+   "Trackers first record the group.[[rn]][[bn]]"
+  ],
+  [
+   "December 12, 2026",
+   "An incident is reported to the Alberta government.[[ab]] The same day, Azur lists the province.[[rn]]"
+  ],
+  [
+   "December 14, 2026",
+   "Alberta’s technology minister says there is no evidence confirming that Albertans’ information was breached.[[bnn]]"
+  ],
+  [
+   "December 16 to 17, 2026",
+   "The province says some personal information of Albertans was accessed.[[rec]]"
+  ],
+  [
+   "December 19 to 23, 2026",
+   "Alberta announces credit protection, then security upgrades to government services.[[ab]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Government of Alberta",
+   "December 2026",
+   "Confirmed by the province: information was stolen and some published. It may include names, addresses, birth dates, health care numbers and social insurance numbers, for up to about 350,000 people.[[ab]]",
+   "Azur claimed it, saying it took 523 GB.[[bnn]] Neither the group’s size figure nor its responsibility is confirmed by the province.[[rn]]"
+  ],
+  [
+   "Relias and Nurse.com",
+   "December 2026",
+   "Claimed only. Azur listed the company on December 14.[[rlv]] BreachNews reported that the listing was later removed.[[bn]]",
+   "The group’s own claim. BreachNews reported no public statement from Relias as of December 23.[[bn]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Who is behind it.</b> Ransomware.live says a messaging ID Azur uses was seen earlier on a site using the Lapsus$ name, so the two may be linked.[[rlive]] That is not proof they are the same people.",
+  "<b>How Alberta’s systems were accessed.</b> The province’s incident page does not say.[[ab]]",
+  "<b>What happens to the data.</b> The group says stolen data is eventually sold or published.[[rlive]] Alberta says some has already been published.[[ab]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "ab": [
+   "Government of Alberta",
+   "Cybersecurity incident",
+   "Updated December 2026",
+   "Government statement",
+   "https://www.alberta.ca/cybersecurity-incident"
+  ],
+  "rn": [
+   "Ransomnews",
+   "Alberta confirms breach involving residents’ personal data",
+   "Updated December 20, 2026",
+   "News report",
+   "https://ransomnews.com/alberta-government-azur-group-claim-2026/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Azur: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/azur"
+  ],
+  "bnn": [
+   "BNN Bloomberg",
+   "Alberta says there is no evidence of government data breach despite online claims",
+   "December 14, 2026",
+   "News report",
+   "https://www.bnnbloomberg.ca/business/politics/2026/12/14/no-evidence-of-data-breach-alberta-minister-responds-to-government-data-theft-claims/"
+  ],
+  "rec": [
+   "The Record",
+   "Alberta says residents’ data accessed in cyberattack",
+   "December 17, 2026",
+   "News report",
+   "https://therecord.media/canada-alberta-cyberattack-data"
+  ],
+  "bn": [
+   "BreachNews",
+   "Azur Group claims Relias and Nurse.com data breach",
+   "Updated December 23, 2026",
+   "News report",
+   "https://breachnews.com/breaches/relias-nurse-com-azur-group-data-breach-claim/"
+  ],
+  "rlv": [
+   "Ransomware.live",
+   "Relias.com / Nurse.com: claim by Azur",
+   "December 14, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/UmVsaWFzLmNvbSAvIE51cnNlLmNvbUBhenVy"
+  ]
+ }
+}

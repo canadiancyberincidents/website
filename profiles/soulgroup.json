@@ -1,0 +1,136 @@
+{
+ "group": "SoulGroup",
+ "reviewed": "2026-12-27",
+ "level": "Very little known",
+ "thin": true,
+ "kind": "Extortion group; may have reposted another group’s victims",
+ "lede": "SoulGroup, also listed as Soul Group, appeared in late 2026. One security firm suspects that many of its first listings were republished from another group.[[cy]] Who runs it is not known.",
+ "facts": [
+  [
+   "First listing",
+   "Early November 2026[[cy]][[bs]]"
+  ],
+  [
+   "Also called",
+   "Soul Group, Soul[[wg]][[bs]]"
+  ],
+  [
+   "Likely base",
+   "Not known[[zh]]"
+  ],
+  [
+   "Common ways in",
+   "Not known"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "part",
+   "Described as an extortion operation, with amounts listed by one tracker[[wg]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Are the listings its own attacks?",
+   "Doubtful for many",
+   "CYFIRMA found that 18 of the group’s first 31 victims had been listed by the Insomnia group between April and September 2026. It rated this suspicion as moderate confidence.[[cy]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Not established",
+   "WatchGuard classes it as ransomware that encrypts files, but shows no sample, ransom note or technical detail.[[wg]]",
+   3
+  ],
+  [
+   "What does it ask for?",
+   "Not clear",
+   "WatchGuard lists amounts of US$100,000 and US$180,000, without tying them to a victim.[[wg]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "No clear pattern",
+   "Trackers show mostly United States victims, with manufacturing and health care common.[[bs]] If many were reposted, this says little about the group’s own choices.[[cy]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Whether the Canadian claim is new or reposted.</b> CYFIRMA’s summary that we read does not name the reposted victims.[[cy]] SOCRadar treats the SoulGroup listing it examined as alleged and unverified.[[soc]]",
+  "<b>When it really started.</b> WatchGuard says October 2026 and dates its entries to October 31.[[wg]] CYFIRMA puts the first post on November 4.[[cy]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "cy": [
+   "CYFIRMA",
+   "Ransom Watch: tracking ransomware, November 2026",
+   "2026",
+   "Research firm",
+   "https://www.cyfirma.com/research/ransom-watch-tracking-ransomware-november-2026/"
+  ],
+  "bs": [
+   "Breachsense",
+   "SoulGroup ransomware group",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.breachsense.com/ransomware-groups/soulgroup/"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Ransomware tracker: Soul Group",
+   "Checked December 27, 2026",
+   "Security firm tracker",
+   "https://www.watchguard.com/fr/wgrd-security-hub/ransomware-tracker/soul-group"
+  ],
+  "zh": [
+   "ZeroHour",
+   "soul: group profile",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://zerohour.day/group/soul"
+  ],
+  "soc": [
+   "SOCRadar",
+   "Egyptian Steel Company: alleged breach listed by SoulGroup",
+   "Checked December 27, 2026",
+   "Security firm",
+   "https://socradar.io/data-breach/egyptian-steel-company-soulgroup-ransomware-2026/"
+  ]
+ }
+}

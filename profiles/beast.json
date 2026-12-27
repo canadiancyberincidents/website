@@ -1,0 +1,140 @@
+{
+ "group": "Beast",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "thin": true,
+ "kind": "Ransomware-for-rent group",
+ "lede": "A ransomware operation that rents its tools to other criminals. Researchers describe it as the successor to an older strain called Monster.[[cymru]][[asec]] This profile is about that ransomware, not other things named Beast.",
+ "facts": [
+  [
+   "First seen",
+   "Advertised to criminals from June 2024[[cymru]]"
+  ],
+  [
+   "Grew out of",
+   "Monster ransomware, first seen in March 2022[[socb]]"
+  ],
+  [
+   "Likely base",
+   "Not confirmed"
+  ],
+  [
+   "Common ways in",
+   "Phishing, exposed remote desktop and bought passwords[[socb]]"
+  ],
+  [
+   "Runs on",
+   "Windows, Linux, VMware ESXi and network storage devices[[cymru]]"
+  ]
+ ],
+ "stateh": "State ties: none published",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "A ransomware-for-rent business that steals and encrypts data[[cymru]]"
+  ]
+ ],
+ "statep": [
+  "Its code avoids running on computers set up for Russia and a number of other countries, mostly former Soviet states.[[asec]] That is common in criminal ransomware and is not proof of where it is based or of any government link."
+ ],
+ "findings": [
+  [
+   "What does it want?",
+   "Money",
+   "It is run as ransomware-as-a-service: other criminals use its tools to attack victims.[[cymru]]",
+   3
+  ],
+  [
+   "How does it get in?",
+   "Several ways",
+   "Researchers report phishing emails posing as copyright warnings or job applications, exposed remote desktop connections and bought passwords.[[asec]][[socb]]",
+   3
+  ],
+  [
+   "What happens inside?",
+   "Theft, then encryption",
+   "A server Team Cymru found held tools for stealing passwords, moving between computers, copying data out to services such as MEGA, and deleting backups.[[cymru]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Possibly Eastern Europe or Russia",
+   "SOCRadar says researchers believe this. We found no official statement.[[socb]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Is remote desktop closed to the internet, or protected with a second login factor?",
+   "Exposed remote desktop is one reported way in.[[socb]]"
+  ],
+  [
+   "Are backups kept where an intruder on the network cannot delete them?",
+   "The toolkit found included a script that deletes Windows backup copies.[[cymru]]"
+  ],
+  [
+   "Would we notice uploads to file-sharing services?",
+   "The attackers’ server held tools for sending data to MEGA.[[cymru]]"
+  ]
+ ],
+ "unknown": [
+  "<b>When it became a rental service.</b> Team Cymru’s summary of earlier research says it was promoted from June 2024.[[cymru]] AhnLab dates its rental service to February 2025 and its leak site to July 2025.[[asec]]",
+  "<b>Who runs it.</b> No operator has been publicly identified in the sources we read."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "cymru": [
+   "Team Cymru",
+   "The Beast Returns: analysis of a Beast ransomware server",
+   "March 18, 2026",
+   "Research firm",
+   "https://www.team-cymru.com/post/beast-ransomware-server-toolkit-analysis"
+  ],
+  "asec": [
+   "AhnLab ASEC",
+   "The Beast ransomware hidden in the GUI",
+   "October 2025",
+   "Research firm",
+   "https://asec.ahnlab.com/en/90792/"
+  ],
+  "socb": [
+   "SOCRadar",
+   "Dark Web Profile: Beast ransomware",
+   "Checked December 27, 2026",
+   "Research firm",
+   "https://socradar.io/dark-web-profile-beast-ransomware/"
+  ]
+ }
+}

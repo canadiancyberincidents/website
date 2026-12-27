@@ -1,0 +1,175 @@
+{
+ "group": "Pear",
+ "reviewed": "2026-12-27",
+ "level": "New, partly documented",
+ "thin": true,
+ "kind": "Data theft and extortion group",
+ "lede": "PEAR, short for “Pure Extraction and Ransom,” steals data and demands payment to keep it private. Unlike most ransomware groups, it does not lock files.[[atbay]][[compt]]",
+ "facts": [
+  [
+   "First seen",
+   "June 2025[[atbay]]"
+  ],
+  [
+   "Also called",
+   "PEAR Team[[atbay]]"
+  ],
+  [
+   "Likely base",
+   "Not established"
+  ],
+  [
+   "Common ways in",
+   "Stolen or compromised VPN logins[[atbay]]"
+  ],
+  [
+   "Common targets",
+   "Smaller organizations, many in health care and professional services, mostly in the US[[atbay]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It demands ransoms for stolen data[[atbay]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "What does it want?",
+   "Money",
+   "The insurer At-Bay saw first demands averaging about US$550,000.[[atbay]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "No",
+   "It relies on the threat of publishing stolen data.[[atbay]][[compt]]",
+   3
+  ],
+  [
+   "How does it work?",
+   "Ordinary IT tools",
+   "At-Bay reports remote-access and file-transfer tools such as Splashtop, WinSCP and RClone. In one case about 732 GB left in 24 hours.[[atbay]]",
+   3
+  ],
+  [
+   "How does it pressure victims?",
+   "Direct messages",
+   "At-Bay says it contacts employees by text and WhatsApp.[[atbay]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not established",
+   "",
+   0
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Do all VPN accounts need a second login factor?",
+   "At-Bay says entry is often through compromised VPN logins.[[atbay]]"
+  ],
+  [
+   "Would we be alerted to a large transfer of data out overnight?",
+   "In one case about 732 GB was moved in a day.[[atbay]]"
+  ],
+  [
+   "Do staff know what to do if a criminal messages them directly?",
+   "The group has contacted employees by text and WhatsApp.[[atbay]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "MCBS, United States",
+   "September 2025",
+   "Confirmed. A medical billing firm reported a network breach affecting 1,261,464 people.[[mcbs]]",
+   "PEAR claimed it and says it took 3.3 TB. The news report does not say the company confirmed the group’s claim.[[mcbs]]"
+  ],
+  [
+   "Think Big, United States",
+   "June 2025",
+   "Confirmed in part. The company said an employee’s email account was accessed and files may have been compromised.[[compt]]",
+   "PEAR claimed 60 GB, which the company had not verified.[[compt]]"
+  ]
+ ],
+ "unknown": [
+  "<b>When it started.</b> At-Bay dates it to June 2025.[[atbay]] Ransomware.live records an estimated attack date as early as August 2023, without explaining the gap.[[rlive]]",
+  "<b>Its location.</b> SOCRadar’s profile gives Russia as a source country without saying why, so we do not treat it as established.[[soc]]",
+  "<b>Whether it works alone.</b> Ransomware.live reports that the group describes itself as a private team with no connection to other groups.[[rlive]] We found no outside check of that."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "atbay": [
+   "At-Bay",
+   "Pure extraction: ransomware groups prioritize data theft",
+   "February 11, 2026",
+   "Research firm",
+   "https://www.at-bay.com/threat-research/pure-extraction-ransomware-groups-prioritize-data-theft/"
+  ],
+  "compt": [
+   "Comparitech",
+   "Ransomware gang says it hacked healthcare management firm Think Big",
+   "August 6, 2025",
+   "News report",
+   "https://www.comparitech.com/news/ransomware-gang-says-it-stole-ssns-medical-and-financial-info-from-healthcare-management-firm-think-big"
+  ],
+  "mcbs": [
+   "BleepingComputer",
+   "Data breach at medical billing firm MCBS affects 1.26 million people",
+   "July 28, 2026",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/data-breach-at-medical-billing-firm-mcbs-affects-126-million-people/amp/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "PEAR: group profile",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://ransomware.live/group/pear"
+  ],
+  "soc": [
+   "SOCRadar",
+   "PEAR: threat actor profile",
+   "Checked December 27, 2026",
+   "Security firm tracker",
+   "https://ransomware.socradar.io/groups/pear"
+  ]
+ }
+}
