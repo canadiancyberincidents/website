@@ -42,11 +42,12 @@ for(const {group,date} of data.claims){
 const files=new Map([
   ['index.html',page({attrs:'data-page="groups"',title:'Leak groups',path:'/groups/',desc:'Ransomware and extortion groups that have named Canadian organizations on their leak sites since 2020.'})],
   ['pages.json',JSON.stringify([...groups.keys()].sort(),null,1)+'\n']]);
+const figures=existsSync(join(root,'profiles','figures.json'))?JSON.parse(readFileSync(join(root,'profiles','figures.json'),'utf8')):{groups:{}};
 const withProfile=(h,s,g)=>{
   const f=join(root,'profiles',s+'.json');if(!existsSync(f))return h;
-  const p=JSON.parse(readFileSync(f,'utf8'));p.reviewedText=new Date(p.reviewed+'T12:00Z').toLocaleDateString('en-CA',{dateStyle:'long',timeZone:'UTC'});
+  const p=JSON.parse(readFileSync(f,'utf8')),live={fig:figures.groups[s],checked:figures.checked,url:figures.source,ca:data.claims.filter(c=>c.group===g).length,caLatest:latest.get(s)};p.reviewedText=new Date(p.reviewed+'T12:00Z').toLocaleDateString('en-CA',{dateStyle:'long',timeZone:'UTC'});
   const back='<nav aria-label="Leak groups"><a class="btn" href="/groups/"><span data-icon="ArrowLeftIcon" class="!size-4" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.5"><use href="#ArrowLeftIcon"/></svg></span>All groups</a></nav>';
-  return h.replace(/<p class="empty min-h-screen" role="status">[^<]*<\/p>/,()=>`<div id="profile">${profileHTML(p,back,g)}</div>`);
+  return h.replace(/<p class="empty min-h-screen" role="status">[^<]*<\/p>/,()=>`<div id="profile">${profileHTML(p,back,g,live)}</div>`);
 };
 for(const [s,g] of groups)files.set(`${s}/index.html`,withProfile(page({attrs:`data-page="group" data-group="${esc(g)}"`,title:g,path:`/groups/${s}/`,desc:`Canadian organizations named on the ${g} leak site since 2020, with dates, sectors and sources. Claims are not confirmed breaches.`}),s,g));
 

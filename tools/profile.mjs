@@ -3,7 +3,11 @@
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 /* How strong the evidence is. Index = number of bars filled. */
 const EVID=[['No source','no source found'],['Unverified','one unverified claim or report'],['Reported','press reports or leak-site trackers'],['Researched','a security firm’s own findings'],['Official','a government or police statement']];
-export function profileHTML(p,back,name){
+const long=d=>new Date(d+'T12:00Z').toLocaleDateString('en-CA',{dateStyle:'long',timeZone:'UTC'});
+/* The tracker's own pages disagree by a few percent on large totals, so those are rounded. */
+const about=n=>n>=1000?'About '+(Math.round(n/100)*100).toLocaleString('en-CA'):n>=100?'About '+Math.round(n/10)*10:String(n);
+/* live: {fig,checked,url,ca,caLatest}. Figures that change by themselves: from profiles/figures.json (tools/update-figures.mjs) and incidents.json. */
+export function profileHTML(p,back,name,live){
   const order=[],uses={};
   for(const k of['reviewed','level','kind','lede','facts','stateh','state','statep','findings','unknown','sources'])if(!p[k])throw Error(`${p.group}: profile has no "${k}"`);
   if(p.group!==name)throw Error(`Profile for "${p.group}" is filed under "${name}"`);
@@ -17,11 +21,16 @@ export function profileHTML(p,back,name){
     return `\u2060<sup class="fn"><a id="r-${k}-${u}" href="#s-${k}" title="${esc(p.sources[k][0]+', '+p.sources[k][2])}" aria-label="Source ${n}: ${esc(p.sources[k][0])}">${n}</a></sup>`;
   };
   const t=s=>esc(s).replace(/&lt;(\/?)b&gt;/g,'<$1b>').replace(/\[\[([\w-]+)\]\]/g,(_,k)=>note(k));
-  const nav=[];
+  const nav=[],f=live.fig,auto=[];
+  if(f){
+    p.sources={...p.sources,trackerlist:['Ransomware.live','List of ransomware groups','Checked '+long(live.checked),'Leak-site tracker',live.url]};
+    auto.push(['Latest victim on trackers',long(f.latest)+'[[trackerlist]]'],['Victims listed worldwide',about(f.total)+(f.recent?`, ${f.recent.toLocaleString('en-CA')} in the last 30 days`:', none in the last 30 days')+'[[trackerlist]]']);
+  }
+  auto.push(['Canadian claims on this site',`${live.ca}, latest ${long(live.caLatest)}`]);
   const sec=(id,label,h,body)=>{nav.push([id,label]);return `<section aria-labelledby="${id}" class="mt-12 lg:mt-16"><h2 id="${id}" class="ph2">${esc(h)}</h2>${body}</section>`};
   const row='border-t border-slate-200 py-4 first:border-0 first:pt-0 last:pb-0 dark:border-slate-800';
 
-  const hero=`<div class="phero"><div class="wrap pt-5 pb-8 lg:pb-12">${back}<div class="mt-6 grid gap-8 lg:mt-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:gap-14"><div><h1 class="text-5xl leading-none font-extrabold tracking-tight break-words outline-none sm:text-6xl lg:text-7xl">${esc(name)}</h1><p class="mt-3 text-lg font-semibold text-amber-300">${esc(p.kind)}</p><p class="mt-5 max-w-[34rem] text-lg leading-relaxed text-pretty">${t(p.lede)}</p></div><dl class="grid content-start sm:grid-cols-2 sm:gap-x-8">${p.facts.map(([a,b])=>`<div class="border-t border-slate-600 py-3"><dt class="text-sm text-slate-300">${esc(a)}</dt><dd class="mt-0.5 font-bold text-pretty">${t(b)}</dd></div>`).join('')}</dl></div></div></div>`;
+  const hero=`<div class="phero"><div class="wrap pt-5 pb-8 lg:pb-12">${back}<div class="mt-6 grid gap-8 lg:mt-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:gap-14"><div><h1 class="text-5xl leading-none font-extrabold tracking-tight break-words outline-none sm:text-6xl lg:text-7xl">${esc(name)}</h1><p class="mt-3 text-lg font-semibold text-amber-300">${esc(p.kind)}</p><p class="mt-5 max-w-[34rem] text-lg leading-relaxed text-pretty">${t(p.lede)}</p></div><dl class="grid content-start sm:grid-cols-2 sm:gap-x-8">${[...p.facts,...auto].map(([a,b])=>`<div class="border-t border-slate-600 py-3"><dt class="text-sm text-slate-300">${esc(a)}</dt><dd class="mt-0.5 font-bold text-pretty">${t(b)}</dd></div>`).join('')}</dl></div></div></div>`;
 
   const mark={yes:'bg-amber-300 text-slate-900',part:'border-2 border-dashed border-slate-500 dark:border-slate-400',none:'border border-slate-300 dark:border-slate-700'};
   const word={yes:'Yes',part:'Partly',none:'Not found'};

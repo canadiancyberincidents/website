@@ -42,7 +42,7 @@ The site is static files, with no build step on the host and no server code:
 | `tools/site.css` | The Tailwind CSS source for `assets/site.css`. |
 | `incidents.json` | All the data. |
 | `groups/` | Generated: one subdirectory per leak group. Don't edit by hand. |
-| `profiles/` | The written group profiles, one JSON file per group, named after its page. |
+| `profiles/` | The written group profiles, one JSON file per group, named after its page, plus `figures.json` (generated: latest victim and listing counts). |
 | `sitemap.xml`, `404.html` | Generated. Don't edit by hand. |
 | `_headers` | Security headers. The script hash in it is filled in by the build script. |
 | `robots.txt` | Points search engines to the sitemap. |
@@ -79,7 +79,15 @@ Add `--check` to see whether anything is out of date. Until a new group has its 
 
 ### Group profiles
 
-To add or correct a profile, edit `profiles/<name>.json` (copy `qilin.json` for a well-documented group, or `l-group.json` for one with little public information), then run the script above. `[[key]]` in the text becomes a numbered footnote to that entry in `sources`. The script stops if a footnote has no source, or a source is never used. Rules for the text:
+To add or correct a profile, edit `profiles/<name>.json` (copy `qilin.json` for a well-documented group, or `l-group.json` for one with little public information), then run the script above. `[[key]]` in the text becomes a numbered footnote to that entry in `sources`. The script stops if a footnote has no source, or a source is never used. Figures that change by themselves (latest victim, totals, Canadian claims) are filled in by the script, so leave them out of the text. To refresh the worldwide figures:
+
+```sh
+curl -sS -m 60 -o /tmp/groups.html https://www.ransomware.live/groups
+node tools/update-figures.mjs /tmp/groups.html
+node tools/build-groups.mjs
+```
+
+Rules for the text:
 
 - Every statement about a group carries a source. Where nothing is known, say so; don't guess.
 - Keep what a group says about itself apart from what others have confirmed.

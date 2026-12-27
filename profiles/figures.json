@@ -1,0 +1,841 @@
+{
+ "checked": "2026-12-27",
+ "source": "https://www.ransomware.live/groups",
+ "groups": {
+  "2027-dataleaks": {
+   "latest": "2026-12-21",
+   "total": 147,
+   "recent": 147
+  },
+  "8base": {
+   "latest": "2025-02-01",
+   "total": 455,
+   "recent": 0
+  },
+  "abyss": {
+   "latest": "2026-12-24",
+   "total": 92,
+   "recent": 1
+  },
+  "ailock": {
+   "latest": "2026-12-17",
+   "total": 54,
+   "recent": 3
+  },
+  "akira": {
+   "latest": "2026-12-14",
+   "total": 1709,
+   "recent": 22
+  },
+  "alphalocker": {
+   "latest": "2026-02-28",
+   "total": 31,
+   "recent": 0
+  },
+  "alphv": {
+   "latest": "2024-03-03",
+   "total": 731,
+   "recent": 0
+  },
+  "anubis": {
+   "latest": "2026-12-27",
+   "total": 132,
+   "recent": 7
+  },
+  "aoqin": {
+   "latest": "2026-12-22",
+   "total": 32,
+   "recent": 14
+  },
+  "apos": {
+   "latest": "2025-06-24",
+   "total": 16,
+   "recent": 0
+  },
+  "apt73": {
+   "latest": "2026-11-30",
+   "total": 161,
+   "recent": 1
+  },
+  "arcusmedia": {
+   "latest": "2026-10-09",
+   "total": 118,
+   "recent": 0
+  },
+  "argonauts": {
+   "latest": "2024-12-16",
+   "total": 13,
+   "recent": 0
+  },
+  "aurora": {
+   "latest": "2026-12-23",
+   "total": 89,
+   "recent": 13
+  },
+  "avaddon": {
+   "latest": "2021-09-09",
+   "total": 146,
+   "recent": 0
+  },
+  "avoslocker": {
+   "latest": "2023-02-11",
+   "total": 70,
+   "recent": 0
+  },
+  "azur": {
+   "latest": "2026-12-15",
+   "total": 5,
+   "recent": 5
+  },
+  "babuk2": {
+   "latest": "2025-04-06",
+   "total": 180,
+   "recent": 0
+  },
+  "barracuda": {
+   "latest": "2026-12-20",
+   "total": 29,
+   "recent": 7
+  },
+  "beast": {
+   "latest": "2026-11-10",
+   "total": 75,
+   "recent": 0
+  },
+  "bianlian": {
+   "latest": "2025-03-31",
+   "total": 552,
+   "recent": 0
+  },
+  "blackbasta": {
+   "latest": "2025-01-11",
+   "total": 523,
+   "recent": 0
+  },
+  "blackbyte": {
+   "latest": "2025-07-30",
+   "total": 147,
+   "recent": 0
+  },
+  "blacklock": {
+   "latest": "2025-07-02",
+   "total": 64,
+   "recent": 0
+  },
+  "blackmatter": {
+   "latest": "2021-11-04",
+   "total": 32,
+   "recent": 0
+  },
+  "blacknevas": {
+   "latest": "2026-12-09",
+   "total": 51,
+   "recent": 1
+  },
+  "blackout": {
+   "latest": "2026-12-26",
+   "total": 15,
+   "recent": 1
+  },
+  "blacksuit": {
+   "latest": "2025-05-29",
+   "total": 184,
+   "recent": 0
+  },
+  "booba-project": {
+   "latest": "2026-12-24",
+   "total": 103,
+   "recent": 33
+  },
+  "braincipher": {
+   "latest": "2026-12-23",
+   "total": 165,
+   "recent": 50
+  },
+  "bravox": {
+   "latest": "2026-12-12",
+   "total": 42,
+   "recent": 5
+  },
+  "brotherhood": {
+   "latest": "2026-01-06",
+   "total": 18,
+   "recent": 0
+  },
+  "byod": {
+   "latest": "2026-12-13",
+   "total": 28,
+   "recent": 4
+  },
+  "cactus": {
+   "latest": "2025-03-17",
+   "total": 248,
+   "recent": 0
+  },
+  "chaos": {
+   "latest": "2026-11-16",
+   "total": 100,
+   "recent": 0
+  },
+  "cicada3301": {
+   "latest": "2025-09-04",
+   "total": 75,
+   "recent": 0
+  },
+  "ciphbit": {
+   "latest": "2026-02-10",
+   "total": 36,
+   "recent": 0
+  },
+  "cloak": {
+   "latest": "2026-10-18",
+   "total": 168,
+   "recent": 0
+  },
+  "clop": {
+   "latest": "2026-12-02",
+   "total": 1367,
+   "recent": 1
+  },
+  "cmdorganization": {
+   "latest": "2026-07-31",
+   "total": 43,
+   "recent": 0
+  },
+  "coinbasecartel": {
+   "latest": "2026-08-23",
+   "total": 207,
+   "recent": 0
+  },
+  "conti": {
+   "latest": "2022-06-07",
+   "total": 351,
+   "recent": 0
+  },
+  "cry0": {
+   "latest": "2026-10-02",
+   "total": 5,
+   "recent": 0
+  },
+  "crypto24": {
+   "latest": "2026-11-19",
+   "total": 50,
+   "recent": 0
+  },
+  "cuba": {
+   "latest": "2024-02-01",
+   "total": 103,
+   "recent": 0
+  },
+  "curious-worm": {
+   "latest": "2026-11-18",
+   "total": 18,
+   "recent": 0
+  },
+  "d4rk4rmy": {
+   "latest": "2025-08-16",
+   "total": 18,
+   "recent": 0
+  },
+  "daixin": {
+   "latest": "2026-11-16",
+   "total": 22,
+   "recent": 0
+  },
+  "dark-project": {
+   "latest": "2026-12-21",
+   "total": 58,
+   "recent": 10
+  },
+  "darkside": {
+   "latest": "2021-05-13",
+   "total": 10,
+   "recent": 0
+  },
+  "deadlock": {
+   "latest": "2026-12-01",
+   "total": 117,
+   "recent": 1
+  },
+  "devman": {
+   "latest": "2026-02-03",
+   "total": 184,
+   "recent": 0
+  },
+  "direwolf": {
+   "latest": "2026-12-23",
+   "total": 145,
+   "recent": 1
+  },
+  "dispossessor": {
+   "latest": "2024-08-11",
+   "total": 344,
+   "recent": 0
+  },
+  "donutleaks": {
+   "latest": "2024-07-24",
+   "total": 42,
+   "recent": 0
+  },
+  "doppelpaymer": {
+   "latest": "2021-04-10",
+   "total": 25,
+   "recent": 0
+  },
+  "dragonforce": {
+   "latest": "2026-10-29",
+   "total": 667,
+   "recent": 0
+  },
+  "dragonransomware": {
+   "latest": "2024-12-16",
+   "total": 39,
+   "recent": 0
+  },
+  "dunghill": {
+   "latest": "2025-07-01",
+   "total": 16,
+   "recent": 0
+  },
+  "eldorado": {
+   "latest": "2025-01-22",
+   "total": 112,
+   "recent": 0
+  },
+  "everest": {
+   "latest": "2026-12-26",
+   "total": 472,
+   "recent": 25
+  },
+  "flocker": {
+   "latest": "2025-07-31",
+   "total": 59,
+   "recent": 0
+  },
+  "fog": {
+   "latest": "2025-03-20",
+   "total": 189,
+   "recent": 0
+  },
+  "frag": {
+   "latest": "2025-06-12",
+   "total": 30,
+   "recent": 0
+  },
+  "funksec": {
+   "latest": "2025-03-18",
+   "total": 172,
+   "recent": 0
+  },
+  "gammax": {
+   "latest": "2026-09-29",
+   "total": 7,
+   "recent": 0
+  },
+  "genesis": {
+   "latest": "2026-12-14",
+   "total": 145,
+   "recent": 12
+  },
+  "global-secret-group": {
+   "latest": "2026-12-23",
+   "total": 67,
+   "recent": 8
+  },
+  "gunra": {
+   "latest": "2026-12-27",
+   "total": 62,
+   "recent": 8
+  },
+  "handala": {
+   "latest": "2026-04-07",
+   "total": 176,
+   "recent": 0
+  },
+  "helix": {
+   "latest": "2026-11-18",
+   "total": 20,
+   "recent": 0
+  },
+  "helldown": {
+   "latest": "2024-11-06",
+   "total": 36,
+   "recent": 0
+  },
+  "hive": {
+   "latest": "2023-01-16",
+   "total": 208,
+   "recent": 0
+  },
+  "hunters": {
+   "latest": "2025-05-27",
+   "total": 307,
+   "recent": 0
+  },
+  "iah6477": {
+   "latest": "2026-12-14",
+   "total": 31,
+   "recent": 8
+  },
+  "icarus": {
+   "latest": "2026-06-23",
+   "total": 12,
+   "recent": 0
+  },
+  "imncrew": {
+   "latest": "2025-09-16",
+   "total": 12,
+   "recent": 0
+  },
+  "inception": {
+   "latest": "2026-12-12",
+   "total": 28,
+   "recent": 15
+  },
+  "incransom": {
+   "latest": "2026-12-25",
+   "total": 1114,
+   "recent": 43
+  },
+  "interlock": {
+   "latest": "2026-12-24",
+   "total": 169,
+   "recent": 15
+  },
+  "kairos": {
+   "latest": "2026-10-14",
+   "total": 101,
+   "recent": 0
+  },
+  "karakurt": {
+   "latest": "2023-09-22",
+   "total": 74,
+   "recent": 0
+  },
+  "kazu": {
+   "latest": "2026-12-20",
+   "total": 22,
+   "recent": 1
+  },
+  "killsec": {
+   "latest": "2026-09-18",
+   "total": 286,
+   "recent": 0
+  },
+  "knight": {
+   "latest": "2024-02-12",
+   "total": 48,
+   "recent": 0
+  },
+  "kraken": {
+   "latest": "2025-11-13",
+   "total": 25,
+   "recent": 0
+  },
+  "krybit": {
+   "latest": "2026-11-19",
+   "total": 180,
+   "recent": 0
+  },
+  "l-group": {
+   "latest": "2026-08-22",
+   "total": 28,
+   "recent": 0
+  },
+  "lamashtu": {
+   "latest": "2026-12-07",
+   "total": 66,
+   "recent": 11
+  },
+  "lapsus": {
+   "latest": "2026-06-23",
+   "total": 25,
+   "recent": 0
+  },
+  "lockbit2": {
+   "latest": "2022-06-28",
+   "total": 1002,
+   "recent": 0
+  },
+  "lockbit3": {
+   "latest": "2025-12-05",
+   "total": 2016,
+   "recent": 0
+  },
+  "lockbit5": {
+   "latest": "2026-12-26",
+   "total": 429,
+   "recent": 22
+  },
+  "lorenz": {
+   "latest": "2023-12-01",
+   "total": 78,
+   "recent": 0
+  },
+  "losttrust": {
+   "latest": "2023-09-26",
+   "total": 53,
+   "recent": 0
+  },
+  "lynx": {
+   "latest": "2026-08-27",
+   "total": 417,
+   "recent": 0
+  },
+  "m3rx": {
+   "latest": "2026-12-27",
+   "total": 81,
+   "recent": 36
+  },
+  "majinahanashi": {
+   "latest": "2026-12-12",
+   "total": 44,
+   "recent": 3
+  },
+  "malas": {
+   "latest": "2023-04-09",
+   "total": 170,
+   "recent": 0
+  },
+  "medusa": {
+   "latest": "2026-02-13",
+   "total": 517,
+   "recent": 0
+  },
+  "medusalocker": {
+   "latest": "2026-12-24",
+   "total": 362,
+   "recent": 18
+  },
+  "memory-hole": {
+   "latest": "2026-12-26",
+   "total": 24,
+   "recent": 17
+  },
+  "meow": {
+   "latest": "2024-11-19",
+   "total": 145,
+   "recent": 0
+  },
+  "metaencryptor": {
+   "latest": "2026-12-22",
+   "total": 90,
+   "recent": 17
+  },
+  "mimori": {
+   "latest": "2026-12-15",
+   "total": 10,
+   "recent": 8
+  },
+  "mnt6": {
+   "latest": "2026-05-02",
+   "total": 3,
+   "recent": 0
+  },
+  "moneymessage": {
+   "latest": "2026-12-21",
+   "total": 38,
+   "recent": 2
+  },
+  "monti": {
+   "latest": "2025-05-07",
+   "total": 110,
+   "recent": 0
+  },
+  "n0n": {
+   "latest": "2026-12-23",
+   "total": 765,
+   "recent": 155
+  },
+  "netwalker": {
+   "latest": "2020-12-12",
+   "total": 26,
+   "recent": 0
+  },
+  "nightspire": {
+   "latest": "2026-12-03",
+   "total": 378,
+   "recent": 2
+  },
+  "nitrogen": {
+   "latest": "2026-11-05",
+   "total": 52,
+   "recent": 0
+  },
+  "noescape": {
+   "latest": "2023-11-26",
+   "total": 126,
+   "recent": 0
+  },
+  "nokoyawa": {
+   "latest": "2023-08-04",
+   "total": 36,
+   "recent": 0
+  },
+  "nova": {
+   "latest": "2026-07-25",
+   "total": 178,
+   "recent": 0
+  },
+  "obscura": {
+   "latest": "2026-01-11",
+   "total": 33,
+   "recent": 0
+  },
+  "osiris": {
+   "latest": "2026-12-26",
+   "total": 19,
+   "recent": 6
+  },
+  "payload": {
+   "latest": "2026-12-26",
+   "total": 101,
+   "recent": 8
+  },
+  "payloadbin": {
+   "latest": "2022-01-06",
+   "total": 29,
+   "recent": 0
+  },
+  "payoutsking": {
+   "latest": "2026-12-03",
+   "total": 124,
+   "recent": 2
+  },
+  "pear": {
+   "latest": "2026-12-17",
+   "total": 162,
+   "recent": 18
+  },
+  "pixelleaks": {
+   "latest": "2026-11-26",
+   "total": 52,
+   "recent": 0
+  },
+  "play": {
+   "latest": "2026-12-23",
+   "total": 1389,
+   "recent": 20
+  },
+  "pysa": {
+   "latest": "2022-09-20",
+   "total": 309,
+   "recent": 0
+  },
+  "qilin": {
+   "latest": "2026-12-27",
+   "total": 2833,
+   "recent": 103
+  },
+  "qiulong": {
+   "latest": "2024-06-24",
+   "total": 8,
+   "recent": 0
+  },
+  "quantum": {
+   "latest": "2022-12-09",
+   "total": 68,
+   "recent": 0
+  },
+  "ragnarlocker": {
+   "latest": "2023-10-11",
+   "total": 128,
+   "recent": 0
+  },
+  "ralord": {
+   "latest": "2025-04-27",
+   "total": 19,
+   "recent": 0
+  },
+  "ransomexx": {
+   "latest": "2026-06-20",
+   "total": 86,
+   "recent": 0
+  },
+  "ransomhouse": {
+   "latest": "2026-12-21",
+   "total": 226,
+   "recent": 4
+  },
+  "ransomhub": {
+   "latest": "2025-03-31",
+   "total": 842,
+   "recent": 0
+  },
+  "redransomware": {
+   "latest": "2024-06-11",
+   "total": 16,
+   "recent": 0
+  },
+  "revil": {
+   "latest": "2022-11-28",
+   "total": 96,
+   "recent": 0
+  },
+  "rhysida": {
+   "latest": "2026-12-27",
+   "total": 383,
+   "recent": 43
+  },
+  "royal": {
+   "latest": "2023-07-19",
+   "total": 211,
+   "recent": 0
+  },
+  "safepay": {
+   "latest": "2026-12-22",
+   "total": 652,
+   "recent": 19
+  },
+  "sarcoma": {
+   "latest": "2026-10-31",
+   "total": 144,
+   "recent": 0
+  },
+  "scarlettgroup": {
+   "latest": "2026-12-15",
+   "total": 26,
+   "recent": 10
+  },
+  "secp0": {
+   "latest": "2026-11-24",
+   "total": 8,
+   "recent": 0
+  },
+  "securotrop": {
+   "latest": "2026-09-18",
+   "total": 44,
+   "recent": 0
+  },
+  "settra": {
+   "latest": "2026-11-04",
+   "total": 122,
+   "recent": 0
+  },
+  "shadowbyt3": {
+   "latest": "2026-11-16",
+   "total": 25,
+   "recent": 0
+  },
+  "shard": {
+   "latest": "2026-12-13",
+   "total": 13,
+   "recent": 13
+  },
+  "shinyhunters": {
+   "latest": "2026-09-30",
+   "total": 164,
+   "recent": 0
+  },
+  "silent": {
+   "latest": "2025-05-04",
+   "total": 6,
+   "recent": 0
+  },
+  "silentransomgroup": {
+   "latest": "2026-12-24",
+   "total": 235,
+   "recent": 18
+  },
+  "sinobi": {
+   "latest": "2026-05-05",
+   "total": 274,
+   "recent": 0
+  },
+  "snatch": {
+   "latest": "2024-05-15",
+   "total": 142,
+   "recent": 0
+  },
+  "soulgroup": {
+   "latest": "2026-12-18",
+   "total": 36,
+   "recent": 6
+  },
+  "spacebears": {
+   "latest": "2026-12-22",
+   "total": 182,
+   "recent": 9
+  },
+  "storm": {
+   "latest": "2026-10-19",
+   "total": 89,
+   "recent": 0
+  },
+  "termite": {
+   "latest": "2026-10-09",
+   "total": 55,
+   "recent": 0
+  },
+  "thecabal": {
+   "latest": "2026-12-25",
+   "total": 7,
+   "recent": 5
+  },
+  "thegentlemen": {
+   "latest": "2026-12-25",
+   "total": 1359,
+   "recent": 193
+  },
+  "threeam": {
+   "latest": "2026-10-09",
+   "total": 100,
+   "recent": 0
+  },
+  "toufan": {
+   "latest": "2023-12-27",
+   "total": 117,
+   "recent": 0
+  },
+  "tridentlocker": {
+   "latest": "2026-09-04",
+   "total": 17,
+   "recent": 0
+  },
+  "trinity": {
+   "latest": "2025-03-16",
+   "total": 18,
+   "recent": 0
+  },
+  "underground": {
+   "latest": "2025-08-15",
+   "total": 26,
+   "recent": 0
+  },
+  "unsafe": {
+   "latest": "2026-09-21",
+   "total": 26,
+   "recent": 0
+  },
+  "vicesociety": {
+   "latest": "2023-06-20",
+   "total": 188,
+   "recent": 0
+  },
+  "wallstreet": {
+   "latest": "2026-12-20",
+   "total": 59,
+   "recent": 11
+  },
+  "warlock": {
+   "latest": "2025-11-06",
+   "total": 78,
+   "recent": 0
+  },
+  "weyhro": {
+   "latest": "2025-08-10",
+   "total": 14,
+   "recent": 0
+  },
+  "worldleaks": {
+   "latest": "2026-07-21",
+   "total": 175,
+   "recent": 0
+  },
+  "zawoo": {
+   "latest": "2026-08-18",
+   "total": 25,
+   "recent": 0
+  }
+ }
+}
