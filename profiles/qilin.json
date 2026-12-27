@@ -1,0 +1,417 @@
+{
+ "group": "Qilin",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Ransomware-for-rent group",
+ "lede": "A criminal service that rents ransomware to other hackers and shares the ransom. The Canadian Centre for Cyber Security ranked it the second most active ransomware threat to Canada in 2025, with 14% of incidents.[[ncta]]",
+ "facts": [
+  [
+   "Status",
+   "Active as of December 27, 2026[[rlive]]"
+  ],
+  [
+   "First seen",
+   "July 2022, as Agenda[[hhs]]"
+  ],
+  [
+   "Also called",
+   "Agenda, Gold Feather, Water Galura[[thn2510]]"
+  ],
+  [
+   "Likely base",
+   "Russia[[hhs]]"
+  ],
+  [
+   "Common ways in",
+   "Leaked passwords, phishing, unpatched firewalls[[talos]][[hhs]][[arctic]]"
+  ],
+  [
+   "Most-hit industry",
+   "Manufacturing, about 23% of listings[[talos]]"
+  ]
+ ],
+ "stateh": "State ties: one has used it, none is known to run it",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   "The Cyber Centre says some states shelter cybercriminals, but does not name Qilin[[outlook]]"
+  ],
+  [
+   "Used by a state",
+   "yes",
+   "North Korea’s Moonstone Sleet deployed its ransomware in 2025, Microsoft says[[bleepms]]"
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "“Likely a financially-motivated cyber criminal group,” US health officials say[[hhs]]"
+  ]
+ ],
+ "statep": [
+  "Because Qilin rents out its tools, the North Korean case shows who a customer was, not who is in charge. Bitdefender later raised the “potential involvement” of the same group in attacks on South Korean financial firms, but The Hacker News noted that is not clear.[[thnkorea]]",
+  "In a 2024 interview, Qilin said it supplies software to Yemen’s Houthis. That is its own claim, and we found nothing to support it.[[rhc]]"
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Likely Russia",
+   "US health officials say it “likely originates from Russia.”[[hhs]] The Cyber Centre says only the Commonwealth of Independent States, a group of former Soviet countries.[[ncta]]",
+   4
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "US health officials call it likely financially motivated.[[hhs]] Qilin has also claimed to pick targets tied to “political elites,” which an analyst said does not fit how it works.[[register]]",
+   4
+  ],
+  [
+   "How does it make money?",
+   "It rents out ransomware",
+   "Partners, called affiliates, carry out the attacks and are offered at least 80% of each payment.[[krebs]]",
+   2
+  ],
+  [
+   "Who does it go after?",
+   "Any industry, manufacturers most",
+   "Its rules bar targets in the Commonwealth of Independent States but no industry.[[ssc]] The United States is hit most, then Canada.[[talos]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "One suspected leader",
+   "A 28-year-old Russian man was held in Japan in May 2026 and later handed to Germany.[[secweek]] Japan’s police say he is believed to have led the group.[[npa]] We found no report of a conviction.",
+   4
+  ]
+ ],
+ "checks": [
+  [
+   "Does every VPN and remote login need a second factor?",
+   "In one case Talos investigated, the VPN had no multi-factor authentication.[[talos]]"
+  ],
+  [
+   "Are our Palo Alto firewalls patched, and were active sessions ended afterward?",
+   "Arctic Wolf advises patching CVE-2026-0257 right away, then ending all active GlobalProtect sessions.[[arctic]]"
+  ],
+  [
+   "Would we notice a remote-support tool we did not install?",
+   "Talos found AnyDesk, ScreenConnect and similar tools installed during Qilin attacks.[[talos]]"
+  ],
+  [
+   "Do we have offline backups, separated networks and unused remote desktop turned off?",
+   "All three are FBI recommendations repeated in the US health department’s Qilin profile.[[hhs]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Getting in",
+   "T1078, T1133",
+   "Valid Accounts, External Remote Services",
+   "Leaked administrator passwords used on a VPN. Talos has moderate confidence in this.[[talos]]"
+  ],
+  [
+   "Getting in",
+   "T1566",
+   "Phishing",
+   "Phishing and spear phishing emails.[[hhs]]"
+  ],
+  [
+   "Getting in",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Exposed applications such as Citrix.[[hhs]] In June 2026, CVE-2026-0257 in Palo Alto firewalls.[[arctic]]"
+  ],
+  [
+   "Taking control",
+   "T1003",
+   "OS Credential Dumping",
+   "Passwords stolen with Mimikatz.[[talos]]"
+  ],
+  [
+   "Taking control",
+   "T1219",
+   "Remote Access Software",
+   "AnyDesk, ScreenConnect and others found installed. Their exact use is unclear.[[talos]]"
+  ],
+  [
+   "Stealing data",
+   "T1048, T1537",
+   "Exfiltration Over Alternative Protocol, Transfer Data to Cloud Account",
+   "Cyberduck to Backblaze in one case.[[talos]] Rclone to MEGA in others, though not every intrusion involved theft.[[arctic]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Can target Windows, Linux and VMware ESXi.[[thn2305]] In one attack the Linux version was run on Windows.[[thn2510]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Listed by US health officials.[[hhs]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed by the Talos and US health department reports. Different affiliates work differently, so no single attack will show every row.",
+ "events": [
+  [
+   "July 2022",
+   "Launches under the name Agenda. It is called Qilin by September.[[hhs]]"
+  ],
+  [
+   "December 2022",
+   "A version rewritten in the Rust programming language appears.[[thn2212]]"
+  ],
+  [
+   "June 2024",
+   "Synnovis attack disrupts London hospitals. More than 1,500 operations and appointments are cancelled.[[register]] A hospital trust later says a long wait for a blood test caused by the attack was among the factors in a patient’s death.[[hackread]]"
+  ],
+  [
+   "February 2025",
+   "Microsoft sees North Korea’s Moonstone Sleet start using Qilin’s ransomware.[[bleepms]]"
+  ],
+  [
+   "June 2025",
+   "Leak-site postings reach about 100 in a month.[[talos]]"
+  ],
+  [
+   "June 2026",
+   "Arctic Wolf investigates several break-ins through the Palo Alto firewall flaw.[[arctic]]"
+  ],
+  [
+   "October 2026",
+   "A 28-year-old Russian man held in Japan since May is handed to Germany.[[secweek]] Japan’s police say he is believed to have led the group.[[npa]] We found no report of a conviction."
+  ]
+ ],
+ "attacks": [
+  [
+   "Synnovis, United Kingdom",
+   "June 2024",
+   "Lab services for London hospitals disrupted.[[register]]",
+   "Told The Register it did it[[register]]"
+  ],
+  [
+   "Covenant Health, United States",
+   "May 2025",
+   "Confirmed. 478,188 people affected.[[covenant]]",
+   "Took credit in June 2025[[covenant]]"
+  ],
+  [
+   "Asahi, Japan",
+   "September 2025",
+   "Confirmed. Data on about 1.5 million people likely taken.[[asahi]]",
+   "Listed on its leak site[[asahi]]"
+  ],
+  [
+   "Commission de la construction du Québec",
+   "August 2026",
+   "Confirmed. Client and employee data stolen.[[ccq]]",
+   "Listed on its leak site[[rlive]]"
+  ],
+  [
+   "Burnaby School District, B.C.",
+   "September 2026",
+   "Confirmed. Files with personal information stolen.[[burnaby]]",
+   "Listed on its leak site[[rlive]]"
+  ],
+  [
+   "York University, Ontario",
+   "October 2026",
+   "Confirmed. Personal information stolen from online forms.[[york]]",
+   "Listed on its leak site[[rlive]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Exact location.</b> Talos found scripts with text encoding that points to Eastern Europe or a Russian-speaking region, but warned it could be a false flag.[[talos]]",
+  "<b>Number of victims.</b> SecurityScorecard counted 2,429 leak-site posts by November 14, 2026.[[ssc]] Japan’s Jiji Press reported about 4,000 companies affected since October 2022.[[jiji]] The counts may not measure the same thing.",
+  "<b>Whether it is still the most active group.</b> Halcyon says The Gentlemen overtook it in June 2026.[[halcyon]] Krebs, citing NCC Group, still called it the busiest in November.[[krebs]]",
+  "<b>Who runs it.</b> Krebs has published a name for the alleged administrator.[[krebs]] We do not repeat it here, because that report mentions no charge against the person."
+ ],
+ "sources": {
+  "hhs": [
+   "US Department of Health and Human Services",
+   "Qilin, aka Agenda Ransomware: threat profile (PDF)",
+   "June 18, 2024",
+   "Government",
+   "https://www.hhs.gov/sites/default/files/qilin-threat-profile-tlpclear.pdf"
+  ],
+  "ncta": [
+   "Canadian Centre for Cyber Security",
+   "National Cyber Threat Assessment 2027-2028",
+   "November 2026",
+   "Government",
+   "https://www.cyber.gc.ca/en/guidance/national-cyber-threat-assessment-2027-2028"
+  ],
+  "outlook": [
+   "Canadian Centre for Cyber Security",
+   "Ransomware Threat Outlook 2025 to 2027",
+   "January 28, 2026",
+   "Government",
+   "https://www.cyber.gc.ca/en/guidance/ransomware-threat-outlook-2025-2027"
+  ],
+  "npa": [
+   "National Police Agency of Japan",
+   "Notice on Germany’s announcement of a ransomware arrest (in Japanese)",
+   "October 8, 2026",
+   "Police",
+   "https://www.npa.go.jp/news/release/2026/20261008001.html"
+  ],
+  "talos": [
+   "Cisco Talos",
+   "Uncovering Qilin attack methods exposed through multiple cases",
+   "October 26, 2025",
+   "Research firm",
+   "https://blog.talosintelligence.com/uncovering-qilin-attack-methods-exposed-through-multiple-cases/"
+  ],
+  "arctic": [
+   "Arctic Wolf Labs",
+   "How Exploitation of CVE-2026-0257 Leads to Qilin Ransomware",
+   "July 20, 2026",
+   "Research firm",
+   "https://arcticwolf.com/resources/blog/exploitation-of-cve-2026-0257-leads-to-qilin-ransomware/"
+  ],
+  "ssc": [
+   "SecurityScorecard",
+   "Inside the 2026 RaaS Rulebooks",
+   "December 4, 2026",
+   "Research firm",
+   "https://securityscorecard.com/resources/research/inside-the-2026-raas-rulebooks/"
+  ],
+  "halcyon": [
+   "Halcyon",
+   "Qilin threat profile",
+   "November 5, 2026",
+   "Research firm",
+   "https://www.halcyon.ai/threat-group/qilin"
+  ],
+  "krebs": [
+   "Krebs on Security",
+   "Who Runs the Ransomware Group Qilin?",
+   "November 11, 2026",
+   "News report",
+   "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/"
+  ],
+  "bleepms": [
+   "BleepingComputer, quoting Microsoft",
+   "Microsoft: North Korean hackers join Qilin ransomware gang",
+   "March 7, 2025",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/microsoft-north-korean-hackers-now-deploying-qilin-ransomware/"
+  ],
+  "thnkorea": [
+   "The Hacker News, quoting Bitdefender",
+   "Qilin Ransomware Turns South Korean MSP Breach Into 28-Victim ‘Korean Leaks’ Data Heist",
+   "November 26, 2025",
+   "News report",
+   "https://thehackernews.com/2025/11/qilin-ransomware-turns-south-korean-msp.html"
+  ],
+  "thn2510": [
+   "The Hacker News",
+   "Qilin Ransomware Combines Linux Payload With BYOVD Exploit in Hybrid Attack",
+   "October 27, 2025",
+   "News report",
+   "https://thehackernews.com/2025/10/qilin-ransomware-combines-linux-payload.html"
+  ],
+  "thn2305": [
+   "The Hacker News, quoting Group-IB",
+   "Inside Qilin Ransomware: Affiliates Take Home 85% of Ransom Payouts",
+   "May 16, 2023",
+   "News report",
+   "https://thehackernews.com/2023/05/inside-qilin-ransomware-affiliates-take.html"
+  ],
+  "thn2212": [
+   "The Hacker News",
+   "New Agenda Ransomware Variant, Written in Rust, Aiming at Critical Infrastructure",
+   "December 19, 2022",
+   "News report",
+   "https://thehackernews.com/2022/12/new-agenda-ransomware-variant-written.html"
+  ],
+  "register": [
+   "The Register",
+   "Qilin: We knew our Synnovis attack would cause a healthcare crisis at London hospitals",
+   "June 20, 2024",
+   "News report, with group interview",
+   "https://www.theregister.com/2024/06/20/qilin_our_plan_was_to/"
+  ],
+  "rhc": [
+   "Red Hot Cyber",
+   "RHC interviews Qilin Ransomware",
+   "September 19, 2024",
+   "Group interview",
+   "https://www.redhotcyber.com/en/post/rhc-interviews-qilin-ransomware-lets-play-fair-and-wait-for-a-worthy-opponent-on-the-field/"
+  ],
+  "hackread": [
+   "Hackread",
+   "Qilin Ransomware Attack on NHS Causes Patient Death in the UK",
+   "June 28, 2025",
+   "News report",
+   "https://hackread.com/qilin-ransomware-attack-nhs-causes-patient-death-uk/"
+  ],
+  "secweek": [
+   "SecurityWeek",
+   "Qilin Ransomware Suspect Arrested in Japan, Extradited to Germany",
+   "October 7, 2026",
+   "News report",
+   "https://www.securityweek.com/qilin-ransomware-suspect-arrested-in-japan-extradited-to-germany/"
+  ],
+  "jiji": [
+   "Jiji Press via Nippon.com",
+   "Germany Arrests “Qilin” Hacker Group Member Extradited from Japan",
+   "October 8, 2026",
+   "News report",
+   "https://www.nippon.com/en/news/yjj2026100800838/germany-arrests-qilin-hacker-group-member-extradited-from-japan.html"
+  ],
+  "covenant": [
+   "SecurityWeek",
+   "Covenant Health Data Breach Impacts 478,000 Individuals",
+   "January 2, 2026",
+   "News report",
+   "https://www.securityweek.com/covenant-health-data-breach-impacts-478000-individuals/"
+  ],
+  "asahi": [
+   "TechRadar",
+   "Asahi confirms cyberattack leaked data on 1.5 million customers",
+   "November 27, 2025",
+   "News report",
+   "https://www.techradar.com/pro/security/asahi-confirms-cyberattack-leaked-data-on-1-5-million-customers"
+  ],
+  "ccq": [
+   "Commission de la construction du Québec",
+   "Incident de sécurité informatique, 24 août 2026 (in French)",
+   "Updated December 17, 2026",
+   "Victim’s notice",
+   "https://www.ccq.org/fr-CA/Incident/Incident-de-cybersecurite-aout-2026"
+  ],
+  "burnaby": [
+   "Burnaby Schools",
+   "Incident Impacting Operations",
+   "Updated December 15, 2026",
+   "Victim’s notice",
+   "https://burnabyschools.ca/incident-impacting-operations/"
+  ],
+  "york": [
+   "York University",
+   "Cybersecurity Incident",
+   "November 2026",
+   "Victim’s notice",
+   "https://www.yorku.ca/uit/infosec/incident-faq/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Qilin leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/qilin"
+  ]
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "group": "L Group",
+ "reviewed": "2026-12-27",
+ "level": "Very little known",
+ "thin": true,
+ "kind": "Extortion group, possibly a rebrand or copycat",
+ "lede": "There is not enough public information to say who L Group is, where it is based or whether it carried out the attacks it claims. One security firm found that most of its first listings matched older posts by another group.[[rp]]",
+ "facts": [
+  [
+   "Status",
+   "No new listings since August 23, 2026[[rnews]]"
+  ],
+  [
+   "First listing",
+   "August 6, 2026[[rnews]]"
+  ],
+  [
+   "Listings worldwide",
+   "28, in 15 countries[[rlive]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not known"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "part",
+   "Described as an extortion group, but no ransom demand has been published[[rnews]][[rp]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Is it really a new group?",
+   "Doubtful",
+   "Red Piranha matched 18 of its first 26 listings to posts made by J Group in May 2025. It said that fits either a deliberate rebrand or a copycat, and looks more like an aggregator than an attacker.[[rp]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location or language.",
+   0
+  ],
+  [
+   "What does it want?",
+   "Not established",
+   "Red Piranha describes data-leak extortion, but found no ransom figure and no negotiation site.[[rp]] We found no statement from the group.",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Not seen",
+   "Red Piranha found no ransomware or ransom note tied to the group.[[rp]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "No clear pattern",
+   "Professional services and retail lead, with six listings each out of 28.[[rlive]] If many were copied, they say little about L Group’s own choices.",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Whether the Canadian claims are real or recycled.</b> Red Piranha’s report does not name either Canadian organization, so we cannot say if they were among the matched listings.[[rp]] Ransomware.live says its listings are claims it has not verified.[[site]]",
+  "<b>How it started.</b> One site says the group emerged in late 2024 and rents out ransomware, but gives no source.[[galaxy]] We do not treat that as established."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "rnews": [
+   "Ransomnews",
+   "L Group: victims, status, activity",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://ransomnews.com/ransomtracker/group/l-group/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "L Group: statistics",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/L%20Group"
+  ],
+  "site": [
+   "Ransomware.live",
+   "Listing for onsite-eng.ca",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/b25zaXRlLWVuZy5jYUBMIEdyb3Vw"
+  ],
+  "galaxy": [
+   "GalaxyWarden",
+   "racheljulien.com Listed by L Group Ransomware Group",
+   "August 8, 2026",
+   "Security vendor blog",
+   "https://www.galaxywarden.com/blog/breach/racheljulien-com-l-group-2026-08"
+  ],
+  "rp": [
+   "Red Piranha",
+   "Threat Intelligence Report, August 4 to 10, 2026",
+   "August 2026",
+   "Research firm",
+   "https://redpiranha.net/news/threat-intelligence-report-aug-4-aug-10-2026"
+  ]
+ }
+}

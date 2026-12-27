@@ -7,6 +7,7 @@ import {readFileSync,writeFileSync,mkdirSync,readdirSync,existsSync,rmSync} from
 import {fileURLToPath} from 'node:url';
 import {join,dirname} from 'node:path';
 import {createHash} from 'node:crypto';
+import {profileHTML} from './profile.mjs';
 
 const root=join(dirname(fileURLToPath(import.meta.url)),'..'),out=join(root,'groups'),check=process.argv.includes('--check');
 const SITE='https://canadiancyberincidents.com';
@@ -41,7 +42,13 @@ for(const {group,date} of data.claims){
 const files=new Map([
   ['index.html',page({attrs:'data-page="groups"',title:'Leak groups',path:'/groups/',desc:'Ransomware and extortion groups that have named Canadian organizations on their leak sites since 2020.'})],
   ['pages.json',JSON.stringify([...groups.keys()].sort(),null,1)+'\n']]);
-for(const [s,g] of groups)files.set(`${s}/index.html`,page({attrs:`data-page="group" data-group="${esc(g)}"`,title:g,path:`/groups/${s}/`,desc:`Canadian organizations named on the ${g} leak site since 2020, with dates, sectors and sources. Claims are not confirmed breaches.`}));
+const withProfile=(h,s,g)=>{
+  const f=join(root,'profiles',s+'.json');if(!existsSync(f))return h;
+  const p=JSON.parse(readFileSync(f,'utf8'));p.reviewedText=new Date(p.reviewed+'T12:00Z').toLocaleDateString('en-CA',{dateStyle:'long',timeZone:'UTC'});
+  const back='<nav aria-label="Leak groups"><a class="btn" href="/groups/"><span data-icon="ArrowLeftIcon" class="!size-4" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.5"><use href="#ArrowLeftIcon"/></svg></span>All groups</a></nav>';
+  return h.replace(/<p class="empty min-h-screen" role="status">[^<]*<\/p>/,()=>`<div id="profile">${profileHTML(p,back,g)}</div>`);
+};
+for(const [s,g] of groups)files.set(`${s}/index.html`,withProfile(page({attrs:`data-page="group" data-group="${esc(g)}"`,title:g,path:`/groups/${s}/`,desc:`Canadian organizations named on the ${g} leak site since 2020, with dates, sectors and sources. Claims are not confirmed breaches.`}),s,g));
 
 
 /* Files at the site root. */

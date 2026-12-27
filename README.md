@@ -9,7 +9,7 @@ Live site: **https://canadiancyberincidents.com**
 - **River**: every item, newest first, grouped by month and day, with filters (all, confirmed, accidental leaks, leak-site claims) and search by organization, sector, province or threat group.
 - **Years and months**: browse any year or month, with a bar chart of items per month.
 - **Stats**: totals and charts by year, sector, province and ransomware group.
-- **Leak groups**: a list of every group at `/groups/`, and a page for each one (such as `/groups/qilin/`) with its claims, dates, sectors and the reported incidents that name it. Group names across the site link to these pages.
+- **Leak groups**: a list of every group at `/groups/`, and a page for each one (such as `/groups/qilin/`) with its claims, dates, sectors and the reported incidents that name it. Groups we have researched also have a written profile: possible state ties, motives, targets, methods, history and open questions, with numbered sources. Group names across the site link to these pages.
 - **Submit a tip**: a form that opens the visitor's email app with a pre-filled tip.
 - **FAQ** and **Privacy** pages.
 
@@ -42,12 +42,14 @@ The site is static files, with no build step on the host and no server code:
 | `tools/site.css` | The Tailwind CSS source for `assets/site.css`. |
 | `incidents.json` | All the data. |
 | `groups/` | Generated: one subdirectory per leak group. Don't edit by hand. |
+| `profiles/` | The written group profiles, one JSON file per group, named after its page. |
 | `sitemap.xml`, `404.html` | Generated. Don't edit by hand. |
 | `_headers` | Security headers. The script hash in it is filled in by the build script. |
 | `robots.txt` | Points search engines to the sitemap. |
 | `favicon.*`, `apple-touch-icon.png`, `assets/share.png` | Site icons, and the picture shown when a link is shared. |
 | `wrangler.jsonc`, `.assetsignore` | Cloudflare settings, and the files it should not publish. |
 | `tools/build-groups.mjs` | Writes `groups/`, `sitemap.xml` and `404.html`. |
+| `tools/profile.mjs` | Turns a file in `profiles/` into the HTML of its page. |
 
 `index.html` holds the Heroicons as inline SVG, loads `assets/site.css`, then fetches `incidents.json` and draws the page in the browser. Navigation uses URL fragments (`#river`, `#years`, `#year-2026`, `#month-2026-12`, `#stats`, `#submit`, `#faq`, `#privacy`), so every view has its own link.
 
@@ -74,6 +76,14 @@ node tools/build-groups.mjs
 ```
 
 Add `--check` to see whether anything is out of date. Until a new group has its own page, its links open the same view at `/groups/#name`.
+
+### Group profiles
+
+To add or correct a profile, edit `profiles/<name>.json` (copy `qilin.json` for a well-documented group, or `l-group.json` for one with little public information), then run the script above. `[[key]]` in the text becomes a numbered footnote to that entry in `sources`. The script stops if a footnote has no source, or a source is never used. Rules for the text:
+
+- Every statement about a group carries a source. Where nothing is known, say so; don't guess.
+- Keep what a group says about itself apart from what others have confirmed.
+- Don't name individuals who have not been charged, and never link to leaked data or leak sites.
 
 ### Data format
 

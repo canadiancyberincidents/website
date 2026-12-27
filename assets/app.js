@@ -267,6 +267,12 @@ function groupView(name){
   const list=[...claims,...named],dated=claims.slice().sort((a,b)=>a.date.localeCompare(b.date)),g=byMonth(list);
   const y0=+list.reduce((a,i)=>i.date<a?i.date:a,'9999').slice(0,4),ys=years().filter(y=>+y>=y0);
   const sec=tally(claims,c=>c.sector||'Unknown');
+  if($('profile')){ /* The written profile is already in the page (tools/profile.mjs); add what comes from incidents.json. */
+    const box=(h,b)=>`<section class="card p-4 sm:p-5"><h3 class="mb-4 text-[15px] font-bold">${h}</h3>${b}</section>`;
+    const c=$('ca-charts');if(c)c.innerHTML=`<p class="mt-2 max-w-[72ch]">From this site\u2019s own list. ${NOTE}</p><div class="mt-5 grid gap-4 lg:grid-cols-[14rem_minmax(0,1fr)_minmax(0,1fr)]"><dl class="grid grid-cols-2 content-start gap-4 lg:grid-cols-1"><div><dd class="text-6xl leading-none font-extrabold tracking-tight">${claims.length}</dd><dt class="mute mt-1">leak-site claims since ${dated[0].date.slice(0,4)}</dt></div>${named.length?`<div><dd class="text-6xl leading-none font-extrabold tracking-tight">${named.length}</dd><dt class="mute mt-1">reported incidents that mention it</dt></div>`:''}</dl>${colsHTML(ys,tally(list,i=>i.date.slice(0,4)),ys,ys.map(y=>'year-'+y),{caption:'Items by year'})}${box('Claims by sector',hbars(sec,k=>k,7))}</div>`;
+    const ks=Object.keys(g).sort().reverse(),ml=a=>a.map(k=>mhead(k,mname(k)).replace(/h2/g,'h3')+daysHTML(g[k],4)).join('');
+    $('ca-list').innerHTML=`<p class="mute mt-2 max-w-[72ch]">${NOTE} Reported incidents that mention the group are included.</p>${ml(ks.slice(0,3))}${ks.length>3?`<details class="mt-4"><summary class="btn">Show earlier months, back to ${mname(ks[ks.length-1])}</summary>${ml(ks.slice(3))}</details>`:''}`;
+    return}
   V.innerHTML=`${back}<p class="sub">Canadian organizations this group says it attacked, as logged by public trackers. ${NOTE}</p>
   ${split(`${figs([fig(claims.length,claims.length===1?'leak-site claim':'leak-site claims',true),named.length?fig(named.length,named.length===1?'reported incident naming it':'reported incidents naming it'):'',fig(`<span class="text-xl sm:text-2xl">${fmtFull(dated[0])}</span>`,'first claim listed'),fig(`<span class="text-xl sm:text-2xl">${fmtFull(dated[dated.length-1])}</span>`,'latest claim listed')],true)}
   ${colsHTML(ys,tally(list,i=>i.date.slice(0,4)),ys,ys.map(y=>'year-'+y),{caption:'Items by year'})}
@@ -300,7 +306,7 @@ function shownView(){
   /* Tell screen readers and the tab bar that the view changed. */
   const h1=V.querySelector('h1');
   document.title=h1.textContent===SITE?HOME_TITLE:h1.textContent+' | '+SITE;
-  scrollTo(0,0);
+  if(PAGE==='group'&&location.hash)$(location.hash.slice(1))?.scrollIntoView();else scrollTo(0,0);
   if(!first){h1.tabIndex=-1;h1.focus({preventScroll:true})}
   first=false;
 }
@@ -308,7 +314,7 @@ const toMain=()=>{V.focus({preventScroll:true});V.scrollIntoView()};
 $('skip').addEventListener('click',e=>{e.preventDefault();toMain()});
 $('top').addEventListener('click',()=>{scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});document.querySelector('header a').focus({preventScroll:true})});
 $('cyear').textContent=Math.max(2026,new Date().getFullYear());
-addEventListener('hashchange',route);
+addEventListener('hashchange',()=>{if(!(PAGE==='group'&&$('profile')))route()});
 setContact();
 const isStatic=()=>!PAGE&&STATIC[location.hash.slice(1)];
 if(isStatic())route();

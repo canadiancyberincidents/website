@@ -3,6 +3,7 @@
 /README.md
 /LICENSE
 /tools
+/profiles
 /wrangler.jsonc
 .git
 .wrangler
