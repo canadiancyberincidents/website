@@ -1,0 +1,293 @@
+{
+ "group": "Cactus",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Ransomware and data-theft group, quiet since 2025",
+ "lede": "A criminal group, first seen in 2023, that broke into company networks, stole data and locked systems. It was known for getting in through flaws in internet-facing software, such as VPNs and the data tool Qlik Sense.[[kroll]][[arctic]] We found little about it after early 2025.",
+ "facts": [
+  [
+   "First seen",
+   "March 2023[[kroll]]"
+  ],
+  [
+   "Also called",
+   "No other group names established. Microsoft ties an actor it calls Storm-0216 to deploying it[[dana]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Flaws in VPNs and Qlik Sense, malicious online ads, fake IT help desk contact[[kroll]][[arctic]][[dana]][[trend]]"
+  ],
+  [
+   "Status",
+   "Appears inactive: a tracker shows no new listing for more than a year[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It stole data, locked files and negotiated ransoms[[kroll]]"
+  ]
+ ],
+ "statep": [
+  "None of the reports we read says a government runs, pays or protects Cactus. This is a gap in what has been published, not proof that there is no link."
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not known",
+   "Halcyon calls it a Russian-speaking group and also notes possible ties to Malaysian hacktivists.[[halcyon]] Huntress says its origin is unknown and the Malaysian link is unconfirmed.[[huntress]]",
+   3
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "It copied data out before locking files, then negotiated over an encrypted chat service.[[kroll]]",
+   3
+  ],
+  [
+   "Does it rent out its ransomware?",
+   "Researchers disagree",
+   "Huntress describes a rental service used by partners, called affiliates.[[huntress]] Halcyon says it was a closed operation with no public rental program.[[halcyon]]",
+   3
+  ],
+  [
+   "Is it linked to Black Basta?",
+   "Probably some of the same people",
+   "Trend Micro found shared tools and methods, and assesses that former members of the Black Basta ransomware group moved to Cactus.[[trend]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Larger companies",
+   "Kroll saw it target large commercial organizations.[[kroll]] On one tracker, the United States has the most listings, followed by Canada.[[rlive]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "We found no arrest or charge tied to Cactus.",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Is every VPN and internet-facing server patched?",
+   "Kroll saw Cactus get in through flaws in VPN devices.[[kroll]]"
+  ],
+  [
+   "If we run Qlik Sense, is it updated and checked for past break-ins?",
+   "Attackers exploited unpatched, internet-facing Qlik Sense servers.[[arctic]] Some servers that were later patched still showed signs of compromise.[[ncc]]"
+  ],
+  [
+   "Can outsiders reach staff on Teams, and can staff start Quick Assist?",
+   "In a case Trend Micro studied, attackers flooded a person with email, posed as IT on Teams and talked them into a Quick Assist remote session.[[trend]]"
+  ],
+  [
+   "Would we notice large uploads to cloud storage?",
+   "Kroll saw the Rclone tool used to move stolen data to the cloud before files were locked.[[kroll]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Getting in",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Flaws in VPN devices.[[kroll]] From November 2023, Qlik Sense servers as well.[[ncc]]"
+  ],
+  [
+   "Staying in",
+   "T1053.005, T1219",
+   "Scheduled Task, Remote Access Software",
+   "A hidden remote connection kept alive by scheduled tasks, plus tools such as AnyDesk and Splashtop.[[kroll]]"
+  ],
+  [
+   "Taking control",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "A script uninstalled antivirus software.[[kroll]]"
+  ],
+  [
+   "Taking control",
+   "T1003, T1555.003",
+   "OS Credential Dumping, Credentials from Web Browsers",
+   "Passwords taken from browsers and system memory.[[kroll]]"
+  ],
+  [
+   "Spreading",
+   "T1021.001",
+   "Remote Desktop Protocol",
+   "Moved between machines with valid or newly created accounts.[[kroll]]"
+  ],
+  [
+   "Stealing data",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "Rclone used to copy data out.[[kroll]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Locked files gain an extension starting with .cts. The ransomware is itself encrypted to avoid detection.[[kroll]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed by Kroll in May 2023. Later methods, such as fake help desk contact, are described elsewhere on this page.",
+ "events": [
+  [
+   "March 2023",
+   "Cactus is first seen.[[kroll]]"
+  ],
+  [
+   "November 2023",
+   "Arctic Wolf reports a campaign through Qlik Sense servers.[[arctic]] Microsoft sees Storm-0216, which it links to Cactus, receiving access through malicious online ads.[[dana]]"
+  ],
+  [
+   "January 2024",
+   "An attack hits a division of Schneider Electric. Cactus later claims it.[[secweek]]"
+  ],
+  [
+   "April 2024",
+   "NCC Group finds signs of compromise on 122 Qlik Sense servers worldwide, and Dutch organizations begin warning those affected.[[ncc]]"
+  ],
+  [
+   "March 2025",
+   "Trend Micro reports that former Black Basta members appear to have moved to Cactus.[[trend]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Schneider Electric, France",
+   "January 2024",
+   "Confirmed. Data was taken from its Sustainability Business division.[[secweek]]",
+   "The group claimed it on its leak site.[[secweek]]"
+  ],
+  [
+   "Coop Värmland, Sweden",
+   "December 2023",
+   "Confirmed cyberattack. Stores could not take card payments.[[coop]]",
+   "The group listed it on its leak site.[[coop]]"
+  ],
+  [
+   "Housing Authority of the City of Los Angeles",
+   "Reported November 2024",
+   "The agency confirmed a cyberattack but did not say what happened to data.[[hacla]]",
+   "The group claimed it. The agency did not name Cactus.[[hacla]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether the Canadian claims are confirmed.</b> Our searches found no public statement from a listed Canadian organization confirming a Cactus attack. A leak-site listing on its own is only the group’s claim.",
+  "<b>Whether it is gone.</b> A tracker shows no recent listings.[[rlive]] We found no police action or announcement that explains why, and members could be working under another name.",
+  "<b>Who runs it.</b> No source we read identifies its leaders or location with confidence.[[halcyon]][[huntress]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "kroll": [
+   "Kroll",
+   "CACTUS ransomware: prickly new variant evades detection",
+   "May 10, 2023",
+   "Research firm",
+   "https://www.kroll.com/en/publications/cyber/cactus-ransomware-prickly-new-variant-evades-detection"
+  ],
+  "arctic": [
+   "Arctic Wolf Labs",
+   "Qlik Sense exploited in Cactus ransomware campaign",
+   "November 28, 2023",
+   "Research firm",
+   "https://arcticwolf.com/resources/blog/qlik-sense-exploited-in-cactus-ransomware-campaign/"
+  ],
+  "dana": [
+   "Security Affairs, quoting Microsoft",
+   "Malvertising attacks rely on DanaBot Trojan to spread CACTUS ransomware",
+   "December 4, 2023",
+   "News report",
+   "https://securityaffairs.com/155184/cyber-crime/danabot-spread-cactus-ransomware.html"
+  ],
+  "ncc": [
+   "NCC Group",
+   "Sifting through the spines: identifying (potential) Cactus ransomware victims",
+   "April 25, 2024",
+   "Research firm",
+   "https://www.nccgroup.com/research/sifting-through-the-spines-identifying-potential-cactus-ransomware-victims/"
+  ],
+  "trend": [
+   "Trend Micro",
+   "Black Basta and Cactus ransomware groups add BackConnect malware to their arsenal",
+   "March 3, 2025",
+   "Research firm",
+   "https://www.trendmicro.com/en_us/research/25/b/black-basta-cactus-ransomware-backconnect.html"
+  ],
+  "halcyon": [
+   "Halcyon",
+   "Cactus threat profile",
+   "October 5, 2025",
+   "Research firm",
+   "https://www.halcyon.ai/threat-group/cactus"
+  ],
+  "huntress": [
+   "Huntress",
+   "Cactus ransomware group: threat actor profile",
+   "Checked December 27, 2026",
+   "Research firm",
+   "https://www.huntress.com/threat-library/threat-actors/ransomware-group-cactus"
+  ],
+  "secweek": [
+   "SecurityWeek",
+   "Cactus ransomware group confirms hacking Schneider Electric",
+   "February 20, 2024",
+   "News report",
+   "https://www.securityweek.com/cactus-ransomware-group-confirms-hacking-schneider-electric/"
+  ],
+  "coop": [
+   "BornCity",
+   "Swedish Coop Group fell victim to Cactus ransomware in December 2023",
+   "January 6, 2024",
+   "News report",
+   "https://borncity.com/win/2024/01/06/swedish-coop-group-fell-victim-to-cactus-ransomware-in-december-2023/"
+  ],
+  "hacla": [
+   "BleepingComputer",
+   "LA housing authority confirms breach claimed by Cactus ransomware",
+   "November 1, 2024",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/la-housing-authority-confirms-breach-claimed-by-cactus-ransomware/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Cactus leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/cactus"
+  ]
+ }
+}

@@ -1,0 +1,314 @@
+{
+ "group": "8base",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Defunct extortion group that used Phobos ransomware",
+ "lede": "A criminal group that stole data, locked systems and threatened to publish what it took. Police seized its websites and arrested suspects in February 2025.[[secweek]] In Canada, the president of a company that runs Alberta government dental programs said 8Base took responsibility for an attack on it.[[govinfo]]",
+ "facts": [
+  [
+   "First seen",
+   "March 2022[[hhs]]"
+  ],
+  [
+   "Also called",
+   "US prosecutors allege two men used the names 8Base and Affiliate 2803[[doj]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Phishing emails;[[hhs]] Phobos attackers also break into exposed remote desktop[[cisa]]"
+  ],
+  [
+   "Industries hit",
+   "Professional services, manufacturing and construction were among its targets[[hhs]]"
+  ],
+  [
+   "Status",
+   "Disrupted by police in February 2025[[secweek]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "US and Swiss prosecutors allege extortion for ransom[[doj]][[swiss]]"
+  ]
+ ],
+ "statep": [
+  "Suspects arrested in 2025 were reported to be Russian citizens.[[secweek]] Nationality alone does not show a tie to the Russian state, and none of the sources we read alleges one."
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not known",
+   "US health officials wrote in 2023 that its origin was unknown.[[hhs]] Those arrested in Thailand in 2025 were reported to be Russian citizens.[[secweek]]",
+   4
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "Swiss prosecutors allege it demanded ransom in cryptocurrency and threatened to leak stolen data.[[swiss]]",
+   4
+  ],
+  [
+   "Whose ransomware did it use?",
+   "A version of Phobos",
+   "Phobos is a ransomware service rented to others.[[talos]] US prosecutors allege two men ran an affiliate group under the name 8Base that used it.[[doj]]",
+   4
+  ],
+  [
+   "Is it a rebrand of RansomHouse?",
+   "Unproven",
+   "Its ransom note and website text closely matched RansomHouse’s, but researchers could not confirm a link.[[vmware]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Mostly small and medium businesses",
+   "US health officials listed the United States, Brazil and the United Kingdom as most targeted, and saw no victims in former Soviet countries.[[hhs]]",
+   4
+  ],
+  [
+   "Has anyone been caught?",
+   "Yes, several suspects",
+   "Four people were arrested in Thailand in February 2025.[[secweek]] Switzerland indicted two Russians in December 2026; no verdict has been given.[[swiss]]",
+   4
+  ]
+ ],
+ "checks": [
+  [
+   "Is remote desktop closed to the internet?",
+   "Phobos attackers scan for exposed remote desktop and guess passwords.[[cisa]]"
+  ],
+  [
+   "Does remote access require phishing-resistant multi-factor authentication?",
+   "CISA recommends it, especially for VPNs and webmail.[[cisa]]"
+  ],
+  [
+   "Do staff know how to spot and report phishing?",
+   "US health officials list phishing as a way 8Base got in.[[hhs]]"
+  ],
+  [
+   "Do we still have files locked by 8Base?",
+   "Japan’s police released a free decryption tool for Phobos and 8Base victims in July 2025.[[record]]"
+  ],
+  [
+   "Do we have tested backups kept offline?",
+   "The Alberta dental administrator restored from backups.[[govinfo]] CISA recommends offline, tested copies.[[cisa]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Getting in",
+   "T1566.001",
+   "Spearphishing Attachment",
+   "Phishing emails with attachments.[[hhs]]"
+  ],
+  [
+   "Staying in",
+   "T1547.001",
+   "Registry Run Keys / Startup Folder",
+   "Set itself to run again through startup folders and registry entries.[[hhs]]"
+  ],
+  [
+   "Avoiding defences",
+   "T1562.004",
+   "Disable or Modify System Firewall",
+   "Turned off the Windows firewall.[[hhs]]"
+  ],
+  [
+   "Stealing data",
+   "T1041",
+   "Exfiltration Over C2 Channel",
+   "Listed by US health officials.[[hhs]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "A version of Phobos, loaded by the SmokeLoader malware, adds extensions such as .8base.[[talos]][[hhs]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Deleted Windows backup copies.[[hhs]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed by the US health department in 2023. The methods of different Phobos users vary.",
+ "events": [
+  [
+   "March 2022",
+   "Earliest known activity.[[hhs]]"
+  ],
+  [
+   "June 2023",
+   "Activity jumps, soon after its leak site appears in May.[[bleep]]"
+  ],
+  [
+   "July 2023",
+   "The Alberta Dental Service Corporation discovers its attack.[[govinfo]]"
+  ],
+  [
+   "December 2023",
+   "Switzerland’s federal prosecutor opens a case.[[swiss]]"
+  ],
+  [
+   "February 2025",
+   "Police seize the leak site and servers, and arrest four people in Thailand, reported to be Russian citizens.[[secweek]] US charges against two Russian men are unsealed.[[doj]]"
+  ],
+  [
+   "July 2025",
+   "Japan’s police release a free decryption tool.[[record]]"
+  ],
+  [
+   "December 2025",
+   "Two suspects are extradited from Thailand to Switzerland.[[swiss]]"
+  ],
+  [
+   "December 2026",
+   "Switzerland indicts the two. It says they admitted the acts; the court has not yet ruled. A third suspect is still held in Thailand.[[swiss]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Alberta Dental Service Corporation",
+   "May to July 2023",
+   "Confirmed. About 1.47 million people affected, and a ransom was paid.[[govinfo]]",
+   "The organization’s president said 8Base took responsibility.[[govinfo]]"
+  ],
+  [
+   "United Nations Development Programme, Denmark",
+   "March 2024",
+   "Confirmed. Staff and supplier data stolen. The agency said it would pay no ransom.[[undp]]",
+   "The group claimed it on its leak site.[[undp]]"
+  ],
+  [
+   "Atlantic States Marine Fisheries Commission, United States",
+   "April 2024",
+   "The commission confirmed a cyber incident that took down its email.[[asmfc]]",
+   "The group listed it. The commission did not confirm who was behind it.[[asmfc]]"
+  ]
+ ],
+ "unknown": [
+  "<b>How the arrests fit together.</b> Four people were arrested in Thailand, the US announced charges against two men, and Switzerland has indicted two.[[secweek]][[doj]][[swiss]] We did not confirm which of these are the same people.",
+  "<b>What happens next.</b> We found no conviction. Charges are allegations, and the accused are presumed innocent.[[swiss]]",
+  "<b>Its ties to other groups.</b> US health officials wrote that it was unknown whether 8Base was an offshoot or a copycat of another group, RansomHouse, and described it as an affiliate of rented ransomware services.[[hhs]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "hhs": [
+   "US Department of Health and Human Services",
+   "8Base ransomware: analyst note (PDF)",
+   "November 1, 2023",
+   "Government",
+   "https://www.hhs.gov/sites/default/files/8base-ransomware-analyst-note.pdf"
+  ],
+  "cisa": [
+   "CISA, FBI and MS-ISAC",
+   "#StopRansomware: Phobos Ransomware",
+   "February 29, 2024",
+   "Government",
+   "https://cisa.gov/news-events/cybersecurity-advisories/aa24-060a"
+  ],
+  "doj": [
+   "US Attorney’s Office, District of Maryland",
+   "Phobos ransomware affiliates arrested in coordinated international disruption",
+   "February 10, 2025",
+   "Government",
+   "https://www.justice.gov/usao-md/pr/phobos-ransomware-affiliates-arrested-coordinated-international-disruption"
+  ],
+  "swiss": [
+   "Office of the Attorney General of Switzerland",
+   "Indictment of two suspected members of 8Base (in German)",
+   "December 17, 2026",
+   "Government",
+   "https://www.admin.ch/de/newnsb/VaLWfFh2UncK"
+  ],
+  "secweek": [
+   "SecurityWeek",
+   "Authorities disrupt 8Base ransomware, arrest four Russian operators",
+   "February 11, 2025",
+   "News report",
+   "https://www.securityweek.com/authorities-disrupt-8base-ransomware-arrest-four-russian-operators/"
+  ],
+  "vmware": [
+   "VMware",
+   "8Base ransomware: a heavy hitting player",
+   "June 2023",
+   "Research firm",
+   "https://blogs.vmware.com/security/2023/06/8base-ransomware-a-heavy-hitting-player.html"
+  ],
+  "bleep": [
+   "BleepingComputer",
+   "8Base ransomware gang escalates double extortion attacks in June",
+   "June 28, 2023",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/8base-ransomware-gang-escalates-double-extortion-attacks-in-june/"
+  ],
+  "talos": [
+   "The Hacker News, quoting Cisco Talos",
+   "8Base group deploying new Phobos ransomware variant",
+   "November 18, 2023",
+   "News report",
+   "https://thehackernews.com/2023/11/8base-group-deploying-new-phobos.html"
+  ],
+  "govinfo": [
+   "GovInfoSecurity",
+   "Honor among cybercriminals? Why a Canadian firm paid ransom",
+   "August 11, 2023",
+   "News report",
+   "https://www.govinfosecurity.com/honor-among-cybercriminals-canadian-firm-paid-ransom-a-22798"
+  ],
+  "record": [
+   "The Record",
+   "Japanese police release decryptor for Phobos ransomware after February takedown",
+   "July 18, 2025",
+   "News report",
+   "https://therecord.media/decryptor-phobos-8base-ransomware-japan-national-police"
+  ],
+  "undp": [
+   "The Record",
+   "UN agency says data stolen in ransomware attack",
+   "April 17, 2024",
+   "News report",
+   "https://therecord.media/un-agency-data-stolen-ransomware-attack"
+  ],
+  "asmfc": [
+   "The Record",
+   "Atlantic fisheries body confirms cyber incident after 8Base ransomware gang claims breach",
+   "April 16, 2024",
+   "News report",
+   "https://therecord.media/atlantic-fisheries-commission-confirms-cyber-incident"
+  ]
+ }
+}

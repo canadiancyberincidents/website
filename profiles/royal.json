@@ -1,0 +1,357 @@
+{
+ "group": "Royal",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Ransomware group, later BlackSuit and Chaos",
+ "lede": "A criminal group that stole data and locked systems from 2022 to 2023, then carried on as BlackSuit. German investigators believe the same group later ran Chaos ransomware.[[csa24]][[polde]] One security firm counted Canada as its second most affected country in Royal’s first months.[[unit42]]",
+ "facts": [
+  [
+   "First seen",
+   "September 2022[[csa23]]"
+  ],
+  [
+   "Also called",
+   "Ignoble Scorpius; later BlackSuit, and then Chaos[[unit42]][[csa24]][[chaosrec]]"
+  ],
+  [
+   "Likely base",
+   "Described as a Russian cybercrime group[[scoop]]"
+  ],
+  [
+   "Common ways in",
+   "Phishing, exposed remote desktop, stolen passwords[[csa23]][[unit42]]"
+  ],
+  [
+   "Most-hit industry",
+   "Manufacturing[[unit42]]"
+  ],
+  [
+   "Status",
+   "The Royal name gave way to BlackSuit; police disrupted BlackSuit in 2025 and Chaos in 2026[[csa24]][[doj]][[chaosrec]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "US health officials described it as financially motivated[[hhs]]"
+  ]
+ ],
+ "statep": [
+  "News reports call the group Russian or Russian-speaking.[[scoop]] We found no official statement that the Russian government runs, pays or shields it. That is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Where did it come from?",
+   "Former Conti members",
+   "Palo Alto Networks’ Unit 42 suspects it was made up mainly of former members of Conti, a defunct ransomware group.[[unit42]] CyberScoop reports that one Conti splinter, Quantum, became Royal.[[scoop]]",
+   3
+  ],
+  [
+   "What did it want?",
+   "Money",
+   "The FBI and CISA said Royal targeted more than 350 victims and demanded over US$275 million.[[csa23]]",
+   4
+  ],
+  [
+   "Did it rent out its tools?",
+   "Not at first, as far as seen",
+   "US health officials said in December 2022 that it appeared to be a private group with no affiliates.[[hhs]]",
+   4
+  ],
+  [
+   "Who did it go after?",
+   "Manufacturing, health care, education and more",
+   "The FBI and CISA list manufacturing, communications, health care and education among its targets.[[csa23]]",
+   4
+  ],
+  [
+   "Does it still exist?",
+   "Under other names, partly disrupted",
+   "German investigators believe the group behind Royal and BlackSuit then ran Chaos. Police took Chaos sites offline in 2026, and said at least three further suspects were not yet within reach.[[polde]]",
+   4
+  ],
+  [
+   "Has anyone been caught?",
+   "Four suspects arrested in Ukraine",
+   "German police and prosecutors announced the arrests in the Chaos investigation in December 2026.[[polde]] News reports date them to November.[[chaosrec]] The suspects were not named, and an arrest is not a conviction.",
+   4
+  ]
+ ],
+ "checks": [
+  [
+   "Are staff ready for phone calls and emails that ask them to install remote access software?",
+   "Royal used phishing, including emails that led people to phone a number and then install such software.[[unit42]][[csa23]]"
+  ],
+  [
+   "Would we notice a service account being used in unusual ways?",
+   "In Dallas, attackers used a stolen service account and worked inside the network for about a month before encrypting.[[dallasbc]][[dallas]]"
+  ],
+  [
+   "Do VPN, webmail and critical systems require a second login factor?",
+   "The FBI and CISA recommend it in their advisory on Royal.[[csa23]]"
+  ],
+  [
+   "Do we keep offline backups, and have we tested restoring them?",
+   "The same advisory recommends offline, encrypted backups that cannot be altered.[[csa23]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed in the joint FBI and CISA advisory, updated November 13, 2023. They describe Royal as seen then; its successors may work differently.",
+ "tech": [
+  [
+   "Getting in",
+   "T1566.001, T1566.002",
+   "Spearphishing Attachment, Spearphishing Link",
+   "Booby-trapped PDF files and malicious online ads. Phishing was the most common way in.[[csa23]]"
+  ],
+  [
+   "Getting in",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Flaws in internet-facing software. Remote desktop compromise was the second most common way in.[[csa23]]"
+  ],
+  [
+   "Taking control",
+   "T1078.002",
+   "Valid Accounts: Domain Accounts",
+   "Domain accounts used to create new administrator users.[[csa23]]"
+  ],
+  [
+   "Taking control",
+   "T1133, T1572",
+   "External Remote Services, Protocol Tunneling",
+   "Remote management tools such as AnyDesk and LogMeIn to stay in, and hidden SSH tunnels.[[csa23]]"
+  ],
+  [
+   "Avoiding detection",
+   "T1562.001, T1484.001",
+   "Disable or Modify Tools, Group Policy Modification",
+   "Antivirus switched off, including through Windows group policy.[[csa23]]"
+  ],
+  [
+   "Avoiding detection",
+   "T1070.001",
+   "Clear Windows Event Logs",
+   "Logs deleted after data was taken.[[csa23]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Only part of each file may be encrypted, which helps avoid detection. Windows backup copies are deleted first.[[csa23]]"
+  ]
+ ],
+ "events": [
+  [
+   "September 2022",
+   "Royal activity is first seen.[[csa23]]"
+  ],
+  [
+   "December 2022",
+   "US health officials warn that it is targeting health care.[[hhs]]"
+  ],
+  [
+   "February 2023",
+   "Trend Micro reports a version that targets Linux-based VMware ESXi servers.[[trend]]"
+  ],
+  [
+   "March 2023",
+   "The FBI and CISA publish a joint advisory on Royal.[[csa23]]"
+  ],
+  [
+   "May 2023",
+   "Royal ransomware hits the City of Dallas.[[dallas]]"
+  ],
+  [
+   "June 2023",
+   "The period of Royal ransomware ends, according to a later advisory, which calls BlackSuit its evolution.[[csa24]]"
+  ],
+  [
+   "July 2025",
+   "Police from several countries, including Canada, seize BlackSuit servers and domains. The RCMP and Delta Police took part in the investigation.[[doj]]"
+  ],
+  [
+   "August 2025",
+   "US investigators say Royal and BlackSuit had more than 450 known US victims and received more than US$370 million, at current cryptocurrency values.[[ice]]"
+  ],
+  [
+   "December 2026",
+   "German police announce they have taken down Chaos, which they link to the same group. Four suspects had been arrested in Ukraine.[[polde]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "City of Dallas, United States",
+   "May 2023",
+   "Confirmed. About 1.17 TB of data taken and systems encrypted. The city budgeted US$8.5 million for recovery.[[dallas]][[dallasbc]]",
+   "The city’s own after-action review names the Royal group.[[dallas]]"
+  ],
+  [
+   "Queensland University of Technology, Australia",
+   "December 2022",
+   "Confirmed. The university shut down its IT systems and staff data was compromised.[[qutbc]][[abc]]",
+   "A ransom note printed on campus named Royal,[[abc]] and Royal then posted files it said came from the university.[[qutbc]]"
+  ],
+  [
+   "Livingston International, Ontario",
+   "December 2022",
+   "Confirmed. The customs broker reported that names and Social Security numbers were taken, affecting 5,199 people.[[maine]]",
+   "Royal listed the company on its leak site.[[cyexpress]] The company’s filing names no group.[[maine]]"
+  ]
+ ],
+ "unknown": [
+  "<b>How many Canadians were hit.</b> Unit 42 counted 13 Canadian cases on the leak site in early 2023.[[unit42]] Trackers give different counts, and listings are claims by the group.",
+  "<b>Exactly when Royal became BlackSuit.</b> The FBI and CISA noted coding similarities in November 2023, when they said a rebrand might be coming.[[csa23]] In August 2024 they called BlackSuit the evolution of Royal.[[csa24]]",
+  "<b>Whether Chaos is the same people.</b> German investigators believe so.[[polde]] In 2025 Cisco Talos said, with moderate confidence, that Chaos was either a rebrand or run by former members.[[talos]] Nothing has been tested in court.",
+  "<b>Where members went.</b> One researcher told CyberScoop in 2025 that former BlackSuit members had mainly been using another group’s ransomware, INC, that year.[[scoop]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "Victim notices",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "csa23": [
+   "FBI and CISA",
+   "#StopRansomware: Royal Ransomware (PDF)",
+   "Updated November 13, 2023",
+   "Government",
+   "https://www.ic3.gov/CSA/2023/231113.pdf"
+  ],
+  "csa24": [
+   "FBI and CISA",
+   "#StopRansomware: BlackSuit (Royal) Ransomware (PDF)",
+   "Updated August 2024",
+   "Government",
+   "https://ic3.gov/CSA/2024/240807.pdf"
+  ],
+  "hhs": [
+   "US Department of Health and Human Services",
+   "Royal Ransomware, analyst note (PDF)",
+   "December 7, 2022",
+   "Government",
+   "https://www.hhs.gov/sites/default/files/royal-ransomware-analyst-note.pdf"
+  ],
+  "doj": [
+   "US Department of Justice",
+   "Justice Department Announces Coordinated Disruption Actions Against BlackSuit (Royal) Ransomware Operations",
+   "Updated August 11, 2025",
+   "Government",
+   "https://justice.gov/opa/pr/justice-department-announces-coordinated-disruption-actions-against-blacksuit-royal"
+  ],
+  "ice": [
+   "US Immigration and Customs Enforcement",
+   "ICE Washington, D.C. leads international takedown of BlackSuit ransomware infrastructure",
+   "August 2025",
+   "Government",
+   "https://www.ice.gov/news/releases/ice-washington-dc-leads-international-takedown-blacksuit-ransomware-infrastructure"
+  ],
+  "unit42": [
+   "Palo Alto Networks Unit 42",
+   "Threat Assessment: Royal Ransomware",
+   "May 9, 2023",
+   "Research firm",
+   "https://unit42.paloaltonetworks.com/royal-ransomware/"
+  ],
+  "trend": [
+   "Trend Micro",
+   "Royal Ransomware Expands Attacks by Targeting Linux ESXi Servers",
+   "February 2023",
+   "Research firm",
+   "https://www.trendmicro.com/en_us/research/23/b/royal-ransomware-expands-attacks-by-targeting-linux-esxi-servers.html"
+  ],
+  "talos": [
+   "Cisco Talos",
+   "Unmasking the new Chaos RaaS group attacks",
+   "July 24, 2025",
+   "Research firm",
+   "https://blog.talosintelligence.com/new-chaos-ransomware/"
+  ],
+  "scoop": [
+   "CyberScoop",
+   "BlackSuit, Royal ransomware group hit over 450 US victims before last month’s takedown",
+   "August 7, 2025",
+   "News report",
+   "https://cyberscoop.com/blacksuit-royal-ransomware-450-us-victims/"
+  ],
+  "chaosrec": [
+   "The Record",
+   "German police dismantle Chaos ransomware network, four arrested in Ukraine",
+   "December 10, 2026",
+   "News report",
+   "https://therecord.media/germany-ransomware-blacksuit-chaos"
+  ],
+  "polde": [
+   "Lower Saxony police and prosecutors",
+   "Joint press release on Operation Checkmate, in German (copy on meinestadt.de)",
+   "December 8, 2026",
+   "Government",
+   "https://aktuell.meinestadt.de/niedersachsen/polizeimeldungen/851722879"
+  ],
+  "dallas": [
+   "City of Dallas",
+   "After-action review of the May 2023 ransomware attack (PDF)",
+   "September 2023",
+   "Victim’s notice",
+   "https://s3.documentcloud.org/documents/23937406/dallas-after-action-review-slideshow-of-ransomware-attack.pdf"
+  ],
+  "dallasbc": [
+   "BleepingComputer",
+   "Dallas says Royal ransomware breached its network using stolen account",
+   "September 2023",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/dallas-says-royal-ransomware-breached-its-network-using-stolen-account/?web_view=true"
+  ],
+  "qutbc": [
+   "BleepingComputer",
+   "Royal ransomware claims attack on Queensland University of Technology",
+   "January 3, 2023",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/royal-ransomware-claims-attack-on-queensland-university-of-technology/"
+  ],
+  "abc": [
+   "ABC News (Australia)",
+   "QUT confirms personal data of thousands of staff compromised in cyber attack",
+   "January 20, 2023",
+   "News report",
+   "https://www.abc.net.au/news/2023-01-20/qld-qut-staff-data-compromised-cyber-attack-students/101876836"
+  ],
+  "maine": [
+   "Maine Attorney General",
+   "Data breach notification: Livingston International",
+   "April 2023",
+   "Government",
+   "https://apps.web.maine.gov/online/aeviewer/ME/40/32664882-0910-4fb4-93cb-fe0040e90528.shtml"
+  ],
+  "cyexpress": [
+   "The Cyber Express",
+   "Royal Ransomware Group Adds Livingston To Leak Site",
+   "January 2023",
+   "News report",
+   "https://thecyberexpress.com/royal-ransomware-group-adds-livingston-victim/"
+  ]
+ }
+}

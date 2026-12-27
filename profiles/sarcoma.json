@@ -1,0 +1,313 @@
+{
+ "group": "Sarcoma",
+ "reviewed": "2026-12-27",
+ "level": "New, partly documented",
+ "kind": "Ransomware group",
+ "lede": "A ransomware group that appeared in late 2024, steals data, locks systems and threatens to publish what it took. Much about who runs it is unconfirmed. Canada is among the countries where it has listed the most victims.[[halcyon]][[socradar]]",
+ "facts": [
+  [
+   "First seen",
+   "October 2024[[halcyon]][[tinexta]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not confirmed. Researchers suggest Eastern Europe or nearby[[record]][[socradar]]"
+  ],
+  [
+   "Common ways in",
+   "Unpatched internet-facing servers, phishing, exposed remote desktop[[halcyon]]"
+  ],
+  [
+   "Most-hit industry",
+   "Professional services and manufacturing, by leak-site listings[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It steals and locks data, then demands payment[[record]]"
+  ]
+ ],
+ "statep": [
+  "We found no government or police statement about Sarcoma’s origin or backers. This is a gap in what has been published, not evidence that there is no link.",
+  "One analysis found that the Windows version deletes itself if the computer uses an Uzbek keyboard layout. Its authors say this suggests a possible origin there, which is not proof.[[tinexta]]"
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not confirmed",
+   "Because the malware avoids Uzbek computers, TRM Labs says the group may be in Uzbekistan or elsewhere in Russian-speaking Eastern Europe or Central Asia.[[trm]] This is an inference from the code, not an identification.",
+   3
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "It gave one Swiss victim a week to pay to get its files back, and later published stolen data.[[record]]",
+   2
+  ],
+  [
+   "Does it lock systems?",
+   "Yes",
+   "An analysis of samples found versions for Windows and Linux that encrypt files and leave a ransom note. The Linux one also deletes virtual machine snapshots.[[tinexta]]",
+   3
+  ],
+  [
+   "Does it rent out its tools?",
+   "Partly, by some accounts",
+   "Halcyon describes selective recruiting of affiliates, who get 70% of payments.[[halcyon]] SOCRadar says it works with a small set of trusted partners, and that some researchers dispute that it is a full ransomware-for-rent service.[[socradar]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Many industries, often mid-sized firms",
+   "TRM Labs says it mainly targets mid-market companies, and ranks the United States first, then Italy, Canada and Australia.[[trm]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Are our internet-facing servers patched, including remote access and email?",
+   "Halcyon reports that the group has exploited Citrix, Fortinet and Microsoft Exchange servers.[[halcyon]]"
+  ],
+  [
+   "Is remote desktop closed to the open internet?",
+   "Exposed remote desktop services are one reported way in.[[halcyon]]"
+  ],
+  [
+   "Can one infected computer reach all the others?",
+   "The Windows version looks for other machines on the network and copies itself to those it can reach through file sharing.[[tinexta]]"
+  ],
+  [
+   "Do we have backups that cannot be changed or deleted from the network?",
+   "The Linux version removes snapshots of virtual machines, which takes away an easy way to roll back.[[tinexta]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed by the security firms Halcyon and SOCRadar. Some details come from an analysis of samples by Tinexta Cyber. These are not government findings, and no single attack will show every row.",
+ "tech": [
+  [
+   "Getting in",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Flaws in Citrix, Fortinet and Exchange servers.[[halcyon]]"
+  ],
+  [
+   "Getting in",
+   "T1566",
+   "Phishing",
+   "Phishing email.[[halcyon]]"
+  ],
+  [
+   "Getting in",
+   "T1133",
+   "External Remote Services",
+   "Remote desktop left open to the internet.[[halcyon]]"
+  ],
+  [
+   "Spreading",
+   "T1021",
+   "Remote Services",
+   "Copies itself to other computers over Windows file sharing and runs there as a one-time scheduled task.[[tinexta]][[halcyon]]"
+  ],
+  [
+   "Avoiding detection",
+   "T1614.001",
+   "System Language Discovery",
+   "The Windows version checks for an Uzbek keyboard layout and removes itself if it finds one.[[tinexta]][[socradar]]"
+  ],
+  [
+   "Stealing data",
+   "T1560, T1567",
+   "Archive Collected Data, Exfiltration Over Web Service",
+   "Files packed with 7-Zip and sent with tools such as Rclone and WinSCP to online storage.[[halcyon]]"
+  ],
+  [
+   "Locking systems",
+   "T1489",
+   "Service Stop",
+   "Database services and processes are shut down first.[[tinexta]][[halcyon]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Windows shadow copies and virtual machine snapshots are deleted.[[halcyon]][[tinexta]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Files encrypted on Windows, Linux and VMware ESXi systems.[[halcyon]]"
+  ]
+ ],
+ "events": [
+  [
+   "October 2024",
+   "The group appears, listing about 30 victims at once.[[perfection]]"
+  ],
+  [
+   "February 2025",
+   "It claims an attack on Unimicron, a large Taiwanese maker of circuit boards.[[secweek]]"
+  ],
+  [
+   "June 2025",
+   "An attack on Radix, a Swiss health foundation with federal government clients, leads to stolen data being published.[[record]][[bacs]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Radix, Switzerland",
+   "June 2025",
+   "Confirmed. Data stolen, encrypted and published. Federal offices are among its clients, but attackers did not get into federal systems.[[bacs]]",
+   "Sarcoma claimed it and listed about 2 TB.[[record]] The government notice names no group.[[bacs]]"
+  ],
+  [
+   "Unimicron, Taiwan",
+   "January 2025",
+   "Confirmed. The company reported a ransomware attack on its Shenzhen subsidiary. It had not disclosed a data breach when reported.[[secaff]]",
+   "Sarcoma listed the company and claimed 377 GB of files.[[secweek]]"
+  ],
+  [
+   "Perfection Fresh, Australia",
+   "October 2024",
+   "Confirmed. The produce company reported the incident to authorities and obtained a court order against spreading the data.[[perfection]]",
+   "Sarcoma listed it and claimed 690 GB.[[perfection]]"
+  ],
+  [
+   "RISE Racing, Australia",
+   "Detected May 2025",
+   "Confirmed. Some files from 2017 to 2022 were accessed, including some with banking details.[[rise]]",
+   "Sarcoma listed it and claimed 1.6 GB.[[rise]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Canadian cases.</b> The Canadian organizations Sarcoma has named are claims on its leak site. We found no public confirmation from any of them.",
+  "<b>When it started.</b> Several sources say October 2024.[[halcyon]][[tinexta]] One weekly report says late 2023.[[rp]] A tracker dates its earliest listing to July 2024, as an estimate.[[rlive]]",
+  "<b>How it is organized.</b> Sources describe selective recruiting or a small set of trusted partners, and some researchers dispute that it is a full rental service.[[halcyon]][[socradar]]",
+  "<b>Official information.</b> We found no government advisory about Sarcoma. Halcyon also reported none.[[halcyon]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "Victim statements",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "halcyon": [
+   "Halcyon",
+   "Sarcoma threat group profile",
+   "October 13, 2025",
+   "Security firm",
+   "https://www.halcyon.ai/threat-group/sarcoma"
+  ],
+  "socradar": [
+   "SOCRadar",
+   "Dark Web Profile: Sarcoma Ransomware",
+   "Updated January 15, 2026",
+   "Security firm",
+   "https://socradar.io/blog/dark-web-profile-sarcoma-ransomware/"
+  ],
+  "tinexta": [
+   "Tinexta Cyber",
+   "Sarcoma Ransomware Unveiled: Anatomy of a Double Extortion Gang (PDF)",
+   "2025",
+   "Research firm",
+   "https://www.tinextacyber.com/wp-content/uploads/2025/05/Sarcoma-Ransomware.pdf"
+  ],
+  "trm": [
+   "TRM Labs",
+   "Nine emerging groups shaping the ransomware landscape",
+   "Checked December 27, 2026",
+   "Research firm",
+   "https://www.trmlabs.com/resources/blog/nine-emerging-groups-shaping-the-ransomware-landscape"
+  ],
+  "rp": [
+   "Red Piranha",
+   "Threat Intelligence Report, October 8 to 14, 2024",
+   "October 2024",
+   "Research firm",
+   "https://redpiranha.net/news/threat-intelligence-report-october-8-october-14-2024"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Sarcoma: statistics",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/sarcoma"
+  ],
+  "record": [
+   "The Record",
+   "Sarcoma ransomware breach at Swiss health nonprofit Radix",
+   "2025",
+   "News report",
+   "https://therecord.media/sarcoma-ransomware-breach-swiss-healthcare-nonprofit-radix"
+  ],
+  "bacs": [
+   "Swiss National Cyber Security Centre",
+   "Ransomware attack on Radix",
+   "June 30, 2025",
+   "Government",
+   "https://www.bacs.admin.ch/en/25-radix-en"
+  ],
+  "secweek": [
+   "SecurityWeek",
+   "Circuit Board Maker Unimicron Targeted in Ransomware Attack",
+   "February 13, 2025",
+   "News report",
+   "https://www.securityweek.com/circuit-board-maker-unimicron-targeted-in-ransomware-attack/"
+  ],
+  "secaff": [
+   "Security Affairs",
+   "Sarcoma ransomware gang claims the theft of sensitive data from PCB maker Unimicron",
+   "February 13, 2025",
+   "News report",
+   "https://securityaffairs.com/174159/cyber-crime/sarcoma-ransomware-claims-the-theft-of-sensitive-data-from-pcb-maker-unimicron.html"
+  ],
+  "perfection": [
+   "Cyber Daily",
+   "Australian fresh produce company Perfection Fresh confirms ransomware attack",
+   "October 10, 2024",
+   "News report",
+   "https://www.cyberdaily.au/security/11221-exclusive-aussie-fresh-produce-company-perfection-fresh-confirms-ransomware-attack"
+  ],
+  "rise": [
+   "Cyber Daily",
+   "RISE Racing confirms Sarcoma ransomware attack",
+   "June 5, 2025",
+   "News report",
+   "https://www.cyberdaily.au/security/12195-rise-racing-confirms-sarcoma-ransomware-attack"
+  ]
+ }
+}

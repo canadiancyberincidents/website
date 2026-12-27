@@ -1,0 +1,331 @@
+{
+ "group": "Dragonforce",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Ransomware-for-rent group, calls itself a cartel",
+ "lede": "A criminal service that rents ransomware to other hackers and takes a cut of the ransom. Since March 2025 it has called itself a “cartel” and let partners use its tools under their own brand names.[[sophosturf]][[bleepwl]]",
+ "facts": [
+  [
+   "First seen",
+   "August 2023[[sophosturf]][[trend]]"
+  ],
+  [
+   "Also called",
+   "“DragonForce ransomware cartel”, its own name since 2025[[bitdef]]"
+  ],
+  [
+   "Likely base",
+   "Not settled[[drm]][[analyst1]]"
+  ],
+  [
+   "Common ways in",
+   "Unpatched systems, phishing, stolen passwords[[s1]][[trend]]"
+  ],
+  [
+   "Most-hit industries",
+   "Manufacturing, construction, IT and professional services[[trend]]"
+  ]
+ ],
+ "stateh": "State ties: none established",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   "Its base is not known[[drm]]"
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Its ransom note says it works for money, not politics;[[bitdef]] SentinelOne also sees a financial aim[[s1]]"
+  ]
+ ],
+ "statep": [
+  "DragonForce tells partners not to attack Russia or other former Soviet countries.[[drm]] Bitdefender says it uses infrastructure linked to Russia.[[bitdef]] Neither shows that a state runs or protects it."
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not settled",
+   "Analyst1 assesses that it operates within the Russian-speaking criminal world.[[analyst1]] SentinelOne says it emerged mainly out of Malaysia, as a hacktivist-style operation.[[s1]] Bitdefender found nothing to show it is based there,[[bitdef]] and Sophos said it is not possible to say definitively whether it is based in Russia.[[drm]]",
+   3
+  ],
+  [
+   "Is it the same as the activist group DragonForce Malaysia?",
+   "Not proven",
+   "Trend Micro found no conclusive link and says the activist group denied any part in ransomware.[[trend]]",
+   3
+  ],
+  [
+   "How does it make money?",
+   "It rents out ransomware",
+   "Partners, called affiliates, carry out attacks. The group takes 20% of ransoms paid.[[bleepwl]]",
+   2
+  ],
+  [
+   "Who does it go after?",
+   "Many industries, mostly smaller businesses",
+   "The United States is hit most. Manufacturing, construction and IT are common targets.[[trend]] The group says it spares some patients, such as those with cancer or heart disease. That is its own claim.[[bleepwl]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No known DragonForce arrest",
+   "British police arrested four people in July 2025 over attacks on three retailers,[[arrests]] including two that have been linked to DragonForce.[[mps]][[coop]] The report of the arrests does not mention DragonForce.[[arrests]]",
+   2
+  ]
+ ],
+ "checks": [
+  [
+   "Is our remote-management software, and our IT provider’s, up to date?",
+   "Sophos saw DragonForce pushed to a service provider’s customers through its SimpleHelp tool, likely using three known flaws.[[sophosmsp]]"
+  ],
+  [
+   "Can someone talk our help desk into resetting a password?",
+   "Marks & Spencer’s chair said attackers got in by impersonation. The company believes DragonForce was involved.[[mps]]"
+  ],
+  [
+   "Are internet-facing systems patched?",
+   "SentinelOne lists known flaws the group has used, including Log4Shell and flaws in Ivanti remote access products.[[s1]]"
+  ],
+  [
+   "Would we notice if security software stopped working?",
+   "Attackers in one DragonForce case used vulnerable drivers to disable protection.[[turn]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Getting in",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Flaws such as Log4Shell and Ivanti Connect Secure.[[trend]]"
+  ],
+  [
+   "Getting in",
+   "T1078",
+   "Valid Accounts",
+   "Stolen or leaked passwords used on internet-facing systems.[[s1]][[trend]]"
+  ],
+  [
+   "Taking control",
+   "T1003",
+   "OS Credential Dumping",
+   "Passwords stolen with tools such as Mimikatz.[[trend]]"
+  ],
+  [
+   "Taking control",
+   "T1562.001",
+   "Impair Defenses: Disable or Modify Tools",
+   "Security tools disabled, including through vulnerable drivers.[[trend]][[turn]]"
+  ],
+  [
+   "Taking control",
+   "T1021.001",
+   "Remote Desktop Protocol",
+   "Used to move between computers.[[trend]]"
+  ],
+  [
+   "Stealing data",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "Data sent to services such as MEGA.[[trend]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Versions for Windows and for Linux and VMware ESXi servers.[[trend]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Recovery options disabled.[[trend]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed by Trend Micro. Different affiliates work differently, so no single attack will show every row.",
+ "events": [
+  [
+   "August 2023",
+   "Ransomware operation appears.[[sophosturf]]"
+  ],
+  [
+   "June 2024",
+   "Advertises a program for affiliates.[[blackpoint]]"
+  ],
+  [
+   "March 2025",
+   "Rebrands as a “cartel” that lets affiliates use their own brands.[[sophosturf]][[bleepwl]]"
+  ],
+  [
+   "Spring 2025",
+   "Rival leak sites are defaced, apparently by DragonForce, and RansomHub’s goes offline. Sophos calls the move on RansomHub more a hostile takeover than a partnership.[[sophosturf]]"
+  ],
+  [
+   "April to May 2025",
+   "Attacks on British retailers bring wide attention.[[s1]][[sophosturf]]"
+  ],
+  [
+   "May 2025",
+   "Sophos reports an attack that spread through an IT service provider to its customers.[[sophosmsp]]"
+  ],
+  [
+   "June 2026",
+   "Symantec reports a DragonForce intrusion that hid its control traffic inside Microsoft Teams relay servers.[[turn]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Marks & Spencer, United Kingdom",
+   "April 2025",
+   "Confirmed. The chair told a parliamentary committee it was a cyberattack that began with impersonation.[[mps]]",
+   "The chair named DragonForce and said the company believes it is based in Asia.[[mps]] Others attribute the break-in to the Scattered Spider hackers, who reportedly used DragonForce’s ransomware.[[sophosturf]]"
+  ],
+  [
+   "Co-op, United Kingdom",
+   "April 2025",
+   "Confirmed. Names and contact details of members were taken.[[coop]]",
+   "The BBC reported that a DragonForce operator confirmed involvement and showed samples of data.[[coop]]"
+  ],
+  [
+   "Canadian Mennonite University, Manitoba",
+   "September 2026",
+   "Confirmed. Information was stolen, likely including personal details of students and employees, such as social insurance numbers.[[cmu]]",
+   "The group listed it on its leak site on October 12, 2026.[[rlcmu]] The university’s notice does not name an attacker.[[cmu]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Where it is and who runs it.</b> Researchers point in different directions, and Sophos said it is not possible to say definitively whether it is based in Russia.[[analyst1]][[s1]][[drm]]",
+  "<b>Its part in the British retail attacks.</b> Reports tie the break-ins to Scattered Spider, using DragonForce’s tools. Sophos noted the Marks & Spencer attribution was not officially confirmed.[[sophosturf]]",
+  "<b>Who it has really partnered with.</b> A reported 2025 alliance with other ransomware groups, and its relationship with RansomHub, are not settled.[[blackpoint]]",
+  "<b>Number of victims.</b> Leak-site postings are the group’s own claims and are not proof of an attack."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Victim notices",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "sophosturf": [
+   "Sophos",
+   "DragonForce targets rivals in a play for dominance",
+   "May 2025",
+   "Research firm",
+   "https://www.sophos.com/en-us/blog/dragonforce-targets-rivals-in-a-play-for-dominance"
+  ],
+  "sophosmsp": [
+   "Sophos",
+   "DragonForce actors target SimpleHelp vulnerabilities to attack MSP, customers",
+   "May 2025",
+   "Research firm",
+   "https://www.sophos.com/en-us/blog/dragonforce-actors-target-simplehelp-vulnerabilities-to-attack-msp-customers"
+  ],
+  "s1": [
+   "SentinelOne",
+   "DragonForce Ransomware Gang: From Hacktivists to High Street Extortionists",
+   "Updated May 4, 2025",
+   "Research firm",
+   "https://www.sentinelone.com/blog/dragonforce-ransomware-gang-from-hacktivists-to-high-street-extortionists/"
+  ],
+  "trend": [
+   "Trend Micro",
+   "Ransomware Spotlight: DragonForce",
+   "October 29, 2025",
+   "Research firm",
+   "https://www.trendmicro.com/vinfo/us/security/news/ransomware-spotlight/ransomware-spotlight-Dragonforce"
+  ],
+  "bitdef": [
+   "Bitdefender",
+   "DragonForce: The Ransomware Cartel Guarding Its Burrow",
+   "June 4, 2025",
+   "Research firm",
+   "https://www.bitdefender.com/en-gb/blog/businessinsights/dragonforce-ransomware-cartel"
+  ],
+  "analyst1": [
+   "Analyst1",
+   "DragonForce threat actor profile",
+   "May 21, 2026",
+   "Research firm",
+   "https://analyst1.com/threat-actors/dragonforce/"
+  ],
+  "blackpoint": [
+   "Blackpoint Cyber",
+   "DragonForce threat profile (PDF)",
+   "February 2026",
+   "Research firm",
+   "https://blackpointcyber.com/wp-content/uploads/2026/02/DragonForce-1.pdf"
+  ],
+  "bleepwl": [
+   "BleepingComputer",
+   "DragonForce expands ransomware model with white-label branding scheme",
+   "April 26, 2025",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/dragonforce-expands-ransomware-model-with-white-label-branding-scheme/"
+  ],
+  "drm": [
+   "The Register",
+   "What we know about DragonForce ransomware",
+   "May 15, 2025",
+   "News report",
+   "https://www.theregister.com/security/2025/05/15/what-we-know-about-dragonforce-ransomware/1277385"
+  ],
+  "turn": [
+   "Help Net Security, quoting Symantec",
+   "Cybercriminals mask malicious communications through Microsoft Teams relays",
+   "June 16, 2026",
+   "News report",
+   "https://www.helpnetsecurity.com/2026/06/16/dragonforce-microsoft-teams-malware-backdoor-turn/"
+  ],
+  "arrests": [
+   "The Register",
+   "NCA arrests four in connection with UK retail ransomware attacks",
+   "July 10, 2025",
+   "News report",
+   "https://www.theregister.com/2025/07/10/nca_arrests_four_in_connection/"
+  ],
+  "mps": [
+   "UK Parliament, committee evidence",
+   "Oral evidence from Marks & Spencer’s chair",
+   "July 8, 2025",
+   "Parliamentary record",
+   "https://committees.parliament.uk/oralevidence/16268/html"
+  ],
+  "coop": [
+   "BleepingComputer",
+   "Co-op confirms data theft after DragonForce ransomware claims attack",
+   "May 2, 2025",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/co-op-confirms-data-theft-after-dragonforce-ransomware-claims-attack/amp/"
+  ],
+  "cmu": [
+   "Canadian Mennonite University",
+   "Public notice regarding cyber incident",
+   "October 2, 2026",
+   "Victim’s notice",
+   "https://media.cmu.ca/incident-notice"
+  ],
+  "rlcmu": [
+   "Ransomware.live",
+   "Listing for Canadian Mennonite University",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/Q2FuYWRpYW4gTWVubm9uaXRlIFVuaXZlcnNpdHkgKENNVSlAZHJhZ29uZm9yY2U"
+  ]
+ }
+}

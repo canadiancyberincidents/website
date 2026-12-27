@@ -1,0 +1,287 @@
+{
+ "group": "Bianlian",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Data theft and extortion group",
+ "lede": "A criminal group that breaks into networks, steals files and demands payment to keep them private. It began by also locking files with ransomware, then moved to theft alone.[[cisa]] As of September 2025, a researcher said it had listed no new victims since March 31 of that year.[[bis]]",
+ "facts": [
+  [
+   "First seen",
+   "Attacking since June 2022[[cisa]]"
+  ],
+  [
+   "Also written",
+   "BianLian[[cisa]]"
+  ],
+  [
+   "Likely base",
+   "Russia, with Russia-based affiliates (partners)[[cisa]]"
+  ],
+  [
+   "Common ways in",
+   "Stolen remote desktop logins, phishing, flaws in internet-facing systems[[cisa]]"
+  ],
+  [
+   "Method now",
+   "Steals data without locking it[[cisa]]"
+  ]
+ ],
+ "stateh": "State ties: we found none",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   "US and Australian agencies say it is likely based in Russia, but the advisory does not say the state protects it[[cisa]]"
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It steals data and demands money, the FBI and partner agencies say[[cisa]]"
+  ]
+ ],
+ "statep": [
+  "A likely base in Russia is not the same as working for the Russian state. The joint advisory describes a criminal extortion group and reports no government link.[[cisa]]"
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Likely Russia",
+   "The FBI, CISA and Australia’s cyber agency say it is likely based in Russia, with several Russia-based affiliates.[[cisa]]",
+   4
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "It threatens to publish stolen files unless the victim pays.[[cisa]]",
+   4
+  ],
+  [
+   "How does it make money?",
+   "Extortion over stolen data",
+   "It earlier locked files too. It moved mostly to theft alone around January 2023, and entirely by January 2024.[[cisa]]",
+   4
+  ],
+  [
+   "Who does it go after?",
+   "Critical infrastructure and businesses",
+   "US critical infrastructure in several sectors, and Australian critical infrastructure, professional services and property development.[[cisa]]",
+   4
+  ],
+  [
+   "Is it still active?",
+   "Quiet since 2025",
+   "A GuidePoint researcher said no new victims or attacks had appeared since March 31, 2025, and suspected a rebrand without conclusive evidence.[[bis]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No arrest found",
+   "We found no report of anyone arrested or charged.",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Is remote desktop closed off or tightly limited?",
+   "The group often gets in with stolen Remote Desktop Protocol logins. The advisory says to audit and limit it.[[cisa]]"
+  ],
+  [
+   "Do email and VPN logins need phishing-resistant multi-factor authentication?",
+   "The agencies recommend it, especially for webmail and VPNs.[[cisa]]"
+  ],
+  [
+   "Are our Windows servers and VMware ESXi hosts patched?",
+   "The group has exploited internet-facing Windows and ESXi systems.[[cisa]]"
+  ],
+  [
+   "Would we notice large uploads of our files?",
+   "Stolen data has been moved out with Rclone, FTP and the Mega file service.[[cisa]]"
+  ],
+  [
+   "Do staff know what to do if a stranger calls or a ransom note prints?",
+   "The group has printed notes on victims’ printers and phoned employees to add pressure.[[cisa]]"
+  ],
+  [
+   "Would a mailed ransom letter fool our executives?",
+   "In 2025 the FBI warned of letters using the group’s name. It judged them a scam and found no link to the real group.[[fbipsa]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Getting in",
+   "T1078, T1133",
+   "Valid Accounts, External Remote Services",
+   "Stolen Remote Desktop Protocol logins, likely bought from other criminals.[[cisa]]"
+  ],
+  [
+   "Getting in",
+   "T1566",
+   "Phishing",
+   "Phishing to get working logins.[[cisa]]"
+  ],
+  [
+   "Getting in",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Flaws in Windows and ESXi systems, possibly including the ProxyShell chain.[[cisa]]"
+  ],
+  [
+   "Taking control",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Turning off Windows Defender and other security tools.[[cisa]]"
+  ],
+  [
+   "Taking control",
+   "T1003.001, T1003.003",
+   "LSASS Memory, NTDS",
+   "Collecting passwords from Windows memory and the Active Directory database.[[cisa]]"
+  ],
+  [
+   "Taking control",
+   "T1219",
+   "Remote Access Software",
+   "Remote management tools used to keep access, plus a custom backdoor.[[cisa]]"
+  ],
+  [
+   "Stealing data",
+   "T1537, T1048, T1567.002",
+   "Transfer to Cloud Account, Alternative Protocol, Cloud Storage",
+   "Rclone, FTP and Mega.[[cisa]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Used before January 2024. Locked files ended in .bianlian.[[cisa]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers from the joint FBI, CISA and Australian advisory. No single attack will show every row.",
+ "events": [
+  [
+   "June 2022",
+   "Attacks on US critical infrastructure begin.[[cisa]]"
+  ],
+  [
+   "January 2023",
+   "Avast releases a free tool to unlock files hit by known BianLian versions.[[register]] Around this time the group moves mostly to data theft.[[cisa]]"
+  ],
+  [
+   "May 2023",
+   "The FBI, CISA and Australia publish a joint warning. It is updated in November 2024.[[cisa]]"
+  ],
+  [
+   "March 2025",
+   "The FBI warns that mailed extortion letters using the group’s name are a scam.[[fbipsa]] The last new victims appear on its leak site on March 31.[[bis]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Harry Rosen, Canada",
+   "October 2022",
+   "Confirmed. The menswear retailer reported a cyberattack.[[harry]]",
+   "The group listed it on its leak site.[[harry]]"
+  ],
+  [
+   "Air Canada",
+   "September 2023",
+   "Confirmed. Some employee information and certain records accessed.[[aircan]]",
+   "The group claimed it in October 2023, saying it took 210 GB. Air Canada did not confirm who was behind the breach.[[bcair]]"
+  ],
+  [
+   "Boston Children’s Health Physicians, United States",
+   "September 2024",
+   "Confirmed. Files with patient information taken.[[bchp]]",
+   "The group claimed it in October 2024.[[bchp]]"
+  ],
+  [
+   "Medical Associates of Brevard, United States",
+   "Reported September 2025",
+   "Confirmed. About 247,000 people affected.[[bis]]",
+   "The group listed it on its leak site in January 2025.[[bis]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether it has stopped.</b> A researcher suspected a rebrand after the listings ended in March 2025, but said there was no conclusive evidence of where the group went.[[bis]]",
+  "<b>Who runs it.</b> The advisory gives a likely country but names no people.[[cisa]]",
+  "<b>How much was taken from Air Canada.</b> The airline described limited access. The group claimed 210 GB, which was not confirmed.[[bcair]]"
+ ],
+ "looked": [
+  "Arrests or charges",
+  "State ties",
+  "New victims or a new name after March 2025"
+ ],
+ "sources": {
+  "cisa": [
+   "FBI, CISA and Australian Cyber Security Centre",
+   "#StopRansomware: BianLian Data Extortion Group (PDF)",
+   "Updated November 20, 2024",
+   "Government",
+   "https://www.ic3.gov/CSA/2024/241120.pdf"
+  ],
+  "fbipsa": [
+   "FBI Internet Crime Complaint Center",
+   "Mail Scam Targeting Corporate Executives Claims Ties to Ransomware",
+   "March 6, 2025",
+   "Government",
+   "https://www.ic3.gov/PSA/2025/PSA250306-2"
+  ],
+  "bis": [
+   "BankInfoSecurity, quoting GuidePoint",
+   "2 Clinics Notify 700,000 Patients of Alleged BianLian Hacks",
+   "September 22, 2025",
+   "News report",
+   "https://www.bankinfosecurity.com/2-clinics-notify-700000-patients-alleged-bianlian-hacks-a-29499"
+  ],
+  "register": [
+   "The Register",
+   "Avast releases free BianLian ransomware decryptor",
+   "January 18, 2023",
+   "News report",
+   "https://www.theregister.com/2023/01/18/bianlian_decryptor_avast/"
+  ],
+  "harry": [
+   "Tech News Day, from IT World Canada",
+   "Canadian menswear chain Harry Rosen confirms cyber attack",
+   "November 25, 2022",
+   "News report",
+   "https://technewsday.com/canadian-menswear-chain-harry-rosen-confirms-cyber-attack/"
+  ],
+  "aircan": [
+   "SecurityWeek",
+   "Air Canada Says Employee Information Accessed in Cyberattack",
+   "September 22, 2023",
+   "News report",
+   "https://www.securityweek.com/air-canada-says-employee-information-accessed-in-cyberattack/"
+  ],
+  "bcair": [
+   "BleepingComputer",
+   "BianLian extortion group claims recent Air Canada breach",
+   "October 11, 2023",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/bianlian-extortion-group-claims-recent-air-canada-breach/"
+  ],
+  "bchp": [
+   "The Record",
+   "Boston Children’s Health Physicians data breach",
+   "October 18, 2024",
+   "News report",
+   "https://therecord.media/boston-childrens-health-physicians-data-breach"
+  ]
+ }
+}
