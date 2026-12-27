@@ -1,0 +1,394 @@
+{
+ "group": "Play",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Ransomware and data-theft group",
+ "lede": "A criminal group that steals data, locks systems and demands a ransom. The Canadian Centre for Cyber Security ranked it the third most active ransomware threat to Canada in 2025, with 6% of incidents.[[ncta]]",
+ "facts": [
+  [
+   "First seen",
+   "June 2022[[csa]]"
+  ],
+  [
+   "Also called",
+   "Playcrypt, Balloonfly, Fiddling Scorpius[[csa]][[symantec]][[unit42]]"
+  ],
+  [
+   "Likely base",
+   "Former Soviet region, country not confirmed[[ncta]]"
+  ],
+  [
+   "Common ways in",
+   "Stolen passwords, remote access services, unpatched software[[csa]]"
+  ],
+  [
+   "Most-hit industry",
+   "Manufacturing[[blackpoint]]"
+  ]
+ ],
+ "stateh": "State ties: one North Korean case suspected, no known state control",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   "The Cyber Centre says some states shelter cybercriminals. We found no source that says this of Play[[outlook]]"
+  ],
+  [
+   "Used by a state",
+   "part",
+   "North Korea’s Jumpy Pisces likely worked with it in 2024, Unit 42 says with moderate confidence[[unit42]]"
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It steals and encrypts data for ransom, US and Australian agencies say[[csa]]"
+  ]
+ ],
+ "statep": [
+  "Unit 42 found that Jumpy Pisces, a group tied to North Korea’s military intelligence, broke into a network in May 2024. In September, an unidentified attacker used the same stolen account before Play ransomware was deployed.[[unit42]]",
+  "It is unclear whether the North Koreans became a Play partner or simply sold their access.[[unit42]] The case does not show that North Korea runs Play."
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Former Soviet region, exact country unknown",
+   "The Cyber Centre places it in the Commonwealth of Independent States, a group of former Soviet countries.[[ncta]] Check Point describes a “Russia-nexus lineage.”[[checkpoint]]",
+   4
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "It steals data, encrypts systems and threatens to publish what it took. Some victims also get phone calls urging them to pay.[[csa]]",
+   4
+  ],
+  [
+   "How does it make money?",
+   "Ransoms, apparently as a closed group",
+   "US and Australian agencies presume it is closed, meaning it does not openly recruit partners.[[csa]] The Cyber Centre’s latest assessment also says it does not rent out its ransomware.[[ncta]] Others have disagreed, as noted below.",
+   4
+  ],
+  [
+   "Who does it go after?",
+   "Mostly North American organizations",
+   "In Blackpoint’s 2025 count, North America was hit far more than any other region, and manufacturing more than any other industry.[[blackpoint]] The FBI knew of about 900 affected organizations by May 2025.[[csa]]",
+   4
+  ],
+  [
+   "Has anyone been caught?",
+   "No arrest of a member found",
+   "In November 2025 the United States sanctioned Media Land, a Russian web host, and said its customers included Play.[[treasury]] US charges against three people tied to that host were unsealed in July 2026. That announcement does not mention Play.[[dojhost]]",
+   4
+  ]
+ ],
+ "checks": [
+  [
+   "Is SimpleHelp, or any other remote-support tool, running on our network and fully patched?",
+   "Access brokers tied to Play exploited CVE-2024-57727 in SimpleHelp after it was disclosed in January 2025.[[csa]]"
+  ],
+  [
+   "Do VPN, webmail and critical-system accounts all need a second factor?",
+   "Play uses valid accounts and VPN or remote desktop access. The agencies recommend multi-factor authentication for these services.[[csa23]]"
+  ],
+  [
+   "Does our help desk know what to do if an extortionist calls?",
+   "Play’s calls can reach help desks and customer service lines whose numbers are public.[[csa]]"
+  ],
+  [
+   "Would we notice if antivirus were switched off, or a program pushed out to every computer?",
+   "Play has disabled antivirus and spread its files through Group Policy, a Windows tool for managing many computers.[[csa23]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed in the FBI, CISA and Australian advisory, updated June 4, 2025. The code for the Windows zero-day is our match to Symantec’s description. No single attack will show every row.",
+ "tech": [
+  [
+   "Getting in",
+   "T1078, T1133",
+   "Valid Accounts, External Remote Services",
+   "Existing accounts, plus remote desktop and VPN services.[[csa]]"
+  ],
+  [
+   "Getting in",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Flaws in FortiOS and Microsoft Exchange, and in 2025 the SimpleHelp remote-support tool.[[csa]]"
+  ],
+  [
+   "Taking control",
+   "T1068",
+   "Exploitation for Privilege Escalation",
+   "In one US case, a Windows flaw (CVE-2025-29824) was used before a patch existed. No ransomware was deployed.[[symantec]]"
+  ],
+  [
+   "Taking control",
+   "T1003",
+   "OS Credential Dumping",
+   "Mimikatz used to obtain domain administrator access.[[csa]]"
+  ],
+  [
+   "Looking around",
+   "T1016",
+   "System Network Configuration Discovery",
+   "A custom tool called Grixba maps the network and checks for antivirus.[[csa]]"
+  ],
+  [
+   "Avoiding detection",
+   "T1562.001",
+   "Impair Defenses: Disable or Modify Tools",
+   "GMER, IOBit and PowerTool used to turn off antivirus.[[csa]]"
+  ],
+  [
+   "Avoiding detection",
+   "T1027",
+   "Obfuscated Files or Information",
+   "The ransomware is rebuilt for every attack, which makes it harder for antivirus to recognize.[[csa]]"
+  ],
+  [
+   "Spreading",
+   "T1484.001",
+   "Group Policy Modification",
+   "Programs distributed to many computers through Group Policy.[[csa]]"
+  ],
+  [
+   "Stealing data",
+   "T1560.001, T1048",
+   "Archive via Utility, Exfiltration Over Alternative Protocol",
+   "Files packed with WinRAR and sent out with WinSCP.[[csa]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Files are partly encrypted and given a .PLAY ending. Another version shuts down and encrypts VMware ESXi virtual machines.[[csa]]"
+  ]
+ ],
+ "events": [
+  [
+   "June 2022",
+   "First victims appear. Early attacks mostly hit Latin America, with Brazil at the top of the list.[[trend22]]"
+  ],
+  [
+   "December 2022",
+   "Rackspace’s hosted email service is breached. The company later names Play.[[rackspace]]"
+  ],
+  [
+   "June 2023",
+   "Play publishes data stolen from Xplain, a supplier to the Swiss government. The Swiss government found about 65,000 files relevant to it, of which 9,040 were its own.[[swiss]]"
+  ],
+  [
+   "November 2023",
+   "Security firm Adlumin says Play is now sold as a service.[[thnraas]] Play denies this on its leak site.[[unit42]]"
+  ],
+  [
+   "September 2024",
+   "Play ransomware is deployed in a network that North Korean hackers had entered in May.[[unit42]]"
+  ],
+  [
+   "May 2025",
+   "Symantec reports that attackers linked to Play used a Windows flaw before it was patched in April.[[symantec]]"
+  ],
+  [
+   "June 2025",
+   "The FBI says it knows of about 900 affected organizations.[[csa]]"
+  ],
+  [
+   "November 2025",
+   "The United States sanctions Media Land, a Russian web host it says served Play and other ransomware groups.[[treasury]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Ganong Bros, New Brunswick",
+   "February 2025",
+   "Confirmed. The candy maker’s operations were temporarily disrupted. In March 2025 it had not determined whether personal information was taken.[[ganong]]",
+   "The group listed it on its leak site.[[rlive]]"
+  ],
+  [
+   "Rackspace, United States",
+   "December 2022",
+   "Confirmed. Email files of 27 customers accessed.[[rackspace]]",
+   "Rackspace named Play itself.[[rackspace]]"
+  ],
+  [
+   "City of Oakland, United States",
+   "February 2023",
+   "Confirmed. A local state of emergency was declared, and files were taken.[[oakland]]",
+   "The group listed it on its leak site.[[oakland]]"
+  ],
+  [
+   "Xplain, Switzerland",
+   "Data published June 2023",
+   "Confirmed by the Swiss government. About 1.3 million files published.[[swiss]]",
+   "The Swiss government named Play.[[swiss]]"
+  ],
+  [
+   "Dallas County, United States",
+   "October 2023",
+   "Confirmed. The county reported an incident affecting part of its systems.[[dallas]]",
+   "The group listed it on its leak site.[[dallas]]"
+  ],
+  [
+   "Krispy Kreme, United States",
+   "Late 2024",
+   "Confirmed. 161,676 people affected.[[krispy]]",
+   "The group took credit and posted data.[[krispy]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether it rents out its ransomware.</b> The Cyber Centre’s earlier outlook said Play shifted to that model in November 2023.[[outlook]] Its later assessment says it does not use it.[[ncta]] Play denies it too.[[unit42]] ESET calls it a closed service with trusted partners, and believes with high confidence that one attacker worked with Play and three other groups.[[eset]]",
+  "<b>Which country it operates from.</b> The advisory by US and Australian agencies does not give a location.[[csa]] We found no police or court document that names one.",
+  "<b>Who came before it.</b> In 2022 Trend Micro saw a high probability of affiliation with the Hive and Nokoyawa ransomware families, and a possible link to Quantum. It based this on shared tools and methods.[[trend22]]",
+  "<b>What North Korea’s role was.</b> Unit 42 could not tell whether the North Korean hackers were partners or only sold access.[[unit42]]"
+ ],
+ "sources": {
+  "ncta": [
+   "Canadian Centre for Cyber Security",
+   "National Cyber Threat Assessment 2027-2028",
+   "November 2026",
+   "Government",
+   "https://www.cyber.gc.ca/en/guidance/national-cyber-threat-assessment-2027-2028"
+  ],
+  "outlook": [
+   "Canadian Centre for Cyber Security",
+   "Ransomware Threat Outlook 2025 to 2027",
+   "Updated January 28, 2026",
+   "Government",
+   "https://www.cyber.gc.ca/en/guidance/ransomware-threat-outlook-2025-2027"
+  ],
+  "csa": [
+   "FBI, CISA and Australian Cyber Security Centre",
+   "#StopRansomware: Play Ransomware (PDF)",
+   "Updated June 4, 2025",
+   "Government",
+   "https://www.ic3.gov/CSA/2025/250604.pdf"
+  ],
+  "csa23": [
+   "CISA, FBI and Australian Cyber Security Centre",
+   "#StopRansomware: Play Ransomware (web version)",
+   "December 2023",
+   "Government",
+   "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a"
+  ],
+  "treasury": [
+   "US Department of the Treasury",
+   "United States, Australia, and United Kingdom Sanction Russian Cybercrime Infrastructure Supporting Ransomware",
+   "November 19, 2025",
+   "Government",
+   "https://home.treasury.gov/news/press-releases/sb0319"
+  ],
+  "dojhost": [
+   "US Department of Justice",
+   "Three Russian Nationals and Two Companies Indicted for International Cybercrimes Resulting in More Than $62M in Victim Losses",
+   "July 14, 2026",
+   "Government",
+   "https://www.justice.gov/opa/pr/three-russian-nationals-and-two-companies-indicted-international-cybercrimes-resulting-more"
+  ],
+  "swiss": [
+   "Swiss National Cyber Security Centre",
+   "Xplain hack: National Cyber Security Centre publishes data analysis report",
+   "March 7, 2024",
+   "Government",
+   "https://www.ncsc.admin.ch/ncsc/en/home/aktuell/im-fokus/2024/bericht-datenanalyse-xplain.html"
+  ],
+  "unit42": [
+   "Palo Alto Networks Unit 42",
+   "Jumpy Pisces Engages in Play Ransomware",
+   "October 30, 2024",
+   "Research firm",
+   "https://unit42.paloaltonetworks.com/north-korean-threat-group-play-ransomware/"
+  ],
+  "symantec": [
+   "Symantec Threat Hunter Team",
+   "Ransomware Attackers Leveraged Privilege Escalation Zero-day",
+   "May 7, 2025",
+   "Research firm",
+   "https://www.security.com/threat-intelligence/play-ransomware-zero-day"
+  ],
+  "checkpoint": [
+   "Check Point Research",
+   "The State of Ransomware Q1 2026",
+   "May 11, 2026",
+   "Research firm",
+   "https://research.checkpoint.com/2026/the-state-of-ransomware-q1-2026/"
+  ],
+  "blackpoint": [
+   "Blackpoint Cyber",
+   "Play threat profile (PDF)",
+   "February 2026",
+   "Research firm",
+   "https://blackpointcyber.com/wp-content/uploads/2026/02/Play.pdf"
+  ],
+  "eset": [
+   "ESET Research",
+   "Shifting the sands of RansomHub’s EDRKillShifter",
+   "March 26, 2025",
+   "Research firm",
+   "https://eset.com/blog/en/research/shifting-sands-ransomhub-edrkillshifter/"
+  ],
+  "trend22": [
+   "Trend Micro",
+   "Play Ransomware’s Attack Playbook Similar to that of Hive, Nokoyawa",
+   "September 6, 2022",
+   "Research firm",
+   "https://trendmicro.com/en_us/research/22/i/play-ransomware-s-attack-playbook-unmasks-it-as-another-hive-aff.html"
+  ],
+  "thnraas": [
+   "The Hacker News, quoting Adlumin",
+   "Play Ransomware Goes Commercial - Now Offered as a Service to Cybercriminals",
+   "November 21, 2023",
+   "News report",
+   "https://thehackernews.com/2023/11/play-ransomware-goes-commercial-now.html"
+  ],
+  "rackspace": [
+   "The Hacker News, quoting Rackspace",
+   "Rackspace Confirms Play Ransomware Gang Responsible for Recent Breach",
+   "January 6, 2023",
+   "News report",
+   "https://thehackernews.com/2023/01/rackspace-confirms-play-ransomware-gang.html"
+  ],
+  "oakland": [
+   "BleepingComputer",
+   "Play ransomware claims disruptive attack on City of Oakland",
+   "March 3, 2023",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/play-ransomware-claims-disruptive-attack-on-city-of-oakland/?web_view=true"
+  ],
+  "dallas": [
+   "The Record",
+   "Dallas County confirms cybersecurity ‘incident’ after ransomware gang claims attack",
+   "October 30, 2023",
+   "News report",
+   "https://therecord.media/dallas-county-play-ransomware-incident"
+  ],
+  "krispy": [
+   "SecurityWeek",
+   "161,000 People Impacted by Krispy Kreme Data Breach",
+   "June 20, 2025",
+   "News report",
+   "https://www.securityweek.com/161000-people-impacted-by-krispy-kreme-data-breach/"
+  ],
+  "ganong": [
+   "CHCO-TV",
+   "Ganong in St. Stephen hit by ransomware cyber attack",
+   "March 13, 2025",
+   "News report",
+   "https://chco.tv/ganong-in-st-stephen-hit-by-ransomware-cyber-attack/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Play leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/play"
+  ]
+ }
+}

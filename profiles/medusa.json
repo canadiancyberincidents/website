@@ -1,0 +1,376 @@
+{
+ "group": "Medusa",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Ransomware-for-rent group",
+ "lede": "A criminal ransomware service that US agencies say had hit more than 500 victims by April 2026.[[ic3]] It claimed an attack on Canadian payment processor Moneris in 2023.[[monrec]] Moneris confirmed an attempted attack and said some business information was taken.[[moneris]]",
+ "facts": [
+  [
+   "First seen",
+   "June 2021[[ic3]]"
+  ],
+  [
+   "Also called",
+   "Spearwing. Not the same as MedusaLocker[[mitre]][[ic3]]"
+  ],
+  [
+   "Likely base",
+   "Not confirmed. Experts quoted by The Record suspect Russia[[recummc]]"
+  ],
+  [
+   "Common ways in",
+   "Unpatched internet-facing software, phishing, bought access[[ic3]]"
+  ],
+  [
+   "Most-hit industry",
+   "Professional services, by leak-site count[[rlive]]"
+  ],
+  [
+   "Status",
+   "No shutdown announced that we found. No new leak-site names from April to mid-August 2026[[recaug]]"
+  ]
+ ],
+ "stateh": "State ties: North Korea has used it, none is known to run it",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   "The Cyber Centre says some states shelter cybercriminals, but does not say this of Medusa[[outlook]]"
+  ],
+  [
+   "Used by a state",
+   "yes",
+   "North Korea’s state-backed Lazarus hackers used its ransomware, Symantec says[[symlaz]]"
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Symantec calls its operator a cybercrime group[[symlaz]]. US agencies describe ransom demands and data theft[[ic3]]"
+  ]
+ ],
+ "statep": [
+  "Medusa rents out its tools, so the North Korean case shows who used them, not who is in charge. Symantec found them used against a target in the Middle East, and in a failed attempt on a US health care organization. It says it is unclear which part of Lazarus was involved.[[symlaz]]",
+  "Another user, which Microsoft calls Storm-1175, is believed to be based in China, BleepingComputer reports.[[bleepstorm]] That is a location, not a state link. Microsoft describes it as a financially motivated criminal group, and its April 2026 report gives no location.[[msstorm]]"
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not confirmed, Russia suspected",
+   "The Record says experts point to its avoidance of former Soviet countries, its use of Russian-language forums and Cyrillic script in its tools.[[recummc]] The US advisory gives no location.[[ic3]]",
+   2
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "It steals data, locks systems and demands payment.[[ic3]] Symantec has seen demands from US$100,000 to US$15 million.[[sym25]]",
+   3
+  ],
+  [
+   "How does it make money?",
+   "It rents out ransomware",
+   "US agencies say it has used partners, called affiliates, since at least early 2023. It also offers US$100 to US$1 million to people who sell access to networks.[[ic3]]",
+   4
+  ],
+  [
+   "Who does it go after?",
+   "Whoever has unpatched software",
+   "US agencies say it is usually opportunistic, though health care is a frequent victim.[[ic3]] The Cyber Centre listed it among the top three ransomware threats to Canada in 2024.[[outlook]]",
+   4
+  ],
+  [
+   "Does paying end it?",
+   "Not always",
+   "One victim paid, then a second Medusa actor said the negotiator had stolen the money and asked for half again.[[ic3]]",
+   4
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "We found no report of an arrest, charge or sanction against Medusa’s operators.",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Can we patch an internet-facing system within a day?",
+   "US agencies say Medusa actors use newly announced flaws within 24 hours.[[ic3]]"
+  ],
+  [
+   "Would we notice a remote-support tool we did not install?",
+   "They use legitimate tools such as AnyDesk, Atera, SimpleHelp and Splashtop.[[ic3]]"
+  ],
+  [
+   "Are our backups offline, and do they cover virtual machines?",
+   "Medusa actors delete shadow copies, then shut down and encrypt virtual machines. US agencies advise offline, encrypted backups that cannot be altered.[[ic3]]"
+  ],
+  [
+   "Does our response plan work without paying?",
+   "At least one victim that paid was asked for more.[[ic3]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Getting in",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Flaws in ScreenConnect, Fortinet EMS, GoAnywhere and BeyondTrust.[[ic3]] Storm-1175 used some flaws about a week before they were public.[[msstorm]]"
+  ],
+  [
+   "Getting in",
+   "T1566",
+   "Phishing",
+   "Described as a primary way to steal passwords.[[ic3]]"
+  ],
+  [
+   "Getting in",
+   "T1650",
+   "Acquire Access",
+   "Passwords bought from initial access brokers, who sell ways into networks.[[mitre]]"
+  ],
+  [
+   "Taking control",
+   "T1003.001",
+   "OS Credential Dumping: LSASS Memory",
+   "Mimikatz and built-in Windows tools.[[ic3]]"
+  ],
+  [
+   "Taking control",
+   "T1219",
+   "Remote Access Software",
+   "AnyDesk, Atera, ConnectWise, SimpleHelp and others.[[ic3]]"
+  ],
+  [
+   "Taking control",
+   "T1685",
+   "Disable or Modify Tools",
+   "Flawed or signed drivers used to try to stop security software.[[ic3]]"
+  ],
+  [
+   "Stealing data",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "Rclone, sometimes renamed to hide it, sends data to Medusa’s servers.[[ic3]]"
+  ],
+  [
+   "Locking systems",
+   "T1072",
+   "Software Deployment Tools",
+   "PDQ Deploy or BigFix used to push out the ransomware.[[ic3]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Locked files end in .medusa.[[ic3]]"
+  ],
+  [
+   "Locking systems",
+   "T1490, T1529",
+   "Inhibit System Recovery, System Shutdown/Reboot",
+   "Shadow copies deleted. Virtual machines turned off, then encrypted.[[ic3]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed in the US government advisory, except T1650, which comes from MITRE’s own Medusa page. Not every attack will show every row.",
+ "events": [
+  [
+   "June 2021",
+   "First seen, according to US agencies. It starts as a closed group and later takes on affiliates.[[ic3]]"
+  ],
+  [
+   "February 2023",
+   "A leak site opens.[[unit42]] Minneapolis Public Schools is breached the same month.[[mps]]"
+  ],
+  [
+   "November 2023",
+   "It lists Moneris and demands $6 million.[[monrec]]"
+  ],
+  [
+   "March 2025",
+   "US agencies publish their first joint advisory on the group.[[ic3]]"
+  ],
+  [
+   "February 2026",
+   "Symantec reports that North Korea’s Lazarus used the ransomware.[[symlaz]] The University of Mississippi Medical Center is attacked.[[ummc]]"
+  ],
+  [
+   "August 2026",
+   "Microsoft says Storm-1175 has moved from Medusa to a new ransomware called StormEncryptor.[[bleepstorm]] US agencies raise their victim count to more than 500.[[ic3]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Moneris, Ontario",
+   "November 2023",
+   "Confirmed as an attempted ransomware attack. Business information such as merchant IDs was taken, but payment systems were not affected.[[moneris]]",
+   "The group listed it and demanded $6 million. Moneris said it received no ransom request.[[monrec]]"
+  ],
+  [
+   "Minneapolis Public Schools, United States",
+   "February 2023",
+   "Confirmed. 105,617 people affected.[[mps]]",
+   "The group claimed it, demanded US$1 million and leaked the data.[[mps]]"
+  ],
+  [
+   "PhilHealth, Philippines",
+   "September 2023",
+   "Confirmed. Several websites and portals went offline. A government official said early analysis found Medusa actors had been inside since June.[[philrec]]",
+   "The group listed it on its leak site, and a government official named Medusa.[[philrec]]"
+  ],
+  [
+   "SimonMed Imaging, United States",
+   "January 2025",
+   "Confirmed. More than 1.2 million people affected.[[simon]]",
+   "The group claimed it and demanded US$1 million.[[simon]]"
+  ],
+  [
+   "University of Mississippi Medical Center, United States",
+   "February 2026",
+   "Confirmed. Its network may have been accessed between February 11 and 19.[[ummc]] All 35 clinics closed for a time.[[recummc]]",
+   "The group claimed it and demanded US$800,000.[[recummc]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether it is still operating.</b> The Record said in August 2026 that no names had been added to the leak site since April.[[recaug]] We found no announcement or police action that explains it.",
+  "<b>How it is organized.</b> US agencies describe an affiliate model.[[ic3]] Symantec doubted in 2025 that it works like a typical rental service, because its attacks look so alike.[[sym25]]",
+  "<b>When it began.</b> US agencies say June 2021.[[ic3]] Unit 42 dates the rental service to late 2022.[[unit42]] Symantec says the group became active in early 2023.[[sym25]]",
+  "<b>Which “Medusa” a report means.</b> The FBI says this group is unrelated to MedusaLocker and to phone malware also called Medusa.[[ic3]] News reports have often mixed them up.[[bleep500]]"
+ ],
+ "sources": {
+  "ic3": [
+   "CISA, FBI and US Department of Health and Human Services",
+   "#StopRansomware: Medusa Ransomware, AA25-071A (PDF)",
+   "Updated August 18, 2026",
+   "Government",
+   "https://www.ic3.gov/CSA/2026/260818.pdf"
+  ],
+  "outlook": [
+   "Canadian Centre for Cyber Security",
+   "Ransomware Threat Outlook 2025 to 2027",
+   "January 28, 2026",
+   "Government",
+   "https://www.cyber.gc.ca/en/guidance/ransomware-threat-outlook-2025-2027"
+  ],
+  "mitre": [
+   "MITRE ATT&CK",
+   "Medusa Group, G1051",
+   "Checked December 27, 2026",
+   "Research firm",
+   "https://attack.mitre.org/groups/G1051/"
+  ],
+  "symlaz": [
+   "Symantec and Carbon Black",
+   "North Korean Lazarus Group Now Working With Medusa Ransomware",
+   "February 24, 2026",
+   "Research firm",
+   "https://www.security.com/blog-post/lazarus-medusa-ransomware"
+  ],
+  "sym25": [
+   "Symantec",
+   "Medusa Ransomware Activity Continues to Increase",
+   "March 6, 2025",
+   "Research firm",
+   "https://www.security.com/threat-intelligence/medusa-ransomware-attacks"
+  ],
+  "msstorm": [
+   "Microsoft Threat Intelligence",
+   "Storm-1175 focuses gaze on vulnerable web-facing assets in high-tempo Medusa ransomware operations",
+   "April 6, 2026",
+   "Research firm",
+   "https://www.microsoft.com/en-us/security/blog/2026/04/06/storm-1175-focuses-gaze-on-vulnerable-web-facing-assets-in-high-tempo-medusa-ransomware-operations/"
+  ],
+  "unit42": [
+   "Palo Alto Networks Unit 42",
+   "Medusa Ransomware Turning Your Files into Stone",
+   "January 11, 2024",
+   "Research firm",
+   "https://unit42.paloaltonetworks.com/medusa-ransomware-escalation-new-leak-site/"
+  ],
+  "bleepstorm": [
+   "BleepingComputer, quoting Microsoft",
+   "New StormEncryptor ransomware used by former Medusa affiliate",
+   "August 10, 2026",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/new-stormencryptor-ransomware-used-by-former-medusa-affiliate/"
+  ],
+  "bleep500": [
+   "BleepingComputer",
+   "CISA: Medusa ransomware hit over 500 critical infrastructure orgs",
+   "August 19, 2026",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/cisa-medusa-ransomware-hit-over-500-critical-infrastructure-orgs/"
+  ],
+  "recummc": [
+   "The Record",
+   "Medusa ransomware gang claims attacks on prominent Mississippi hospital, New Jersey county",
+   "March 17, 2026",
+   "News report",
+   "https://therecord.media/medusa-ransomware-mississippi-cyber"
+  ],
+  "recaug": [
+   "The Record",
+   "More than 200 victims of Medusa ransomware identified over the last year, CISA says",
+   "August 18, 2026",
+   "News report",
+   "https://therecord.media/more-than-200-medusa-ransomware-victims-in-last-year-cisa"
+  ],
+  "moneris": [
+   "Moneris",
+   "Update on cyber security incident",
+   "November 25, 2023",
+   "Victim’s notice",
+   "https://www.moneris.com/en/about-moneris/news/november-25,-c-,-update-on-cyber-security-incident"
+  ],
+  "monrec": [
+   "The Record",
+   "Canadian banking tech giant Moneris says it prevented ransomware attack",
+   "November 13, 2023",
+   "News report",
+   "https://therecord.media/moneris-canada-ransomware-attack-prevented"
+  ],
+  "mps": [
+   "The Record",
+   "Minneapolis school district says data breach affected more than 100,000 people",
+   "September 6, 2023",
+   "News report",
+   "https://therecord.media/minneapolis-schools-say-data-breach-affected-100000"
+  ],
+  "simon": [
+   "SecurityWeek",
+   "SimonMed Imaging Data Breach Impacts 1.2 Million",
+   "October 13, 2025",
+   "News report",
+   "https://www.securityweek.com/simonmed-imaging-data-breach-impacts-1-2-million/"
+  ],
+  "ummc": [
+   "University of Mississippi Medical Center, via ClassAction.org",
+   "Notice of data breach (PDF)",
+   "2026",
+   "Victim’s notice",
+   "https://www.classaction.org/media/university-of-mississippi-medical-center-data-breach-web-notice-2026.pdf"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Medusa leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/medusa"
+  ],
+  "philrec": [
+   "The Record",
+   "Philippines state health org struggling to recover from ransomware attack",
+   "September 26, 2023",
+   "News report",
+   "https://therecord.media/philippines-state-health-insurer-struggles-with-ransomware"
+  ]
+ }
+}

@@ -1,0 +1,384 @@
+{
+ "group": "Thegentlemen",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Ransomware-for-rent group",
+ "lede": "A criminal service that rents ransomware to other hackers and lets them keep 90% of each ransom.[[cpleak]] ReliaQuest, a security firm, counted 300 attack claims by the group from March to May 2026, the most of any group it tracked.[[infosec]]",
+ "facts": [
+  [
+   "First seen",
+   "Mid-2025, Microsoft says[[ms]]. The Hacker News says March 2025[[thn]]"
+  ],
+  [
+   "Also called",
+   "Storm-2697, Gold Sherwood, Phantom Mantis[[ms]][[sophos]][[thn]]"
+  ],
+  [
+   "Likely base",
+   "Not confirmed. Its main operator speaks Russian[[sophos]]"
+  ],
+  [
+   "Common ways in",
+   "Unpatched firewalls and VPNs, guessed or stolen passwords, bought access[[unit42]]"
+  ],
+  [
+   "Most-hit industry",
+   "Manufacturing, 103 of 580 claimed victims by July 7, 2026[[unit42]]"
+  ]
+ ],
+ "stateh": "State ties: none reported in the sources we read",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   "The Cyber Centre says some states shelter cybercriminals, but does not name The Gentlemen[[outlook]]"
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Microsoft calls its operator “a financially motivated threat actor”[[ms]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not proof that there is no link. Check Point studied the group’s leaked internal chats, and its report does not discuss ties to any state.[[cpleak]]",
+  "The group bars attacks on Russia and the Commonwealth of Independent States, a group of former Soviet countries.[[sophos]][[ssc]] Sophos says most ransomware-for-rent groups have the same rule.[[sophos]] The rule alone does not show state protection."
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not confirmed",
+   "Sophos describes the main operator as Russian-speaking.[[sophos]] Leaked chats quoted by Check Point include Russian text.[[cpleak]] Krebs on Security traced forum accounts of the alleged administrator to internet addresses in Russia, which does not prove where the group works from.[[krebs]]",
+   3
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "Microsoft describes the operator as financially motivated.[[ms]] In one leaked negotiation, a demand of US$250,000 was settled at about US$190,000.[[cpleak]]",
+   3
+  ],
+  [
+   "How does it make money?",
+   "It rents out ransomware",
+   "Partners, called affiliates, carry out the attacks and keep 90%. The operator takes 10%.[[cpleak]] Check Point says 80% is the usual share.[[cpapr]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Many industries, manufacturers most",
+   "Its 580 claimed victims by July 7, 2026 were spread over 77 countries, and 103 were manufacturers.[[unit42]] SecurityScorecard found no industry that its rules put off limits.[[ssc]]",
+   3
+  ],
+  [
+   "Where did it come from?",
+   "A former Qilin partner",
+   "Sophos says its main operator was an affiliate of Qilin before starting this group.[[sophos]] Group-IB says the team was then known as ArmCorp and had a payment dispute with Qilin in July 2025.[[groupib]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "We found no report of an arrest, charge or sanction against the group.",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Are our Fortinet firewalls patched, and is their admin page hidden from the internet?",
+   "Group-IB says the group’s main way in is CVE-2024-55591, a flaw that lets attackers skip the login on Fortinet firewalls.[[groupib]] SecurityScorecard says it works only if the admin console can be reached from the internet.[[ssc]]"
+  ],
+  [
+   "Does every VPN login need a second factor?",
+   "SecurityScorecard lists Fortinet VPNs entered with stolen passwords and no multi-factor authentication among the group’s ways in.[[ssc]]"
+  ],
+  [
+   "Can an attacker switch off our security software?",
+   "The ransomware turns off Microsoft Defender’s live protection. Microsoft recommends tamper protection.[[ms]]"
+  ],
+  [
+   "Do we have offline backups that we have tested?",
+   "The ransomware deletes Windows shadow copies and stops backup services.[[ms]] Unit 42 advises keeping and testing offline backups.[[unit42]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Getting in",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "CVE-2024-55591 in Fortinet firewalls.[[groupib]] In a 2025 case, an exposed FortiGate firewall was the likely entry point.[[trend]]"
+  ],
+  [
+   "Getting in",
+   "T1110.001",
+   "Brute Force: Password Guessing",
+   "Password guessing against Fortinet VPNs.[[groupib]]"
+  ],
+  [
+   "Taking control",
+   "T1078.002",
+   "Valid Accounts: Domain Accounts",
+   "Compromised domain accounts used in the 2025 case.[[trend]]"
+  ],
+  [
+   "Taking control",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Defender disabled, and flawed signed drivers used to stop security software.[[groupib]]"
+  ],
+  [
+   "Taking control",
+   "T1219",
+   "Remote Access Software",
+   "AnyDesk installed in the 2025 case.[[trend]]"
+  ],
+  [
+   "Spreading",
+   "T1484.001",
+   "Group Policy Modification",
+   "Windows Group Policy tools used in the 2025 case, likely to push settings to the whole domain.[[trend]]"
+  ],
+  [
+   "Spreading",
+   "T1021.002",
+   "SMB/Windows Admin Shares",
+   "PsExec used to move between machines.[[trend]] An optional setting makes the ransomware copy itself to other computers it can reach.[[ms]]"
+  ],
+  [
+   "Stealing data",
+   "T1048",
+   "Exfiltration Over Alternative Protocol",
+   "Rclone set up to use SFTP.[[groupib]] WinSCP in the 2025 case.[[trend]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Shadow copies deleted. Backup, database and virtualization services stopped.[[ms]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Versions exist for Windows, Linux and VMware ESXi.[[sophos]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed in the Trend Micro and Group-IB reports. Trend Micro’s covers one 2025 campaign. Affiliates work differently, so no single attack will show every row.",
+ "events": [
+  [
+   "July 2025",
+   "The operator publicly accuses Qilin of mishandling a payment. Group-IB says the split was likely already planned.[[groupib]]"
+  ],
+  [
+   "September 2025",
+   "Trend Micro describes a “previously undocumented” group with victims in at least 17 countries.[[trend]] The group starts offering its ransomware to affiliates.[[ms]]"
+  ],
+  [
+   "December 2025",
+   "Romania’s Oltenia Energy Complex is hit. The company says the national energy system is not endangered.[[oltenia]]"
+  ],
+  [
+   "March to May 2026",
+   "ReliaQuest counts 300 claims, ahead of Qilin’s 289.[[infosec]]"
+  ],
+  [
+   "May 2026",
+   "The administrator admits that the group’s own internal database has leaked.[[cpleak]] Microsoft reports that the ransomware can spread by itself between computers.[[ms]]"
+  ],
+  [
+   "September 2026",
+   "It passes Qilin again for the month, though Qilin leads the quarter by a narrow gap.[[cpq3]]"
+  ],
+  [
+   "October 2026",
+   "Saskatoon Tribal Council discloses an August incident.[[stc]] The group had listed it days earlier.[[stcrl]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Saskatoon Tribal Council, Saskatchewan",
+   "August 2026",
+   "Confirmed. Health, financial and child and family service records may be affected. The report does not say who did it.[[stc]]",
+   "The group listed it on its leak site on October 9, 2026.[[stcrl]]"
+  ],
+  [
+   "Oltenia Energy Complex, Romania",
+   "December 2025",
+   "Confirmed. Some files encrypted, and email and business systems unavailable.[[oltenia]]",
+   "The company named Gentlemen ransomware itself. The group had not listed it by December 29, 2025.[[oltenia]]"
+  ],
+  [
+   "Hospital Caribbean Medical Center, Puerto Rico",
+   "February 2026",
+   "Confirmed as a cyberattack. The hospital did not call it ransomware, and the attack date is unclear. Up to 92,000 people affected, according to a US health department listing.[[hipaa]]",
+   "The group listed it on its leak site on February 17, 2026.[[hipaa]]"
+  ],
+  [
+   "TKMS, Germany",
+   "June 2026",
+   "Confirmed at a North American site of its subsidiary Atlas Elektronik.[[tkmsde]] TKMS says no sensitive military information was compromised.[[tkms]] The date is when the group listed it.",
+   "The group listed it on June 28, 2026 and claimed more than 1 TB of data, which is unverified.[[tkms]]"
+  ]
+ ],
+ "unknown": [
+  "<b>How many claims are real.</b> Comparitech counted 600 claims from January to July 2026. It found 68 confirmed by the organization involved. None of the 18 Canadian claims it counted was confirmed.[[compari]]",
+  "<b>Total number of victims.</b> SecurityScorecard counted 1,157 leak-site posts by November 14, 2026.[[ssc]] Posts are the group’s own claims.",
+  "<b>Whether it is the most active group.</b> ReliaQuest put it first for March to May 2026.[[infosec]] Check Point put Qilin first for July to September.[[cpq3]]",
+  "<b>Who runs it.</b> Krebs has published a name for the alleged administrator.[[krebs]] We do not repeat it here, because that report mentions no charge against the person."
+ ],
+ "sources": {
+  "ms": [
+   "Microsoft Threat Intelligence",
+   "The Gentlemen ransomware: Dissecting a self-propagating Go encryptor",
+   "May 28, 2026",
+   "Research firm",
+   "https://www.microsoft.com/en-us/security/blog/2026/05/28/the-gentlemen-ransomware-dissecting-a-self-propagating-go-encryptor/"
+  ],
+  "cpleak": [
+   "Check Point Research",
+   "Thus Spoke… The Gentlemen",
+   "May 13, 2026",
+   "Research firm",
+   "https://research.checkpoint.com/2026/thus-spoke-the-gentlemen/"
+  ],
+  "cpapr": [
+   "Check Point",
+   "The Gentlemen: A New Ransomware Threat Climbing the Charts, Fast",
+   "April 20, 2026",
+   "Research firm",
+   "https://blog.checkpoint.com/research/the-gentlemen-a-new-ransomware-threat-climbing-the-charts-fast/"
+  ],
+  "cpq3": [
+   "Check Point Research",
+   "The State of Ransomware Q3 2026",
+   "November 18, 2026",
+   "Research firm",
+   "https://research.checkpoint.com/2026/the-state-of-ransomware-q3-2026/"
+  ],
+  "sophos": [
+   "Sophos",
+   "GOLD SHERWOOD threat profile",
+   "Checked December 27, 2026",
+   "Research firm",
+   "https://www.sophos.com/en-us/threat-profiles/gold-sherwood"
+  ],
+  "unit42": [
+   "Palo Alto Networks Unit 42",
+   "No Manners Here: The Ruthless Rise of The Gentlemen Ransomware",
+   "July 10, 2026",
+   "Research firm",
+   "https://unit42.paloaltonetworks.com/the-gentlemen-ransomware/"
+  ],
+  "groupib": [
+   "Group-IB",
+   "Hasta la vista, Hastalamuerte: An Overview of The Gentlemen’s TTPs",
+   "March 19, 2026",
+   "Research firm",
+   "https://www.group-ib.com/blog/hastalamuerte-gentlemen-raas-ttps"
+  ],
+  "trend": [
+   "Trend Micro",
+   "Unmasking The Gentlemen Ransomware: Tactics, Techniques, and Procedures Revealed",
+   "September 9, 2025",
+   "Research firm",
+   "https://www.trendaisecurity.com/en-gb/resources-insights/trendai-security-blog/unmasking-the-gentlemen-ransomware"
+  ],
+  "ssc": [
+   "SecurityScorecard",
+   "Inside the 2026 RaaS Rulebooks",
+   "December 4, 2026",
+   "Research firm",
+   "https://securityscorecard.com/resources/research/inside-the-2026-raas-rulebooks/"
+  ],
+  "compari": [
+   "Comparitech",
+   "The Gentlemen ransomware: stats on attacks, ransoms and data breaches",
+   "Updated August 20, 2026",
+   "News report",
+   "https://www.comparitech.com/news/the-gentlemen-ransomware-stats-on-attacks-ransoms-data-breaches/"
+  ],
+  "infosec": [
+   "Infosecurity Magazine, quoting ReliaQuest",
+   "The Gentlemen Overtakes Qilin as Most Prolific Ransomware Threat",
+   "July 2026",
+   "News report",
+   "https://www.infosecurity-magazine.com/news/the-gentlemen-most-prolific/"
+  ],
+  "thn": [
+   "The Hacker News, quoting PRODAFT and Microsoft",
+   "The Gentlemen Ransomware Claims 478 Victims, Can Spread Like a Worm",
+   "June 11, 2026",
+   "News report",
+   "https://thehackernews.com/2026/06/the-gentlemen-ransomware-claims-478.html"
+  ],
+  "krebs": [
+   "Krebs on Security",
+   "Who Runs the Ransomware Group ‘The Gentlemen?’",
+   "June 10, 2026",
+   "News report",
+   "https://krebsonsecurity.com/2026/06/who-runs-the-ransomware-group-the-gentlemen/"
+  ],
+  "outlook": [
+   "Canadian Centre for Cyber Security",
+   "Ransomware Threat Outlook 2025 to 2027",
+   "January 28, 2026",
+   "Government",
+   "https://www.cyber.gc.ca/en/guidance/ransomware-threat-outlook-2025-2027"
+  ],
+  "stc": [
+   "MBC Radio",
+   "Saskatoon Tribal Council investigating cybersecurity incident",
+   "October 13, 2026",
+   "News report",
+   "https://www.mbcradio.com/2026/10/saskatoon-tribal-council-investigating-cybersecurity-incident"
+  ],
+  "stcrl": [
+   "Ransomware.live",
+   "Listing for Saskatoon Tribal Council",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/U2Fza2F0b29uIFRyaWJhbCBDb3VuY2lsQHRoZWdlbnRsZW1lbg=="
+  ],
+  "oltenia": [
+   "Security Affairs, quoting the company",
+   "Romania’s Oltenia Energy Complex suffers major ransomware attack",
+   "December 29, 2025",
+   "News report",
+   "https://securityaffairs.com/186290/cyber-crime/romanias-oltenia-energy-complex-suffers-major-ransomware-attack.html"
+  ],
+  "hipaa": [
+   "The HIPAA Journal",
+   "Ransomware Attack on Hospital Caribbean Medical Center Affects 92,000 Individuals",
+   "April 22, 2026",
+   "News report",
+   "https://www.hipaajournal.com/hospital-caribbean-medical-center-data-breach/"
+  ],
+  "tkms": [
+   "Dataminr",
+   "Cyber Intel Brief: The Gentlemen Ransomware Group Claims TKMS/Atlas Elektronik Breach",
+   "July 14, 2026",
+   "Research firm",
+   "https://www.dataminr.com/resources/intel-brief/gentlemen-ransomware-claims-tkms-atlas-elektronik-breach/"
+  ],
+  "tkmsde": [
+   "Trading-Treff",
+   "TKMS stock: cyberattack on Atlas Elektronik (in German)",
+   "July 5, 2026",
+   "News report",
+   "https://trading-treff.de/aktien/tkms-aktie-cyberangriff-auf-atlas-elektronik"
+  ]
+ }
+}

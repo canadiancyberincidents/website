@@ -1,0 +1,394 @@
+{
+ "group": "Incransom",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Ransomware-for-rent group",
+ "lede": "Better known as INC Ransom, a criminal service whose partners break in while it runs the extortion.[[anz]] Australia’s cyber agency calls it Russian based and says its attacks suggest a growing focus on health care providers.[[acscnews]][[acsc]]",
+ "facts": [
+  [
+   "First seen",
+   "Mid-2023[[acsc]]"
+  ],
+  [
+   "Also called",
+   "INC Ransom, GOLD IONIC, Tarnished Scorpion[[acsc]]"
+  ],
+  [
+   "Likely base",
+   "Russia, says Australia’s cyber agency[[acscnews]]"
+  ],
+  [
+   "Common ways in",
+   "Stolen or bought passwords, phishing, unpatched internet-facing devices[[acsc]]"
+  ],
+  [
+   "Most-hit industry",
+   "Professional services, about 20% of listings[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none published that we could find",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   "The Cyber Centre says some states protect cybercriminals, but does not name INC Ransom[[outlook]]"
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Australia’s cyber agency calls it a financially motivated cybercriminal group[[acscnews]]"
+  ]
+ ],
+ "statep": [
+  "The Australian statement calls the group “Russian based”. It does not say that any government directs or protects it.[[acscnews]]",
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Russia, according to Australia",
+   "Australia’s cyber agency calls it Russian based.[[acscnews]] The joint advisory says a Russia-based cybercriminal controlled the servers used to take data in the Tonga attack.[[anz]] Sophos had suggested Russia or a nearby former Soviet country, because no victims there had been listed.[[sophos]]",
+   4
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "Australia’s cyber agency calls it financially motivated.[[acscnews]]",
+   4
+  ],
+  [
+   "How does it make money?",
+   "Partners attack, INC collects",
+   "Partners, called affiliates, break in and deploy the ransomware. INC Ransom extorts the victims and handles payments, and stolen data is published if they refuse.[[anz]][[acscnews]]",
+   4
+  ],
+  [
+   "Who does it go after?",
+   "Many industries, with health care a concern",
+   "The Australian agency sees signs of a trend toward health care providers worldwide.[[acsc]] On one tracker, professional services has the most listings, and the United States is hit most, then Canada.[[rlive]]",
+   4
+  ],
+  [
+   "Is Lynx the same group?",
+   "Related code, but not settled",
+   "Palo Alto Networks calls Lynx a successor and found that 48% of functions matched in the samples it compared.[[unit42]] INC’s source code had been offered for sale two months before Lynx was found.[[sale]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "One alleged partner",
+   "A Kazakh man was extradited from Italy and appeared in a US court in November 2026. He is accused of belonging to a team affiliated with INC and Lynx, and is presumed innocent.[[doj]] We found no report of a conviction.",
+   4
+  ]
+ ],
+ "checks": [
+  [
+   "Does every VPN login need a second factor, including old and service accounts?",
+   "Affiliates often log in with stolen passwords to VPNs that lack one, including through legacy and service accounts.[[anz]]"
+  ],
+  [
+   "Would we notice a new administrator account?",
+   "Affiliates create or change accounts to widen their access and stay in.[[acsc]]"
+  ],
+  [
+   "Are our Citrix and other internet-facing systems patched?",
+   "Acronis lists two Citrix flaws among those INC has used, CVE-2023-3519 and CVE-2025-5777.[[acronis]]"
+  ],
+  [
+   "Can someone with our network passwords also reach our backups?",
+   "Acronis found a tool that steals passwords from Veeam backup systems. It advises offline or unchangeable backups, tested regularly.[[acronis]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Getting in",
+   "T1078, T1133",
+   "Valid Accounts, External Remote Services",
+   "Stolen or purchased passwords used on VPNs without multi-factor authentication.[[anz]]"
+  ],
+  [
+   "Getting in",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Unpatched internet-facing devices.[[anz]] One example is CVE-2023-3519 in Citrix NetScaler.[[mitre]]"
+  ],
+  [
+   "Getting in",
+   "T1566",
+   "Phishing",
+   "Used for initial access.[[mitre]]"
+  ],
+  [
+   "Staying in",
+   "T1136, T1098",
+   "Create Account, Account Manipulation",
+   "New administrator accounts created and existing ones changed.[[anz]]"
+  ],
+  [
+   "Taking control",
+   "T1003",
+   "OS Credential Dumping",
+   "Stored passwords and password hashes extracted.[[anz]]"
+  ],
+  [
+   "Taking control",
+   "T1562",
+   "Impair Defences",
+   "Tools used to tamper with security software.[[anz]]"
+  ],
+  [
+   "Spreading",
+   "T1021",
+   "Remote Services",
+   "Legitimate remote services used with stolen passwords.[[anz]]"
+  ],
+  [
+   "Stealing data",
+   "T1560, T1567",
+   "Archive Collected Data, Exfiltration Over Web Service",
+   "Files packed with tools such as 7-Zip, then sent out through web services.[[anz]] Rclone is one tool used.[[acsc]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Data encrypted to disrupt work and force payment.[[anz]] There are Windows and Linux/ESXi versions.[[acronis]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Windows shadow copies, which help restore files, can be deleted.[[mitresw]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers. T1566 and T1490 are listed by MITRE. The rest are in the joint Australian, New Zealand and Tongan advisory. Different affiliates work differently, so no single attack will show every row.",
+ "events": [
+  [
+   "Mid-2023",
+   "The group emerges.[[acsc]]"
+  ],
+  [
+   "March 2024",
+   "NHS Dumfries and Galloway in Scotland discloses an attack. Children’s mental health records are among the data later published.[[nhs]]"
+  ],
+  [
+   "May 2024",
+   "Someone offers INC’s source code for US$300,000. KELA says the technical details match, but the offer could still be a scam.[[sale]]"
+  ],
+  [
+   "July 2024",
+   "Palo Alto Networks finds Lynx, ransomware that shares much of INC’s code.[[unit42]]"
+  ],
+  [
+   "September 2024",
+   "Microsoft reports that a criminal group it calls Vanilla Tempest has begun using INC ransomware, in an attack on US health care.[[msft]]"
+  ],
+  [
+   "June 2025",
+   "An attack on Tonga’s Ministry of Health disrupts the national health care network.[[anz]]"
+  ],
+  [
+   "March 2026",
+   "Australia, New Zealand and Tonga publish a joint warning.[[ibmag]]"
+  ],
+  [
+   "November 2026",
+   "An alleged member of a team affiliated with INC and Lynx appears in a US court. Prosecutors say the conspirators’ actions led to over US$500 million in ransom demands.[[doj]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "First Nations Health Authority, B.C.",
+   "May 2024",
+   "Confirmed. Health numbers, benefit claims and tuberculosis screening results were among the data accessed.[[fnha]]",
+   "The group listed it on its leak site in May 2024.[[rlive]] The authority named no attacker.[[fnha]]"
+  ],
+  [
+   "City of Fort St. John, B.C.",
+   "February 2025",
+   "Confirmed. Some data encrypted and a small subset taken.[[fsj]]",
+   "The group listed it on its leak site in March 2025.[[rlive]] The city named no attacker.[[fsj]]"
+  ],
+  [
+   "Loyalist College, Ontario",
+   "July 2026",
+   "Confirmed. Systems encrypted and personal information accessed.[[loyalist]]",
+   "The group listed it on its leak site in August 2026.[[rlive]] The college’s update names no group.[[loyalist]]"
+  ],
+  [
+   "NHS Dumfries and Galloway, Scotland",
+   "March 2024",
+   "Confirmed. Patient data was published.[[nhs]]",
+   "The group claimed to hold terabytes of data and posted samples.[[nhs]]"
+  ],
+  [
+   "Ministry of Health, Tonga",
+   "June 2025",
+   "Confirmed in a joint advisory that includes Tonga’s cyber agency. Core services could not be reached.[[anz]]",
+   "The joint advisory names INC Ransom. The group claimed the attack on June 26, 2025.[[acsc]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether it hit Winnipeg’s Health Sciences Centre in August 2026.</b> Ransomware affected the hospital’s doors and ventilation that month.[[hsc]] INC listed the hospital in October.[[rlive]] We found no official statement linking the two.",
+  "<b>How open it is to partners.</b> Sophos first saw a closed group with no affiliates.[[sophos]] Australia, New Zealand and Tonga later described a network of affiliates.[[anz]]",
+  "<b>How it ties to Lynx and Sinobi.</b> Acronis reports significant code overlap with both.[[acronis]] Shared code does not prove shared leaders.",
+  "<b>Who runs it.</b> Huntress says it has not independently confirmed who is behind INC.[[huntress]]"
+ ],
+ "sources": {
+  "acsc": [
+   "Australian Cyber Security Centre",
+   "INC Ransom affiliate model enabling targeting of critical networks",
+   "March 2026",
+   "Government",
+   "https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories/inc-ransom-affiliate-model-enabling-targeting-of-critical-networks"
+  ],
+  "acscnews": [
+   "Australian Cyber Security Centre",
+   "INC Ransom and affiliate network operating in Australia, New Zealand and the Pacific island states",
+   "March 2026",
+   "Government",
+   "https://www.cyber.gov.au/about-us/view-all-content/news/inc-ransom-and-affiliate-network-operating-in-australia-new-zealand-and-the-pacific-island-states"
+  ],
+  "anz": [
+   "New Zealand National Cyber Security Centre, with Australia and Tonga",
+   "INC Ransom affiliate model: joint advisory (PDF)",
+   "March 2026",
+   "Government",
+   "https://www.ncsc.govt.nz/assets/guidance/Documents/INC-Ransom-Affiliate-Model-Enabling-Targeting-of-Critical-Networks.pdf"
+  ],
+  "outlook": [
+   "Canadian Centre for Cyber Security",
+   "Ransomware Threat Outlook 2025 to 2027",
+   "January 28, 2026",
+   "Government",
+   "https://www.cyber.gc.ca/en/guidance/ransomware-threat-outlook-2025-2027"
+  ],
+  "doj": [
+   "US Department of Justice",
+   "Alleged Member of 8-Digits Team Ransomware Group Extradited from Italy",
+   "November 16, 2026",
+   "Government",
+   "https://www.justice.gov/opa/pr/alleged-member-8-digits-team-ransomware-group-extradited-italy-role-major-data-extortion"
+  ],
+  "mitre": [
+   "MITRE ATT&CK",
+   "INC Ransom, group G1032",
+   "Checked December 27, 2026",
+   "Research firm",
+   "https://attack.mitre.org/groups/G1032"
+  ],
+  "mitresw": [
+   "MITRE ATT&CK",
+   "INC Ransomware, software S1139",
+   "Checked December 27, 2026",
+   "Research firm",
+   "https://attack.mitre.org/software/S1139"
+  ],
+  "sophos": [
+   "Sophos",
+   "GOLD IONIC deploys INC ransomware",
+   "Undated, covers data to April 2024",
+   "Research firm",
+   "https://www.sophos.com/en-us/blog/gold-ionic-deploys-inc-ransomware"
+  ],
+  "unit42": [
+   "Palo Alto Networks Unit 42",
+   "Lynx Ransomware: A Rebranding of INC Ransomware",
+   "October 10, 2024",
+   "Research firm",
+   "https://unit42.paloaltonetworks.com/inc-ransomware-rebrand-to-lynx/"
+  ],
+  "acronis": [
+   "Acronis Threat Research Unit",
+   "From emerging threat to top-tier ransomware-as-a-service: the evolution of INC ransomware",
+   "June 17, 2026",
+   "Research firm",
+   "https://www.acronis.com/en-us/tru/posts/from-emerging-threat-to-top-tier-ransomware-as-a-service-the-evolution-of-inc-ransomware/"
+  ],
+  "huntress": [
+   "Huntress",
+   "INC ransomware",
+   "September 25, 2026",
+   "Research firm",
+   "https://www.huntress.com/threat-library/ransomware/inc-ransomware"
+  ],
+  "sale": [
+   "BleepingComputer",
+   "INC ransomware source code selling on hacking forums for $300,000",
+   "May 13, 2024",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/inc-ransomware-source-code-selling-on-hacking-forums-for-300-000/"
+  ],
+  "msft": [
+   "BleepingComputer, quoting Microsoft",
+   "Microsoft: Vanilla Tempest hackers hit healthcare with INC ransomware",
+   "September 18, 2024",
+   "News report",
+   "https://www.bleepingcomputer.com/news/microsoft/microsoft-vanilla-tempest-hackers-hit-healthcare-with-inc-ransomware/"
+  ],
+  "ibmag": [
+   "Insurance Business",
+   "Authorities warn of INC Ransom impact on regional networks",
+   "March 10, 2026",
+   "News report",
+   "https://www.insurancebusinessmag.com/au/news/cyber/authorities-warn-of-inc-ransom-impact-on-regional-networks-567931.aspx"
+  ],
+  "nhs": [
+   "The Record",
+   "Stolen children’s health records posted online in extortion bid",
+   "May 8, 2024",
+   "News report",
+   "https://therecord.media/scotland-nhs-children-records-posted-extortion-ransomware"
+  ],
+  "fnha": [
+   "First Nations Health Authority",
+   "Notice of Cybersecurity Incident and Data Breach",
+   "October 15, 2024",
+   "Victim’s notice",
+   "https://fnha.ca/notice-of-cybersecurity-incident-and-data-breach/"
+  ],
+  "fsj": [
+   "City of Fort St. John",
+   "Cyber Incident Update",
+   "March 2025",
+   "Victim’s notice",
+   "https://www.fortstjohn.ca/node/3124"
+  ],
+  "loyalist": [
+   "inQuinte",
+   "Loyalist College provides update on cyber attack over summer",
+   "December 2026",
+   "News report",
+   "https://www.inquinte.ca/2026/12/loyalist-college-provides-update-on-cyber-attack-over-summer/"
+  ],
+  "hsc": [
+   "CTV News",
+   "Ransomware attack hits facility systems at Manitoba’s largest hospital",
+   "August 10, 2026",
+   "News report",
+   "https://www.ctvnews.ca/winnipeg/article/ransomware-attack-hits-facility-systems-at-manitobas-largest-hospital/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "INC Ransom leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/incransom"
+  ]
+ }
+}

@@ -1,0 +1,387 @@
+{
+ "group": "Akira",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Ransomware-for-rent group",
+ "lede": "A criminal group that steals data, locks systems and demands payment. The Canadian Centre for Cyber Security ranked it the top ransomware threat to Canada in 2025, with 25% of incidents.[[ncta]]",
+ "facts": [
+  [
+   "First seen",
+   "March 2023[[csa]]"
+  ],
+  [
+   "Also called",
+   "Storm-1567, Howling Scorpius, Punk Spider, Gold Sahara[[csa]]"
+  ],
+  [
+   "Likely base",
+   "Russia, the US Justice Department says[[doj]]"
+  ],
+  [
+   "Common ways in",
+   "VPNs with no second login factor, unpatched Cisco and SonicWall devices[[csa]]"
+  ],
+  [
+   "Most-hit industry",
+   "Manufacturing[[blackpoint]]"
+  ],
+  [
+   "Status",
+   "Disrupted by police in December 2026, not shut down[[doj]][[secweek]]"
+  ]
+ ],
+ "stateh": "State ties: corruption is alleged, state control is not",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "part",
+   "Leaders of the wider organization paid bribes to keep members out of Russian military service, the US Justice Department says[[doj]]"
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "US officials allege extortion, fraud and money laundering[[doj]]"
+  ]
+ ],
+ "statep": [
+  "The US Justice Department says members of the organization included former Russian law enforcement officers, and that corruption “ensured special treatment” for members.[[doj]] It does not say that Russia directs the group.",
+  "In a related case, US prosecutors said the wider organization behind Akira and other brands also made use of Russian government databases.[[dojneg]]"
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Russia, US officials say",
+   "Citing court documents, the US Justice Department describes the organization behind it as “a Russia-based group.”[[doj]] The Cyber Centre says only the Commonwealth of Independent States, a group of former Soviet countries.[[ncta]]",
+   4
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "By late September 2025 it had claimed about US$244 million in ransom proceeds, according to a joint US and European advisory.[[csa]] The FBI later estimated that US victims alone had paid roughly US$400 million.[[doj]]",
+   4
+  ],
+  [
+   "How does it make money?",
+   "It steals data, then locks systems",
+   "Victims are pressed to pay both to recover files and to keep stolen data private.[[csa]] The Cyber Centre says it works as ransomware-as-a-service, meaning other criminals can use its tools.[[ncta]]",
+   4
+  ],
+  [
+   "Who does it go after?",
+   "Mostly small and mid-sized businesses",
+   "It has also hit larger organizations. US and European agencies note a preference for sectors that include manufacturing, education, IT and health care.[[csa]]",
+   4
+  ],
+  [
+   "Is it linked to an older group?",
+   "Yes, to Conti",
+   "Citing court documents, the US Justice Department says former leaders of Conti, a defunct ransomware group, led the organization behind it.[[doj]] The Cyber Centre calls a connection very likely.[[outlook]]",
+   4
+  ],
+  [
+   "Has anyone been caught?",
+   "One hosting suspect and one negotiator",
+   "A man suspected of running servers for Akira was arrested in Romania in December 2026.[[secweek]] In May 2026 a negotiator for the wider organization was sentenced in the United States to 102 months in prison.[[dojneg]] We found no report that its leaders have been arrested.",
+   4
+  ]
+ ],
+ "checks": [
+  [
+   "Does every VPN account need a second factor, including those of non-IT staff?",
+   "Attackers got into the Toronto Zoo through one employee’s VPN account that had no multi-factor authentication.[[ipc]]"
+  ],
+  [
+   "After patching SonicWall firewalls, did we also reset passwords and one-time-code secrets?",
+   "Arctic Wolf saw logins to accounts protected by one-time codes. It believes the passwords were likely stolen earlier.[[arctic]]"
+  ],
+  [
+   "Would someone respond to an alert within the hour, day or night?",
+   "In dozens of intrusions, attackers went from login to encryption in under four hours, and in as little as 55 minutes.[[arctic]]"
+  ],
+  [
+   "Are our backup servers patched, and do we keep offline copies?",
+   "Akira has used flaws in unpatched Veeam backup servers. The advisory recommends offline backups.[[csa]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed in the joint advisory by US and European agencies, updated November 13, 2025. The Safe Mode code comes from Huntress. Different attackers work differently, so no single attack will show every row.",
+ "tech": [
+  [
+   "Getting in",
+   "T1133, T1190",
+   "External Remote Services, Exploit Public-Facing Application",
+   "VPNs without multi-factor authentication, often through Cisco and SonicWall flaws. One is CVE-2024-40766 in SonicWall.[[csa]]"
+  ],
+  [
+   "Getting in",
+   "T1078, T1110",
+   "Valid Accounts, Brute Force",
+   "Stolen passwords, and repeated guessing against VPN and SSH logins.[[csa]]"
+  ],
+  [
+   "Taking control",
+   "T1136.001, T1136.002",
+   "Create Account: Local Account, Domain Account",
+   "New administrator and domain accounts created to keep access.[[csa]]"
+  ],
+  [
+   "Taking control",
+   "T1003",
+   "OS Credential Dumping",
+   "Passwords taken from Windows memory and from the domain database.[[csa]]"
+  ],
+  [
+   "Taking control",
+   "T1219",
+   "Remote Access Software",
+   "Legitimate tools such as AnyDesk and LogMeIn, used to blend in.[[csa]]"
+  ],
+  [
+   "Avoiding detection",
+   "T1562.001",
+   "Impair Defenses: Disable or Modify Tools",
+   "Antivirus and other security software disabled.[[csa]]"
+  ],
+  [
+   "Avoiding detection",
+   "T1688",
+   "Safe Mode Boot",
+   "In one August 2026 case, a server was restarted in Safe Mode to get around security software. The ransomware then failed to run.[[huntress]]"
+  ],
+  [
+   "Stealing data",
+   "T1048, T1567.002",
+   "Exfiltration Over Alternative Protocol, Exfiltration to Cloud Storage",
+   "WinSCP, FileZilla, RClone and MEGA. In some cases data left just over two hours after entry.[[csa]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Targets include VMware ESXi virtual machines and, in a June 2025 incident, Nutanix AHV disk files.[[csa]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Windows shadow copies, a built-in form of backup, are deleted.[[csa]]"
+  ]
+ ],
+ "events": [
+  [
+   "March 2023",
+   "First attacks. A version for Linux and VMware ESXi follows in April.[[csa]]"
+  ],
+  [
+   "January 2024",
+   "The Toronto Zoo discovers an attack that encrypted 80 of its servers.[[ipc]] Akira later claims it.[[register]]"
+  ],
+  [
+   "September 2025",
+   "Arctic Wolf reports dozens of fast intrusions through SonicWall VPN accounts.[[arctic]]"
+  ],
+  [
+   "November 2025",
+   "US and European agencies update their joint warning, adding attacks on Nutanix systems.[[csa]]"
+  ],
+  [
+   "May 2026",
+   "A negotiator for the wider organization, which also used the Conti, Karakurt and Royal names, is sentenced to 102 months in a US prison.[[dojneg]]"
+  ],
+  [
+   "July to September 2026",
+   "Dragos counts 52 claims against industrial organizations, down from 129 in the previous quarter.[[dragos]]"
+  ],
+  [
+   "December 2026",
+   "Police in Europe, North America and Asia seize or disrupt more than 300 servers and domains.[[doj]] One suspect is arrested in Romania, but the leak site stays online.[[secweek]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Toronto Zoo, Ontario",
+   "January 2024",
+   "Confirmed. About 1.2 million records stolen, covering visitors, staff, donors and volunteers.[[ipc]]",
+   "Akira claimed the attack and 133 GB of data.[[register]] The privacy commissioner’s letter names no group.[[ipc]]"
+  ],
+  [
+   "Michael Garron Hospital, Ontario",
+   "October 2023",
+   "Confirmed. Staff and clinician data stolen, including social insurance numbers. Some patient and donor data exposed. No ransom paid.[[mgh]]",
+   "Akira claimed the attack and 882,000 files.[[databreaches]] The hospital did not name a group.[[mgh]]"
+  ],
+  [
+   "Yamaha Canada Music",
+   "Disclosed July 2023",
+   "Confirmed. The company reported unauthorized access and data theft.[[yamaha]]",
+   "The group listed it on its leak site. Another group, BlackByte, had listed the company first.[[recyamaha]]"
+  ],
+  [
+   "Ardene, Quebec",
+   "January 2026",
+   "Confirmed. Shipping, rewards and gift cards disrupted. In February the retailer said it knew of no customer data compromised.[[ardene]]",
+   "The group listed it and claimed 58 GB of data. Ardene has not confirmed that claim.[[ardene]]"
+  ],
+  [
+   "Stanford University, United States",
+   "Found September 2023",
+   "Confirmed. 27,000 people notified after an attack on its public safety department.[[stanford]]",
+   "The group claimed the attack and more than 400 GB of data.[[stanford]]"
+  ]
+ ],
+ "unknown": [
+  "<b>How much the police action hurt it.</b> The US Justice Department says it disrupted and degraded the group, not that it ended it.[[doj]] SecurityWeek reported that the leak site was still working afterward.[[secweek]]",
+  "<b>Number of victims.</b> European authorities identified more than 12,000 victim organizations.[[bleep]] US officials count at least 1,830 confirmed attacks in the United States.[[doj]] The two figures cover different areas and may not count the same thing.",
+  "<b>How much it has earned.</b> European authorities estimate €355 million in ransoms.[[bleep]] The FBI estimates roughly US$400 million from US victims alone.[[doj]]",
+  "<b>Exact ties to Conti.</b> The November 2025 advisory said only that Akira “may have connections” to Conti.[[csa]] The US Justice Department now goes further and says former Conti leaders led the organization behind it.[[doj]]"
+ ],
+ "sources": {
+  "ncta": [
+   "Canadian Centre for Cyber Security",
+   "National Cyber Threat Assessment 2027-2028",
+   "November 2026",
+   "Government",
+   "https://www.cyber.gc.ca/en/guidance/national-cyber-threat-assessment-2027-2028"
+  ],
+  "outlook": [
+   "Canadian Centre for Cyber Security",
+   "Ransomware Threat Outlook 2025 to 2027",
+   "Updated January 28, 2026",
+   "Government",
+   "https://www.cyber.gc.ca/en/guidance/ransomware-threat-outlook-2025-2027"
+  ],
+  "csa": [
+   "FBI, CISA, Europol and partners",
+   "#StopRansomware: Akira Ransomware (PDF)",
+   "Updated November 13, 2025",
+   "Government",
+   "https://www.ic3.gov/CSA/2025/251113.pdf"
+  ],
+  "doj": [
+   "US Department of Justice",
+   "U.S. and Foreign Partners Disrupt One of the World’s Largest Ransomware Networks",
+   "December 14, 2026",
+   "Government",
+   "https://justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks"
+  ],
+  "dojneg": [
+   "US Department of Justice",
+   "Member of Prolific Russian Ransomware Group Sentenced to Prison",
+   "May 4, 2026",
+   "Government",
+   "https://www.justice.gov/opa/pr/member-prolific-russian-ransomware-group-sentenced-prison"
+  ],
+  "ipc": [
+   "Information and Privacy Commissioner of Ontario",
+   "Letter closing file MR24-00003, Toronto Zoo (PDF)",
+   "June 12, 2025",
+   "Government",
+   "https://www.ipc.on.ca/media/5762/download"
+  ],
+  "arctic": [
+   "Arctic Wolf",
+   "September 2025 Update on Aggressive Ongoing Akira Ransomware Campaign",
+   "September 26, 2025",
+   "Research firm",
+   "https://arcticwolf.com/resources/blog/september-2025-update-ongoing-akira-ransomware-campaign/"
+  ],
+  "huntress": [
+   "Huntress",
+   "Akira Hits Safe Mode: Ransomware Rebooting Around EDR",
+   "August 12, 2026",
+   "Research firm",
+   "https://www.huntress.com/blog/akira-hits-safe-mode-ransomware-rebooting-around-edr"
+  ],
+  "dragos": [
+   "Dragos",
+   "Industrial Ransomware Analysis for Q3 2026",
+   "November 16, 2026",
+   "Research firm",
+   "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q3-2026"
+  ],
+  "blackpoint": [
+   "Blackpoint Cyber",
+   "Akira threat profile (PDF)",
+   "August 2026",
+   "Research firm",
+   "https://blackpointcyber.com/wp-content/uploads/2026/08/akira.pdf"
+  ],
+  "secweek": [
+   "SecurityWeek",
+   "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+   "December 15, 2026",
+   "News report",
+   "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/"
+  ],
+  "bleep": [
+   "BleepingComputer",
+   "Akira ransomware disrupted in global takedown of 300 servers, domains",
+   "December 14, 2026",
+   "News report",
+   "https://bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains"
+  ],
+  "register": [
+   "The Register",
+   "Toronto Zoo ransomware crooks snatch decades of visitor data",
+   "March 6, 2025",
+   "News report",
+   "https://www.theregister.com/2025/03/06/toronto_zoo_ransomware/"
+  ],
+  "mgh": [
+   "Michael Garron Hospital",
+   "Michael Garron Hospital investigating data security incident",
+   "Updated November 8, 2024",
+   "Victim’s notice",
+   "https://www.tehn.ca/about-us/newsroom/michael-garron-hospital-investigating-data-security-incident"
+  ],
+  "databreaches": [
+   "DataBreaches.net",
+   "Michael Garron Hospital confirms some employee and clinician data stolen in cyberattack",
+   "November 12, 2023",
+   "News report",
+   "https://databreaches.net/2023/11/12/michael-garron-hospital-confirms-some-employee-and-clinician-data-stolen-in-cyberattack-akira-claims-it-stole-882000-files"
+  ],
+  "yamaha": [
+   "Yamaha Canada Music",
+   "Statement in Light of Cybersecurity Incident",
+   "July 2023",
+   "Victim’s notice",
+   "https://ca.yamaha.com/en/news_events/2023/0720_cyber_security.html"
+  ],
+  "recyamaha": [
+   "The Record",
+   "Yamaha confirms cyberattack after multiple ransomware gangs claim attacks",
+   "July 24, 2023",
+   "News report",
+   "https://therecord.media/yamaha-confirms-cyberattack-after-multiple-ransomware-gangs-claim"
+  ],
+  "ardene": [
+   "Comparitech",
+   "Ransomware gang claims recent cyber attack on Canadian retailer",
+   "February 13, 2026",
+   "News report",
+   "https://www.comparitech.com/news/ransomware-gang-claims-recent-cyber-attack-on-canadian-retailer"
+  ],
+  "stanford": [
+   "SecurityWeek",
+   "Stanford University Data Breach Impacts 27,000 Individuals",
+   "March 2024",
+   "News report",
+   "https://www.securityweek.com/stanford-university-data-breach-impacts-27000-individuals/amp/"
+  ]
+ }
+}

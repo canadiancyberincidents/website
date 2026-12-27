@@ -1,0 +1,337 @@
+{
+ "group": "Safepay",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Closed ransomware and extortion group",
+ "lede": "A ransomware group that runs its own attacks instead of renting out its tools. A US government advisory in October 2026 said it has hit at least 600 organizations since August 2024.[[cisa]] Canada is among the four countries it lists most.[[bitdef]]",
+ "facts": [
+  [
+   "First seen",
+   "August 2024, US agencies say[[cisa]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known[[bitdef]]"
+  ],
+  [
+   "Common ways in",
+   "Stolen or guessed passwords, VPNs, phishing, unpatched edge devices[[cisa]]"
+  ],
+  [
+   "Most-hit industry",
+   "Manufacturing, about 17% of listings[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none reported in the sources we read",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It steals data, locks systems and threatens to publish, US agencies say.[[cisa]] It asks for a share of company revenue in cryptocurrency.[[secon]]"
+  ]
+ ],
+ "statep": [
+  "SafePay’s malware stops if a computer is set to a Cyrillic language. Bitdefender says this suggests “Russian entities” are involved with or allied to the group. That does not mean a government, and Bitdefender says the group’s base is not yet known.[[bitdef]]",
+  "A gap in what has been published is not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not known",
+   "Bitdefender says the region is not yet known.[[bitdef]] The language check described above is a clue about where it avoids attacking, not proof of a location.",
+   3
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "It demands a share of the victim’s revenue in cryptocurrency, according to reporting on the October 2026 advisory.[[secon]] A group member sometimes phones victims to add pressure.[[cisa]]",
+   4
+  ],
+  [
+   "How does it make money?",
+   "It carries out its own attacks",
+   "Bitdefender found no affiliate program, so profits stay inside the group.[[bitdef]] BleepingComputer also describes it as a private group that does not work with affiliates.[[bleep]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Mid-size and larger organizations",
+   "Bitdefender lists the United States, Germany, Great Britain and Canada as the main countries. Many victims had revenue at or just above US$5 million.[[bitdef]]",
+   3
+  ],
+  [
+   "How fast does it move?",
+   "Often within a day",
+   "Bitdefender says it is often reported to go from break-in to locked files in 24 hours or less.[[bitdef]] In a case NCC Group investigated, it took two days.[[ncc]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "The October 2026 advisory from US, German and British agencies is a warning. The coverage we read mentions no arrest.[[bleep]]",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Can any local or old account log in to our VPN without a second factor?",
+   "In one case, a FortiGate firewall setting let local accounts log in without one. NCC Group blamed weak passwords too.[[ncc]]"
+  ],
+  [
+   "Are our firewalls, VPNs and Veeam backup servers patched?",
+   "The October 2026 advisory lists five older flaws. Reporting on it matches them to Cisco, SonicWall and Veeam products.[[secon]]"
+  ],
+  [
+   "Could an intruder wipe our backups from inside the network?",
+   "US agencies say SafePay may delete Windows restore copies and reset the storage devices that hold backups.[[cisa]]"
+  ],
+  [
+   "Would we notice WinRAR and FileZilla appearing on a server?",
+   "Huntress saw both used in an attack, likely to pack and copy out files.[[huntress]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Getting in",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "A firewall setting that allowed VPN logins without a second factor.[[ncc]]"
+  ],
+  [
+   "Getting in",
+   "T1078.002",
+   "Valid Accounts: Domain Accounts",
+   "A domain administrator account that had no second factor.[[ncc]]"
+  ],
+  [
+   "Looking around",
+   "T1135",
+   "Network Share Discovery",
+   "The attacker tried to run ShareFinder.ps1, a script that maps shared folders. Windows Defender blocked it.[[huntress]]"
+  ],
+  [
+   "Taking control",
+   "T1021.001",
+   "Remote Services: Remote Desktop Protocol",
+   "Several successful remote desktop sessions.[[ncc]]"
+  ],
+  [
+   "Taking control",
+   "T1219",
+   "Remote Access Software",
+   "ScreenConnect installed as a service, likely to keep access. NCC Group could not confirm its exact purpose.[[ncc]]"
+  ],
+  [
+   "Avoiding detection",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Windows Defender turned off.[[huntress]]"
+  ],
+  [
+   "Stealing data",
+   "T1560.001, T1048",
+   "Archive via Utility, Exfiltration Over Alternative Protocol",
+   "Files packed with WinRAR and possibly sent with FileZilla. Huntress had no network evidence of the transfer.[[huntress]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Files renamed to .safepay. In one case, servers that host virtual machines were locked too.[[ncc]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Windows restore copies deleted and recovery turned off.[[huntress]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed in the Huntress and NCC Group reports, which cover three incidents between them. No single attack will show every row.",
+ "events": [
+  [
+   "August 2024",
+   "Start of the activity counted by US agencies.[[cisa]]"
+  ],
+  [
+   "October 2024",
+   "Huntress sees two unrelated customers attacked.[[huntress]] Microlise, a British vehicle-tracking firm, discloses a cyberattack at the end of the month.[[microlise]]"
+  ],
+  [
+   "November 2024",
+   "Its leak site appears.[[bitdef]]"
+  ],
+  [
+   "June 2025",
+   "It claims 73 victims, the most of any group in Bitdefender’s monthly count.[[bitdef]]"
+  ],
+  [
+   "July 2025",
+   "Ingram Micro, a major technology distributor, is hit. SafePay lists it the same month.[[ingram]]"
+  ],
+  [
+   "May 2026",
+   "NCC Group counts it as the most active group of the month, with 70 claimed attacks.[[infosec]]"
+  ],
+  [
+   "October 2026",
+   "US, German and British agencies publish a joint advisory on the group.[[bleep]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Ingram Micro, United States",
+   "July 2025",
+   "Confirmed. 42,521 people affected.[[maine]]",
+   "The group listed it on its leak site in July 2025. The company did not name the attacker.[[ingram]]"
+  ],
+  [
+   "Conduent, United States",
+   "October 2024",
+   "Confirmed. Data of about 62 million people was breached. The company agreed to an US$80 million settlement.[[conduent]]",
+   "The group claimed it, saying it took 8.5 terabytes. The company had not verified this in February 2025.[[compari]]"
+  ],
+  [
+   "Microlise, United Kingdom",
+   "October 2024",
+   "Confirmed. Company data stolen and vehicle tracking disrupted.[[microlise]]",
+   "The group listed it on its leak site, claiming 1.2 terabytes.[[microlise]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether it is a rebrand.</b> Huntress found extensive overlap with leaked LockBit code.[[huntress]] An analyst at Red Sense disagrees, calling the malware custom-built, and says the group may include former members of the Conti gang.[[unmask]] NCC Group found a possible link to BlackSuit through one tool, but nothing with high confidence.[[ncc]]",
+  "<b>Whether Black Basta members joined it.</b> Barracuda calls this speculation and says there appears to be no direct evidence.[[barracuda]]",
+  "<b>Which Canadian claims are real.</b> We found no public statement from a Canadian organization confirming a SafePay attack. The Canadian names on this site come from the group’s own listings.[[rlive]]",
+  "<b>When it started.</b> US agencies count from August 2024.[[cisa]] Bitdefender traces it to September 2024.[[bitdef]]"
+ ],
+ "sources": {
+  "cisa": [
+   "CISA, with the FBI, US Secret Service and partners",
+   "Joint Cybersecurity Advisory on SafePay Ransomware: bulletin",
+   "October 20, 2026",
+   "Government",
+   "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/42fd782"
+  ],
+  "bleep": [
+   "BleepingComputer",
+   "CISA and FBI: SafePay ransomware has hit over 600 critical infrastructure organizations",
+   "October 21, 2026",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/cisa-and-fbi-safepay-ransomware-has-hit-over-600-critical-infrastructure-organizations/"
+  ],
+  "secon": [
+   "SecurityOnline, on advisory AA26-293A",
+   "SafePay ransomware: CISA advisory",
+   "October 22, 2026",
+   "News report",
+   "https://securityonline.info/safepay-ransomware-cisa-advisory/"
+  ],
+  "infosec": [
+   "Infosecurity Magazine",
+   "SafePay Has Compromised 600 Critical Infrastructure Victims Worldwide, CISA Warns",
+   "October 2026",
+   "News report",
+   "https://www.infosecurity-magazine.com/news/safepay-compromised-critical/"
+  ],
+  "bitdef": [
+   "Bitdefender",
+   "SafePay Ransomware: How a Non-RaaS Group Executes Rapid Fire Attacks",
+   "September 4, 2025",
+   "Research firm",
+   "https://www.bitdefender.com/en-gb/blog/businessinsights/safepay-ransomware-attacks-ttps"
+  ],
+  "huntress": [
+   "Huntress",
+   "SafePay Ransomware: How It Works & How to Stop It",
+   "Updated July 17, 2026",
+   "Research firm",
+   "https://www.huntress.com/blog/its-not-safe-to-pay-safepay"
+  ],
+  "ncc": [
+   "NCC Group",
+   "Weak passwords led to (SafePay) ransomware… yet again",
+   "March 10, 2025",
+   "Research firm",
+   "https://www.nccgroup.com/research/weak-passwords-led-to-safepay-ransomware-yet-again/"
+  ],
+  "barracuda": [
+   "Barracuda",
+   "Lessons from Black Basta’s collapse",
+   "February 2, 2026",
+   "Security vendor blog",
+   "https://blog.barracuda.com/2026/02/02/lessons-from-black-basta-s-collapse"
+  ],
+  "unmask": [
+   "Infosecurity Magazine, quoting Red Sense",
+   "Unmasking the SafePay Ransomware Group",
+   "No date shown",
+   "News report",
+   "https://www.infosecurity-magazine.com/news-features/unmasking-safepay-ransomware-group"
+  ],
+  "maine": [
+   "Office of the Maine Attorney General",
+   "Data breach notification: Ingram Micro",
+   "January 2026",
+   "Government",
+   "https://www.maine.gov/agviewer/content/ag/985235c7-cb95-4be2-8792-a1252b4f8318/0675e1b9-a308-4b90-be71-458afcc6f542.html"
+  ],
+  "ingram": [
+   "SecurityWeek",
+   "42,000 Impacted by Ingram Micro Ransomware Attack",
+   "January 19, 2026",
+   "News report",
+   "https://www.securityweek.com/42000-impacted-by-ingram-micro-ransomware-attack/"
+  ],
+  "conduent": [
+   "Infosecurity Magazine",
+   "Conduent Agrees to Pay $80m to Settle Data Breach Class Action",
+   "October 2026",
+   "News report",
+   "https://www.infosecurity-magazine.com/news/conduent-settle-data-breach-action/"
+  ],
+  "compari": [
+   "Comparitech",
+   "Another ransomware gang says it breached IT giant Conduent",
+   "February 21, 2025",
+   "News report",
+   "https://comparitech.com/news/another-ransomware-gang-says-it-breached-it-giant-conduent"
+  ],
+  "microlise": [
+   "SecurityWeek",
+   "Microlise Confirms Data Breach as Ransomware Group Steps Forward",
+   "November 25, 2024",
+   "News report",
+   "https://www.securityweek.com/microlise-confirms-data-breach-as-ransomware-group-steps-forward/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Safepay leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/safepay"
+  ]
+ }
+}
