@@ -248,4 +248,4 @@ Being attacked, or being named by a criminal group, does not by itself mean an o
 
 ## License
 
-The code in this repository is licensed under the [GNU General Public License v3.0](LICENSE).
+Everything in this repository, including the data, is licensed under the [GNU General Public License v3.0](LICENSE).
