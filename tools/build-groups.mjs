@@ -1,4 +1,4 @@
-/* Writes every page of the site from incidents.json and tools/template.html: index.html, years/, year/, month/, province/, sectors/, sector/, incident/, stats/,
+/* Writes every page of the site from incidents.json and tools/template.html: index.html, years/, year/, month/, province/, sectors/, sector/, incident/, search/, stats/,
    submit/, corrections/, faq/, privacy/, data/, feeds/, exposed/, groups/ and map/, plus feed.xml, updated.json, sitemap.xml, 404.html and the inline script's hash in _headers.
    Run after changing incidents.json, the template, assets/views.js or a profile:   node tools/build-groups.mjs
    Check that everything is up to date without writing:                             node tools/build-groups.mjs --check */
@@ -102,7 +102,7 @@ const withProfile=(h,s,g)=>{
   if(!p.thin)body=swap(body,/<div id="ca-charts"><\/div>/,`<div id="ca-charts">${ca.charts}</div>`);
   return swap(h,PLACEHOLDER,`<div id="profile">${swap(body,/<div id="ca-list"><\/div>/,`<div id="ca-list">${ca.list}</div>`)}</div>`);
 };
-for(const [s,g] of groups)files.set(`groups/${s}/index.html`,withProfile(page({attrs:'data-page="group"',title:`${g} leak group: claims in Canada`,path:`/groups/${s}/`,crumbs:[['Leak groups','/groups/'],[g,`/groups/${s}/`]],desc:`Canadian organizations named on the ${g} leak site since 2020, with dates, sectors and sources. Claims are not confirmed breaches.`}),s,g));
+for(const [s,g] of groups)files.set(`groups/${s}/index.html`,withProfile(page({attrs:'data-page="group"',nav:'groups',title:`${g} leak group: claims in Canada`,path:`/groups/${s}/`,crumbs:[['Leak groups','/groups/'],[g,`/groups/${s}/`]],desc:`Canadian organizations named on the ${g} leak site since 2020, with dates, sectors and sources. Claims are not confirmed breaches.`}),s,g));
 
 /* map/index.html: the numbers are worked out here, so this has to run after every change to incidents.json. */
 const mapBody=mapHTML(data,...['provinces.json','population.json'].map(f=>JSON.parse(readFileSync(join(root,'tools',f),'utf8'))),views);
@@ -119,7 +119,7 @@ ${urls.map(([u,d])=>`<url><loc>${SITE}${u}</loc>${d?`<lastmod>${d}</lastmod>`:''
 let missing=page({attrs:'data-page="404"',title:'Page not found',path:'/',desc:'This page does not exist.'});
 missing=swap(missing,/<link rel="canonical"[^>]*>/,'<meta name="robots" content="noindex">');
 missing=swap(missing,/<meta property="og:url"[^>]*>\n/,'');
-missing=swap(missing,PLACEHOLDER,'<h1 class="h1">Page not found</h1><p class="sub">There is no page at this address. It may have moved, or the link may be mistyped.</p><div class="flex flex-wrap gap-2"><a class="btn btn-pri" href="/">See the latest incidents</a><a class="btn" href="/groups/">Browse leak groups</a></div>');
+missing=swap(missing,PLACEHOLDER,'<h1 class="h1">Page not found</h1><p class="sub">There is no page at this address. It may have moved, or the link may be mistyped.</p><div class="flex flex-wrap gap-2"><a class="btn btn-pri" href="/search/">Search the site</a><a class="btn" href="/">See the latest incidents</a><a class="btn" href="/groups/">Browse leak groups</a></div>');
 files.set('404.html',missing);
 /* _headers: allow the inline script by its hash, so the security policy keeps matching when that script changes. */
 const inline=[...template.matchAll(/<script>([\s\S]*?)<\/script>/g)];

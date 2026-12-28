@@ -18,7 +18,7 @@ export function profileHTML(p,back,name,live){
     if(!p.sources[k])throw Error(`${p.group}: no source "${k}"`);
     if(!order.includes(k))order.push(k);
     const n=order.indexOf(k)+1,u=(uses[k]=(uses[k]||0)+1);
-    return `\u2060<sup class="fn"><a id="r-${k}-${u}" href="#s-${k}" title="${esc(p.sources[k][0]+', '+p.sources[k][2])}" aria-label="Source ${n}: ${esc(p.sources[k][0])}">${n}</a></sup>`;
+    return `\u2060<sup class="fn"><a id="r-${k}-${u}" href="#s-${k}" title="${esc(p.sources[k][0]+', '+p.sources[k][2])}"><span class="sr-only">Source </span>${n}</a></sup>`;
   };
   const t=s=>esc(s).replace(/&lt;(\/?)b&gt;/g,'<$1b>').replace(/\[\[([\w-]+)\]\]/g,(_,k)=>note(k));
   const nav=[],f=live.fig,auto=[];
@@ -54,7 +54,7 @@ export function profileHTML(p,back,name,live){
 
   const claims=sec('claims','Canadian claims','Canadian organizations it has named','<div id="ca-list"></div>');
   const unused=Object.keys(p.sources).filter(k=>!order.includes(k));if(unused.length)throw Error(`${p.group}: unused sources ${unused}`);
-  const src=sec('sources',`Sources (${order.length})`,'Sources',`<p class="mute mt-2 max-w-[72ch]">The small numbers in the text point to these sources. We last checked them on ${esc(p.reviewedText)}.</p><ol class="mt-5 list-decimal gap-x-12 pl-8 text-[15px] marker:font-bold lg:columns-2">${order.map(k=>{const[a,b,d,y,u]=p.sources[k];return `<li id="s-${k}" class="mb-3 break-inside-avoid scroll-mt-36 rounded target:bg-amber-100 dark:target:bg-slate-800"><a class="lnk" href="${esc(u)}">${esc(b)}</a><span class="mute block text-sm">${esc(a)} · ${esc(d)} · ${esc(y)} <a class="ml-1 underline" href="#r-${k}-1" aria-label="Back to where source ${order.indexOf(k)+1} is first cited">Back to text</a></span></li>`}).join('')}</ol>`);
+  const src=sec('sources',`Sources (${order.length})`,'Sources',`<p class="mute mt-2 max-w-[72ch]">The small numbers in the text point to these sources. We last checked them on ${esc(p.reviewedText)}.</p><ol class="mt-5 list-decimal gap-x-12 pl-8 text-[15px] marker:font-bold lg:columns-2">${order.map(k=>{const[a,b,d,y,u]=p.sources[k];return `<li id="s-${k}" class="mb-3 break-inside-avoid scroll-mt-36 rounded target:bg-amber-100 dark:target:bg-slate-800"><a class="lnk" href="${esc(u)}">${esc(b)}</a><span class="mute block text-sm">${esc(a)} · ${esc(d)} · ${esc(y)} <a class="ml-1 underline" href="#r-${k}-1">Back to text<span class="sr-only"> where source ${order.indexOf(k)+1} is first cited</span></a></span></li>`}).join('')}</ol>`);
 
   const bar=`<nav aria-label="On this page" class="pnav"><ul role="list" class="wrap flex gap-1 overflow-x-auto">${nav.map(([id,l])=>`<li class="flex-none"><a class="flex min-h-12 items-center px-3 text-[15px] font-semibold whitespace-nowrap no-underline first:pl-0 hover:underline" href="#${id}">${esc(l)}</a></li>`).join('')}</ul></nav>`;
   return `${hero}${bar}${state}${find}${checks}${canada}${tech}${time}${att}${unk}${claims}${src}`;

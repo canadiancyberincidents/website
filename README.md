@@ -6,7 +6,8 @@ Live site: **https://canadiancyberincidents.com**
 
 ## What the site shows
 
-- **River**: every item, newest first, grouped by month and day, with filters (all, confirmed, accidental leaks, leak-site claims) and search by organization, sector, province or threat group.
+- **Latest** (the home page): every item, newest first, grouped by month and day, with filters (all, confirmed, accidental leaks, leak-site claims) and a search box.
+- **Search** (`/search/`, the magnifying glass at the top of every page): finds entries by any words in the organization, title, sector, province, group, month or type of data, plus matching group, sector, province, year and month pages. It ignores accents and capitals. The words stay in the address after the `#`, which browsers don't send to the site.
 - **Years and months**: browse any year or month, with a bar chart of items per month.
 - **Sectors**: 14 pages, such as `/sector/health/`, each with its incidents, leak-site claims, provinces and most active groups. Every item is on exactly one of them.
 - **Incidents**: a page for each one, such as `/incident/pointclickcare-2026-12-25/`, with a timeline of its updates and further reports, its sources, and leak-site claims that may be about it.
@@ -50,7 +51,7 @@ The site is static files, with no build step on the host and no server code:
 | `tools/template.html` | Layout and icons shared by every page. |
 | `assets/views.js` | Turns the data into the HTML of each page and list. Used by the build script, and by the browser when someone filters or searches. |
 | `assets/app.js` | What runs in the browser: filters, search, the tip form, the map switch and the light/dark button. |
-| `index.html`, `years/`, `year/`, `month/`, `province/`, `sectors/`, `sector/`, `incident/`, `stats/`, `submit/`, `corrections/`, `faq/`, `privacy/`, `data/`, `feeds/`, `exposed/` | Generated: the pages. Don't edit by hand. |
+| `index.html`, `years/`, `year/`, `month/`, `province/`, `sectors/`, `sector/`, `incident/`, `search/`, `stats/`, `submit/`, `corrections/`, `faq/`, `privacy/`, `data/`, `feeds/`, `exposed/` | Generated: the pages. Don't edit by hand. |
 | `feed.xml`, `feeds/*.xml`, `data/*.csv` | Generated: RSS feeds and spreadsheet files. Don't edit by hand. |
 | `tools/exports.mjs` | Writes the feeds, the spreadsheets and the pages about them. |
 | `updated.json` | Generated: the "Last updated" text, so that not every page changes with every entry. |
@@ -88,7 +89,7 @@ Add `--check` to see whether anything is out of date. **The site does not show a
 | `/province/ontario/` | One for each province and territory |
 | `/sectors/`, `/sector/health/` | By sector |
 | `/incident/pointclickcare-2026-12-25/` | One per incident |
-| `/map/`, `/stats/`, `/submit/`, `/corrections/`, `/faq/`, `/privacy/`, `/data/`, `/feeds/` | |
+| `/map/`, `/search/`, `/stats/`, `/submit/`, `/corrections/`, `/faq/`, `/privacy/`, `/data/`, `/feeds/` | |
 | `/groups/`, `/groups/qilin/` | Leak groups |
 
 Months with fewer than three entries are marked `noindex` and left out of `sitemap.xml`. Pages carry [schema.org](https://schema.org) data: the home page describes the site and the dataset, the others their place in the site.

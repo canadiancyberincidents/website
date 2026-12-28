@@ -68,7 +68,12 @@ export const sectorOf=l=>SECTOR.get(String(l||'').toLowerCase())||'other';
 export const newSectors=()=>[...new Set(ALL.map(i=>i.sector||''))].filter(l=>!SECTOR.has(l.toLowerCase()));
 /* Accidental leaks count as confirmed; their filter narrows that set. */
 const inFilter=(i,filter)=>filter==='all'||(filter==='acc'?i.status==='accidental':(filter==='claim')===isCl(i));
-const pass=(i,{filter,q})=>inFilter(i,filter)&&(!q||[i.org,i.title,i.summary,i.sector,i.province,PROV[i.province],i.group,...(i.facts?[...dataText(i.facts),ATTACK[i.facts.attack]]:[])].join(' ').toLowerCase().includes(q));
+/* Search ignores accents, capitals and the kind of apostrophe, and finds entries that have every word, in any order. */
+const fold=s=>plain(String(s??'')).toLowerCase().replace(/[\u2018\u2019]/g,"'");
+export const words=q=>fold(q).split(/[\s,]+/).filter(Boolean);
+const TEXT=new WeakMap();
+const textOf=i=>{let t=TEXT.get(i);if(!t)TEXT.set(i,t=fold([i.org,i.title,i.summary,i.sector,sectorName(sectorOf(i.sector)),i.province,PROV[i.province],i.group,mname(i.date.slice(0,7)),...(i.facts?[...dataText(i.facts),ATTACK[i.facts.attack]]:[])].join(' ')));return t};
+const pass=(i,{filter,q})=>inFilter(i,filter)&&(!q||words(q).every(w=>textOf(i).includes(w)));
 
 export const slug=g=>g.normalize('NFKD').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 export const url={year:y=>`/year/${y}/`,month:k=>`/month/${k}/`,province:p=>`/province/${slug(PROV[p])}/`,sector:l=>`/sector/${sectorOf(l)}/`};
@@ -150,7 +155,9 @@ const split=(tot,charts,list)=>`<div class="xl:grid xl:grid-cols-[21rem_minmax(0
 function tally(list,key){const t={};list.forEach(i=>{if(!isCl(i)&&!counts(i))return;const k=key(i);(t[k]??={c:0,k:0})[isCl(i)?'k':'c']++});return t}
 /* Claims have no province, so province pages have no filter for them. */
 const FILTERS=[['all','All'],['conf','Confirmed'],['acc','<span class="max-sm:hidden">Accidental leaks</span><span class="sm:hidden">Accidental</span>'],['claim','<span class="max-sm:hidden">Leak-site claims</span><span class="sm:hidden">Claims</span>']];
-function toolbar(scope){const l=listHTML(scope),fs=scope.type==='province'?FILTERS.slice(0,3):FILTERS;return `<div class="z-10 mt-5 flex flex-wrap items-center gap-2 bg-slate-50 py-2.5 xl:mt-0 xl:pt-0 dock:sticky dock:top-16 dock:xl:-mt-4 dock:xl:pt-4 dark:bg-slate-950" role="search" aria-label="Filter incidents"><div class="flex flex-wrap gap-2" role="group" aria-label="Show">${fs.map(([f,l])=>`<button type="button" class="btn chip" data-f="${f}" aria-pressed="${f==='all'}">${l}</button>`).join('')}</div><div class="relative flex-[1_1_16rem]">${ic('MagnifyingGlassIcon','mute pointer-events-none absolute top-1/2 left-3 -translate-y-1/2')}<label for="q" class="sr-only">Search organization, sector, group or province</label><input id="q" type="search" class="field !py-2 !pl-10" placeholder="Search organization, sector, group" autocomplete="off"></div><p id="count" role="status" class="mute w-full text-sm">${l.text}</p></div><div id="list">${l.html}</div>`}
+/* Lists on other pages only search that page, so the box says so. */
+const within=({type,key})=>type==='home'?'organization, sector, group':type==='year'?key:type==='month'?mname(key):type==='province'?PROV[key]:'this sector';
+function toolbar(scope,search){const l=search?{text:'',html:''}:listHTML(scope),fs=scope.type==='province'?FILTERS.slice(0,3):FILTERS;return `<div class="z-10 mt-5 flex flex-wrap items-center gap-2 bg-slate-50 py-2.5 xl:mt-0 xl:pt-0 dock:sticky dock:top-16 dock:xl:-mt-4 dock:xl:pt-4 dark:bg-slate-950" role="search" aria-label="Filter incidents"><div class="flex flex-wrap gap-2" role="group" aria-label="Show">${fs.map(([f,l])=>`<button type="button" class="btn chip" data-f="${f}" aria-pressed="${f==='all'}">${l}</button>`).join('')}</div><div class="relative flex-[1_1_16rem]">${ic('MagnifyingGlassIcon','mute pointer-events-none absolute top-1/2 left-3 -translate-y-1/2')}<label for="q" class="sr-only">${scope.type==='home'?'Search organization, sector, group or province':'Search '+within(scope)}</label><input id="q" type="search" class="field !py-2 !pl-10" placeholder="Search ${within(scope)}" autocomplete="off" enterkeyhint="search"></div><p id="count" role="status" class="mute w-full text-sm">${l.text}</p></div><div id="list">${l.html}</div>`}
 const mhead=(k,l)=>`<h2 class="mt-6 text-xl font-extrabold tracking-tight first:mt-2 sm:text-2xl"><a class="hover:underline" href="${url.month(k)}">${l}</a></h2>`;
 const mname=k=>MONL[+k.slice(5)-1]+' '+k.slice(0,4);
 const years=()=>[...new Set(ALL.map(i=>i.date.slice(0,4)))].sort();
@@ -164,7 +171,7 @@ const FIRST=40;
 export function listHTML(scope,{filter='all',q='',more=0}={}){
   const all=scoped(scope),l=all.filter(i=>pass(i,{filter,q})),n=l.length.toLocaleString('en-CA');
   const text=l.length===all.length?`${n} ${l.length===1?'entry':'entries'}`:`${n} of ${all.length.toLocaleString('en-CA')} entries match`;
-  if(!l.length)return{text,html:'<p class="empty">Nothing matches.</p>'};
+  if(!l.length)return{text,html:`<div class="empty"><p>${q?`Nothing here matches “${esc(q)}”${filter==='all'?'':' with this filter'}.`:'Nothing matches.'}</p>${!q?'':scope.type==='home'?'<p class="mt-2">Try fewer words, or part of the name. Know of an incident we don’t list? <a class="lnk" href="/submit/">Send a tip</a>.</p>':`<p class="mt-2"><a class="lnk" href="/search/#${esc(encodeURIComponent(q))}">Search the whole site</a></p>`}</div>`};
   if(scope.type==='month')return{text,html:daysHTML(l,2)};
   const g=byMonth(l),ks=Object.keys(g).sort().reverse();
   let base=0;for(let n=0;n<FIRST&&base<ks.length;)n+=g[ks[base++]].length;
@@ -174,8 +181,8 @@ export function listHTML(scope,{filter='all',q='',more=0}={}){
   const rest=q||filter!=='all'?[]:ks.slice(base);
   return{text,html:months(rest.length?ks.slice(0,base):ks)+(rest.length?`<details class="mt-6"><summary class="btn">${ic('ChevronDownIcon')}Show earlier months, back to ${mname(ks[ks.length-1])}</summary>${months(rest)}</details>`:'')};
 }
-/* River */
-function river(){
+/* Latest (home page) */
+function latestView(){
   const cnt=tally(ALL,i=>i.date.slice(0,7));
   const last=[];const now=D.updated.slice(0,7);let [y,m]=now.split('-').map(Number);
   for(let n=0;n<24;n++){last.unshift(`${y}-${String(m).padStart(2,'0')}`);if(--m===0){m=12;y--}}
@@ -184,6 +191,20 @@ function river(){
   ${split(figs([fig(nc.toLocaleString('en-CA'),'confirmed or reported',true),fig(nk.toLocaleString('en-CA'),'leak-site claims'),fig(`<span class="text-xl sm:text-2xl">${esc(stamp(D).day)}</span>`,'last updated'+(stamp(D).time?' at '+esc(stamp(D).time):''))],true),`${colsHTML(last,cnt,last.map(k=>k.endsWith('-01')?`<span class="sm:max-xl:hidden">J</span><span class="max-sm:hidden xl:hidden">${k.slice(0,4)}</span>`:MON[+k.slice(5)-1][0]),last.map(url.month),{names:last.map(mname),caption:'Incidents and claims by month',months:true})}
   <p class="mt-4"><a class="btn w-full" href="/map/">${ic('MapIcon')}See the map by province</a></p>
   <nav class="mt-4 hidden xl:block" aria-label="Jump to a year"><ul role="list" class="flex flex-wrap gap-2">${years().reverse().map(y=>`<li><a class="btn !px-3.5" href="${url.year(y)}">${y}</a></li>`).join('')}</ul></nav>`,toolbar({type:'home'}))}`;
+}
+/* Search page. What someone types stays in the address after the #, which browsers don't send to the site. */
+function searchView(){
+  const box=(h,a)=>`<section class="mt-8"><h2 class="text-lg font-extrabold">${h}</h2><ul role="list" class="mt-3 flex flex-wrap gap-2">${a.map(([n,u])=>`<li><a class="btn" href="${u}">${esc(n)}</a></li>`).join('')}</ul></section>`;
+  return `<h1 class="h1">Search</h1><p class="sub">Find an organization, leak group, sector, province, month or type of data, across every incident and leak-site claim since 2020.</p>${toolbar({type:'home'},true)}
+  <div id="browse"><noscript><p class="mt-6">Search needs JavaScript. You can still browse the lists below.</p></noscript>${box('Sectors',SECTORS.map(s=>[s[1],`/sector/${s[0]}/`]))}${box('Provinces and territories',Object.keys(PROV).map(p=>[PROV[p],url.province(p)]))}${box('More ways to browse',[['Leak groups','/groups/'],['By type of data exposed','/exposed/'],['Years and months','/years/']])}</div>`;
+}
+/* Pages whose name has every word typed: leak groups, sectors, provinces, years and months. */
+export function pageHits(q){
+  const w=words(q);if(!w.length)return'';
+  const all=[...Object.entries(GROUPS).map(([s,g])=>[g,'Leak group',groupHref(s)]),...SECTORS.map(s=>[s[1],'Sector',`/sector/${s[0]}/`]),...Object.keys(PROV).map(p=>[PROV[p],'Province or territory',url.province(p)]),...years().map(y=>[y,'Year',url.year(y)]),...(w.length>1?MONTHS.map(k=>[mname(k),'Month',url.month(k)]):[])];
+  const at=n=>fold(n)===w.join(' ')?0:fold(n).startsWith(w[0])?1:2;
+  const hits=all.filter(([n])=>w.every(x=>fold(n).includes(x))).sort((a,b)=>at(a[0])-at(b[0]));
+  return hits.length?`<section class="mt-4" aria-label="Matching pages"><h2 class="text-lg font-extrabold">Pages</h2><ul role="list" class="mt-3 flex flex-wrap gap-2">${hits.slice(0,8).map(([n,k,u])=>`<li><a class="btn" href="${u}">${esc(n)} <span class="mute font-normal">${k}</span></a></li>`).join('')}</ul>${hits.length>8?`<p class="mute mt-2 text-sm">${hits.length-8} more pages match. Type more of the name to narrow it down.</p>`:''}</section>`:'';
 }
 /* Years index */
 function yearsView(){
@@ -402,7 +423,7 @@ export function pages(){
   const sum=l=>{const c=l.filter(counts).length,k=l.filter(isCl).length;return n(c,'confirmed or reported incident')+(k?` and ${n(k,'leak-site claim')}`:'')};
   const Y=['Years','/years/'],now=D.updated.slice(0,4);
   return[
-    {path:'/',nav:'river',scope:{type:'home'},html:river(),fresh:true},
+    {path:'/',nav:'latest',scope:{type:'home'},html:latestView(),fresh:true},
     {path:'/years/',nav:'years',title:'Canadian cyberattacks and data breaches by year',desc:'Browse Canadian cyberattacks, data breaches and ransomware claims by year and month, from 2020 to today.',html:yearsView(),crumbs:[Y],fresh:true},
     ...years().map(y=>({path:url.year(y),nav:'years',scope:{type:'year',key:y},title:`Canadian cyberattacks and data breaches in ${y}`,desc:`Canadian cyberattacks, data breaches and ransomware claims from ${y}: ${sum(scoped({type:'year',key:y}))}, with sources.`,html:yearView(y),crumbs:[Y,[y,url.year(y)]],fresh:y===now})),
     ...MONTHS.map(k=>{const l=scoped({type:'month',key:k});return{path:url.month(k),nav:'years',scope:{type:'month',key:k},title:`Canadian cyberattacks and data breaches, ${mname(k)}`,desc:`Canadian cyberattacks, data breaches and ransomware claims from ${mname(k)}: ${sum(l)}, with sources.`,html:monthView(k),crumbs:[Y,[k.slice(0,4),url.year(k.slice(0,4))],[mname(k),url.month(k)]],thin:l.length<3,fresh:k===D.updated.slice(0,7)}}),
@@ -413,12 +434,13 @@ export function pages(){
       const k=keyOf(i),parts=PARTS.get(k)||[],cl=CLAIMS.get(k)||[],path=incidentUrl(i),m=mname(i.date.slice(0,7)),what=i.status==='accidental'?'data exposure':i.status==='notice'?'cyber notice':'cyber incident';
       const last=[i,...parts,...cl].map(x=>x.date).sort().pop();
       return{path,title:`${i.org}: ${what}, ${m}`,desc:`${i.title}. ${i.summary?i.summary.replace(/\.?$/,'. '):''}Timeline and sources.`,html:incidentView(i),crumbs:[[m,url.month(i.date.slice(0,7))],[i.org,path]],thin:!i.summary&&!parts.length&&!cl.length,lastmod:last}}),
+    {path:'/search/',nav:'search',scope:{type:'home',search:1},title:'Search Canadian cyber incidents',desc:'Search Canadian cyberattacks, data breaches and leak-site claims by organization, group, sector or province.',html:searchView(),crumbs:[['Search','/search/']],thin:true},
     {path:'/stats/',nav:'stats',title:'Canadian cyberattack and data breach statistics',desc:'Canadian cyberattack, data breach and ransomware statistics since 2020: totals by year, sector, province and ransomware group.',html:statsView(),crumbs:[['Stats','/stats/']],fresh:true},
     {path:'/submit/',title:'Submit a tip about a Canadian cyber incident',desc:'Know of a Canadian cyberattack or data breach that is not listed? Send a tip. Every tip is checked against a public source.',html:submitView(),crumbs:[['Submit a tip','/submit/']]},
     {path:'/corrections/',title:'Corrections and responses to leak-site claims',desc:'How to correct an entry in the list of Canadian cyber incidents, or add your organization\u2019s response to a leak-site claim.',html:correctionsView(),crumbs:[['Corrections','/corrections/']]},
     {path:'/faq/',title:'Questions about the list of Canadian cyber incidents',desc:'How the list of Canadian cyber incidents is put together, what the labels mean and how to ask for a correction.',html:faqView(),crumbs:[['FAQ','/faq/']]},
     {path:'/privacy/',title:'Privacy at canadiancyberincidents.com',desc:'What this site collects, where it goes and your choices.',html:privacyView(),crumbs:[['Privacy','/privacy/']]},
-    {path:'/groups/',page:'groups',title:'Leak groups that have named Canadian organizations',desc:'Ransomware and extortion groups that have named Canadian organizations on their leak sites since 2020.',html:groupsView(),crumbs:[['Leak groups','/groups/']],fresh:true}
+    {path:'/groups/',page:'groups',nav:'groups',title:'Leak groups that have named Canadian organizations',desc:'Ransomware and extortion groups that have named Canadian organizations on their leak sites since 2020.',html:groupsView(),crumbs:[['Leak groups','/groups/']],fresh:true}
   ];
 }
 export const groupNames=()=>({...GROUPS});

@@ -13,19 +13,29 @@ if(scope){
     const me=++turn;let v;
     try{v=await load()}catch(e){$('count').textContent='Could not load the incident list. Check your connection and try again.';return}
     if(me!==turn)return;
-    const r=v.listHTML(scope,st);$('list').innerHTML=r.html;
+    /* The search page starts with links to browse, and shows matching pages above the entries. */
+    if(scope.search){
+      const none=!st.q&&st.filter==='all';$('browse').hidden=!none;
+      history.replaceState(null,'',location.pathname+(st.q?'#'+encodeURIComponent(st.q):''));
+      if(none){clearTimeout(timer);$('list').innerHTML=$('count').textContent='';return}
+    }
+    const r=v.listHTML(scope,st);$('list').innerHTML=(scope.search?v.pageHits(st.q):'')+r.html;
     clearTimeout(timer);timer=setTimeout(()=>{$('count').textContent=r.text},400);
   };
   const chips=document.querySelectorAll('[data-f]');
   chips.forEach(b=>{b.addEventListener('pointerenter',warm,{once:true});b.addEventListener('click',()=>{st.filter=b.dataset.f;st.more=0;chips.forEach(x=>x.setAttribute('aria-pressed',x===b));draw()})});
   $('q').addEventListener('focus',warm,{once:true});
-  $('q').addEventListener('input',e=>{st.q=e.target.value.trim().toLowerCase();st.more=0;draw()});
+  $('q').addEventListener('input',e=>{st.q=e.target.value.trim();st.more=0;draw()});
   $('list').addEventListener('click',async e=>{
     if(!e.target.closest('#more')||e.ctrlKey||e.metaKey||e.shiftKey)return;
-    e.preventDefault();const at=$('list').querySelectorAll('h2').length;st.more++;await draw();$('list').querySelectorAll('h2 a')[at]?.focus();
+    e.preventDefault();const at=$('list').querySelectorAll('h2 a').length;st.more++;await draw();$('list').querySelectorAll('h2 a')[at]?.focus();
   });
-  /* The browser can put typed text back when someone returns to the page. */
-  addEventListener('pageshow',()=>{if($('q').value){st.q=$('q').value.trim().toLowerCase();draw()}});
+  /* Enter puts the phone's keyboard away so the results show. */
+  $('q').addEventListener('keydown',e=>{if(e.key==='Enter'&&matchMedia('(pointer:coarse)').matches)e.target.blur()});
+  /* The browser can put typed text back when someone returns to the page. On the search page the words are in the address. */
+  const fromHash=()=>{try{$('q').value=decodeURIComponent(location.hash.slice(1))}catch(e){}};
+  if(scope.search){if(location.hash)fromHash();else $('q').focus();addEventListener('hashchange',()=>{fromHash();st.q=$('q').value.trim();st.more=0;draw()})}
+  addEventListener('pageshow',()=>{if($('q').value){st.q=$('q').value.trim();draw()}});
 }
 
 /* Leak groups: search the list. /groups/#name opens that group, or searches for it when several match. */

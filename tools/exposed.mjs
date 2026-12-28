@@ -66,7 +66,7 @@ export function exposedPages(data,v){
       ['Report it to the Canadian Anti-Fraud Centre online or at 1-888-495-8501, Monday to Friday, 10 am to 4:45 pm Eastern.','report'],
       ['Tell Equifax and TransUnion.','cafc'],
       ['If mail has gone missing, contact Canada Post. For tax or benefits, call the CRA at 1-800-959-8281.','cafc']]))}</div>
-<p class="mt-6 max-w-[80ch]">${scope} You can also <a class="lnk" href="/">search the whole list</a> for an organization.</p>${fine}`};
+<p class="mt-6 max-w-[80ch]">${scope} You can also <a class="lnk" href="/search/">search the whole list</a> for an organization.</p>${fine}`};
   return[hub,...TYPES.map(([c,a,name,why,st])=>{
     const l=by(c),path=`/exposed/${a}/`;
     return{path,title:`${name.replace(/^Name, address, email or phone number$/,'Contact details')} exposed: what to do`,desc:`What to do in Canada if this was exposed: ${name.toLowerCase()}. With ${n(l.length)} where it was or may have been involved.`,crumbs:[['If your data was exposed','/exposed/'],[name,path]],lastmod:l[0]?.date,
