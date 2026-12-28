@@ -57,7 +57,7 @@ Every page exists in English and, under `/fr/`, in French. The link at the top r
 | `coverage_note` | `coverage_note_fr` |
 
   An entry with `title_fr` needs French for all of its other fields that have text, or the build stops. An entry without it shows its English on the French site, marked as English for screen readers. Codes, dates, sector labels, statuses, organization names and source names are not translated in the data.
-- **Group profiles** in French are in `profiles/fr/`, under the same file name (`profiles/fr/l-group.json` is the model). Only the text is translated. The fields, the `reviewed` date, the marks and levels, the number of rows, the source addresses and the `[[notes]]` have to match the English file, or the build stops. A group without one shows its English profile with a note.
+- **Group profiles** in French are in `profiles/fr/`, under the same file name (`profiles/fr/l-group.json` is the model). Only the text is translated. The fields, the `reviewed` date, the marks and levels, the number of rows, the source addresses and the `[[notes]]` have to match the English file, or the build stops. A group without one shows its English profile with a note. `node tools/next-french.mjs` lists the next ones to translate, those with the most Canadian claims first.
 
 Terms and style: Canadian French, plain and neutral, with *vous*. Ransomware is *rançongiciel*, a leak-site claim is a *revendication*, a data breach is a *fuite de données*, a leak group is a *groupe d’extorsion*, phishing is *hameçonnage*, personal information is *renseignements personnels*, and email is *courriel*. Put a non-breaking space before a colon and a percent sign and inside « », and none before a question mark, an exclamation mark or a semicolon. Write *16 h 45*, *1er mai 2026* and *12 500*. Use an organization's own French name in a sentence when it has one, and leave quotes and titles of English sources in English.
 
@@ -92,6 +92,7 @@ The site is static files, with no build step on the host and no server code:
 | `tools/map.mjs` | Turns the data into the HTML of the map page. |
 | `tools/provinces.json` | Province and territory outlines, simplified from [Natural Earth](https://www.naturalearthdata.com/) (public domain). |
 | `tools/population.json` | Population of each province and territory, for the rates on the map page. |
+| `tools/next-french.mjs` | Lists the group profiles that have no French version yet. |
 | `tools/profile.mjs` | Turns a file in `profiles/` into the HTML of its page. |
 
 Every page is complete HTML, so it can be read by search engines and without JavaScript. `incidents.json` is only downloaded when someone filters, searches or asks for earlier months. Links from before each view had its own page (`/#year-2026`, `/#province-ON` and so on) are redirected by the script at the top of the template.
