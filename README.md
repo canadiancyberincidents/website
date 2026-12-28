@@ -23,10 +23,15 @@ It works on phones, tablets and desktops, with light and dark modes.
 |---|---|
 | Confirmed / reported | From the organization's own notice, a regulator or a news report. |
 | Update | A significant new development in an incident already listed. |
+| Further report | Another report of an incident already listed. |
 | Affects Canadians | A foreign company's breach that reached people in Canada. |
 | Gov. notice | A government statement. |
 | Accidental / improper | Personal information exposed without a hack: sent or published by mistake, left open online, or shared without permission. Counted as confirmed. |
 | Leak-site claim | A ransomware or extortion group says it attacked the organization. Claims can be exaggerated, outdated or false. They are not confirmed breaches. |
+
+### How incidents are counted
+
+Totals, charts, the map and rates count each incident once per organization. Entries with status `update` or `notice`, and entries with a `same_as` field, are shown in the lists but not counted. `same_as` marks another report of an incident already listed, and holds the date and organization of the entry that counts, exactly as written there: `"same_as": "2025-10-23 Freedom Mobile"`. The build stops if it matches no counted entry. When a supplier is breached, each affected organization counts; departments of one government count together.
 
 Dates are the day an incident was discovered or first publicly reported, which can be well after the attack itself.
 

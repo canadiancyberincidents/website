@@ -92,7 +92,7 @@ const withProfile=(h,s,g)=>{
 for(const [s,g] of groups)files.set(`groups/${s}/index.html`,withProfile(page({attrs:'data-page="group"',title:`${g} leak group: claims in Canada`,path:`/groups/${s}/`,crumbs:[['Leak groups','/groups/'],[g,`/groups/${s}/`]],desc:`Canadian organizations named on the ${g} leak site since 2020, with dates, sectors and sources. Claims are not confirmed breaches.`}),s,g));
 
 /* map/index.html: the numbers are worked out here, so this has to run after every change to incidents.json. */
-const mapBody=mapHTML(data,...['provinces.json','population.json'].map(f=>JSON.parse(readFileSync(join(root,'tools',f),'utf8'))));
+const mapBody=mapHTML(data,...['provinces.json','population.json'].map(f=>JSON.parse(readFileSync(join(root,'tools',f),'utf8'))),views);
 files.set('map/index.html',page({attrs:'data-page="map"',nav:'map',html:mapBody,crumbs:[['Map','/map/']],title:'Map of Canadian cyberattacks',path:'/map/',desc:'Heat map of confirmed cyberattacks and data breaches in Canada since 2020, with figures for every province and territory.'}));
 urls.push(['/map/',added]);
 /* sitemap.xml: dates are left out where the page itself doesn't show when it last changed. */
@@ -114,6 +114,8 @@ if(inline.length!==1)throw Error('template.html: expected exactly one inline scr
 const hash=createHash('sha256').update(inline[0][1]).digest('base64');
 files.set('_headers',swap(readFileSync(join(root,'_headers'),'utf8'),/'sha256-[^']*'/,`'sha256-${hash}'`));
 
+const bad=views.badLinks();
+if(bad.length)throw Error(`incidents.json: "same_as" must be the date and organization of exactly one counted entry. Check: ${bad.join('; ')}`);
 const unlisted=views.newSectors();
 if(unlisted.length)console.warn(`Note: no sector page lists ${unlisted.map(l=>`"${l}"`).join(', ')}, so those entries are under "Other sectors". Add the label to SECTORS in assets/views.js.`);
 const changed=[...files].filter(([f,h])=>!existsSync(join(root,f))||readFileSync(join(root,f),'utf8')!==h).map(([f])=>f);

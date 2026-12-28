@@ -1927,7 +1927,8 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/12055404/ontario-courts-data-breach/"
     }
-   ]
+   ],
+   "same_as": "2026-03-25 C-Track / Thomson Reuters Canada"
   },
   {
    "date": "2026-08-28",
@@ -2918,7 +2919,8 @@
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/freedom-mobile-discloses-data-breach-exposing-customer-data/"
     }
-   ]
+   ],
+   "same_as": "2025-10-23 Freedom Mobile"
   },
   {
    "date": "2025-12-01",
@@ -2933,7 +2935,8 @@
      "name": "Town of Baie-D'Urfé",
      "url": "https://www.baie-durfe.qc.ca/en/news/article/codered-alert-system-external-cybersecurity-incident-and-ongoing-transition-to-a-new-provider"
     }
-   ]
+   ],
+   "same_as": "2025-11-15 OnSolve CodeRED (Quebec municipalities)"
   },
   {
    "date": "2025-11-23",
@@ -3256,7 +3259,8 @@
      "name": "Government of Canada",
      "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2025/09/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-data-security-incident.html"
     }
-   ]
+   ],
+   "same_as": "2025-08-17 Government of Canada (CRA, ESDC, CBSA) / 2Keys MFA provider"
   },
   {
    "date": "2025-08-16",
@@ -3351,7 +3355,8 @@
      "name": "Government of Canada",
      "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2025/09/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-data-security-incident.html"
     }
-   ]
+   ],
+   "same_as": "2025-08-17 Government of Canada (CRA, ESDC, CBSA) / 2Keys MFA provider"
   },
   {
    "date": "2025-08-03",
@@ -3366,7 +3371,8 @@
      "name": "Government of Canada",
      "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2025/09/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-data-security-incident.html"
     }
-   ]
+   ],
+   "same_as": "2025-08-17 Government of Canada (CRA, ESDC, CBSA) / 2Keys MFA provider"
   },
   {
    "date": "2025-08-03",
@@ -3381,7 +3387,8 @@
      "name": "Government of Canada",
      "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2025/09/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-data-security-incident.html"
     }
-   ]
+   ],
+   "same_as": "2025-08-17 Government of Canada (CRA, ESDC, CBSA) / 2Keys MFA provider"
   },
   {
    "date": "2025-07-21",
@@ -3461,7 +3468,8 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/11720041/ontario-health-athome-ransomware"
     }
-   ]
+   ],
+   "same_as": "2025-04-15 Ontario Health atHome"
   },
   {
    "date": "2025-06-24",
@@ -3541,7 +3549,8 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/11170144/powerschool-data-breach-school-boards-ransom-demands"
     }
-   ]
+   ],
+   "same_as": "2025-01-09 PowerSchool (Toronto, Durham and Peel district school boards)"
   },
   {
    "date": "2025-04-26",
@@ -3614,7 +3623,8 @@
      "url": "https://www.businesswire.com/news/home/20250428562798/en/Emera-and-Nova-Scotia-Power-Responding-to-Cybersecurity-Incident"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "same_as": "2025-04-25 Nova Scotia Power / Emera"
   },
   {
    "date": "2025-04-15",
@@ -3630,7 +3640,8 @@
      "url": "https://konbriefing.com/en-topics/cyber-attacks-canada.html"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "same_as": "2025-04-25 Nova Scotia Power / Emera"
   },
   {
    "date": "2025-04-15",
@@ -3749,7 +3760,8 @@
      "name": "QCNA",
      "url": "https://qcna.qc.ca/brunswick-medical-centre-hit-by-major-data-hack/"
     }
-   ]
+   ],
+   "same_as": "2025-03-24 Brunswick Health Group"
   },
   {
    "date": "2025-03-30",
@@ -3813,7 +3825,8 @@
      "name": "Office of the Privacy Commissioner of Canada",
      "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2026/2026-ns-power-ca/"
     }
-   ]
+   ],
+   "same_as": "2025-04-25 Nova Scotia Power / Emera"
   },
   {
    "date": "2025-03-15",
@@ -4614,7 +4627,8 @@
      "url": "https://www.cp24.com/news/investigation-launched-into-suspected-cyberattack-on-tdsb-it-systems-1.6923700"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "same_as": "2024-06-12 Toronto District School Board"
   },
   {
    "date": "2024-06-15",
@@ -4761,7 +4775,8 @@
      "name": "CBC News",
      "url": "https://www.cbc.ca/news/canada/british-columbia/first-nations-health-authority-cyberattack-1.7212020"
     }
-   ]
+   ],
+   "same_as": "2024-05-01 First Nations Health Authority"
   },
   {
    "date": "2024-05-08",
@@ -5053,7 +5068,8 @@
      "name": "The Record",
      "url": "https://therecord.media/radiant-logistics-cyberattack-canada-operations"
     }
-   ]
+   ],
+   "same_as": "2024-03-14 Radiant Logistics (Canadian operations)"
   },
   {
    "date": "2024-03-10",
@@ -5307,7 +5323,8 @@
      "name": "Upper Grand DSB",
      "url": "https://www.ugdsb.ca/blog/cyber-incident-related-to-some-school-yearbooks/"
     }
-   ]
+   ],
+   "same_as": "2024-02-05 Edge Imaging"
   },
   {
    "date": "2024-01-24",
@@ -5424,7 +5441,8 @@
      "url": "https://montreal.ctvnews.ca/quebec-city-ambulance-dispatch-hit-by-ransomware-attack-1.6743464"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "same_as": "2024-01-24 Centre de Communication Santé des Capitales (CCSC)"
   },
   {
    "date": "2023-12-31",
@@ -5540,7 +5558,8 @@
      "url": "https://gazette.mun.ca/campus-and-community/cybersecurity-incident/"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "same_as": "2023-12-31 Memorial University, Grenfell Campus"
   },
   {
    "date": "2023-11-30",
@@ -5736,7 +5755,8 @@
      "name": "CBC News",
      "url": "https://www.cbc.ca/news/canada/windsor/windsor-hospital-system-1.7005158"
     }
-   ]
+   ],
+   "same_as": "2023-10-23 TransForm Shared Service Organization (five SW Ontario hospitals)"
   },
   {
    "date": "2023-10-15",
@@ -5772,7 +5792,8 @@
      "url": "https://www.cbc.ca/news/politics/military-relocation-hacked-bgrs-1.7003766"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "same_as": "2023-11-17 BGRS and SIRVA Canada (federal relocation contractors)"
   },
   {
    "date": "2023-10-15",
@@ -5811,7 +5832,8 @@
      "name": "CTV News",
      "url": "https://www.ctvnews.ca/politics/cyberattacks-hit-military-parliament-websites-as-india-hacker-group-targets-canada-1.6581569"
     }
-   ]
+   ],
+   "same_as": "2023-09-27 Canadian Armed Forces"
   },
   {
    "date": "2023-09-27",
@@ -5879,7 +5901,8 @@
      "name": "The Register",
      "url": "https://www.theregister.com/2023/09/26/ontario_born_moveit_breach/"
     }
-   ]
+   ],
+   "same_as": "2023-05-31 BORN Ontario"
   },
   {
    "date": "2023-09-25",
@@ -6017,7 +6040,8 @@
      "name": "CBC News",
      "url": "https://www.cbc.ca/news/canada/north/yukon-government-cyber-attack-website-systems-down-1.6967076"
     }
-   ]
+   ],
+   "same_as": "2023-09-14 Government of Yukon"
   },
   {
    "date": "2023-09-13",
@@ -6094,7 +6118,8 @@
      "url": "https://databreaches.net/2023/09/20/outage-at-canadian-airports-was-from-a-ddos-attack"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "same_as": "2023-09-17 Canada Border Services Agency (CBSA)"
   },
   {
    "date": "2023-08-10",
@@ -6117,7 +6142,8 @@
      "name": "SecurityWeek",
      "url": "https://www.securityweek.com/1-5-million-impacted-by-ransomware-attack-at-canadian-dental-service/"
     }
-   ]
+   ],
+   "same_as": "2023-07-09 Alberta Dental Service Corporation (ADSC)"
   },
   {
    "date": "2023-08-01",
@@ -6446,7 +6472,8 @@
      "name": "Government of Nova Scotia",
      "url": "https://novascotia.ca/news/release/?id=20230609006"
     }
-   ]
+   ],
+   "same_as": "2023-06-04 Government of Nova Scotia"
   },
   {
    "date": "2023-05-31",
@@ -6461,7 +6488,8 @@
      "name": "Government of Nova Scotia",
      "url": "https://novascotia.ca/news/release/?id=20230614002"
     }
-   ]
+   ],
+   "same_as": "2023-06-04 Government of Nova Scotia"
   },
   {
    "date": "2023-05-31",
@@ -6476,7 +6504,8 @@
      "name": "Government of Nova Scotia",
      "url": "https://novascotia.ca/news/release/?id=20230609006"
     }
-   ]
+   ],
+   "same_as": "2023-06-04 Government of Nova Scotia"
   },
   {
    "date": "2023-05-31",
@@ -6491,7 +6520,8 @@
      "name": "Government of Nova Scotia",
      "url": "https://novascotia.ca/news/release/?id=20230614002"
     }
-   ]
+   ],
+   "same_as": "2023-06-04 Government of Nova Scotia"
   },
   {
    "date": "2023-05-31",
@@ -7051,7 +7081,8 @@
      "url": "https://www.cbc.ca/lite/story/1.6810684"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "same_as": "2023-04-10 Government of Canada"
   },
   {
    "date": "2023-03-15",
@@ -7326,7 +7357,8 @@
      "url": "https://globalnews.ca/news/9402040/lcbo-investigating-cybersecurity-incident-website-mobile-app/"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "same_as": "2023-01-12 LCBO"
   },
   {
    "date": "2023-01-12",
@@ -7720,7 +7752,8 @@
      "url": "https://www.cbc.ca/news/canada/saskatchewan/regina-ransomware-attack-1.6468848"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "same_as": "2022-05-22 Regina Public School Division"
   },
   {
    "date": "2022-06-08",
@@ -7769,7 +7802,8 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/8868481/scarborough-health-network-cybersecurity-incident"
     }
-   ]
+   ],
+   "same_as": "2022-01-25 Scarborough Health Network"
   },
   {
    "date": "2022-05-31",
@@ -8226,7 +8260,8 @@
      "url": "https://www.gg.ca/en/media/news/2021/statement-office-secretary-governor-general"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "same_as": "2021-12-02 Office of the Secretary to the Governor General"
   },
   {
    "date": "2021-12-15",
@@ -8353,7 +8388,8 @@
      "url": "https://globalnews.ca/news/8413098/ottawa-french-school-board-data-breach"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "same_as": "2021-10-18 Conseil des écoles publiques de l'Est de l'Ontario (CEPEO)"
   },
   {
    "date": "2021-11-14",
@@ -8406,7 +8442,8 @@
      "name": "CBC News",
      "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/health-services-it-outage-update-nov-1-1.6232426"
     }
-   ]
+   ],
+   "same_as": "2021-10-30 Newfoundland and Labrador health authorities"
   },
   {
    "date": "2021-10-28",

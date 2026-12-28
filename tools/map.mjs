@@ -15,12 +15,12 @@ const round=x=>Math.round(x*10)/10;
 const INSIDE={YT:[102,300],NT:[245,350],NU:[412,385],BC:[112,505],AB:[203,565],SK:[297,600],MB:[393,610],ON:[560,695],QC:[708,580]};
 const OUTSIDE={NL:[925,505,'M872 536L917 510'],PE:[958,671,'M880 674L950 671'],NS:[950,756,'M902 732L942 749'],NB:[792,822,'M822 742L818 794']};
 
-function stats(data,pop){
+function stats(data,pop,views){
   if(Object.keys(PROV).some(c=>!(pop.people[c]>0))||Object.values(pop.people).reduce((a,b)=>a+b,0)!==pop.canada)throw Error('population.json: the provinces and territories do not add up to the figure for Canada');
-  const conf=data.incidents,years=[...new Set(conf.map(i=>i.date.slice(0,4)))].sort(),now=data.updated.slice(0,4);
+  const conf=data.incidents.filter(views.counts),years=[...new Set(conf.map(i=>i.date.slice(0,4)))].sort(),now=data.updated.slice(0,4);
   const rows=Object.entries(PROV).map(([code,name])=>{
     const l=conf.filter(i=>i.province===code),sec={};
-    l.forEach(i=>{const s=i.sector||'Other';sec[s]=(sec[s]||0)+1});
+    l.forEach(i=>{const s=views.sectorName(views.sectorOf(i.sector));sec[s]=(sec[s]||0)+1});
     const top=Math.max(0,...Object.values(sec)),tops=Object.keys(sec).filter(s=>sec[s]===top).sort();
     const rate=round(l.length/pop.people[code]*1e5),few=l.length<FEW;
     return{code,name,n:l.length,step:step(l.length),rate:rate.toFixed(1)+(few?'*':''),few,rstep:few?0:RSTEPS.findLastIndex(([from])=>rate>=from),byYear:years.map(y=>l.filter(i=>i.date.startsWith(y)).length),thisYear:l.filter(i=>i.date.startsWith(now)).length,lastYear:l.filter(i=>i.date.startsWith(String(now-1))).length,top,tops,latest:l.reduce((a,b)=>!a||b.date>a.date?b:a,null)};
@@ -47,13 +47,13 @@ function card(r,outlines,years,now,placed){
   return `<section class="card flex scroll-mt-20 flex-col p-4 sm:p-5" id="${r.code}" aria-labelledby="h-${r.code}">
 <div class="flex items-center gap-4"><svg viewBox="${[x-pad,y-pad,w+2*pad,h+2*pad].map(v=>+v.toFixed(1)).join(' ')}" class="mini m${r.step} size-20 flex-none" aria-hidden="true"><use href="#p-${r.code}"/></svg>
 <div class="flex-1"><h3 class="text-lg leading-tight font-extrabold" id="h-${r.code}">${esc(r.name)} <span class="mute font-semibold">${r.code}</span></h3><p class="mt-1 text-3xl leading-none font-extrabold">${num(r.n)}</p><p class="mute mt-1 text-sm">${r.n===1?'incident':'incidents'} since ${years[0]}</p></div></div>
-<dl class="mt-3 divide-y divide-slate-200 text-[15px] dark:divide-slate-800">${row(`In ${now}`,num(r.thisYear))}${row(`In ${now-1}`,num(r.lastYear))}${row('Per 100,000 people',r.rate)}${row('Share of mapped incidents',placed?(r.n/placed*100<1&&r.n?'under 1%':Math.round(r.n/placed*100)+'%'):'0%')}${row('Most-hit sector',sector)}</dl>
+<dl class="mt-3 divide-y divide-slate-200 text-[15px] dark:divide-slate-800">${row(`In ${now}`,num(r.thisYear))}${row(`In ${now-1}`,num(r.lastYear))}${row('Per 100,000 people',r.rate)}${row('Share of mapped incidents',placed?(r.n/placed*100<1&&r.n?'under 1%':Math.round(r.n/placed*100)+'%'):'0%')}${row('Top sector',sector)}</dl>
 <ul role="list" class="mt-3 grid grid-flow-col gap-1 text-center text-[12px]" aria-label="Incidents by year">${years.map((k,n)=>`<li><span class="flex h-12 flex-col items-center justify-end border-b border-slate-400 dark:border-slate-600"><b class="font-semibold" aria-hidden="true">${r.byYear[n]||''}</b><i class="bar block w-full max-w-6 bg-slate-900 dark:bg-amber-300" style="height:${r.byYear[n]/max*62}%"></i></span><span class="mute" aria-hidden="true">’${k.slice(2)}</span><span class="sr-only">${k}: ${r.byYear[n]}</span></li>`).join('')}</ul>
 ${r.latest?`<p class="mt-3 text-[15px] leading-snug"><span class="mute">Latest, ${day(r.latest)}:</span> <a class="lnk" href="${esc(r.latest.sources[0].url)}">${esc(r.latest.title)}</a></p><p class="mt-auto pt-3"><a class="btn w-full" href="/province/${r.name.toLowerCase().replaceAll(' ','-')}/">${r.n===1?'See the incident':`See all ${num(r.n)} incidents`}<span class="sr-only"> in ${esc(r.name)}</span></a></p>`:'<p class="mute mt-3 text-[15px]">Nothing recorded yet.</p>'}
 </section>`;
 }
-export function mapHTML(data,outlines,pop){
-  const {rows,years,now,placed,unplaced,claims,all}=stats(data,pop),[a,b,c]=rows;
+export function mapHTML(data,outlines,pop,views){
+  const {rows,years,now,placed,unplaced,claims,all}=stats(data,pop,views),[a,b,c]=rows;
   const legend=(steps,cls,label)=>`<ul role="list" class="${cls} mb-2 flex flex-wrap gap-x-4 gap-y-1 text-sm" aria-label="${label}">${steps.map(([,l],n)=>`<li class="flex items-center gap-2"><i class="mkey k${n}"></i>${l}</li>`).join('')}</ul>`;
   const few=rows.filter(r=>r.few).map(r=>(r.code==='NT'?'the ':'')+r.name),names=few.length>1?few.slice(0,-1).join(', ')+' and '+few.at(-1):few[0];
   return `<h1 class="h1">Cyber incidents by province</h1><p class="sub">Where confirmed and reported cyberattacks and data breaches have hit Canadian organizations since ${years[0]}. ${a.name}, ${b.name} and ${c.name} account for ${Math.round((a.n+b.n+c.n)/placed*100)}% of the ${num(placed)} incidents on the map.</p>
@@ -69,7 +69,7 @@ ${svg(rows,outlines,now)}<div id="tip" hidden class="pointer-events-none absolut
 ${few.length?`<li><b>* Fewer than ${FEW} incidents.</b> In ${names}, one more incident would change the rate a lot, so don’t compare ${few.length>1?'them':'it'} with the others.</li>`:''}
 <li><b>${num(unplaced)} more incidents are not on the map.</b> They hit national or foreign organizations, so they have no province.</li>
 <li><b>Leak-site claims are left out.</b> We don’t have a province for the ${num(claims)} claims by ransomware groups.</li>
-<li><b>Each entry counts once.</b> A major update to an earlier incident is its own entry.</li></ul></section></div>
+<li><b>Each incident counts once per organization.</b> Updates, government notices and further reports of an incident already listed are not added.</li></ul></section></div>
 <h2 class="h2">Each province and territory</h2>
 <div class="grid gap-4 md:grid-cols-2 xl:grid-cols-3 3xl:grid-cols-4">
 ${rows.map(r=>card(r,outlines,years,now,placed)).join('\n')}
