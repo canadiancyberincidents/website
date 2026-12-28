@@ -1,7 +1,8 @@
-/* Source of assets/site.css. After changing this file, or class names in index.html or assets/app.js, run in tools/: npm install && npm run css */
+/* Source of assets/site.css. After changing this file, or class names in tools/template.html, assets/app.js or assets/views.js, run in tools/: npm install && npm run css */
 @import "tailwindcss" source(none);
-@source "../index.html";
+@source "./template.html";
 @source "../assets/app.js";
+@source "../assets/views.js";
 @source "./profile.mjs";
 @source "./map.mjs";
 @custom-variant dark (&:where(.dark, .dark *));

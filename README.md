@@ -37,8 +37,11 @@ The site is static files, with no build step on the host and no server code:
 
 | File | Purpose |
 |---|---|
-| `index.html` | Layout and icons, and the template for the group pages. |
-| `assets/app.js` | The JavaScript that renders every view from the data. |
+| `tools/template.html` | Layout and icons shared by every page. |
+| `assets/views.js` | Turns the data into the HTML of each page and list. Used by the build script, and by the browser when someone filters or searches. |
+| `assets/app.js` | What runs in the browser: filters, search, the tip form, the map switch and the light/dark button. |
+| `index.html`, `years/`, `year/`, `month/`, `province/`, `stats/`, `submit/`, `faq/`, `privacy/` | Generated: the pages. Don't edit by hand. |
+| `updated.json` | Generated: the "Last updated" text, so that not every page changes with every entry. |
 | `assets/site.css` | Generated: the compiled styles. Don't edit by hand. |
 | `tools/site.css` | The Tailwind CSS source for `assets/site.css`. |
 | `incidents.json` | All the data. |
@@ -50,19 +53,37 @@ The site is static files, with no build step on the host and no server code:
 | `robots.txt` | Points search engines to the sitemap. |
 | `favicon.*`, `apple-touch-icon.png`, `assets/share.png` | Site icons, and the picture shown when a link is shared. |
 | `wrangler.jsonc`, `.assetsignore` | Cloudflare settings, and the files it should not publish. |
-| `tools/build-groups.mjs` | Writes `groups/`, `map/`, `sitemap.xml` and `404.html`. |
+| `tools/build-groups.mjs` | Writes every generated page and file above. |
 | `tools/map.mjs` | Turns the data into the HTML of the map page. |
 | `tools/provinces.json` | Province and territory outlines, simplified from [Natural Earth](https://www.naturalearthdata.com/) (public domain). |
 | `tools/population.json` | Population of each province and territory, for the rates on the map page. |
 | `tools/profile.mjs` | Turns a file in `profiles/` into the HTML of its page. |
 
-`index.html` holds the Heroicons as inline SVG, loads `assets/site.css`, then fetches `incidents.json` and draws the page in the browser. Navigation uses URL fragments (`#river`, `#years`, `#year-2026`, `#month-2026-12`, `#province-ON`, `#stats`, `#submit`, `#faq`, `#privacy`), so every view has its own link.
+Every page is complete HTML, so it can be read by search engines and without JavaScript. `incidents.json` is only downloaded when someone filters, searches or asks for earlier months. Links from before each view had its own page (`/#year-2026`, `/#province-ON` and so on) are redirected by the script at the top of the template.
+
+After changing `incidents.json`, the template, `assets/views.js` or a profile, run this (Node 18 or later, nothing to install) and commit the result:
+
+```sh
+node tools/build-groups.mjs
+```
+
+Add `--check` to see whether anything is out of date. **The site does not show a new entry until this has been run.**
+
+| Address | Page |
+|---|---|
+| `/` | The latest three months, with a button for earlier ones |
+| `/years/`, `/year/2026/`, `/month/2026-12/` | By date. A month without entries has no page |
+| `/province/ontario/` | One for each province and territory |
+| `/map/`, `/stats/`, `/submit/`, `/faq/`, `/privacy/` | |
+| `/groups/`, `/groups/qilin/` | Leak groups |
+
+Months with fewer than three entries are marked `noindex` and left out of `sitemap.xml`. Pages carry [schema.org](https://schema.org) data: the home page describes the site and the dataset, the others their place in the site.
 
 ### Styles
 
 Text uses the font built into each device (San Francisco, Segoe UI or Roboto), so there is no font to download.
 
-Styles use Tailwind CSS, compiled ahead of time. After changing `tools/site.css`, or using a new class name in `index.html` or `assets/app.js`, run this and commit the result:
+Styles use Tailwind CSS, compiled ahead of time. After changing `tools/site.css`, or using a new class name in `tools/template.html`, `assets/app.js` or `assets/views.js`, run this and commit the result:
 
 ```sh
 cd tools
@@ -70,27 +91,17 @@ npm install
 npm run css
 ```
 
-To add an icon, add its `<symbol>` to the list at the top of `<body>` in `index.html`.
+To add an icon, add its `<symbol>` to the list at the top of `<body>` in `tools/template.html`.
 
 ### Map page
 
-`/map/` shades each province and territory by its number of confirmed and reported incidents, then lists figures for each one. The numbers are written into the page by `node tools/build-groups.mjs`, so run it after every change to `incidents.json`. Incidents without a province, and all leak-site claims, are left off the map.
+`/map/` shades each province and territory by its number of confirmed and reported incidents, then lists figures for each one. Incidents without a province, and all leak-site claims, are left off the map.
 
 The rates per 100,000 people divide every mapped incident since 2020 by the population in `tools/population.json`. Statistics Canada publishes new estimates every quarter ([Table 17-10-0009-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901)); updating them once a year is enough. The build stops if the provinces and territories don't add up to the figure for Canada. A place with fewer than five incidents is shown in grey with an asterisk, because one more would change its rate a lot.
 
-### Group pages
-
-The group pages read `incidents.json` in the browser, so new claims show up without rebuilding. The script also writes `sitemap.xml`, whose dates come from `incidents.json`. After changing `incidents.json` or `index.html`, run this (Node 18 or later, nothing to install) and commit the result:
-
-```sh
-node tools/build-groups.mjs
-```
-
-Add `--check` to see whether anything is out of date. Until a new group has its own page, its links open the same view at `/groups/#name`.
-
 ### Group profiles
 
-To add or correct a profile, edit `profiles/<name>.json` (copy `qilin.json` for a well-documented group, or `l-group.json` for one with little public information), then run the script above. `[[key]]` in the text becomes a numbered footnote to that entry in `sources`. The script stops if a footnote has no source, or a source is never used. Figures that change by themselves (latest victim, totals, Canadian claims) are filled in by the script, so leave them out of the text. To refresh the worldwide figures:
+To add or correct a profile, edit `profiles/<name>.json` (copy `qilin.json` for a well-documented group, or `l-group.json` for one with little public information), then run the build script. `[[key]]` in the text becomes a numbered footnote to that entry in `sources`. The script stops if a footnote has no source, or a source is never used. Figures that change by themselves (latest victim, totals, Canadian claims) are filled in by the script, so leave them out of the text. To refresh the worldwide figures:
 
 ```sh
 curl -sS -m 60 -o /tmp/groups.html https://www.ransomware.live/groups
@@ -157,7 +168,7 @@ Reddit is watched for early leads only. Nothing is added from Reddit, or from a 
 
 ## Running it locally
 
-`index.html` fetches `incidents.json`, so open it through a local web server rather than straight from disk:
+Links and files use addresses that start at the site root, so open the site through a local web server rather than straight from disk:
 
 ```sh
 git clone https://github.com/canadiancyberincidents/website.git

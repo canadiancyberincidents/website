@@ -1,180 +1,62 @@
-{
-const CONTACT_DEFAULT='canadiancyberincidents@gmail.com'; // shown until incidents.json loads; keep the same as its contact_email
-const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-const MONL=['January','February','March','April','May','June','July','August','September','October','November','December'];
-const PROV={AB:'Alberta',BC:'British Columbia',MB:'Manitoba',NB:'New Brunswick',NL:'Newfoundland and Labrador',NS:'Nova Scotia',NT:'Northwest Territories',NU:'Nunavut',ON:'Ontario',PE:'Prince Edward Island',QC:'Quebec',SK:'Saskatchewan',YT:'Yukon'};
-const TAG={accidental:['Accidental / improper','bg-violet-100 text-violet-800 dark:bg-violet-950 dark:text-violet-300'],affects:['Affects Canadians','bg-sky-100 text-sky-800 dark:bg-sky-950 dark:text-sky-300'],update:['Update','bg-amber-100 text-amber-900 dark:bg-amber-950 dark:text-amber-300'],notice:['Gov. notice','bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300']};
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const safe=u=>/^https:\/\//.test(u||'')?esc(u):'#';
+/* What runs in the browser. Every page is already complete HTML (tools/build-groups.mjs); this adds filters, search, the tip form and the map switch. */
 const $=i=>document.getElementById(i);
-/* Pages under /groups/ carry data-page (and data-group); everything else is a #view of the home page. */
-const {page:PAGE='',group:GROUP=''}=document.documentElement.dataset;
-const ic=(n,c='')=>`<span data-icon="${n}" class="${c}" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.5"><use href="#${n}"/></svg></span>`;
-const V=$('view');
-let D,ALL=[],filter='all',q='',shown=3;
-let mail=CONTACT_DEFAULT;
-/* Every email subject starts with where on the site it was sent from, e.g. "[FAQ] Correction request". */
-const mailHref=(src='Footer',subj='Contact')=>`mailto:${mail}?subject=${encodeURIComponent('['+src+'] '+subj)}`;
-const mailLink=(src,subj)=>`<a class="lnk break-words" href="${esc(mailHref(src,subj))}">${esc(mail)}</a>`;
-function setContact(){
-  document.querySelectorAll('[data-mail]').forEach(a=>a.href=mailHref());
-  document.querySelectorAll('[data-mailtext]').forEach(s=>s.textContent=mail);
-}
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-const fmtDay=d=>{const[,m,dd]=d.split('-').map(Number);return dd?MON[m-1]+' '+dd:MON[m-1]+', day unknown'};
-/* When entries were last added, always in Toronto time: {day:'December 24, 2026', time:'18:00 EST'}. Falls back to the plain date. */
-const stamp=d=>{
-  const t=new Date(d.last_added||NaN);
-  if(isNaN(t)){const[y,m,dd]=d.updated.split('-').map(Number);return{day:`${MONL[m-1]} ${dd}, ${y}`,time:''}}
-  const p=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'America/Toronto',year:'numeric',month:'long',day:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23',timeZoneName:'short'}).formatToParts(t).map(x=>[x.type,x.value]));
-  return{day:`${p.month} ${p.day}, ${p.year}`,time:`${p.hour}:${p.minute} ${p.timeZoneName}`};
-};
-const isCl=i=>i.status==='claimed';
-/* Accidental leaks count as confirmed; their filter narrows that set. */
-const inFilter=i=>filter==='all'||(filter==='acc'?i.status==='accidental':(filter==='claim')===isCl(i));
-const pass=i=>inFilter(i)&&(!q||[i.org,i.title,i.summary,i.sector,i.province,PROV[i.province],i.group].join(' ').toLowerCase().includes(q));
-
-/* Leak groups. Keep slug() the same as in tools/build-groups.mjs. */
-const slug=g=>g.normalize('NFKD').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-let GROUPS={},HAS=new Set(),MENTION=null;
-/* A group added since the pages were last built has no page of its own yet; /groups/#slug shows the same view. */
-const groupHref=s=>HAS.has(s)?`/groups/${s}/`:`/groups/#${s}`;
-const groupLink=(s,text,cls='lnk')=>s===current?esc(text):`<a class="${cls}" href="${groupHref(s)}">${esc(text)}</a>`;
-let current='';
-/* Other names used in reports. "LockBit" covers several listed groups, so it opens the filtered group list. */
-const ALIAS={blackcat:'alphv',lockbit:'lockbit'};
-function setGroups(){
-  ALL.filter(isCl).forEach(c=>{if(c.group)GROUPS[slug(c.group)]=c.group});
-  const names=[...Object.values(GROUPS),...Object.keys(ALIAS)].sort((a,b)=>b.length-a.length).map(n=>n.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));
-  MENTION=names.length?new RegExp(`(?<![\\p{L}\\p{N}])(${names.join('|')})(?![\\p{L}\\p{N}])`,'giu'):null;
-}
-/* Many groups are named after ordinary words (Play, Royal, Nova), so a name counts only where the wording shows a group is meant. */
-const AFTER=/^(?:[\s-]+(?:ransomware|group|gang|(?:later |has |had )?(?:claim|list|leak|publish|post|hit)(?:s|ed|es)?|later|gave|disrupts|linked)\b|\/)/i;
-const BEFORE=/(?:\b(?:hit|claimed|attacked|listed|posted|leaked) by|\btied to|\/)\s*$/i;
-function mentions(text){
-  const out=[];
-  if(MENTION)for(const m of String(text||'').matchAll(MENTION)){
-    const pre=text.slice(0,m.index),post=text.slice(m.index+m[0].length);
-    if(!/^[A-Z0-9]/.test(m[0])||!(AFTER.test(post)||(BEFORE.test(pre)&&!/^\s+[A-Z]/.test(post))))continue;
-    const s=slug(m[0]);out.push({at:m.index,text:m[0],slug:ALIAS[s]||s});
-  }
-  return out;
-}
-function linkGroups(text){
-  let at=0,h='';
-  mentions(text).forEach(m=>{h+=esc(text.slice(at,m.at))+groupLink(m.slug,m.text);at=m.at+m.text.length});
-  return h+esc(String(text||'').slice(at));
-}
-
-const timeEl=(i,d)=>`<time datetime="${esc(i.approx?i.date.slice(0,7):i.date)}">${fmtDay(d)}</time>`;
-function itemHTML(i,lvl){
-  const s=i.sources||[],t=TAG[i.status];
-  /* The headline already links to the source, so a group named only there gets its link on the line below. */
-  const inSum=new Set(mentions(i.summary).map(m=>m.slug)),named=[...new Map(mentions(i.title).filter(m=>!inSum.has(m.slug)).map(m=>[m.slug,m])).values()];
-  return `<article class="max-w-[80ch] py-4 first:pt-0 last:pb-0"><h${lvl} class="text-lg leading-snug font-bold text-pretty"><a class="hover:underline" href="${safe(s[0]?.url)}">${esc(i.title)}</a></h${lvl}>${i.summary?`<p class="mute mt-1">${linkGroups(i.summary)}</p>`:''}<p class="mute mt-1.5 text-sm">${t?`<span class="mr-1.5 inline-block rounded px-1.5 text-[13px] font-bold ${t[1]}">${t[0]}</span>`:''}${esc(i.sector||'')}${i.sector&&i.province?' · ':''}${i.province?`<abbr class="no-underline" title="${esc(PROV[i.province]||i.province)}">${esc(i.province)}</abbr>`:''}${named.map(m=>' · Group: '+groupLink(m.slug,m.text)).join('')}${s.length?`<span class="sr-only">. Sources:</span><span aria-hidden="true"> — </span>`:''}${s.map(x=>`<a class="lnk" href="${safe(x.url)}">${esc(x.name)}</a>`).join(', ')}</p></article>`;
-}
-function claimHTML(c){return `<li><a class="font-semibold text-slate-900 underline decoration-slate-400 hover:decoration-current dark:text-slate-100 dark:decoration-slate-500" href="${safe(c.sources?.[0]?.url)}">${esc(c.org)}</a> (${groupLink(slug(c.group||''),c.group||'Unknown')}${c.sector&&c.sector!=='Unknown'?', '+esc(c.sector):''})</li>`}
-/* lvl: heading level for the day, so headings never skip a level */
-function daysHTML(list,lvl=3){
-  const days={};
-  list.forEach(i=>(days[i.approx?i.date.slice(0,8)+'00':i.date]??=[]).push(i));
-  return Object.keys(days).sort().reverse().map(d=>{
-    const inc=days[d].filter(i=>!isCl(i)),cl=days[d].filter(isCl),both=inc.length&&cl.length;
-    return `<section class="card mt-3 grid gap-x-5 gap-y-2 p-4 sm:p-5 md:grid-cols-[6rem_minmax(0,1fr)]"><h${lvl} class="mute text-[15px] font-bold">${timeEl(days[d][0],d)}</h${lvl}><div class="${both?'3xl:grid 3xl:grid-cols-[minmax(0,1fr)_22rem] 3xl:items-start 3xl:gap-8':''}">${inc.length?`<div class="divide-y divide-slate-200 dark:divide-slate-800">${inc.map(i=>itemHTML(i,lvl+1)).join('')}</div>`:''}${cl.length?`<div class="${both?'mt-4 3xl:mt-0 ':''}mute rounded-lg bg-slate-100 px-3.5 py-2.5 text-sm dark:bg-slate-950/60"><p class="font-bold text-red-800 dark:text-red-300">Claimed on leak sites</p><ul role="list" class="mt-1 flex flex-wrap gap-x-5 gap-y-1.5 ${both?'3xl:flex-col':''}">${cl.map(claimHTML).join('')}</ul></div>`:''}</div></section>`}).join('');
-}
-function byMonth(list){const g={};list.forEach(i=>(g[i.date.slice(0,7)]??=[]).push(i));return g}
-const SOLID='bar bg-slate-900 dark:bg-amber-300',FAINT='bar bg-slate-500/85 dark:bg-slate-500';
-/* names: full spoken labels. months: 24-column version that drops older columns where they'd be too thin to tap. */
-function colsHTML(keys,counts,labels,hrefs,{names=labels,caption,months,now}={}){
-  const max=Math.max(1,...keys.map(k=>(counts[k]?.c||0)+(counts[k]?.k||0)));
-  const hide=n=>!months?'':n<12?'max-sm:hidden xl:hidden':n<15?'max-[22.4rem]:hidden':'';
-  return `<figure class="card p-3 max-[22.4rem]:-mx-2 max-[22.4rem]:p-1.5 sm:p-4"><figcaption class="mb-3 text-[15px] font-bold">${caption}</figcaption><ul role="list" class="grid auto-cols-[minmax(0,1fr)] grid-flow-col">${keys.map((k,n)=>{const v=counts[k]||{c:0,k:0},t=`${names[n]}: ${v.c} confirmed, ${v.k} claims`;
-    return `<li class="${hide(n)}"><a class="group/c block text-center text-[13px] no-underline ${k===now?'font-extrabold':'mute'}" href="/#${hrefs[n]}" title="${t}" aria-label="${t}"${k===now?' aria-current="true"':''}><span class="flex h-32 flex-col-reverse gap-px border-b border-slate-400 px-px group-hover/c:opacity-70 lg:h-36 dark:border-slate-600"><i class="block ${SOLID}" style="height:${v.c/max*100}%"></i><i class="block ${FAINT}" style="height:${v.k/max*100}%"></i></span><span class="mt-1 block">${labels[n]}</span></a></li>`}).join('')}</ul>
-  <div class="mute mt-3 flex flex-wrap gap-x-4 gap-y-1 text-[13px]" aria-hidden="true"><span class="flex items-center gap-1.5"><i class="size-3 ${SOLID}"></i>confirmed / reported</span><span class="flex items-center gap-1.5"><i class="size-3 ${FAINT}"></i>leak-site claims</span></div></figure>`;
-}
-const fig=(n,l,key)=>`<div class="card flex flex-col-reverse justify-end px-4 py-3 sm:px-5 sm:py-4 ${key?'!border-amber-300 !bg-amber-300 text-slate-900':''}"><dt class="text-sm ${key?'':'mute'}">${l}</dt><dd class="text-2xl leading-tight font-extrabold sm:text-3xl">${n}</dd></div>`;
-const figs=(a,side)=>`<dl class="mb-4 grid grid-cols-2 gap-3 max-sm:[&>:last-child:nth-child(odd)]:col-span-2 sm:grid-cols-[repeat(auto-fit,minmax(9.5rem,1fr))] ${side?'xl:grid-cols-2 xl:[&>:last-child:nth-child(odd)]:col-span-2':''}">${a.filter(Boolean).join('')}</dl>`;
-/* Overview beside the list on desktops, above it on smaller screens. Same order in both. */
-const split=(over,list)=>`<div class="xl:grid xl:grid-cols-[21rem_minmax(0,1fr)] xl:items-start xl:gap-8 3xl:grid-cols-[23rem_minmax(0,1fr)] 3xl:gap-10"><section aria-label="Overview" class="xl:dock:sticky xl:dock:top-20">${over}</section><section aria-label="Incident list">${list}</section></div>`;
-function tally(list,key){const t={};list.forEach(i=>{const k=key(i);(t[k]??={c:0,k:0})[isCl(i)?'k':'c']++});return t}
-function toolbar(){return `<div class="z-10 mt-5 flex flex-wrap items-center gap-2 bg-slate-50 py-2.5 xl:mt-0 xl:pt-0 dock:sticky dock:top-16 dock:xl:-mt-4 dock:xl:pt-4 dark:bg-slate-950" role="search" aria-label="Filter incidents"><div class="flex flex-wrap gap-2" role="group" aria-label="Show">${[['all','All'],['conf','Confirmed'],['acc','<span class="max-sm:hidden">Accidental leaks</span><span class="sm:hidden">Accidental</span>'],['claim','<span class="max-sm:hidden">Leak-site claims</span><span class="sm:hidden">Claims</span>']].map(([f,l])=>`<button type="button" class="btn chip" data-f="${f}" aria-pressed="${filter===f}">${l}</button>`).join('')}</div><div class="relative flex-[1_1_16rem]">${ic('MagnifyingGlassIcon','mute pointer-events-none absolute top-1/2 left-3 -translate-y-1/2')}<label for="q" class="sr-only">Search organization, sector, group or province</label><input id="q" type="search" class="field !py-2 !pl-10" value="${esc(q)}" placeholder="Search organization, sector, group" autocomplete="off"></div><p id="count" role="status" class="mute w-full text-sm"></p></div><div id="list"></div>`}
-let ct;
-function count(n,total){clearTimeout(ct);ct=setTimeout(()=>{if($('count'))$('count').textContent=n===total?`${n.toLocaleString()} items`:`${n.toLocaleString()} of ${total.toLocaleString()} items match`},$('count').textContent?500:0)}
-function wireBar(draw){
-  V.querySelectorAll('[data-f]').forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.f;V.querySelectorAll('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b));shown=3;draw()}));
-  $('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();shown=3;draw()});
-}
-const mhead=(k,l)=>`<h2 class="mt-6 text-xl font-extrabold tracking-tight first:mt-2 sm:text-2xl"><a class="hover:underline" href="/#month-${k}">${l}</a></h2>`;
-const mname=k=>MONL[+k.slice(5)-1]+' '+k.slice(0,4);
-const years=()=>[...new Set(ALL.map(i=>i.date.slice(0,4)))].sort();
-
-/* River */
-function river(){
-  const cnt=tally(ALL,i=>i.date.slice(0,7));
-  const last=[];const now=D.updated.slice(0,7);let [y,m]=now.split('-').map(Number);
-  for(let n=0;n<24;n++){last.unshift(`${y}-${String(m).padStart(2,'0')}`);if(--m===0){m=12;y--}}
-  const nc=ALL.filter(i=>!isCl(i)).length,nk=ALL.length-nc;
-  V.innerHTML=`<h1 class="h1">Canadian cyber incidents</h1><p class="sub">Every reported cyberattack, breach and ransomware claim hitting Canadian organizations since 2020, newest first. Each item links to its source.</p>
-  ${split(`${figs([fig(nc.toLocaleString(),'confirmed or reported',true),fig(nk.toLocaleString(),'leak-site claims'),fig(`<span class="text-xl sm:text-2xl">${esc(stamp(D).day)}</span>`,'last updated'+(stamp(D).time?' at '+esc(stamp(D).time):''))],true)}
-  ${colsHTML(last,cnt,last.map(k=>k.endsWith('-01')?`<span class="sm:max-xl:hidden">J</span><span class="max-sm:hidden xl:hidden">${k.slice(0,4)}</span>`:MON[+k.slice(5)-1][0]),last.map(k=>'month-'+k),{names:last.map(mname),caption:'Items by month',months:true})}
-  <p class="mt-4"><a class="btn w-full" href="/map/">${ic('MapIcon')}See the map by province</a></p>
-  <nav class="mt-4 hidden xl:block" aria-label="Jump to a year"><ul role="list" class="flex flex-wrap gap-2">${years().reverse().map(y=>`<li><a class="btn !px-3.5" href="/#year-${y}">${y}</a></li>`).join('')}</ul></nav>`,toolbar())}`;
-  const draw=()=>{
-    const l=ALL.filter(pass),g=byMonth(l),ks=Object.keys(g).sort().reverse();
-    $('list').innerHTML=ks.length?ks.slice(0,shown).map(k=>`${mhead(k,MONL[+k.slice(5)-1]+' '+k.slice(0,4))}${daysHTML(g[k])}`).join('')+(ks.length>shown?`<div class="flex justify-center py-6"><button type="button" class="btn" id="more">${ic('ChevronDownIcon')}Show earlier months</button></div>`:''):'<p class="empty">Nothing matches.</p>';
-    count(l.length,ALL.length);
-    $('more')?.addEventListener('click',()=>{const at=shown;shown+=3;draw();$('list').querySelectorAll('h2 a')[at]?.focus()});
+/* Filters and search. The code and the full data are only downloaded when someone goes to use them. */
+const scope=JSON.parse($('view').dataset.scope||'null');
+if(scope){
+  const st={filter:'all',q:'',shown:3};
+  let views,timer,turn=0;
+  const load=()=>views??=Promise.all([import('./views.js'),fetch('/incidents.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()})]).then(([v,d])=>{v.init(d);return v}).catch(e=>{views=null;throw e});
+  const warm=()=>load().catch(()=>{});
+  const draw=async()=>{
+    const me=++turn;let v;
+    try{v=await load()}catch(e){$('count').textContent='Could not load the incident list. Check your connection and try again.';return}
+    if(me!==turn)return;
+    const r=v.listHTML(scope,st);$('list').innerHTML=r.html;
+    clearTimeout(timer);timer=setTimeout(()=>{$('count').textContent=r.text},400);
   };
-  wireBar(draw);draw();
+  const chips=document.querySelectorAll('[data-f]');
+  chips.forEach(b=>{b.addEventListener('pointerenter',warm,{once:true});b.addEventListener('click',()=>{st.filter=b.dataset.f;st.shown=3;chips.forEach(x=>x.setAttribute('aria-pressed',x===b));draw()})});
+  $('q').addEventListener('focus',warm,{once:true});
+  $('q').addEventListener('input',e=>{st.q=e.target.value.trim().toLowerCase();st.shown=3;draw()});
+  $('list').addEventListener('click',async e=>{
+    if(!e.target.closest('#more'))return;
+    const at=st.shown;st.shown+=3;await draw();$('list').querySelectorAll('h2 a')[at]?.focus();
+  });
+  /* The browser can put typed text back when someone returns to the page. */
+  addEventListener('pageshow',()=>{if($('q').value){st.q=$('q').value.trim().toLowerCase();draw()}});
 }
-/* Years index */
-function yearsView(){
-  const t=tally(ALL,i=>i.date.slice(0,4)),ys=years();
-  V.innerHTML=`<h1 class="h1">By year</h1><p class="sub">Pick a year, then a month. Leak-site claim coverage depends on what public trackers kept; see the note at the bottom of the page.</p>
-  ${colsHTML(ys,t,ys,ys.map(y=>'year-'+y),{caption:'Items by year'})}
-  <h2 class="h2">Pick a year</h2><div class="grid grid-cols-2 gap-3 sm:grid-cols-[repeat(auto-fit,minmax(9rem,1fr))]">${ys.slice().reverse().map(y=>`<a class="card block p-4 transition hover:-translate-y-0.5 hover:border-slate-500 dark:hover:border-amber-300" href="/#year-${y}"><b class="block text-3xl font-extrabold">${y}</b><span class="mute block text-sm">${t[y].c} confirmed</span> <span class="mute block text-sm">${t[y].k} claims</span></a>`).join('')}</div>`;
+
+/* Leak groups: search the list. /groups/#name opens that group, or searches for it when several match. */
+if($('gq')){
+  const cards=[...$('glist').children];
+  const draw=()=>{
+    const t=$('gq').value.trim().toLowerCase();let n=0;
+    cards.forEach(c=>{c.hidden=!c.dataset.s.includes(t);n+=!c.hidden});
+    $('gcount').textContent=n===cards.length?`${n} groups`:`${n} of ${cards.length} groups match`;$('gnone').hidden=n>0;
+  };
+  let term='';try{term=decodeURIComponent(location.hash.slice(1))}catch(e){}
+  const hit=term&&cards.map(c=>c.firstElementChild).find(a=>a.getAttribute('href')===`/groups/${term}/`);
+  if(hit)location.replace(hit.href);else if(term)$('gq').value=term;
+  $('gq').addEventListener('input',draw);addEventListener('pageshow',draw);draw();
 }
-const prevBtn=(h,l)=>`<a class="btn" href="/#${h}">${ic('ArrowLeftIcon','!size-4')}${l}</a>`;
-const nextBtn=(h,l)=>`<a class="btn" href="/#${h}">${l}${ic('ArrowRightIcon','!size-4')}</a>`;
-/* One year */
-function yearView(y){
-  const list=ALL.filter(i=>i.date.startsWith(y));
-  if(!list.length){V.innerHTML=`<h1 class="h1">${esc(y)}</h1><p class="empty">No incidents recorded for this year.</p>`;return}
-  const ms=MON.map((_,n)=>`${y}-${String(n+1).padStart(2,'0')}`),t=tally(list,i=>i.date.slice(0,7));
-  const nc=list.filter(i=>!isCl(i)).length,ys=years(),ix=ys.indexOf(y);
-  V.innerHTML=`<nav class="mt-5 flex justify-between gap-2" aria-label="Previous and next year">${ix>0?prevBtn('year-'+ys[ix-1],ys[ix-1]):'<span></span>'}${ix<ys.length-1?nextBtn('year-'+ys[ix+1],ys[ix+1]):'<span></span>'}</nav>
-  <h1 class="h1">${y}</h1>${split(figs([fig(nc,'confirmed or reported',true),fig(list.length-nc,'leak-site claims')],true)+colsHTML(ms,t,MON.map(m=>m[0]),ms.map(k=>'month-'+k),{names:ms.map(mname),caption:'Items by month'}),toolbar())}`;
-  const draw=()=>{const l=list.filter(pass),g=byMonth(l),ks=Object.keys(g).sort().reverse();
-    $('list').innerHTML=ks.length?ks.map(k=>`${mhead(k,MONL[+k.slice(5)-1])}${daysHTML(g[k])}`).join(''):'<p class="empty">Nothing matches.</p>';count(l.length,list.length)};
-  wireBar(draw);draw();
-}
-/* One month */
-function monthView(k){
-  const [y,m]=k.split('-').map(Number),list=ALL.filter(i=>i.date.startsWith(k));
-  const pk=m===1?`${y-1}-12`:`${y}-${String(m-1).padStart(2,'0')}`,nk=m===12?`${y+1}-01`:`${y}-${String(m+1).padStart(2,'0')}`;
-  const nc=list.filter(i=>!isCl(i)).length,ms=MON.map((_,n)=>`${y}-${String(n+1).padStart(2,'0')}`);
-  V.innerHTML=`<nav class="mt-5 flex flex-wrap justify-between gap-2" aria-label="Previous and next month">${prevBtn('month-'+pk,MON[+pk.slice(5)-1]+' '+pk.slice(0,4))}<a class="btn" href="/#year-${y}">All of ${y}</a>${nk<=D.updated.slice(0,7)?nextBtn('month-'+nk,MON[+nk.slice(5)-1]+' '+nk.slice(0,4)):'<span></span>'}</nav>
-  <h1 class="h1">${MONL[m-1]} ${y}</h1>${split(figs([fig(nc,'confirmed or reported',true),fig(list.length-nc,'leak-site claims')],true)+colsHTML(ms,tally(ALL,i=>i.date.slice(0,7)),MON.map(m=>m[0]),ms.map(k=>'month-'+k),{names:ms.map(mname),caption:'All of '+y,now:k}),toolbar())}`;
-  const draw=()=>{const l=list.filter(pass);$('list').innerHTML=l.length?daysHTML(l,2):`<p class="empty">${list.length?'Nothing matches.':'Nothing recorded for this month.'}</p>`;count(l.length,list.length)};
-  wireBar(draw);draw();
-}
-/* One province or territory. Claims have no province, so there is no filter for them. */
-function provinceView(p){
-  const list=ALL.filter(i=>i.province===p&&!isCl(i)),ys=years();
-  if(filter==='claim')filter='all';
-  V.innerHTML=`<nav class="mt-5" aria-label="Map"><a class="btn" href="/map/#${p}">${ic('ArrowLeftIcon','!size-4')}Map</a></nav>
-  <h1 class="h1">Cyber incidents in ${p==='NT'?'the ':''}${esc(PROV[p])}</h1><p class="sub">Confirmed and reported incidents since ${ys[0]}, newest first. Leak-site claims are not included, because they have no province.</p>${split(figs([fig(list.length.toLocaleString(),'confirmed or reported',true),fig(list.filter(i=>i.date.startsWith(D.updated.slice(0,4))).length,'in '+D.updated.slice(0,4))],true)+hyears(list,ys),toolbar())}`;
-  V.querySelector('[data-f=claim]').remove();
-  const draw=()=>{const l=list.filter(pass),g=byMonth(l),ks=Object.keys(g).sort().reverse();
-    $('list').innerHTML=ks.length?ks.map(k=>`${mhead(k,mname(k))}${daysHTML(g[k])}`).join(''):'<p class="empty">Nothing matches.</p>';count(l.length,list.length)};
-  wireBar(draw);draw();
-}
-const hyears=(list,ys)=>`<section class="card p-4"><h2 class="mb-3 text-[15px] font-bold">Incidents by year</h2>${yearBars(list,ys)}</section>`;
-function yearBars(list,ys){
-  const n=ys.map(y=>list.filter(i=>i.date.startsWith(y)).length),max=Math.max(1,...n);
-  return '<ul role="list">'+ys.map((y,k)=>`<li class="mb-2 grid grid-cols-[3em_minmax(0,1fr)_2.5em] items-center gap-2.5 text-[15px] leading-tight"><span>${y}</span><span aria-hidden="true" class="flex h-3.5 overflow-hidden rounded-sm bg-slate-100 dark:bg-slate-800"><i class="block h-full ${SOLID}" style="width:${n[k]/max*100}%"></i></span><span class="text-right font-bold">${n[k]}</span></li>`).join('')+'</ul>';
-}
-/* Map page: its content is already in the HTML (tools/map.mjs). This adds the switch between totals and rates, and the label that follows the pointer. */
+
+/* Tip form: builds an email; nothing is stored on the site. */
+$('tip')?.addEventListener('submit',e=>{
+  const mail=e.target.dataset.mail;
+  e.preventDefault();
+  const v={org:$('t-org').value.trim(),date:$('t-date').value,what:$('t-what').value.trim(),url:$('t-url').value.trim()};
+  const bad=[['org',!v.org,'Enter the organization affected.'],['what',!v.what,'Describe what happened.'],['url',v.url&&!/^https?:\/\//.test(v.url),'Start the link with https://']].filter(([f,no,t])=>{$('e-'+f).textContent=no?t:'';no?$('t-'+f).setAttribute('aria-invalid','true'):$('t-'+f).removeAttribute('aria-invalid');return no});
+  if(bad.length){$('t-msg').className='';$('t-msg').textContent='';$('t-'+bad[0][0]).focus();return}
+  const body=['Organization: '+v.org,v.date&&'Date: '+v.date,'What happened: '+v.what,v.url&&'Source: '+v.url].filter(Boolean).join('\n');
+  const href=`mailto:${mail}?subject=${encodeURIComponent('[Tip form] New tip: '+v.org)}&body=${encodeURIComponent(body)}`;
+  const a=document.createElement('a');a.href=href;a.click();
+  $('t-msg').className='mt-4 rounded-lg border border-amber-300 bg-amber-300 px-3.5 py-3 text-slate-900';
+  $('t-msg').innerHTML=`Your email app should open with the tip ready. Press Send there to submit it. If nothing opened, <a class="font-bold underline" href="${esc(href)}">open the email again</a> or write to ${esc(mail)}.`;
+});
+
+/* Map page: this adds the switch between totals and rates, and the label that follows the pointer. */
 function mapTip(){
   const map=$('map'),tip=$('tip');if(!map||!tip)return;
   const sw=$('mapsw'),btns=[...sw.children];sw.hidden=false;
@@ -191,175 +73,10 @@ function mapTip(){
   map.addEventListener('focusin',e=>{const a=e.target.closest('a');if(a?.matches(':focus-visible')){const r=a.getBoundingClientRect();show(a,r.left+r.width/2,r.top+r.height/2)}});
   map.addEventListener('focusout',hide);
 }
-/* Stats */
-function hbars(t,label,limit=12,link){
-  const rows=Object.entries(t).sort((a,b)=>(b[1].c+b[1].k)-(a[1].c+a[1].k)).slice(0,limit);
-  const max=Math.max(1,...rows.map(([,v])=>v.c+v.k));
-  return '<ul role="list">'+rows.map(([k,v])=>`<li class="mb-2.5 grid grid-cols-[minmax(0,9.5em)_minmax(0,1fr)_2.5em] items-center gap-2.5 text-[15px] leading-tight"><span>${link?link(k):esc(label(k))}</span><span aria-hidden="true" class="flex h-3.5 overflow-hidden rounded-sm bg-slate-100 dark:bg-slate-800"><i class="block h-full ${SOLID}" style="width:${v.c/max*100}%"></i><i class="block h-full ${FAINT}" style="width:${v.k/max*100}%"></i></span><span class="text-right font-bold">${v.c+v.k}</span></li>`).join('')+'</ul>';
-}
-function statsView(){
-  const conf=ALL.filter(i=>!isCl(i)),cl=ALL.filter(isCl),ys=years();
-  const ty=tally(ALL,i=>i.date.slice(0,4));
-  const sector=tally(conf,i=>i.sector||'Other'),prov=tally(conf.filter(i=>i.province),i=>i.province);
-  const grp={};cl.forEach(c=>{(grp[c.group||'Unknown']??={c:0,k:0}).k++});
-  const csec={};cl.forEach(c=>{(csec[c.sector||'Unknown']??={c:0,k:0}).k++});
-  const mt=tally(ALL,i=>i.date.slice(0,7));const busy=Object.entries(mt).sort((a,b)=>(b[1].c+b[1].k)-(a[1].c+a[1].k))[0];
-  const topS=Object.entries(sector).sort((a,b)=>b[1].c-a[1].c)[0],topG=Object.entries(grp).sort((a,b)=>b[1].k-a[1].k)[0];
-  const tied=topS?Object.keys(sector).filter(k=>sector[k].c===topS[1].c).map(esc):[];
-  const thisY=D.updated.slice(0,4),prevY=String(+thisY-1);
-  const chg=ty[prevY]?.c?Math.round(((ty[thisY]?.c||0)-ty[prevY].c)/ty[prevY].c*100):null;
-  const box=(h,body)=>`<section class="card p-4 sm:p-5"><h2 class="mb-4 text-lg font-extrabold">${h}</h2>${body}</section>`;
-  V.innerHTML=`<h1 class="h1">${tied.length===1?tied[0]+' is the most-hit sector':tied.length===2?tied.join(' and ')+' are the most-hit sectors':'Statistics'}</h1>
-  <p class="sub">Totals across ${ys[0]}–${thisY}. Confirmed incidents and leak-site claims are counted separately; a claim and a confirmed incident about the same organization are both counted.</p>
-  ${figs([fig(conf.length.toLocaleString(),'confirmed or reported incidents',true),fig(cl.length.toLocaleString(),'leak-site claims'),fig(ty[thisY]?.c||0,`confirmed in ${thisY}${chg!==null?` (${chg>=0?'+':''}${chg}% vs ${prevY})`:''}`),busy?fig(MON[+busy[0].slice(5)-1]+' '+busy[0].slice(0,4),`busiest month (${busy[1].c+busy[1].k} items)`):'',topG?fig(groupLink(slug(topG[0]),topG[0],'underline decoration-current/40 hover:decoration-current'),`most active group (${topG[1].k} claims)`):''])}
-  ${colsHTML(ys,ty,ys,ys.map(y=>'year-'+y),{caption:'Items by year'})}
-  <div class="mt-4 grid gap-4 md:grid-cols-2 3xl:grid-cols-4">${box('Confirmed incidents by sector',hbars(sector,k=>k))}${box('Confirmed incidents by province',hbars(prov,k=>PROV[k]||k,13,k=>`<a class="lnk" href="/#province-${k}">${esc(PROV[k]||k)}</a>`)+'<p class="mt-4"><a class="lnk" href="/map/">See the map</a></p>')}${box('Leak-site claims by group',hbars(grp,k=>k,15,k=>groupLink(slug(k),k))+`<p class="mt-4"><a class="lnk" href="/groups/">All ${Object.keys(GROUPS).length} groups</a></p>`)}${box('Leak-site claims by sector',hbars(csec,k=>k))}</div>
-  <p class="mt-4 text-sm text-slate-600 dark:text-slate-400">Sector and province are as reported; incidents at national or foreign organizations have no province.</p>`;
-}
-/* FAQ */
-function faqView(){
-  const qa=[
-    ['What is this site?','An independent list of cyber incidents affecting Canadian organizations since January 2020: cyberattacks, data breaches and ransomware claims. It is not a government service, and it is not run by any of the organizations listed.'],
-    ['What is the difference between a confirmed incident and a leak-site claim?','A <b>confirmed or reported</b> incident comes from the organization\u2019s own notice, a regulator or a news report. A <b>leak-site claim</b> is a ransomware or extortion group saying it has attacked someone. Claims can be exaggerated, outdated or false.'],
-    ['What do the labels mean?','<b>Affects Canadians</b>: a foreign company\u2019s breach that reached people in Canada. <b>Update</b>: a significant development in an incident already listed. <b>Gov. notice</b>: a government statement. <b>Accidental / improper</b>: personal information was exposed without a hack, for example records sent or published by mistake, a database left open, or a list shared without permission. These are counted as confirmed.'],
-    ['Is the list complete?','No. Many incidents are never made public. Public trackers recorded few Canadian victims before 2023, so early years are under-counted and some early claim dates are approximate. Anonymized victims are left out.'],
-    ['What date is shown for an incident?','The day it was discovered or first publicly reported, which can be well after the attack itself. When the day is unknown, the list says so.'],
-    ['How do I report an incident that is missing?','Use <a class="lnk" href="/#submit">Submit a tip</a> or email us. A tip is added only if a public source confirms it.'],
-    ['Something is wrong. How do I get it corrected?',`Email ${mailLink('FAQ','Correction request')} with the organization, the date of the entry, what is wrong and, if you can, a public source showing the correct information.`],
-    ['Does listing an organization mean it did something wrong?','No. Being attacked, or named by a criminal group, does not by itself mean an organization was careless or broke the law.']];
-  V.innerHTML=`<h1 class="h1">Frequently asked questions</h1><p class="sub">How the list is put together and how to read it.</p>
-  <div class="grid items-start gap-3 lg:grid-cols-2 lg:gap-4">${qa.map(([a,b],n)=>`<details class="card group p-4 sm:px-5" ${n?'':'open'}><summary class="flex cursor-pointer list-none items-center justify-between gap-3 text-[17px] font-bold [&::-webkit-details-marker]:hidden">${a}${ic('ChevronDownIcon','transition group-open:rotate-180')}</summary><p class="mt-3 text-slate-600 dark:text-slate-400">${b}</p></details>`).join('')}</div>`;
-}
-/* Privacy */
-function privacyView(){
-  const sec=(h,b)=>`<section class="border-t border-slate-200 py-6 lg:grid lg:grid-cols-[18rem_minmax(0,1fr)] lg:gap-8 dark:border-slate-800"><h2 class="mb-2 text-xl font-extrabold tracking-tight">${h}</h2><div class="max-w-[70ch] space-y-3 text-slate-700 dark:text-slate-300">${b}</div></section>`;
-  const ul=a=>`<ul class="list-disc space-y-1 pl-5">${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
-  V.innerHTML=`<div><h1 class="h1">Privacy</h1><p class="sub">What this site collects, where it goes and your choices. Last updated December 26, 2026.</p>
-  ${sec('Reading the site','<p>You do not enter any personal information to read the list, and the site has no accounts, sign-ins or advertising.</p>')}
-  ${sec('Hosting and logs',`<p>The site is hosted on Cloudflare (Cloudflare Pages). Like any web host, Cloudflare receives technical details with every request, such as your IP address, browser type, the page requested and the time. Cloudflare uses this to deliver the site and protect it from attacks and abuse, and keeps logs as described in <a class="lnk" href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>.</p>`)}
-  ${sec('Analytics',`<p>We use Cloudflare Web Analytics to count visits and see which pages are read. It does not use cookies or local storage, and it does not track or fingerprint individual visitors by IP address or browser details. We see only totals, such as page views and the countries and referring sites they come from, never who you are.</p>`)}
-  ${sec('If you send a tip',`<p>The tip form does not store anything on this site. It opens your own email app with the tip filled in, addressed to us, and nothing is sent until you press Send there. A tip therefore reaches us as an ordinary email (see below).</p><p>Tips are used only to check and add incidents. Checking may be done with the help of an AI assistant. Your name and email address are never published in the list. Please do not send passwords, stolen data or personal details about other people.</p>`)}
-  ${sec('If you email us',`<p>Our address is a Gmail account, so your message is handled by Google under its own privacy policy. We receive your email address and whatever you write, and use them only to reply and to handle your request.</p>`)}
-  ${sec('Stored in your browser','<p>If you use the light or dark mode button, your choice is saved in your browser\u2019s local storage. Nothing else is stored, and clearing your browser data removes it.</p>')}
-  ${sec('Links to other sites','<p>Links to sources take you to other websites with their own policies.</p>')}
-  ${sec('About the incidents listed','<p>Entries are drawn from public sources and are about organizations. The site does not publish stolen data or link to download it.</p>')}
-  ${sec('Your choices',`<p>To ask what we hold from you, or to have an email you sent corrected or deleted, write to ${mailLink('Privacy page','Privacy request')}.</p>`)}</div>`;
-}
-/* Submit: the form builds an email; nothing is stored on the site. */
-function submitView(){
-  const err=i=>`<p id="${i}" class="mt-1 text-[15px] font-semibold text-red-800 empty:hidden dark:text-red-300"></p>`;
-  const lab=(f,t,s)=>`<label for="${f}" class="mt-4 mb-1 block font-bold first:mt-0">${t}${s?` <small class="font-normal text-slate-600 dark:text-slate-400">${s}</small>`:''}</label>`;
-  V.innerHTML=`<h1 class="h1">Submit a tip</h1><p class="sub">Know of a Canadian cyber incident that isn't listed? Send it in. Every tip is checked against a public source before it's added, usually within a day.</p>
-  <div class="grid items-start gap-6 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] lg:gap-8">
-  <form id="tip" class="card p-4 sm:p-6" novalidate>
-    ${lab('t-org','Organization affected','(required)')}<input class="field" id="t-org" required aria-describedby="e-org" autocomplete="off">${err('e-org')}
-    ${lab('t-date','When it happened or was announced','(approximate is fine)')}<input class="field" id="t-date" type="date">
-    ${lab('t-what','What happened','(required)')}<textarea class="field min-h-32" id="t-what" required aria-describedby="e-what"></textarea>${err('e-what')}
-    ${lab('t-url','Link to a public source','(news story, notice or leak-tracker page)')}<input class="field" id="t-url" type="url" aria-describedby="e-url" placeholder="https://">${err('e-url')}
-    <p class="mt-4 text-sm text-slate-600 dark:text-slate-400">The button opens your email app with the tip filled in, addressed to <span class="break-words">${esc(mail)}</span>. Nothing is sent until you press Send there. See the <a class="lnk" href="/#privacy">privacy page</a> for how tips are handled.</p>
-    <div class="mt-4"><button class="btn btn-pri" type="submit" id="t-send">${ic('EnvelopeIcon','!size-4')}Email this tip</button></div>
-    <div id="t-msg" role="status"></div>
-  </form>
-  <div class="space-y-6"><section><h2 class="mb-2 text-xl font-extrabold tracking-tight">What happens next</h2><ol class="list-decimal space-y-1.5 pl-5"><li>We look for a public source: an official notice, a regulator, a news report or a leak tracker.</li><li>If one confirms it, the incident is added with a link to that source.</li><li>Your name and contact details are never shown in the list.</li></ol></section>
-  <section><h2 class="mb-2 text-xl font-extrabold tracking-tight">Prefer to write it yourself?</h2><p>Email ${mailLink('Submit a tip','New tip')} directly with whatever you know.</p></section></div></div>`;
-  $('tip').addEventListener('submit',e=>{
-    e.preventDefault();
-    const v={org:$('t-org').value.trim(),date:$('t-date').value,what:$('t-what').value.trim(),url:$('t-url').value.trim()};
-    const bad=[['org',!v.org,'Enter the organization affected.'],['what',!v.what,'Describe what happened.'],['url',v.url&&!/^https?:\/\//.test(v.url),'Start the link with https://']].filter(([f,no,t])=>{$('e-'+f).textContent=no?t:'';no?$('t-'+f).setAttribute('aria-invalid','true'):$('t-'+f).removeAttribute('aria-invalid');return no});
-    if(bad.length){$('t-msg').className='';$('t-msg').textContent='';$('t-'+bad[0][0]).focus();return}
-    const body=['Organization: '+v.org,v.date&&'Date: '+v.date,'What happened: '+v.what,v.url&&'Source: '+v.url].filter(Boolean).join('\n');
-    const href=`mailto:${mail}?subject=${encodeURIComponent('[Tip form] New tip: '+v.org)}&body=${encodeURIComponent(body)}`;
-    const a=document.createElement('a');a.href=href;a.click();
-    $('t-msg').className='mt-4 rounded-lg border border-amber-300 bg-amber-300 px-3.5 py-3 text-slate-900';
-    $('t-msg').innerHTML=`Your email app should open with the tip ready. Press Send there to submit it. If nothing opened, <a class="font-bold underline" href="${esc(href)}">open the email again</a> or write to ${esc(mail)}.`;
-  });
-}
-/* Leak groups: the list at /groups/, and one page per group at /groups/<slug>/ */
-const NOTE='A claim is a group saying it attacked an organization. Claims can be exaggerated, outdated or false, and are not confirmed breaches.';
-const fmtFull=i=>i.approx?mname(i.date.slice(0,7)):`${fmtDay(i.date)}, ${i.date.slice(0,4)}`;
-function groupsView(){
-  let term='';try{term=decodeURIComponent(location.hash.slice(1))}catch(e){}
-  if(GROUPS[term])return groupView(GROUPS[term]);
-  const by={};ALL.filter(isCl).forEach(c=>(by[slug(c.group||'')]??=[]).push(c));
-  const rows=Object.keys(GROUPS).map(s=>({s,name:GROUPS[s],n:by[s].length,last:by[s].reduce((a,c)=>c.date>a.date?c:a)})).sort((a,b)=>b.n-a.n||a.name.localeCompare(b.name));
-  V.innerHTML=`<h1 class="h1">Leak groups</h1><p class="sub">Ransomware and extortion groups that have named Canadian organizations on their leak sites since 2020. ${NOTE}</p>
-  <div class="relative max-w-md" role="search">${ic('MagnifyingGlassIcon','mute pointer-events-none absolute top-1/2 left-3 -translate-y-1/2')}<label for="gq" class="sr-only">Search groups</label><input id="gq" type="search" class="field !py-2 !pl-10" value="${esc(term)}" placeholder="Search groups" autocomplete="off"></div>
-  <p id="gcount" role="status" class="mute my-3 text-sm"></p><div id="glist"></div>`;
-  const draw=()=>{
-    const t=$('gq').value.trim().toLowerCase(),l=rows.filter(r=>r.name.toLowerCase().includes(t)||r.s.includes(t));
-    $('gcount').textContent=l.length===rows.length?`${rows.length} groups`:`${l.length} of ${rows.length} groups match`;
-    $('glist').innerHTML=l.length?`<ul role="list" class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 3xl:grid-cols-4">${l.map(r=>`<li><a class="card block h-full p-4 transition hover:border-slate-500 dark:hover:border-amber-300" href="${groupHref(r.s)}"><b class="block text-lg font-extrabold break-words">${esc(r.name)}</b><span class="mute block text-sm">${r.n} ${r.n===1?'claim':'claims'}, latest ${fmtFull(r.last)}</span></a></li>`).join('')}</ul>`:'<p class="empty">No group matches.</p>';
-  };
-  $('gq').addEventListener('input',draw);draw();
-}
-function groupView(name){
-  current=slug(name);
-  const claims=ALL.filter(i=>isCl(i)&&slug(i.group||'')===current);
-  const named=ALL.filter(i=>!isCl(i)&&[...mentions(i.title),...mentions(i.summary)].some(m=>m.slug===current));
-  const back=`<nav class="mt-5" aria-label="Leak groups">${`<a class="btn" href="/groups/">${ic('ArrowLeftIcon','!size-4')}All groups</a>`}</nav><h1 class="h1 break-words">${esc(name)}</h1>`;
-  if(!claims.length){V.innerHTML=back+'<p class="empty">No claims are listed for this group.</p>';return}
-  const list=[...claims,...named],dated=claims.slice().sort((a,b)=>a.date.localeCompare(b.date)),g=byMonth(list);
-  const y0=+list.reduce((a,i)=>i.date<a?i.date:a,'9999').slice(0,4),ys=years().filter(y=>+y>=y0);
-  const sec=tally(claims,c=>c.sector||'Unknown');
-  if($('profile')){ /* The written profile is already in the page (tools/profile.mjs); add what comes from incidents.json. */
-    const box=(h,b)=>`<section class="card p-4 sm:p-5"><h3 class="mb-4 text-[15px] font-bold">${h}</h3>${b}</section>`;
-    const c=$('ca-charts');if(c)c.innerHTML=`<p class="mt-2 max-w-[72ch]">From this site\u2019s own list. ${NOTE}</p><div class="mt-5 grid gap-4 lg:grid-cols-[14rem_minmax(0,1fr)_minmax(0,1fr)]"><dl class="grid grid-cols-2 content-start gap-4 lg:grid-cols-1"><div><dd class="text-6xl leading-none font-extrabold tracking-tight">${claims.length}</dd><dt class="mute mt-1">leak-site claims since ${dated[0].date.slice(0,4)}</dt></div>${named.length?`<div><dd class="text-6xl leading-none font-extrabold tracking-tight">${named.length}</dd><dt class="mute mt-1">reported incidents that mention it</dt></div>`:''}</dl>${colsHTML(ys,tally(list,i=>i.date.slice(0,4)),ys,ys.map(y=>'year-'+y),{caption:'Items by year'})}${box('Claims by sector',hbars(sec,k=>k,7))}</div>`;
-    const ks=Object.keys(g).sort().reverse(),ml=a=>a.map(k=>mhead(k,mname(k)).replace(/h2/g,'h3')+daysHTML(g[k],4)).join('');
-    $('ca-list').innerHTML=`<p class="mute mt-2 max-w-[72ch]">${NOTE} Reported incidents that mention the group are included.</p>${ml(ks.slice(0,3))}${ks.length>3?`<details class="mt-4"><summary class="btn">Show earlier months, back to ${mname(ks[ks.length-1])}</summary>${ml(ks.slice(3))}</details>`:''}`;
-    return}
-  V.innerHTML=`${back}<p class="sub">Canadian organizations this group says it attacked, as logged by public trackers. ${NOTE}</p>
-  ${split(`${figs([fig(claims.length,claims.length===1?'leak-site claim':'leak-site claims',true),named.length?fig(named.length,named.length===1?'reported incident naming it':'reported incidents naming it'):'',fig(`<span class="text-xl sm:text-2xl">${fmtFull(dated[0])}</span>`,'first claim listed'),fig(`<span class="text-xl sm:text-2xl">${fmtFull(dated[dated.length-1])}</span>`,'latest claim listed')],true)}
-  ${colsHTML(ys,tally(list,i=>i.date.slice(0,4)),ys,ys.map(y=>'year-'+y),{caption:'Items by year'})}
-  <section class="card mt-4 p-4 sm:p-5"><h2 class="mb-4 text-lg font-extrabold">Claims by sector</h2>${hbars(sec,k=>k)}</section>`,
-  Object.keys(g).sort().reverse().map(k=>mhead(k,mname(k))+daysHTML(g[k])).join(''))}`;
-}
-/* Router */
-const SITE='Canadian cyber incidents',HOME_TITLE='Canadian cyber incidents: data breaches and ransomware'; // HOME_TITLE: keep the same as <title> in index.html
-const STATIC={faq:faqView,privacy:privacyView};
-let first=true;
-function route(){
-  current='';
-  if(PAGE==='404'||PAGE==='map')return; // its text is already in the page
-  if(PAGE){if(!D)return;PAGE==='group'?groupView(GROUP):groupsView();return shownView()}
-  const h=location.hash.slice(1)||'river';
-  ['river','years','map','stats','submit'].forEach(n=>$('n-'+n).removeAttribute('aria-current'));
-  const nav=h.startsWith('year')?'years':h.startsWith('month')?'years':h.startsWith('province')?'map':h;
-  $('n-'+nav)?.setAttribute('aria-current','page');
-  shown=3;
-  if(STATIC[h])STATIC[h]();
-  else if(!D)return;
-  else if(h==='years')yearsView();
-  else if(/^year-\d{4}$/.test(h))yearView(h.slice(5));
-  else if(/^month-\d{4}-\d{2}$/.test(h))monthView(h.slice(6));
-  else if(/^province-[A-Z]{2}$/.test(h)&&PROV[h.slice(9)])provinceView(h.slice(9));
-  else if(h==='stats')statsView();
-  else if(h==='submit')submitView();
-  else river();
-  shownView();
-}
-function shownView(){
-  /* Tell screen readers and the tab bar that the view changed. */
-  const h1=V.querySelector('h1');
-  document.title=h1.textContent===SITE?HOME_TITLE:h1.textContent+' | '+SITE;
-  if(PAGE==='group'&&location.hash)$(location.hash.slice(1))?.scrollIntoView();else scrollTo(0,0);
-  if(!first){h1.tabIndex=-1;h1.focus({preventScroll:true})}
-  first=false;
-}
-const toMain=()=>{V.focus({preventScroll:true});V.scrollIntoView()};
-$('skip').addEventListener('click',e=>{e.preventDefault();toMain()});
+mapTip();
+
+/* The time of the last update, on wide screens where the header shows it. The home page already has it. */
+if($('head-upd').dataset.live&&matchMedia('(min-width:64rem)').matches)fetch('/updated.json',{cache:'no-cache'}).then(r=>r.json()).then(u=>{$('head-upd').textContent=u.text}).catch(()=>{});
+$('skip').addEventListener('click',e=>{e.preventDefault();$('view').focus({preventScroll:true});$('view').scrollIntoView()});
 $('top').addEventListener('click',()=>{scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});document.querySelector('header a').focus({preventScroll:true})});
 $('cyear').textContent=Math.max(2026,new Date().getFullYear());
-addEventListener('hashchange',()=>{if(!(PAGE==='group'&&$('profile')))route()});
-setContact();
-if(PAGE==='map')mapTip();
-const isStatic=()=>!PAGE&&STATIC[location.hash.slice(1)];
-if(isStatic())route();
-Promise.all([
-  fetch('/incidents.json',{cache:'no-cache'}).then(r=>r.json()),
-  fetch('/groups/pages.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>[])
-]).then(([d,pages])=>{
-  D=d;ALL=[...d.incidents,...d.claims];HAS=new Set(pages);setGroups();mail=d.contact_email||CONTACT_DEFAULT;setContact();$('note').textContent=d.coverage_note||'';const u=stamp(d);$('head-upd').textContent='Last updated: '+u.day+(u.time?' at '+u.time:'');
-  if(isStatic()&&!first){STATIC[location.hash.slice(1)]();return}
-  route();
-}).catch(()=>{if(!isStatic()&&PAGE!=='404'&&PAGE!=='map')V.innerHTML='<p class="empty">Could not load the incident list.</p>'});
-}

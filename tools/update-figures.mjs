@@ -7,7 +7,7 @@ import {readFileSync,writeFileSync,existsSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {join,dirname} from 'node:path';
 const root=join(dirname(fileURLToPath(import.meta.url)),'..'),out=join(root,'profiles','figures.json');
-/* Keep the same as slug() in assets/app.js. */
+/* Keep the same as slug() in assets/views.js. */
 const slug=g=>g.normalize('NFKD').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const today=new Date().toLocaleDateString('en-CA',{timeZone:'America/Toronto'});
 const file=process.argv[2];if(!file)throw Error('Give the path of the saved group list.');
