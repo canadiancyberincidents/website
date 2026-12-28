@@ -1,0 +1,153 @@
+{
+ "group": "Wasp",
+ "reviewed": "2026-12-28",
+ "level": "Very little known",
+ "thin": true,
+ "kind": "New extortion group",
+ "lede": "Wasp appeared in the last week of December 2026 and says it steals data and locks systems.[[zataz]] There is not enough public information to say who is behind it, where it is based or whether it carried out the attacks it claims.",
+ "facts": [
+  [
+   "First seen",
+   "December 24, 2026[[zataz]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not known"
+  ],
+  [
+   "Most-hit sector",
+   "Government, about a third of listings[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "part",
+   "It says it sets ransoms by what a victim can pay, but no amount has been published[[zataz]][[breach]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Is it really a new group?",
+   "New name, unclear origin",
+   "ZATAZ found that the code of its leak site reuses that of a known ransomware group that no longer exists, which it does not name. It adds that this alone does not show a link between the two.[[zataz]]",
+   2
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location.",
+   0
+  ],
+  [
+   "What does it want?",
+   "Money, by its own account",
+   "The group says it works out what a victim can pay from its revenue, expenses and financial documents. It threatens to publish files in stages and to contact clients and partners.[[zataz]]",
+   2
+  ],
+  [
+   "Does it lock systems?",
+   "It says so, but nothing shows it",
+   "The group claims to encrypt systems as well as steal data.[[zataz]] Its listings do not say whether systems were encrypted, and no samples of stolen data were published.[[breach]]",
+   2
+  ],
+  [
+   "Does it work with partners?",
+   "It says it does not",
+   "The group says it uses no affiliates or go-betweens, and that its negotiators take part in the attacks themselves.[[zataz]] We found nothing that confirms this.",
+   2
+  ],
+  [
+   "Who does it go after?",
+   "Public bodies and health care lead so far",
+   "Of the first 20 listings, seven were in government and five in health care. Eleven were in the United States and two in Canada.[[rlive]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Whether the Canadian claims are real.</b> The listings do not say how much data was taken, what kind or how the attackers got in.[[breach]] Ransomware.live says its listings are claims it has not verified.[[site]]",
+  "<b>Whether it was behind the attack on Lausanne.</b> The Swiss city, which Wasp listed, confirmed that it detected a cyberattack on December 27, 2026. It did not name Wasp or confirm that data was stolen.[[breach]]",
+  "<b>How it gets in.</b> The threat-tracking firm Mallory says no way in, vulnerable product or setting has been made public.[[mallory]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "zataz": [
+   "ZATAZ",
+   "Wasp : un nouveau groupe de rançonneurs entre en scène (in French)",
+   "December 28, 2026",
+   "News report",
+   "https://www.zataz.com/wasp-un-nouveau-groupe-de-ranconneurs-entre-en-scene/"
+  ],
+  "breach": [
+   "BreachNews",
+   "Wasp Lists 17 Alleged Victims as Lausanne Confirms Cyberattack",
+   "December 28, 2026",
+   "News report",
+   "https://breachnews.com/ransomware/wasp-ransomware-17-victims-lausanne-fronius/"
+  ],
+  "mallory": [
+   "Mallory",
+   "WASP Claims 17 Victims as Lausanne Confirms a Cyberattack Without Attribution",
+   "December 28, 2026",
+   "Security vendor summary",
+   "https://mallory.ai/stories/01a2bd9d-870d-7d92-b7b9-e1eb1af60ced"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Wasp: statistics",
+   "Checked December 28, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/Wasp"
+  ],
+  "site": [
+   "Ransomware.live",
+   "Listing for City of Waterloo",
+   "Checked December 28, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/Q2l0eSBvZiBXYXRlcmxvb0BXYXNw"
+  ]
+ }
+}
