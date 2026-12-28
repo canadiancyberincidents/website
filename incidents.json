@@ -1069,7 +1069,9 @@
      "url": "https://lcbo.com/content/dbwl/en/basepage/home/updates/update-on-unavailability-of-lcbo-websites.html"
     }
    ],
-   "facts": {}
+   "facts": {
+    "unread": true
+   }
   },
   {
    "date": "2026-12-09",
@@ -1217,7 +1219,9 @@
      "url": "https://www.dbdigest.com/2026/11/data-breaches-digest-week-49-2026.html"
     }
    ],
-   "facts": {}
+   "facts": {
+    "unread": true
+   }
   },
   {
    "date": "2026-12-04",
@@ -1237,7 +1241,9 @@
      "url": "https://www.latribune.ca/actualites/actualites-locales/sherbrooke/2026/12/07/luniversite-de-sherbrooke-visee-par-une-cyberattaque-276VUTACMND7BFVEOBGS4SLQDQ/"
     }
    ],
-   "facts": {}
+   "facts": {
+    "unread": true
+   }
   },
   {
    "date": "2026-12-03",
@@ -2698,7 +2704,9 @@
      "url": "https://www.delta-optimist.com/local-news/delta-school-district-reports-website-cyber-attack-12721085"
     }
    ],
-   "facts": {}
+   "facts": {
+    "unread": true
+   }
   },
   {
    "date": "2026-08-06",
@@ -3193,7 +3201,9 @@
      "url": "https://www.winnipegfreepress.com/breakingnews/2026/04/28/rm-of-gimli-hit-by-cyber-attack"
     }
    ],
-   "facts": {}
+   "facts": {
+    "unread": true
+   }
   },
   {
    "date": "2026-04-22",
@@ -3746,7 +3756,9 @@
      "url": "https://www.cbc.ca/news/canada/ottawa/unigym-gatineau-possible-data-breach-9.6950792"
     }
    ],
-   "facts": {}
+   "facts": {
+    "unread": true
+   }
   },
   {
    "date": "2026-01-14",

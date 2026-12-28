@@ -51,9 +51,9 @@ export const INCIDENT_COLS=(v,SITE)=>[
   ['status',i=>i.status,'confirmed, affects (foreign company, Canadians affected), accidental, update or notice.'],
   ['counted',i=>v.counts(i)?'yes':'no','Whether the entry adds to our totals. Updates, notices and further reports do not.'],
   ['incident_page',i=>SITE+v.incidentUrl(v.mainOf(i)),'Address of the incident’s page. Entries about the same incident share it.'],
-  ['people_affected',i=>i.facts?i.facts.people||'not reported':'','How many people, as reported. Empty for entries we have not reviewed yet.'],
-  ['data_exposed',i=>i.facts?v.dataText(i.facts).join('; ')||'not reported':'','Kinds of information that were or may have been exposed.'],
-  ['how',i=>i.facts?v.ATTACK[i.facts.attack]||'not reported':'','How it happened, as reported.'],
+  ['people_affected',i=>v.hasFacts(i)?i.facts.people||'not reported':'','How many people, as reported. Empty for entries we have not reviewed yet.'],
+  ['data_exposed',i=>v.hasFacts(i)?v.dataText(i.facts).join('; ')||'not reported':'','Kinds of information that were or may have been exposed.'],
+  ['how',i=>v.hasFacts(i)?v.ATTACK[i.facts.attack]||'not reported':'','How it happened, as reported.'],
   ['sources',i=>i.sources.map(s=>s.url).join(' '),'Links to the sources, separated by spaces.']
 ];
 export const CLAIM_COLS=(v,SITE)=>[
@@ -78,10 +78,10 @@ export function dataPage(data,v,SITE){
 <li><b>Count incidents, not rows.</b> Updates and further reports have their own rows. Keep only the rows where “counted” is “yes”, and you get our totals.</li>
 <li><b>Keep claims apart from incidents.</b> A claim is what a criminal group says. It can be exaggerated, outdated or false. Please don’t describe the organizations in it as breached.</li>
 <li><b>Be careful with trends.</b> Many incidents are never made public. This list was started in December 2026, and coverage of earlier years is thinner.</li>
-<li><b>Three columns are still being filled in.</b> People affected, data exposed and how it happened have been reviewed for 2026 so far. An empty cell means not reviewed; “not reported” means the sources don’t say.</li>
+<li><b>Three columns are still being filled in.</b> People affected, data exposed and how it happened have been reviewed for ${n(v.reviewed().length)} of ${n(data.incidents.filter(v.counts).length)} incidents so far, newest first. An empty cell means not reviewed, or that we could not open the sources; “not reported” means the sources don’t say.</li>
 <li><b>Entries can change.</b> We correct mistakes, so note the date you downloaded the file. If you find an error, please <a class="lnk" href="/corrections/">tell us</a>.</li></ul>
 <h2 class="h2">How to credit it</h2><p>Canadian cyber incidents, canadiancyberincidents.com, data updated ${day}.</p>
-<p class="mt-3">You are welcome to quote figures and link to pages with that credit. We have not yet chosen a licence for the data itself, so please <a class="lnk" href="${xml(v.mailHref('Data page','Reusing the data'))}">write to us</a> before republishing the whole list. The site’s code has its own licence, GPL-3.0. Linked articles belong to their publishers.</p></section>
+<p class="mt-3">You are welcome to quote figures and link to pages with that credit. The data and the rest of the site are licensed under the <a class="lnk" href="https://github.com/canadiancyberincidents/website/blob/main/LICENSE">GNU General Public License, version 3</a>. You can use, change and share them. If you share a copy or a changed version, it must stay under the same licence. Linked articles belong to their publishers. Questions? <a class="lnk" href="${xml(v.mailHref('Data page','Reusing the data'))}">Write to us</a>.</p></section>
 ${table('cols-i','Columns in the incidents file',INCIDENT_COLS(v,SITE))}
 ${table('cols-c','Columns in the claims file',CLAIM_COLS(v,SITE))}`;
 }

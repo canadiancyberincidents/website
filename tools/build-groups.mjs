@@ -34,7 +34,7 @@ const homeData=desc=>{
   return ld({'@graph':[
     {'@type':'Organization',...org,name:HOME,url:SITE+'/',logo:SITE+'/apple-touch-icon.png',email:data.contact_email},
     {'@type':'WebSite','@id':SITE+'/#website',name:HOME,url:SITE+'/',inLanguage:'en-CA',publisher:org},
-    {'@type':'Dataset','@id':SITE+'/#dataset',name:'Canadian cyber incidents since 2020',url:SITE+'/',creator:org,isAccessibleForFree:true,inLanguage:'en-CA',
+    {'@type':'Dataset','@id':SITE+'/#dataset',name:'Canadian cyber incidents since 2020',url:SITE+'/',creator:org,license:'https://www.gnu.org/licenses/gpl-3.0.html',isAccessibleForFree:true,inLanguage:'en-CA',
       description:desc+' Leak-site claims are listed separately from confirmed or reported incidents and are not confirmed breaches.',
       temporalCoverage:'2020-01-01/..',spatialCoverage:{'@type':'Place',name:'Canada'},dateModified:data.last_added||data.updated,
       keywords:['cyberattack','data breach','ransomware','Canada'],

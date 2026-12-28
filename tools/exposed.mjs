@@ -48,9 +48,9 @@ const steps=a=>`<ol class="max-w-[72ch] list-decimal space-y-2.5 pl-5">${a.map((
 const card=(h,b)=>`<section class="card p-4 sm:p-6"><h2 class="mb-3 text-xl font-extrabold tracking-tight">${h}</h2>${b}</section>`;
 
 export function exposedPages(data,v){
-  const mains=data.incidents.filter(i=>v.counts(i)),done=mains.filter(i=>i.facts),from=done.reduce((a,i)=>i.date<a?i.date:a,'9999').slice(0,4);
+  const mains=data.incidents.filter(i=>v.counts(i)),done=v.reviewed();
   const by=c=>done.filter(i=>i.facts.data?.includes(c)),n=x=>`${x} ${x===1?'incident':'incidents'}`;
-  const scope=`We have reviewed ${from==='2026'?'incidents from 2026':`incidents since ${from}`} so far. Where the sources don’t say what was exposed, an incident is not on these pages.`;
+  const scope=`We have reviewed ${done.length} of ${mains.length} incidents so far, newest first. Where the sources don’t say what was exposed, an incident is not on these pages.`;
   const fine=`<p class="mute mt-8 max-w-[80ch] text-sm">This is general information, not legal or financial advice. Steps without a source beside them are our own suggestions. We last read the official pages on ${READ}; if they now say something different, follow them.</p>`;
   const hub={path:'/exposed/',title:'What to do if your data was exposed in a breach',desc:'Steps to take in Canada if your SIN, ID, bank details, card, health information or password was exposed, with the incidents involved.',crumbs:[['If your data was exposed','/exposed/']],
     html:`<h1 class="h1">If your data was exposed</h1><p class="sub">Start with what the organization told you: its notice should say what was involved and what it offers, such as free credit monitoring. Then pick each type of information that applies to you.</p>
