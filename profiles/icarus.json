@@ -1,0 +1,232 @@
+{
+ "group": "Icarus",
+ "reviewed": "2026-12-27",
+ "level": "New, partly documented",
+ "kind": "Data theft and extortion group",
+ "lede": "Icarus appeared in spring 2026.[[zf]] It is known mainly for one case: a breach at Vancouver software company Klue in June 2026 that exposed Salesforce data belonging to Klue’s customers.[[klue]][[bleep]]",
+ "facts": [
+  [
+   "First seen",
+   "Late April or early May 2026[[zf]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known[[zf]]"
+  ],
+  [
+   "Common ways in",
+   "Stolen access tokens and old logins that connect one online service to another[[zf]]"
+  ],
+  [
+   "Status",
+   "No new listing since June 2026 on one tracker[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "ZeroFox judges it to be after money, with no political aims[[zf]]"
+  ]
+ ],
+ "statep": [
+  "No source we read discusses a link to any state. This is a gap in what is published, not proof that there is none."
+ ],
+ "findings": [
+  [
+   "What did it do at Klue?",
+   "It used Klue’s connections to reach customers’ data",
+   "Klue says an old login for an integration service was compromised. Access tokens were then used to take data from customers’ connected systems.[[klue]]",
+   3
+  ],
+  [
+   "How do we know it was Icarus?",
+   "It said so, and victims’ evidence agrees",
+   "It claimed the attack on its leak site. Security company Huntress, itself a victim, matched contact details in the extortion emails.[[bleep]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Not confirmed",
+   "ZeroFox lists ransomware use as unconfirmed.[[zf]]",
+   3
+  ],
+  [
+   "Is it part of a larger group?",
+   "Possibly, on thin evidence",
+   "ZeroFox saw a circumstantial link to Scattered Lapsus$ Hunters. Icarus has not claimed one.[[zf]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "A rival criminal group said its operator is a teenager in the UK. That could not be verified.[[tnw]]",
+   1
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Which outside services can read our Salesforce or other customer data?",
+   "Klue’s customers lost data through a connected app, not through a flaw in their own systems.[[klue]][[dark]]"
+  ],
+  [
+   "Can we quickly cut off a vendor’s access and replace its tokens?",
+   "LastPass suspended Klue’s access and replaced exposed tokens.[[dark]]"
+  ],
+  [
+   "Do old integration logins still work after we stop using them?",
+   "Klue says the attacker got in with an older login tied to an integration service.[[klue]]"
+  ]
+ ],
+ "technote": "We matched these MITRE ATT&CK technique numbers to the methods reported in the Klue case. It is a single case, so other attacks may differ.",
+ "tech": [
+  [
+   "Getting in",
+   "T1078",
+   "Valid Accounts",
+   "An old login for an integration service.[[klue]]"
+  ],
+  [
+   "Getting in",
+   "T1199",
+   "Trusted Relationship",
+   "Klue’s connections used to reach its customers.[[klue]]"
+  ],
+  [
+   "Taking control",
+   "T1550.001",
+   "Application Access Token",
+   "Tokens used to open customers’ connected systems.[[klue]]"
+  ],
+  [
+   "Stealing data",
+   "T1213",
+   "Data from Information Repositories",
+   "Records taken from customers’ Salesforce accounts.[[dark]]"
+  ]
+ ],
+ "events": [
+  [
+   "Spring 2026",
+   "ZeroFox first sees its leak site.[[zf]]"
+  ],
+  [
+   "June 12, 2026",
+   "Klue detects the break-in.[[klue]]"
+  ],
+  [
+   "June 17, 2026",
+   "Salesforce disables Klue’s app.[[dark]]"
+  ],
+  [
+   "June 19, 2026",
+   "Icarus’s public claim is reported.[[bleep]]"
+  ],
+  [
+   "Late June 2026",
+   "Klue says Icarus is deleting the data. A second group, which says it obtained the data from Icarus, starts making its own demands.[[tnw]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Klue, British Columbia",
+   "June 2026",
+   "Confirmed. Data taken from connected customer systems. Klue saw no evidence that content stored in its own platform was affected.[[klue]]",
+   "Icarus claimed it.[[bleep]] Klue’s public notice does not name the attacker.[[klue]]"
+  ],
+  [
+   "Klue customers, including LastPass and Huntress",
+   "June 2026",
+   "Confirmed. About two dozen companies had said by June 26 that their Salesforce data was reached.[[sweek]]",
+   "Icarus posted several of them on its leak site.[[sweek]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether Klue paid.</b> The company did not answer that question. The second group claims it did, which is unverified.[[tnw]]",
+  "<b>How many customers were affected.</b> The second group claims 195.[[tnw]] About two dozen had confirmed by late June.[[sweek]]",
+  "<b>Where the data is now.</b> Icarus believes the second group has only samples.[[tnw]] A criminal’s promise to delete data cannot be checked.",
+  "<b>Whether it is still active.</b> One tracker shows nothing new since June 2026.[[rlive]] Groups can return or change names."
+ ],
+ "sources": {
+  "klue": [
+   "Klue",
+   "An update on recent Klue security incident",
+   "June 18, 2026",
+   "Victim’s notice",
+   "https://klue.com/blog/an-update-on-recent-klue-security-incident"
+  ],
+  "zf": [
+   "ZeroFox",
+   "ZeroFox Intelligence Profile: Icarus",
+   "June 26, 2026",
+   "Research firm",
+   "https://www.zerofox.com/intelligence/zerofox-intelligence-profile-icarus/"
+  ],
+  "bleep": [
+   "BleepingComputer",
+   "Klue OAuth breach victim list grows as Icarus hackers claim attack",
+   "June 19, 2026",
+   "News report",
+   "https://bleepingcomputer.com/news/security/klue-oauth-breach-victim-list-grows-as-icarus-hackers-claim-attack"
+  ],
+  "dark": [
+   "Dark Reading",
+   "Scope of Salesforce Attacks Expands as Icarus Leaks Data",
+   "June 23, 2026",
+   "News report",
+   "https://darkreading.com/cyberattacks-data-breaches/scope-salesforce-attacks-expands-icarus-leaks-data"
+  ],
+  "sweek": [
+   "SecurityWeek",
+   "More Klue Breach Victims Identified as Hackers Get Hacked",
+   "June 26, 2026",
+   "News report",
+   "https://www.securityweek.com/more-klue-breach-victims-identified-as-hackers-get-hacked/amp/"
+  ],
+  "tnw": [
+   "The Next Web, citing TechCrunch",
+   "Klue says the hackers who stole its customer data are deleting it, but now a second group is making threats",
+   "June 25, 2026",
+   "News report",
+   "https://thenextweb.com/news/klue-breach-icarus-deleting-data-second-hacker-group-extortion"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Icarus: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/Icarus"
+  ]
+ }
+}

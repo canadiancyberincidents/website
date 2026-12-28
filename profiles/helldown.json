@@ -1,0 +1,250 @@
+{
+ "group": "Helldown",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Short-lived ransomware group tied to firewall break-ins",
+ "lede": "A ransomware group active for a few months in 2024. Germany’s cyber security agency says researchers believe most of its attacks went through Zyxel firewalls.[[bsi]]",
+ "facts": [
+  [
+   "First seen",
+   "August 2024[[bsi]]"
+  ],
+  [
+   "Also called",
+   "No other names confirmed"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Zyxel firewalls[[truesec]][[bsi]]"
+  ],
+  [
+   "Status",
+   "No new listings since November 2024[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Encrypts data and threatens to publish what it stole[[bsi]]"
+  ]
+ ],
+ "statep": [
+  "None of the research we read names a country or government behind Helldown. This is a gap in what has been published, not proof that there is no link."
+ ],
+ "findings": [
+  [
+   "How does it get in?",
+   "Mostly through Zyxel firewalls",
+   "Truesec found this in most of the cases it handled.[[truesec]] Sekoia says at least eight listed victims used Zyxel firewalls for remote access when they were breached.[[sekoia]] Germany’s cyber security agency reports the same belief among researchers.[[bsi]]",
+   4
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location.",
+   0
+  ],
+  [
+   "Is it an older group under a new name?",
+   "Not confirmed",
+   "Its Windows ransomware is built on leaked LockBit code and behaves like two earlier strains, DarkRace and DoNex.[[thn]] Sekoia could not confirm a link.[[sekoia]]",
+   3
+  ],
+  [
+   "How much does it take?",
+   "Often tens of gigabytes",
+   "Sekoia put the average at about 70 GB per victim, leaving out extreme cases, mostly PDFs and scanned documents.[[sekoia]] These figures rest on the group’s own site.",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Mostly small and mid-sized businesses",
+   "Most listed victims were in the United States, with others mainly in Europe.[[sekoia]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Do we use a Zyxel firewall, and is it on version 5.39 or later?",
+   "Zyxel says 5.39 and later are immune to the reported exploitation.[[zyxel]] The Canadian Centre for Cyber Security also urged users to update.[[cccs]]"
+  ],
+  [
+   "Did we change the administrator passwords after updating?",
+   "Germany’s CERT-Bund reported break-ins at organizations that had updated but not changed passwords.[[secweek]]"
+  ],
+  [
+   "Are there firewall accounts we do not recognize?",
+   "Truesec found accounts the attackers had created on firewalls.[[truesec]]"
+  ],
+  [
+   "Could someone who controls the firewall also reach our backups?",
+   "SEC Consult saw attackers move from the firewall to Veeam backups.[[sec]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers. Most are listed in Truesec’s report on cases from October 2024. We matched the first row and the last to what the reports describe.",
+ "tech": [
+  [
+   "Getting in",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Zyxel firewalls, probably through a flaw later numbered CVE-2024-11667.[[sekoia]]"
+  ],
+  [
+   "Getting in",
+   "T1078.003",
+   "Local Accounts",
+   "Accounts created on the firewall.[[truesec]]"
+  ],
+  [
+   "Taking control",
+   "T1003",
+   "OS Credential Dumping",
+   "Mimikatz used to collect network passwords.[[truesec]]"
+  ],
+  [
+   "Taking control",
+   "T1021.001",
+   "Remote Desktop Protocol",
+   "Moved around with Windows remote desktop.[[truesec]]"
+  ],
+  [
+   "Taking control",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Switched off security software.[[truesec]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Encrypted selected machines.[[truesec]] A Linux version aimed at VMware servers looked unfinished.[[sekoia]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Deletes shadow copies, which Windows keeps for recovery.[[sekoia]]"
+  ]
+ ],
+ "events": [
+  [
+   "August 2024",
+   "First incidents seen.[[bsi]] Helldown publishes data it says came from Zyxel.[[sec]]"
+  ],
+  [
+   "October 2024",
+   "A larger wave of attacks.[[bsi]]"
+  ],
+  [
+   "November 2024",
+   "Researchers and Germany’s cyber security agency publish warnings.[[truesec]][[sekoia]][[bsi]] The last listing is recorded.[[rlive]]"
+  ],
+  [
+   "December 2024",
+   "The United States adds the Zyxel flaw to its list of flaws known to be used in attacks.[[secweek]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Exactly which flaw was used.</b> Sekoia points to CVE-2024-11667 as likely.[[sekoia]] SecurityWeek’s account ties the reported attacks to another flaw, CVE-2024-42057.[[secweek]] Germany’s agency said at the time it was unclear.[[bsi]]",
+  "<b>Whether updating was enough.</b> SEC Consult saw successful attacks on firewalls already running 5.39.[[sec]] Zyxel says that version is safe,[[zyxel]] and unchanged passwords may explain some cases.[[secweek]]",
+  "<b>Whether Zyxel itself was breached.</b> Its European arm is on the group’s list.[[sekoia]] We found no statement from the company confirming it.",
+  "<b>Canadian claim.</b> We found no public statement confirming an attack from the Canadian organization on this site’s list. Treat the listing as a claim."
+ ],
+ "sources": {
+  "bsi": [
+   "German Federal Office for Information Security (BSI)",
+   "Zyxel Firewalls zur Verbreitung von Ransomware missbraucht (in German)",
+   "November 22, 2024",
+   "Government",
+   "https://allianz-fuer-cybersicherheit.de/SharedDocs/Cybersicherheitswarnungen/DE/2024/2024-290907-1032.pdf"
+  ],
+  "truesec": [
+   "Truesec",
+   "Helldown Ransomware Group",
+   "November 7, 2024",
+   "Research firm",
+   "https://truesec.com/hub/blog/helldown-ransomware-group"
+  ],
+  "sekoia": [
+   "Sekoia",
+   "Helldown Ransomware: an overview of this emerging threat",
+   "November 19, 2024",
+   "Research firm",
+   "https://www.sekoia.com/blog/helldown-ransomware-an-overview-of-this-emerging-threat"
+  ],
+  "sec": [
+   "SEC Consult",
+   "Ransomgroup Helldown: Attacks on Zyxel Devices",
+   "November 21, 2024",
+   "Research firm",
+   "https://sec-consult.com/blog/detail/ransomgroup-helldown-attacks-on-zyxel-devices/"
+  ],
+  "thn": [
+   "The Hacker News",
+   "New ‘Helldown’ Ransomware Variant Expands Attacks to VMware and Linux Systems",
+   "November 19, 2024",
+   "News report",
+   "https://thehackernews.com/2024/11/new-helldown-ransomware-expands-attacks.html"
+  ],
+  "zyxel": [
+   "Zyxel",
+   "Security advisory: protecting against recent firewall threats",
+   "November 27, 2024",
+   "Vendor advisory",
+   "https://www.zyxel.com/us/en-us/support/security-advisories/zyxel-security-advisory-protecting-against-recent-firewall-threats-11-27-2024"
+  ],
+  "cccs": [
+   "Canadian Centre for Cyber Security",
+   "Zyxel security advisory (AV24-689)",
+   "December 2, 2024",
+   "Government",
+   "https://cyber.gc.ca/en/alerts-advisories/zyxel-security-advisory-av24-689"
+  ],
+  "secweek": [
+   "SecurityWeek",
+   "CISA Warns of Zyxel Firewall Vulnerability Exploited in Attacks",
+   "December 4, 2024",
+   "News report",
+   "https://www.securityweek.com/cisa-warns-of-zyxel-firewall-vulnerability-exploited-in-attacks/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Helldown leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/helldown"
+  ]
+ }
+}

@@ -1,0 +1,232 @@
+{
+ "group": "Obscura",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Ransomware group with a flaw that destroys large files",
+ "lede": "A ransomware group found by the security firm Huntress in August 2025.[[huntress]] It steals data and locks systems.[[comp]] A flaw in the version studied in 2025 means files over 1 GB cannot be recovered, even by the attackers.[[coveware]]",
+ "facts": [
+  [
+   "First seen",
+   "August 29, 2025[[huntress]]"
+  ],
+  [
+   "Named after",
+   "Its ransom note[[huntress]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not known; Huntress could not tell[[huntress]]"
+  ],
+  [
+   "Status",
+   "No listings since January 2026[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It demands payment to restore systems and withhold stolen data[[comp]]"
+  ]
+ ],
+ "statep": [
+  "Huntress did not say who is behind Obscura,[[huntress]] and we found no report tying it to a state. This is a gap in what has been published, not proof that there is no link."
+ ],
+ "findings": [
+  [
+   "How does it work?",
+   "It spreads from the server that controls logins",
+   "In the case Huntress studied, the program sat in a shared folder that copies itself between domain controllers, the servers that manage a network’s accounts. Scheduled tasks then ran it on many computers.[[huntress]]",
+   3
+  ],
+  [
+   "Can locked files be recovered?",
+   "Not the large ones, in the version studied",
+   "Coveware found that the program fails to save the key for files over 1 GB. Paying would not bring them back.[[coveware]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location.",
+   0
+  ],
+  [
+   "Does it rent out its ransomware?",
+   "It says so",
+   "A post on its leak site in December 2025 offered “Obscura 2.0” for rent.[[v2]] That is its own claim.",
+   1
+  ],
+  [
+   "Who does it go after?",
+   "A wide mix of countries and industries",
+   "The United States and Malaysia lead its listings. Professional services and technology are the most common sectors.[[rlive]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Do we watch our domain controllers for new or changed files?",
+   "Huntress recommends this, including for changes to group policies, after finding the ransomware in a shared folder there.[[huntress]]"
+  ],
+  [
+   "Can we restore large files, such as databases, from our own backups?",
+   "The flaw Coveware found destroys files over 1 GB for good.[[coveware]]"
+  ],
+  [
+   "Would we be alerted if security or backup software were shut down?",
+   "Obscura tries to stop about 120 programs, including security, backup and database products.[[huntress]]"
+  ],
+  [
+   "Do our monitoring tools cover every computer?",
+   "Huntress could not tell how the attacker got in because its software was on only some machines.[[huntress]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers. We matched them to what Huntress describes; its report covers one case.",
+ "tech": [
+  [
+   "Taking control",
+   "T1053.005",
+   "Scheduled Task",
+   "Used to run the ransomware on several computers, and to allow Remote Desktop through the firewall.[[huntress]]"
+  ],
+  [
+   "Avoiding notice",
+   "T1036.005",
+   "Match Legitimate Resource Name or Location",
+   "The file was named after the victim’s own network.[[huntress]]"
+  ],
+  [
+   "Avoiding notice",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Security products are among the programs it stops.[[huntress]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Deletes the backup copies Windows keeps.[[huntress]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Encrypts files, skipping a few system types.[[huntress]]"
+  ]
+ ],
+ "events": [
+  [
+   "August 2025",
+   "Huntress first sees the ransomware.[[huntress]]"
+  ],
+  [
+   "September 2025",
+   "It starts posting claims on its leak site.[[comp]]"
+  ],
+  [
+   "October 2025",
+   "Michigan City, Indiana, confirms a ransomware attack that Obscura had claimed.[[comp]] Later that month the group lists the Canadian law firm Thompson Dorfman Sweatman.[[tds]]"
+  ],
+  [
+   "November 2025",
+   "Coveware publishes its finding about large files.[[coveware]]"
+  ],
+  [
+   "December 2025",
+   "The group advertises “Obscura 2.0”.[[v2]]"
+  ],
+  [
+   "January 2026",
+   "Its last listing on the tracker.[[rlive]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Michigan City, Indiana",
+   "September 2025",
+   "Confirmed. The city reported a ransomware attack that affected data and staff phone and online access.[[comp]]",
+   "Obscura claimed 450 GB of data. The city had not verified that claim.[[comp]]"
+  ]
+ ],
+ "unknown": [
+  "<b>The Thompson Dorfman Sweatman claim.</b> Obscura says it took 250 GB from the law firm.[[tds]] We found no public statement from the firm confirming an attack. Treat it as a claim.",
+  "<b>Whether the flaw was fixed.</b> The group says version 2.0 corrects errors in the first one.[[v2]] We found no independent test of that.",
+  "<b>Who is behind it.</b> Huntress noted that new names often appear after police disrupt older groups, but did not link Obscura to one.[[huntress]]"
+ ],
+ "sources": {
+  "huntress": [
+   "Huntress",
+   "Obscura, an Obscure New Ransomware Variant",
+   "September 2, 2025",
+   "Research firm",
+   "https://www.huntress.com/blog/obscura-ransomware-variant"
+  ],
+  "coveware": [
+   "Coveware by Veeam",
+   "Obscura Ransomware: A Case Study in Ransomware Data Loss",
+   "November 19, 2025",
+   "Research firm",
+   "https://www.veeam.com/blog/obscura-ransomware-data-loss-validation.html"
+  ],
+  "comp": [
+   "Comparitech",
+   "Ransomware gang says it hacked Michigan City, IN",
+   "October 13, 2025",
+   "News report",
+   "https://www.comparitech.com/news/ransomware-gang-says-it-hacked-michigan-city-indiana-stole-data"
+  ],
+  "v2": [
+   "Ransomware.live",
+   "Obscura’s post about version 2.0",
+   "December 12, 2025",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/TmV3IE9ic2N1cmEgMi4wIUBvYnNjdXJh"
+  ],
+  "tds": [
+   "Ransomware.live",
+   "Listing for Thompson Dorfman Sweatman",
+   "October 30, 2025",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/VGhvbXBzb24gRG9yZm1hbiBTd2VhdG1hbkBvYnNjdXJh"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Obscura leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/obscura"
+  ]
+ }
+}

@@ -1,0 +1,248 @@
+{
+ "group": "Donutleaks",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Data-theft extortion group that also used ransomware",
+ "lede": "An extortion group, also written Donut Leaks or D0nut, first reported in August 2022. It began by stealing data and threatening to publish it, then added its own ransomware.[[ncc]][[bleep]]",
+ "facts": [
+  [
+   "First seen",
+   "August 2022[[ncc]]"
+  ],
+  [
+   "Also called",
+   "Donut Leaks, D0nut[[ncc]][[rlive]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Little published; phishing in one hospital case[[bis]]"
+  ],
+  [
+   "Status",
+   "No new listings since July 2024[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "One US hospital said it was asked for US$750,000[[bis]]"
+  ]
+ ],
+ "statep": [
+  "We found no government or research report tying this group to a state. This is a gap in what has been published, not proof that there is no link."
+ ],
+ "findings": [
+  [
+   "Is it a separate group?",
+   "It overlapped with others",
+   "Victims on its site also appeared on the Hive and Ragnar Locker sites. BleepingComputer’s view is that the person behind it worked with several ransomware groups before going independent.[[bleep]]",
+   2
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location.",
+   0
+  ],
+  [
+   "Does it lock systems?",
+   "Sometimes",
+   "NCC Group investigated a case where computers, servers and virtual machines were encrypted.[[ncc]] SOCRadar later saw a return to data theft alone.[[soc]]",
+   3
+  ],
+  [
+   "How fast does it move?",
+   "Under a week in one case",
+   "NCC Group believes less than a week passed between the break-in and the encryption.[[ncc]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Varied",
+   "Professional services, health care, manufacturing and technology lead its tracker listings.[[rlive]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Would we notice large uploads leaving our file servers?",
+   "In NCC Group’s case, a renamed copying tool sent data straight from the file servers.[[ncc]]"
+  ],
+  [
+   "Would we be alerted if security software were switched off everywhere?",
+   "The attacker changed a central Windows policy to disable Defender across the network.[[ncc]]"
+  ],
+  [
+   "Are our virtual machine hosts protected and backed up separately?",
+   "Virtual machines were encrypted at the host level.[[ncc]]"
+  ],
+  [
+   "Is old data still sitting on servers we rarely think about?",
+   "The hospital in West Virginia said the locked servers held mostly historic records.[[bis]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed in NCC Group’s report, which covers one case. The phishing row comes from the hospital’s account; we matched its code.",
+ "tech": [
+  [
+   "Getting in",
+   "T1566",
+   "Phishing",
+   "The hospital’s investigation pointed to a phishing email.[[bis]]"
+  ],
+  [
+   "Taking control",
+   "T1021.001, T1021.002",
+   "Remote Desktop Protocol, SMB/Windows Admin Shares",
+   "Moved between computers using compromised accounts.[[ncc]]"
+  ],
+  [
+   "Taking control",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Used a flawed driver to stop security software, and a policy change to disable Defender.[[ncc]]"
+  ],
+  [
+   "Stealing data",
+   "T1048.002",
+   "Exfiltration Over Asymmetric Encrypted Non-C2 Protocol",
+   "Rclone, a file-copying tool, sent files to an outside server.[[ncc]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Deleted recovery copies on a file server.[[ncc]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Encrypted workstations, servers and virtual machines.[[ncc]]"
+  ]
+ ],
+ "events": [
+  [
+   "August 2022",
+   "The group is first reported.[[ncc]] It is linked to data from DESFA, Sheppard Robson and Sando.[[bleep]]"
+  ],
+  [
+   "November 2022",
+   "BleepingComputer finds a sample of its own ransomware.[[bleep]]"
+  ],
+  [
+   "March 2023",
+   "Ransomware hits Montgomery General Hospital in West Virginia.[[bis]]"
+  ],
+  [
+   "November 2023",
+   "NCC Group publishes a detailed account of one attack.[[ncc]]"
+  ],
+  [
+   "July 2024",
+   "The last listing recorded by Ransomware.live.[[rlive]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "DESFA, Greece",
+   "August 2022",
+   "Confirmed. The natural gas operator reported a cyberattack and a possible leak of files. Gas supply was not affected.[[desfa]]",
+   "Ragnar Locker claimed the attack. Donut Leaks was also linked to it.[[bleep]]"
+  ],
+  [
+   "Montgomery General Hospital, United States",
+   "March 2023",
+   "Confirmed. The chief executive said ransomware locked a few servers and the hospital did not pay.[[bis]]",
+   "The hospital said at least some of its data was posted on the Donut Leaks site.[[bis]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Who runs it.</b> No operator has been publicly named in what we read.",
+  "<b>Its tie to HelloXD.</b> A contact ID in its ransom notes also appeared in HelloXD ransomware samples.[[bleep]] NCC Group saw matching file names but did not find that compelling on its own.[[ncc]]",
+  "<b>Canadian claims.</b> We found no public statement from either Canadian organization on this site’s list confirming an attack. One is listed under a mocking nickname in place of a company name.[[rl2]] Treat both as claims.",
+  "<b>Whether it is gone.</b> It has posted nothing on the trackers since July 2024.[[rlive]] Groups can return or change names."
+ ],
+ "sources": {
+  "ncc": [
+   "NCC Group",
+   "D0nut encrypt me, I have a wife and no backups",
+   "November 6, 2023",
+   "Research firm",
+   "https://www.nccgroup.com/research/d0nut-encrypt-me-i-have-a-wife-and-no-backups/"
+  ],
+  "bleep": [
+   "BleepingComputer",
+   "Donut extortion group also targets victims with ransomware",
+   "November 22, 2022",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/donut-extortion-group-also-targets-victims-with-ransomware/"
+  ],
+  "bis": [
+   "BankInfoSecurity",
+   "West Virginia Hospital to Report Breach in ‘Donut’ Data Leak",
+   "April 4, 2023",
+   "News report",
+   "https://www.bankinfosecurity.com/west-virginia-hospital-to-report-breach-in-donut-data-leak-a-21617"
+  ],
+  "desfa": [
+   "Bitdefender",
+   "Greek natural gas supplier DESFA hacked by Ragnar Locker ransomware crew",
+   "August 23, 2022",
+   "News report",
+   "https://www.bitdefender.com/blog/hotforsecurity/greek-natural-gas-supplier-desfa-hacked-by-ragnar-locker-ransomware-crew"
+  ],
+  "soc": [
+   "SOCRadar",
+   "Dark Web Profile: DonutLeaks",
+   "Checked December 27, 2026",
+   "Research firm",
+   "https://socradar.io/blog/dark-web-profile-donutleaks/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Donut Leaks leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/donutleaks"
+  ],
+  "rl2": [
+   "Ransomware.live",
+   "Listing for 1-sourcedesign.com",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/SmFjayAiRGVzaWduZXIiIFNwYXJyb3cuQGRvbnV0bGVha3M"
+  ]
+ }
+}

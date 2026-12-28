@@ -1,0 +1,236 @@
+{
+ "group": "Crypto24",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Ransomware group that targets large organizations",
+ "lede": "A ransomware group first reported in September 2024.[[bleep]] Trend Micro says it goes after large companies in Asia, Europe and the United States, and works to switch off security software before locking files.[[trend]]",
+ "facts": [
+  [
+   "First seen",
+   "September 2024[[bleep]][[hivepro]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not established by Trend Micro’s research[[trend]]"
+  ],
+  [
+   "Most-hit industry",
+   "Technology, about 22% of listings[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Steals data, encrypts files and threatens a leak[[trend]]"
+  ]
+ ],
+ "statep": [
+  "The research we read does not name a country or government behind Crypto24. This is a gap in what has been published, not proof that there is no link."
+ ],
+ "findings": [
+  [
+   "Who is behind it?",
+   "Possibly experienced criminals",
+   "Trend Micro thinks it was very likely formed by core members of ransomware groups that have since closed. It named none of them.[[bleep]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location.",
+   0
+  ],
+  [
+   "How does it work?",
+   "Quietly, with ordinary tools",
+   "It mixes everyday administration programs with its own malware, including one that records keystrokes and sends them to Google Drive.[[trend]]",
+   3
+  ],
+  [
+   "Does it rent out its ransomware?",
+   "Reported, not confirmed",
+   "Ransomware.live describes it as a ransomware-for-rent service that appeared on a criminal forum in mid-2024.[[rlive]] We did not find this in Trend Micro’s report.",
+   2
+  ],
+  [
+   "Who does it go after?",
+   "Large organizations",
+   "Trend Micro names finance, manufacturing, entertainment and technology.[[trend]] Hive Pro includes Canada among the countries targeted.[[hivepro]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Are unused administrator accounts turned off?",
+   "Attackers reactivated default administrator accounts and created new ones with ordinary-looking names.[[trend]]"
+  ],
+  [
+   "Can our security software be removed without raising an alarm?",
+   "They ran a legitimate uninstaller once they had administrator rights. Trend Micro advises turning on self-protection and watching for removal attempts.[[trend]]"
+  ],
+  [
+   "Would we notice unexpected uploads to Google Drive?",
+   "Captured keystrokes were sent there.[[trend]]"
+  ],
+  [
+   "Do remote access tools need a second factor, and do we know which are installed?",
+   "AnyDesk and other remote tools were used. Trend Micro advises limiting them and requiring multi-factor authentication.[[trend]]"
+  ],
+  [
+   "Do we keep offline backups and test restoring them?",
+   "The ransomware deletes the recovery copies Windows keeps.[[trend]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed in Hive Pro’s advisory. What was seen comes from Trend Micro’s report.",
+ "tech": [
+  [
+   "Taking control",
+   "T1136.001, T1078",
+   "Local Account, Valid Accounts",
+   "Created accounts and revived default administrator ones.[[hivepro]][[trend]]"
+  ],
+  [
+   "Taking control",
+   "T1548.002",
+   "Bypass User Account Control",
+   "Got around the Windows prompt for administrator rights.[[hivepro]][[trend]]"
+  ],
+  [
+   "Taking control",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Used a customized tool to blind security products from many vendors.[[hivepro]][[trend]]"
+  ],
+  [
+   "Taking control",
+   "T1021",
+   "Remote Services",
+   "Moved around using remote access tools.[[hivepro]][[trend]]"
+  ],
+  [
+   "Stealing data",
+   "T1056.001",
+   "Keylogging",
+   "Recorded keystrokes and window titles.[[hivepro]][[trend]]"
+  ],
+  [
+   "Stealing data",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "Sent the captured information to Google Drive.[[hivepro]][[trend]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Encrypted files and left a ransom note.[[hivepro]][[trend]]"
+  ]
+ ],
+ "events": [
+  [
+   "September 2024",
+   "Early activity is reported on BleepingComputer’s forums.[[bleep]]"
+  ],
+  [
+   "April 2025",
+   "CMC, a Vietnamese technology company, confirms a ransomware attack that is later linked to Crypto24.[[cmc]][[cmc2]]"
+  ],
+  [
+   "August 2025",
+   "Trend Micro publishes the most detailed study of its methods that we found.[[trend]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "CMC, Vietnam",
+   "April 2025",
+   "Confirmed. The company said ransomware hit one service at a subsidiary and that core systems were safe.[[cmc]]",
+   "VietNamNet cited reports from international security forums. The company’s statement, as reported, did not name a group.[[cmc]][[cmc2]]"
+  ]
+ ],
+ "unknown": [
+  "<b>When it started.</b> Early reports date from September 2024.[[bleep]] Ransomware.live estimates one attack as early as December 2023.[[rlive]]",
+  "<b>How it first gets in.</b> Trend Micro’s report does not identify the first step.[[trend]]",
+  "<b>Canadian claim.</b> We found no public statement confirming an attack from the Canadian organization on this site’s list. Treat the listing as a claim."
+ ],
+ "sources": {
+  "trend": [
+   "Trend Micro",
+   "Crypto24 Ransomware Group Blends Legitimate Tools with Custom Malware for Stealth Attacks",
+   "August 14, 2025",
+   "Research firm",
+   "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/crypto24-ransomware-stealth-attacks"
+  ],
+  "bleep": [
+   "BleepingComputer",
+   "Crypto24 ransomware hits large orgs with custom EDR evasion tool",
+   "August 14, 2025",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/crypto24-ransomware-hits-large-orgs-with-custom-edr-evasion-tool/"
+  ],
+  "hivepro": [
+   "Hive Pro",
+   "Crypto24 threat advisory (PDF)",
+   "August 20, 2025",
+   "Research firm",
+   "https://hivepro.com/wp-content/uploads/2025/08/TA2025255.pdf"
+  ],
+  "cmc": [
+   "VietNamNet",
+   "CMC confirms ransomware attack, says core services remain safe",
+   "April 15, 2025",
+   "News report",
+   "https://vietnamnet.vn/en/cmc-confirms-ransomware-attack-says-core-services-remain-safe-2391371.html"
+  ],
+  "cmc2": [
+   "VietNamNet",
+   "CMC Group hit by ransomware attack, authorities launch investigation",
+   "April 15, 2025",
+   "News report",
+   "https://vietnamnet.vn/en/cmc-group-hit-by-ransomware-attack-authorities-launch-investigation-2391420.html"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Crypto24 leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/crypto24"
+  ]
+ }
+}

@@ -1,0 +1,293 @@
+{
+ "group": "Lorenz",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Ransomware group that targeted larger organizations",
+ "lede": "Lorenz stole data, locked systems and published files from victims who did not pay.[[hc3]] Canadians met it through Commport, a Canada Post supplier whose breach exposed shipping details of about 950,000 people.[[cpost]][[bleep]] It has posted no victims since December 2023.[[gold]]",
+ "facts": [
+  [
+   "First seen",
+   "Early 2021; related attacks from late 2020[[aw22]][[gold]]"
+  ],
+  [
+   "Also called",
+   "Gold Lounge, Sophos’s name for the operators[[gold]]"
+  ],
+  [
+   "Likely base",
+   "Not established"
+  ],
+  [
+   "Common ways in",
+   "A flaw in Mitel phone systems; stolen VPN logins[[aw22]][[aw23]]"
+  ],
+  [
+   "Usual demand",
+   "About US$500,000 to $700,000[[hc3]]"
+  ],
+  [
+   "Status",
+   "No leak-site posts since December 2023[[gold]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Sophos calls its operators financially motivated[[gold]]"
+  ]
+ ],
+ "statep": [
+  "We found no government or research report tying Lorenz to any state. This is a gap in what has been published, not proof that there is no link."
+ ],
+ "findings": [
+  [
+   "Is it a new group or an old one?",
+   "Possibly older",
+   "US health officials say it uses the same encryptor as ThunderCrypt, seen in 2017. That could mean the same people, or code that was bought or stolen.[[hc3]]",
+   4
+  ],
+  [
+   "Where is it based?",
+   "Not established",
+   "None of the reports we read gives a location.",
+   0
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "It has offered stolen data for sale to rivals and other criminals, then released it publicly in stages. It has also sold access to victims’ networks.[[hc3]]",
+   4
+  ],
+  [
+   "Who does it go after?",
+   "Larger organizations",
+   "US health officials say victims include health care and public bodies, and mostly appear to be English-speaking.[[hc3]] Manufacturing leads its listings.[[rlive]]",
+   4
+  ],
+  [
+   "Can locked files be recovered?",
+   "Some, from older versions",
+   "Tesorion built a free tool in 2021 that works on certain file types. A fault in the ransomware also damages some files beyond repair.[[tes]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Is our phone system on the internet, and is it patched?",
+   "Arctic Wolf believes attackers got in through a Mitel phone system flaw, CVE-2022-29499.[[aw22]]"
+  ],
+  [
+   "After patching, did we check whether someone was already inside?",
+   "In one case a hidden access point was planted about a week before the patch, then used about five months later.[[srm]]"
+  ],
+  [
+   "Do we control and reset the accounts our vendors use?",
+   "Attackers came back to one victim with VPN credentials tied to a vendor account.[[aw23]]"
+  ],
+  [
+   "Do our suppliers tell us about incidents fully and quickly?",
+   "Canada Post was told of a possible ransomware issue in November 2020, but learned that its customers’ data was affected only in May 2021.[[cpost]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Getting in",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "A flaw in Mitel MiVoice Connect phone systems.[[aw22]]"
+  ],
+  [
+   "Getting in",
+   "T1078",
+   "Valid Accounts",
+   "VPN credentials tied to a vendor account.[[aw23]]"
+  ],
+  [
+   "Staying in",
+   "T1505.003",
+   "Web Shell",
+   "A hidden web page left on the phone system for later access.[[aw22]][[srm]]"
+  ],
+  [
+   "Taking control",
+   "T1003.001",
+   "LSASS Memory",
+   "Passwords copied from a Windows computer’s memory.[[aw22]]"
+  ],
+  [
+   "Stealing data",
+   "T1048.002",
+   "Exfiltration Over Asymmetric Encrypted Non-C2 Protocol",
+   "Files sent out with FileZilla before anything was locked.[[aw22]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Mostly Windows’ own BitLocker in one case, with Lorenz ransomware used on some VMware servers.[[aw22]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers. Most are listed by Arctic Wolf for one 2022 case; we matched the vendor login to its code.",
+ "events": [
+  [
+   "November 2020",
+   "Commport warns Canada Post’s IT subsidiary of a possible ransomware issue.[[cpost]]"
+  ],
+  [
+   "December 2020",
+   "Lorenz posts about breaching Commport.[[bleep]]"
+  ],
+  [
+   "May 2021",
+   "Canada Post announces the data breach.[[cpost]]"
+  ],
+  [
+   "June 2021",
+   "Tesorion announces a free recovery tool.[[tes]]"
+  ],
+  [
+   "September 2022",
+   "Arctic Wolf describes the use of a Mitel phone system flaw.[[aw22]]"
+  ],
+  [
+   "November 2022",
+   "The US health department warns hospitals about Lorenz.[[hc3]]"
+  ],
+  [
+   "December 2023",
+   "Its last known victim is posted.[[gold]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Commport Communications, supplier to Canada Post",
+   "Reported May 2021",
+   "Confirmed by Canada Post. Shipping details of 44 business customers, covering just over 950,000 recipients, were exposed.[[cpost]]",
+   "Lorenz claimed it and leaked 35.3 GB.[[bleep]] Canada Post’s notice did not name the attacker.[[cpost]]"
+  ],
+  [
+   "Hensoldt, United Kingdom subsidiary",
+   "Reported January 2022",
+   "Confirmed. The defence company said some systems were infected.[[hensoldt]]",
+   "The company was reported as confirming Lorenz ransomware, and the group listed it.[[hensoldt]]"
+  ],
+  [
+   "Cogdell Memorial Hospital, United States",
+   "November 2023",
+   "Confirmed. A network incident cut access to some systems and limited phone service.[[cogdell]]",
+   "Lorenz claimed it and said it took more than 400 GB.[[cogdell]]"
+  ]
+ ],
+ "unknown": [
+  "<b>When it began.</b> Arctic Wolf dates it to February 2021.[[aw22]] Sophos saw related break-ins from late 2020,[[gold]] and the Commport post is dated December 2020.[[bleep]]",
+  "<b>Whether it rented out its ransomware.</b> Sophos says this is unclear.[[gold]]",
+  "<b>Whether it is gone.</b> No posts since December 2023 does not prove that the people stopped. Ransomware groups can return or change names."
+ ],
+ "sources": {
+  "hc3": [
+   "US Department of Health and Human Services",
+   "Lorenz Ransomware: analyst note (PDF)",
+   "November 21, 2022",
+   "Government",
+   "https://www.hhs.gov/sites/default/files/lorenz-analyst-note.pdf"
+  ],
+  "cpost": [
+   "Canada Post",
+   "Canada Post informs 44 large business customers of supplier data breach involving shipping information",
+   "May 26, 2021",
+   "Victim’s notice",
+   "https://www.canadapost-postescanada.ca/cpc/en/our-company/news-and-media/corporate-news/news-release/2021-05-26-canada-post-informs-44-large-business-customers-of-supplier-data-breach-involving-shipping-information"
+  ],
+  "bleep": [
+   "BleepingComputer",
+   "Canada Post suffers data breach after supplier ransomware attack",
+   "May 27, 2021",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/canada-post-suffers-data-breach-after-supplier-ransomware-attack/"
+  ],
+  "aw22": [
+   "Arctic Wolf Labs",
+   "Chiseling In: Lorenz Ransomware Group Cracks MiVoice And Calls Back For Free",
+   "September 12, 2022",
+   "Research firm",
+   "https://arcticwolf.com/resources/blog-uk/lorenz-ransomware-group"
+  ],
+  "aw23": [
+   "Arctic Wolf Labs",
+   "Getting Dumped: A Trust Relationship Destroyed by Lorenz",
+   "February 23, 2023",
+   "Research firm",
+   "https://arcticwolf.com/resources/blog/lorenz-ransomware-getting-dumped"
+  ],
+  "srm": [
+   "S-RM",
+   "Cyber Intelligence Briefing Special: Lorenz Opens Old Backdoors",
+   "January 5, 2023",
+   "Research firm",
+   "https://www.s-rminform.com/lorenz-cyber-intelligence-briefing-special"
+  ],
+  "gold": [
+   "Sophos",
+   "Threat profile: GOLD LOUNGE",
+   "Checked December 27, 2026",
+   "Research firm",
+   "https://www.sophos.com/en-us/threat-profiles/gold-lounge"
+  ],
+  "tes": [
+   "Tesorion",
+   "Lorenz ransomware: analysis and a free decryptor",
+   "June 25, 2021",
+   "Research firm",
+   "https://www.tesorion.nl/en/posts/lorenz-ransomware-analysis-and-a-free-decryptor/"
+  ],
+  "hensoldt": [
+   "Security Affairs",
+   "Lorenz ransomware gang stolen files from defense contractor Hensoldt",
+   "January 14, 2022",
+   "News report",
+   "https://securityaffairs.com/126738/malware/lorenz-ransomware-hit-hensoldt.html"
+  ],
+  "cogdell": [
+   "Security Affairs",
+   "The Lorenz ransomware group hit Texas-based Cogdell Memorial Hospital",
+   "November 12, 2023",
+   "News report",
+   "https://securityaffairs.com/154101/data-breach/the-lorenz-ransomware-group-hit-texas-based-cogdell-memorial-hospital.html"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Lorenz leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/lorenz"
+  ]
+ }
+}

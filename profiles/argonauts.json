@@ -1,0 +1,176 @@
+{
+ "group": "Argonauts",
+ "reviewed": "2026-12-27",
+ "level": "Very little known",
+ "thin": true,
+ "kind": "Data-theft extortion group, quiet since 2024",
+ "lede": "Argonauts posted a small number of victims in late 2024, mostly in Italy and Asia, and offered stolen data for sale.[[cyjax]][[look]] Its last known listing is from December 2024.[[rlive]]",
+ "facts": [
+  [
+   "First seen",
+   "November 2024; its first post carries a September 2024 date that may be backdated[[cyjax]]"
+  ],
+  [
+   "Also called",
+   "Argonauts Group[[cyjax]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not known"
+  ],
+  [
+   "Status",
+   "Listed as inactive[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "CYJAX sees only a financial motive and found no political message[[cyjax]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "What does it want?",
+   "Money",
+   "It publishes stolen data to pressure victims, and has offered data for sale after saying a victim refused to pay.[[cyjax]][[look]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Not established",
+   "CYJAX found no mention of encryption on its site. One company it named did suffer a ransomware attack, but it was unclear whether Argonauts carried it out.[[cyjax]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location.",
+   0
+  ],
+  [
+   "How does it get in?",
+   "Not known",
+   "CYJAX found no known methods.[[cyjax]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Mainly Italy, then Asia",
+   "Technology and manufacturing companies were the most common.[[cyjax]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "attacks": [
+  [
+   "ZACROS (formerly Fujimori Kogyo), Japan",
+   "September 2024",
+   "Confirmed. The packaging materials maker said servers were encrypted on September 14, and later that data on 157,203 people may have leaked.[[scan]]",
+   "Argonauts claimed about 140 GB of data.[[rocket]] The company did not name an attacker,[[rocket]] and CYJAX could not confirm the link.[[cyjax]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether “RDC” is Canadian.</b> Ransomware.live lists it as a Canadian transportation organization, with no full name or website.[[rdc]] Breachsense instead lists RDC Associates, a construction-sector firm in Singapore, posted a day later,[[bs]] and WatchGuard shows no Canadian victim at all.[[wg]] This claim may not involve Canada.",
+  "<b>Whether its claims are real.</b> In November 2024 CYJAX found that none of the named victims had publicly confirmed a breach by the group.[[cyjax]]",
+  "<b>How capable it is.</b> CYJAX could not say whether it was a credible threat.[[cyjax]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "cyjax": [
+   "CYJAX",
+   "New Argonauts extortion group emerges",
+   "November 28, 2024",
+   "Research firm",
+   "https://www.cyjax.com/resources/blog/new-argonauts-extortion-group-emerges"
+  ],
+  "look": [
+   "RansomLook",
+   "Argonauts Group: posts",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomlook.io/group/argonauts%20group"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Argonauts: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/argonauts"
+  ],
+  "rdc": [
+   "Ransomware.live",
+   "Listing for RDC",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/UkRDQGFyZ29uYXV0cw"
+  ],
+  "bs": [
+   "Breachsense",
+   "Argonauts: victim list",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://www.breachsense.com/ransomware-groups/argonauts/"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Argonauts Group: ransomware tracker entry",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/argonauts-group"
+  ],
+  "scan": [
+   "ScanNetSecurity",
+   "ZACROS へのランサムウェア攻撃、取引先や役職員等 157,203 人の個人情報が流出懸念 (in Japanese)",
+   "January 21, 2025",
+   "News report",
+   "https://scan.netsecurity.ne.jp/article/2025/01/21/52192.html"
+  ],
+  "rocket": [
+   "Rocket Boys",
+   "ZACROS(藤森工業株式会社)へのサイバー攻撃でランサムウェア 攻撃 グループArgonauts(アルゴノーツ)が犯行声明 (in Japanese)",
+   "December 2, 2024, updated February 22, 2025",
+   "News report",
+   "https://rocket-boys.co.jp/10998/"
+  ]
+ }
+}

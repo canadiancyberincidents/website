@@ -1,0 +1,288 @@
+{
+ "group": "Lapsus$",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Extortion name used by at least two sets of people",
+ "lede": "The first Lapsus$ was a loose group, partly teenagers, that stole data from large companies in 2021 and 2022.[[csrb]] In 2026 a leak site began using the name again. Researchers have not shown that the same people are behind it.[[hns]]",
+ "facts": [
+  [
+   "First seen",
+   "2021[[csrb]]"
+  ],
+  [
+   "Name in use again",
+   "2026, on a new leak site[[hns]]"
+  ],
+  [
+   "Likely base",
+   "Original group: mainly the UK and Brazil.[[csrb]] 2026 group: not known"
+  ],
+  [
+   "Common ways in",
+   "Original group: tricking staff, offering insiders money, hijacking phone numbers[[csrb]]"
+  ],
+  [
+   "Not the same as",
+   "Scattered Lapsus$ Hunters, tracked separately[[dm]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "part",
+   "The original group said it wanted money, but researchers also saw fame and amusement as motives[[csrb]]"
+  ]
+ ],
+ "statep": [
+  "A US government review board received no evidence tying the original group to any state.[[csrb]]",
+  "We found nothing published either way on state ties for the 2026 group. That is a gap in what is published, not proof."
+ ],
+ "findings": [
+  [
+   "Is the 2026 group the original one?",
+   "Not established",
+   "Securonix found no evidence that the same people are involved.[[hns]] Dataminr also warns against assuming it.[[dm]]",
+   3
+  ],
+  [
+   "How did the original group get in?",
+   "By fooling people",
+   "It impersonated staff to help desks, flooded phones with sign-in requests, advertised money for insiders and took over phone numbers.[[csrb]]",
+   4
+  ],
+  [
+   "How does the 2026 group get in?",
+   "Mostly not known",
+   "It has claimed to work with TeamPCP, a group tied to the LiteLLM software compromise.[[tnadu]] That is its own claim.",
+   1
+  ],
+  [
+   "Does it lock systems?",
+   "No, it steals data",
+   "The tracker that lists it describes data extortion, not file locking.[[rlive]]",
+   2
+  ],
+  [
+   "What about Scattered Lapsus$ Hunters?",
+   "A separate alliance that borrows the name",
+   "Trustwave says it joins the ShinyHunters, Scattered Spider and Lapsus$ names under one banner.[[slh]] Some remaining original members may have joined it.[[hns]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "Yes, from the original group",
+   "In the UK, a jury found an 18-year-old responsible for hacking and blackmail offences, and he received an indefinite hospital order. A 17-year-old received a youth rehabilitation order.[[sweek]] We found no arrest tied to the 2026 leak site.",
+   2
+  ]
+ ],
+ "checks": [
+  [
+   "Do we still use text messages or phone calls for sign-in codes?",
+   "The original group hijacked phone numbers to receive them. The US review board advises moving to stronger methods such as FIDO keys.[[csrb]]"
+  ],
+  [
+   "Do staff know to refuse and report sign-in prompts they did not start?",
+   "The original group sent repeated prompts until someone approved one.[[csrb]]"
+  ],
+  [
+   "How does our help desk prove who is calling?",
+   "The original group impersonated employees and help desk workers.[[csrb]]"
+  ],
+  [
+   "Do our contractors and outsourced support meet the same rules?",
+   "The review board recommended extending security requirements to vendors and outsourcing firms.[[csrb]]"
+  ]
+ ],
+ "technote": "These rows describe the original 2021 to 2022 group only. We matched the MITRE ATT&CK technique numbers to methods in the US review board’s report. Too little is published to do the same for the 2026 group.",
+ "tech": [
+  [
+   "Getting in",
+   "T1451",
+   "SIM Card Swap",
+   "Phone numbers taken over to receive sign-in codes.[[csrb]]"
+  ],
+  [
+   "Getting in",
+   "T1621",
+   "Multi-Factor Authentication Request Generation",
+   "Repeated prompts sent until a target approves.[[csrb]]"
+  ],
+  [
+   "Getting in",
+   "T1078",
+   "Valid Accounts",
+   "Logins bought from brokers, and money offered to insiders for access.[[csrb]]"
+  ],
+  [
+   "Stealing data",
+   "T1213",
+   "Data from Information Repositories",
+   "Source code taken from technology companies.[[csrb]]"
+  ]
+ ],
+ "events": [
+  [
+   "Late 2021",
+   "Threat researchers begin tracking Lapsus$ as a named group.[[csrb]]"
+  ],
+  [
+   "Early 2022",
+   "It steals source code from companies including Microsoft and Samsung.[[csrb]]"
+  ],
+  [
+   "March 2022",
+   "Last message seen on its public Telegram channel.[[csrb]]"
+  ],
+  [
+   "December 2023",
+   "Two UK teenagers are sentenced.[[sweek]]"
+  ],
+  [
+   "August 2025",
+   "The Scattered Lapsus$ Hunters name appears on Telegram.[[thnslh]]"
+  ],
+  [
+   "January 2026",
+   "A post in the Lapsus$ name claims data from Salesfloor, a Canadian retail software company.[[socr]]"
+  ],
+  [
+   "July 2026",
+   "The 2026 group announces it is shutting down.[[tnadu]]"
+  ],
+  [
+   "September 2026",
+   "It says it is back, calling this “Chapter II.”[[dm]] Three Elsevier web addresses are briefly redirected to a page carrying its name.[[hns]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Rockstar Games",
+   "2022, original group",
+   "Confirmed in court. Footage of an unreleased game was published.[[sweek]]",
+   "UK prosecutors called the teenager responsible a key player in Lapsus$.[[sweek]]"
+  ],
+  [
+   "Mercor, United States",
+   "March 2026, later group",
+   "Confirmed a security incident tied to the LiteLLM software compromise.[[mercor]]",
+   "The group claimed it. Mercor would not say whether the incident was connected to that claim.[[mercor]]"
+  ],
+  [
+   "Elsevier",
+   "September 2026, later group",
+   "Confirmed a limited event. The company saw no sign that core platforms or customer data were affected.[[hns]]",
+   "Visitors were sent to a page with Lapsus$ branding. Securonix calls it unattributed.[[hns]]"
+  ],
+  [
+   "AstraZeneca",
+   "March 2026, later group",
+   "Not confirmed when reported.[[az]]",
+   "The group claimed about 3 GB of data.[[az]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Who runs the 2026 leak site.</b> Nobody has been publicly identified by police or a court, as far as we found.",
+  "<b>The Salesfloor claim.</b> The post claimed about 1 TB of compressed data.[[socr]] We found no public confirmation from the company.",
+  "<b>Which listings belong to which group.</b> One tracker puts victims from 2021 and 2026 on the same page.[[rlive]] Totals under this name mix the two."
+ ],
+ "sources": {
+  "csrb": [
+   "US Cyber Safety Review Board",
+   "Review of the Attacks Associated with Lapsus$ and Related Threat Groups (PDF)",
+   "July 2023",
+   "Government",
+   "https://www.cisa.gov/sites/default/files/2023-08/CSRB_Lapsus$_508c.pdf"
+  ],
+  "hns": [
+   "Help Net Security",
+   "Brief hijack makes Elsevier domains redirect to LAPSUS$ “Chapter II” page",
+   "September 22, 2026",
+   "News report",
+   "https://helpnetsecurity.com/2026/09/22/elsevier-domains-hijack-lapsus"
+  ],
+  "dm": [
+   "Dataminr",
+   "Lapsus$ Group returns by challenging federal law enforcement",
+   "September 10, 2026",
+   "Research firm",
+   "https://www.dataminr.com/resources/intel-brief/lapsus-group-returns-by-challenging-federal-law-enforcement/"
+  ],
+  "tnadu": [
+   "TechNadu",
+   "LAPSUS$ Announces Permanent Shutdown, Claims Mercor Data Sold to Chinese Buyers",
+   "July 23, 2026",
+   "News report",
+   "https://www.technadu.com/?p=631762"
+  ],
+  "sweek": [
+   "SecurityWeek",
+   "UK Teen Gets Indefinite Hospital Order for Grand Theft Auto Hack",
+   "December 22, 2023",
+   "News report",
+   "https://www.securityweek.com/uk-teen-gets-indefinite-hospital-order-for-grand-theft-auto-hack/"
+  ],
+  "slh": [
+   "Infosecurity Magazine, quoting Trustwave",
+   "Scattered Spider, ShinyHunters and LAPSUS$ Form Unified Collective",
+   "Checked December 27, 2026",
+   "News report",
+   "https://www.infosecurity-magazine.com/news/scattered-spider-shinyhunters/"
+  ],
+  "thnslh": [
+   "The Hacker News, quoting ReliaQuest",
+   "Cybercrime Groups ShinyHunters, Scattered Spider Join Forces in Extortion Attacks on Businesses",
+   "August 12, 2025",
+   "News report",
+   "https://thehackernews.com/2025/08/cybercrime-groups-shinyhunters.html?m=1"
+  ],
+  "socr": [
+   "SOCRadar",
+   "Alleged Axtria and Salesfloor Data Leaks Surface on Dark Web",
+   "January 27, 2026",
+   "Research firm",
+   "https://socradar.io/blog/axtria-salesfloor-data-leaks-dark-web"
+  ],
+  "mercor": [
+   "TechCrunch",
+   "Mercor says it was hit by cyberattack tied to compromise of open source LiteLLM project",
+   "March 31, 2026",
+   "News report",
+   "https://techcrunch.com/2026/03/31/mercor-says-it-was-hit-by-cyberattack-tied-to-compromise-of-open-source-litellm-project/"
+  ],
+  "az": [
+   "SecurityWeek",
+   "Extortion Group Claims It Hacked AstraZeneca",
+   "March 24, 2026",
+   "News report",
+   "https://www.securityweek.com/extortion-group-claims-it-hacked-astrazeneca/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Lapsus$: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/lapsus%24"
+  ]
+ }
+}

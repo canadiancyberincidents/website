@@ -1,0 +1,173 @@
+{
+ "group": "Silent",
+ "reviewed": "2026-12-27",
+ "level": "Very little known",
+ "thin": true,
+ "kind": "Data-theft extortion group, quiet since 2025",
+ "lede": "Silent, also called Silent Team, listed a handful of companies between April and June 2025.[[cyble]][[bs]] It is tracked separately from Silent Ransom Group, also known as Luna Moth, though at least one tracker mixes the two.[[socr]]",
+ "facts": [
+  [
+   "First seen",
+   "April 2025[[cyble]]"
+  ],
+  [
+   "Also called",
+   "Silent Team[[cyble]]"
+  ],
+  [
+   "Linked to",
+   "Possibly Hunters International[[mag]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not known"
+  ],
+  [
+   "Status",
+   "No new listings since June 2025[[bs]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It says it steals company data to sell or publish[[cyfirma]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "What does it say it does?",
+   "Steals company secrets and sells them",
+   "It claims to avoid public negotiation, encrypt little, and sell data to competitors or publish parts of it.[[cyfirma]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Not seen",
+   "Cyble reported in spring 2025 that no sample of any locking software had surfaced.[[cyble]]",
+   3
+  ],
+  [
+   "Is it a new group?",
+   "Possibly a spin-off",
+   "LeMagIT reported that it appears to come from Hunters International.[[mag]] Cyble noted that its leak site imitates that group’s design.[[cyble]] Neither proves shared membership.",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location.",
+   0
+  ],
+  [
+   "Who does it go after?",
+   "A few North American organizations",
+   "Nearly all its listings are in the United States, with one in Canada.[[rlive]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "attacks": [
+  [
+   "Versa Networks, United States",
+   "April 2025",
+   "Confirmed. The network security company said an intruder reached a test environment that held no customer data, and was removed.[[mag]]",
+   "LeMagIT and the tracker RansomLook linked the attack to Silent.[[mag]] Versa later appeared among the group’s listings.[[bs]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether the Canadian claim is real.</b> Silent listed Fleet Canada, a manufacturer, in April 2025.[[fleet]] Cyble, without naming the company, said the group posted samples that included aircraft engineering drawings after claiming a Canadian aerospace manufacturer.[[cyble]] We found no public statement from Fleet Canada confirming an attack.",
+  "<b>Whether it still exists.</b> It has listed no one since June 2025.[[bs]] It may have stopped or changed names.",
+  "<b>Mixed-up records.</b> SOCRadar’s page for “Silent” describes Silent Ransom Group and lists its law firm victims.[[socr]] Those details should not be applied to this group."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "cyble": [
+   "Cyble",
+   "Qilin tops April 2025 ransomware report",
+   "May 6, 2025",
+   "Research firm",
+   "https://cyble.com/blog/qilin-tops-april-2025-ransomware-report/"
+  ],
+  "cyfirma": [
+   "CYFIRMA",
+   "Tracking Ransomware: April 2025",
+   "May 7, 2025",
+   "Research firm",
+   "https://www.cyfirma.com/research/tracking-ransomware-april-2025/"
+  ],
+  "mag": [
+   "LeMagIT",
+   "Versa Networks confronté à une cyberattaque (in French)",
+   "April 23, 2025",
+   "News report",
+   "https://www.lemagit.fr/actualites/366623040/Versa-Networks-confronte-a-une-cyberattaque"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Silent: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/silent"
+  ],
+  "fleet": [
+   "Ransomware.live",
+   "Listing for Fleet Canada",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/RmxlZXQgQ2FuYWRhQHNpbGVudA"
+  ],
+  "bs": [
+   "Breachsense",
+   "Silent: victim list",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://www.breachsense.com/ransomware-groups/silent/"
+  ],
+  "socr": [
+   "SOCRadar",
+   "Silent: ransomware group page",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://ransomware.socradar.io/groups/silent"
+  ]
+ }
+}

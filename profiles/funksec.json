@@ -1,0 +1,204 @@
+{
+ "group": "Funksec",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Short-lived ransomware group that used AI tools",
+ "lede": "A group that opened its leak site in December 2024 and quickly posted a long list of claimed victims.[[cp]] Researchers doubt many of those claims, and a free tool can now unlock files its ransomware encrypted.[[bd]][[avast]]",
+ "facts": [
+  [
+   "First seen",
+   "Late 2024[[cp]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Possibly Algeria, not confirmed[[cp]]"
+  ],
+  [
+   "Common ways in",
+   "Tricking staff and using leaked passwords[[bd]]"
+  ],
+  [
+   "Status",
+   "Considered dead by Avast since its last known victim in March 2025[[avast]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Asked for ransoms as low as US$10,000 and sold stolen data[[cp]]"
+  ]
+ ],
+ "statep": [
+  "We found no report tying FunkSec to a government. This is a gap in what has been published, not proof that there is no link.",
+  "The group voiced support for the “Free Palestine” movement and claimed ties to older hacktivist groups. Check Point thinks those claims were probably meant to build credibility.[[cp]]"
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Possibly Algeria",
+   "Most versions of its ransomware that Check Point found had been uploaded from Algeria, and one member’s screenshot showed a French keyboard.[[cp]] Bitdefender notes other clues that point elsewhere and may be deliberate deception.[[bd]]",
+   3
+  ],
+  [
+   "What does it want?",
+   "Money, and attention",
+   "It sought small ransoms and sold data cheaply.[[cp]] Check Point researchers thought its members were probably inexperienced and wanted to be noticed.[[record]]",
+   3
+  ],
+  [
+   "Did AI write its ransomware?",
+   "Partly",
+   "Check Point saw signs of AI help in its code.[[cp]] Avast puts AI’s share at about 20% of the group’s operations, and says most samples it saw did not work properly.[[avast]]",
+   3
+  ],
+  [
+   "Are its victim claims real?",
+   "Many are doubtful",
+   "Some leaks were recycled from earlier hacktivist campaigns.[[cp]] Bitdefender says far fewer organizations were probably hit by FunkSec’s own ransomware than it claimed.[[bd]]",
+   3
+  ],
+  [
+   "Can locked files be recovered?",
+   "Yes, a free tool exists",
+   "Avast published a decryption tool in July 2025.[[avast]] Europol’s cybercrime centre added it to the No More Ransom project.[[record]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "If we were hit, have we tried the free decryption tool?",
+   "Avast’s tool is free, and by default it backs up the encrypted files first.[[avast]]"
+  ],
+  [
+   "Could a leaked password still open one of our accounts?",
+   "Bitdefender lists leaked credentials among the group’s methods.[[bd]]"
+  ],
+  [
+   "If we are listed, is the data new or from an older leak?",
+   "Check Point found that some of FunkSec’s posts reused earlier leaks.[[cp]]"
+  ],
+  [
+   "Do we have offline backups that we have tested?",
+   "The ransomware deletes the copies Windows keeps for recovery.[[cp]] Bitdefender advises regular offline backups and tests.[[bd]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers. We matched them to behaviour the reports describe; the reports do not list the codes themselves.",
+ "tech": [
+  [
+   "Getting in",
+   "T1078",
+   "Valid Accounts",
+   "Leaked credentials, along with tricking staff.[[bd]]"
+  ],
+  [
+   "Taking control",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Turns off Windows Defender’s live protection and some event logs.[[cp]]"
+  ],
+  [
+   "Locking systems",
+   "T1489",
+   "Service Stop",
+   "Closes a set list of programs and services first.[[cp]][[avast]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Encrypts files on all local drives.[[avast]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Deletes shadow copies.[[cp]]"
+  ]
+ ],
+ "events": [
+  [
+   "October 2024",
+   "A figure later identified as its leading member first appears on a hacking forum.[[cp]]"
+  ],
+  [
+   "December 2024",
+   "Its leak site opens. It claims more than 85 victims in a little over a month.[[cp]]"
+  ],
+  [
+   "March 2025",
+   "Avast records the last known victim.[[avast]]"
+  ],
+  [
+   "July 2025",
+   "Avast calls the ransomware dead and releases the decryption tool to the public.[[avast]]"
+  ]
+ ],
+ "unknown": [
+  "<b>How many real victims there were.</b> Avast counted 113 on the leak site,[[avast]] while the group claimed more than 120 by March 2025.[[bd]] Neither figure shows how many attacks took place.",
+  "<b>Who ran it.</b> Researchers describe members only by online nicknames.[[cp]]",
+  "<b>Canadian claims.</b> We found no public statement from either Canadian organization on this site’s list confirming an attack. Treat those listings as claims.",
+  "<b>Whether its members moved on.</b> It announced partnerships with other groups before going quiet.[[bd]] We found no reliable account of what its members did next."
+ ],
+ "sources": {
+  "cp": [
+   "Check Point Research",
+   "FunkSec: Alleged Top Ransomware Group Powered by AI",
+   "January 10, 2025",
+   "Research firm",
+   "https://research.checkpoint.com/2025/funksec-alleged-top-ransomware-group-powered-by-ai/"
+  ],
+  "bd": [
+   "Bitdefender",
+   "FunkSec: An AI-Centric and Affiliate-Powered Ransomware Group",
+   "March 4, 2025",
+   "Research firm",
+   "https://www.bitdefender.com/en-gb/blog/businessinsights/funksec-an-ai-centric-and-affiliate-powered-ransomware-group"
+  ],
+  "avast": [
+   "Gen (Avast)",
+   "Decrypted: FunkSec Ransomware",
+   "July 29, 2025",
+   "Research firm",
+   "https://www.gendigital.com/blog/insights/research/funksec-ai"
+  ],
+  "record": [
+   "The Record",
+   "Decryptor released for FunkSec ransomware; Avast works with law enforcement to help victims",
+   "July 30, 2025",
+   "News report",
+   "https://therecord.media/funksec-ransomware-decryptor-avast"
+  ]
+ }
+}

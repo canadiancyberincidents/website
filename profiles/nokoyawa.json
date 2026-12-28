@@ -1,0 +1,279 @@
+{
+ "group": "Nokoyawa",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Ransomware-for-rent group",
+ "lede": "Nokoyawa appeared in February 2022 and later let partners use its ransomware for a share of the ransom. Its leak site closed in October 2023.[[gib]] It and another group, Snatch, both claimed the 2023 attack on the Canadian Nurses Association.[[cna]]",
+ "facts": [
+  [
+   "First seen",
+   "February 2022[[gib]][[s1]]"
+  ],
+  [
+   "Linked to",
+   "Karma and Nemty, older ransomware families[[s1]]"
+  ],
+  [
+   "Likely base",
+   "Not established; its recruiter is Russian-speaking[[bfarn]]"
+  ],
+  [
+   "Common ways in",
+   "Emailed attachments; ready-made access supplied to partners[[dfir]][[intel]][[gib]]"
+  ],
+  [
+   "Status",
+   "Leak site closed since October 2023[[gib]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Partners and organizers split each ransom[[gib]]"
+  ]
+ ],
+ "statep": [
+  "We found no government or research report tying Nokoyawa to any state. This is a gap in what has been published, not proof that there is no link. Speaking Russian is not the same as working for Russia."
+ ],
+ "findings": [
+  [
+   "Is it a new group or an old one?",
+   "Built on older ransomware",
+   "SentinelLabs says it grew out of Karma, also known as Nemty.[[s1]] Trend Micro had suggested a tie to the Hive group,[[trend]] which SentinelLabs disputes.[[s1]]",
+   3
+  ],
+  [
+   "Who ran it?",
+   "A recruiter known as farnetwork",
+   "Group-IB says this figure managed the program and had worked with several earlier ransomware families.[[gib]] They told researchers they did not write Nokoyawa.[[bfarn]] The real name is not public.",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not established",
+   "The recruiter is described as Russian-speaking.[[bfarn]] One tracker lists Russia as the country of origin without saying why.[[wg]]",
+   2
+  ],
+  [
+   "How did it make money?",
+   "Partners shared the ransom",
+   "The partner kept 65%, the owner of the access network 20% and the ransomware’s owner 15%.[[gib]]",
+   3
+  ],
+  [
+   "Who did it go after?",
+   "Many industries",
+   "Kaspersky saw attacks on retail, energy, manufacturing, health care and software firms.[[kasp]] Its rules barred health care targets,[[gib]] yet health care leads one tracker’s list of its claims.[[rmob]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Do we block or open safely the attachments criminals use?",
+   "One attack began with an emailed web page file that led to a hidden download.[[dfir]] Another began with an Excel file containing macros.[[intel]]"
+  ],
+  [
+   "Could we spot and stop an attack overnight?",
+   "In one case, ransomware ran a little over 12 hours after the first infection.[[dfir]]"
+  ],
+  [
+   "Are Windows security updates installed quickly?",
+   "Kaspersky saw attackers use a Windows flaw, CVE-2023-28252, before a fix existed. Microsoft patched it in April 2023.[[kasp]]"
+  ],
+  [
+   "Do we check for staff passwords stolen by malware?",
+   "The recruiter tested new partners with company logins taken from a market for stolen passwords.[[bfarn]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Getting in",
+   "T1566.001",
+   "Spearphishing Attachment",
+   "Emailed files that installed IcedID, a program used to open the door to other attackers.[[dfir]][[intel]]"
+  ],
+  [
+   "Taking control",
+   "T1068",
+   "Exploitation for Privilege Escalation",
+   "A Windows flaw, CVE-2023-28252, used before it was patched.[[kasp]]"
+  ],
+  [
+   "Taking control",
+   "T1003.001",
+   "LSASS Memory",
+   "Passwords copied from a computer’s memory.[[dfir]][[intel]]"
+  ],
+  [
+   "Moving around",
+   "T1021.001, T1047",
+   "Remote Desktop Protocol, Windows Management Instrumentation",
+   "Used to move between computers and spread the ransomware.[[dfir]][[intel]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Files locked across the network.[[dfir]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Windows backup copies deleted.[[intel]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers. Most are listed by The DFIR Report; we matched the Windows flaw and the deleted backups to their codes. Partners work differently, so no single attack will show every row.",
+ "events": [
+  [
+   "February 2022",
+   "First samples are seen.[[s1]][[gib]]"
+  ],
+  [
+   "September 2022",
+   "A version rewritten in the Rust programming language appears.[[gib]]"
+  ],
+  [
+   "February 2023",
+   "Kaspersky sees attackers try a then-unknown Windows flaw.[[kasp]]"
+  ],
+  [
+   "May 2023",
+   "A new leak site appears.[[gib]] It lists the Canadian Nurses Association.[[rmob]]"
+  ],
+  [
+   "June 2023",
+   "The recruiter announces an end to recruiting and says they are retiring.[[gib]]"
+  ],
+  [
+   "October 2023",
+   "The leak site stops working.[[gib]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Canadian Nurses Association",
+   "April 2023",
+   "Confirmed. The association reported an incident on April 3 that affected some systems but not its operations.[[cna]]",
+   "Nokoyawa and Snatch both claimed it in May. Snatch published 37 GB in September.[[cna]] This does not settle who did it."
+  ],
+  [
+   "Tampa General Hospital, United States",
+   "May 2023",
+   "Confirmed. About 1.2 million patients affected. The hospital said it stopped the encryption.[[tampa]]",
+   "Snatch listed it first, then Nokoyawa. Neither gave proof, and the hospital did not name an attacker.[[tampa]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Its tie to Snatch.</b> Both groups listed the same two victims above.[[cna]][[tampa]] DataBreaches.net could not establish whether they worked together.[[tampa]]",
+  "<b>The Canaropa claim.</b> We found no public statement from the company. Treat that listing as a claim.",
+  "<b>Whether it came back.</b> Group-IB expected the recruiter to return under another name.[[gib]] Our sources do not show that this happened."
+ ],
+ "sources": {
+  "gib": [
+   "Group-IB",
+   "Ransomware manager: Investigation into farnetwork, a threat actor linked to five strains of ransomware",
+   "November 8, 2023",
+   "Research firm",
+   "https://www.group-ib.com/blog/farnetwork/"
+  ],
+  "s1": [
+   "SentinelLabs",
+   "Nokoyawa Ransomware: New Karma/Nemty Variant Wears Thin Disguise",
+   "April 2022",
+   "Research firm",
+   "https://www.sentinelone.com/labs/nokoyawa-ransomware-new-karma-nemty-variant-wears-thin-disguise/"
+  ],
+  "trend": [
+   "Trend Micro",
+   "Nokoyawa Ransomware Possibly Related to Hive",
+   "March 9, 2022",
+   "Research firm",
+   "https://www.trendmicro.com/en_us/research/22/c/nokoyawa-ransomware-possibly-related-to-hive-.html"
+  ],
+  "kasp": [
+   "Kaspersky",
+   "Nokoyawa ransomware attacks with Windows zero-day",
+   "April 11, 2023",
+   "Research firm",
+   "https://securelist.com/nokoyawa-ransomware-attacks-with-windows-zero-day/109483/"
+  ],
+  "dfir": [
+   "The DFIR Report",
+   "HTML Smuggling Leads to Domain Wide Ransomware",
+   "August 28, 2023",
+   "Research firm",
+   "https://thedfirreport.com/2023/08/28/html-smuggling-leads-to-domain-wide-ransomware/"
+  ],
+  "intel": [
+   "Intel 471",
+   "Nokoyawa Ransomware Uncovered: Its Evolution and Impact",
+   "May 24, 2023",
+   "Research firm",
+   "https://intel471.com/blog/nokoyawa-ransomware-uncovered-its-evolution-and-impact"
+  ],
+  "bfarn": [
+   "BleepingComputer, quoting Group-IB",
+   "Russian-speaking threat actor “farnetwork” linked to 5 ransomware gangs",
+   "November 8, 2023",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/russian-speaking-threat-actor-farnetwork-linked-to-5-ransomware-gangs/"
+  ],
+  "cna": [
+   "The Record",
+   "Canadian Nurses Association confirms data theft after group dumps stolen info",
+   "September 11, 2023",
+   "News report",
+   "https://therecord.media/cna-confirms-data-incident"
+  ],
+  "tampa": [
+   "DataBreaches.net",
+   "Tampa General Hospital confirms cybersecurity incident; 1.2 million patients being notified",
+   "July 19, 2023",
+   "News report",
+   "https://databreaches.net/2023/07/19/tampa-general-hospital-confirms-cybersecurity-incident-1-2-million-patients-being-notified"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Ransomware tracker: Nokoyawa",
+   "Checked December 27, 2026",
+   "Security firm tracker",
+   "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/nokoyawa"
+  ],
+  "rmob": [
+   "Ransomware.live",
+   "Nokoyawa: list of victims",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://m.ransomware.live/group/nokoyawa"
+  ]
+ }
+}

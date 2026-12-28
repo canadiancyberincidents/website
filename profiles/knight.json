@@ -1,0 +1,238 @@
+{
+ "group": "Knight",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Ransomware-for-rent group, formerly Cyclops",
+ "lede": "Knight was a criminal service that rented out ransomware from 2023 to early 2024, first under the name Cyclops.[[trip]] Its code was put up for sale in February 2024,[[sale]] and Symantec says RansomHub’s ransomware was very likely built from it.[[sym]]",
+ "facts": [
+  [
+   "First seen",
+   "May 2023 as Cyclops; Knight since July 2023[[trip]]"
+  ],
+  [
+   "Also called",
+   "Cyclops, Cyclops 2.0[[trip]][[acr]]"
+  ],
+  [
+   "Likely base",
+   "Not established"
+  ],
+  [
+   "Common ways in",
+   "Fake complaint emails with harmful attachments[[trip]][[acr]]"
+  ],
+  [
+   "Status",
+   "Shut down; code offered for sale in February 2024[[sym]][[sale]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It rented out ransomware and demanded payment in Bitcoin[[trip]]"
+  ]
+ ],
+ "statep": [
+  "We found no government or research report tying Knight to any state. This is a gap in what has been published, not proof that there is no link."
+ ],
+ "findings": [
+  [
+   "Is it the same as RansomHub?",
+   "Same code, probably different people",
+   "Symantec found the two very similar, but thinks Knight’s creators are unlikely to be running RansomHub. Someone may have bought the code.[[sym]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not established",
+   "None of the reports we read gives a location.",
+   0
+  ],
+  [
+   "What did it want?",
+   "Money",
+   "Fake Tripadvisor emails led to demands of US$5,000.[[trip]] Acronis saw a note asking for US$14,748.[[acr]]",
+   3
+  ],
+  [
+   "How did it make money?",
+   "It rented out ransomware",
+   "It also offered partners a tool to steal files, and a “lite” version meant for mass email campaigns.[[trip]]",
+   2
+  ],
+  [
+   "Who did it go after?",
+   "Many industries and countries",
+   "KPMG named retail and health care, and listed Canada among the countries targeted.[[kpmg]] Professional services lead its tracker listings.[[rlive]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Would staff question a complaint email with an attachment?",
+   "Knight was spread through emails posing as Tripadvisor complaints.[[trip]]"
+  ],
+  [
+   "Do we block web page files and Excel add-ins sent by email?",
+   "The fake complaints used an HTML attachment that led to a harmful Excel add-in.[[trip]]"
+  ],
+  [
+   "Are our Linux, Mac and virtual servers protected too?",
+   "Knight had versions for Windows, macOS, Linux and VMware ESXi.[[sale]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Getting in",
+   "T1566.001",
+   "Spearphishing Attachment",
+   "Fake Tripadvisor complaints with ZIP or HTML attachments.[[trip]][[acr]]"
+  ],
+  [
+   "Running",
+   "T1204.002",
+   "Malicious File",
+   "The victim had to open the file or allow an Excel add-in.[[trip]]"
+  ],
+  [
+   "Stealing data",
+   "T1567",
+   "Exfiltration Over Web Service",
+   "The Cyclops file stealer for Linux sent files to public file-sharing sites.[[upt]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Local and network drives scanned and encrypted.[[acr]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "The Cyclops version for Windows deleted backup copies.[[upt]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers. The reports we read do not list codes, so we matched them to what was described.",
+ "events": [
+  [
+   "May 2023",
+   "Cyclops launches and recruits partners on a criminal forum.[[trip]]"
+  ],
+  [
+   "July 2023",
+   "It is renamed Knight and opens a new leak site.[[trip]]"
+  ],
+  [
+   "August 2023",
+   "A researcher at Sophos spots the fake Tripadvisor emails.[[trip]]"
+  ],
+  [
+   "November 2023",
+   "Version 3.0 is released.[[sale]]"
+  ],
+  [
+   "February 2024",
+   "The code is offered for sale to a single buyer, and the leak site goes offline.[[sale]] RansomHub appears the same month.[[sym]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Who bought the code.</b> No buyer has been named in the reports we read. The security firm KELA found signs that the sale offer was genuine.[[sale]]",
+  "<b>Whether its claims were real.</b> It claimed about 50 victims.[[sale]] A BMW dealership in Brazil that it named did not reply to a reporter’s request to confirm.[[bmw]]",
+  "<b>The Canadian claim.</b> We found no public statement from Decarie Motors. The tracker that lists it says it has not verified the claim.[[dec]]",
+  "<b>Which name came first.</b> Some tracker text says Knight became Cyclops.[[rlive]] News and research reports show the reverse.[[trip]][[sym]]"
+ ],
+ "sources": {
+  "sym": [
+   "Symantec",
+   "RansomHub: New Ransomware has Origins in Older Knight",
+   "June 5, 2024",
+   "Research firm",
+   "https://www.security.com/threat-intelligence/ransomhub-knight-ransomware"
+  ],
+  "acr": [
+   "Acronis",
+   "Knight: An analysis of Cyclops’ ransomware successor",
+   "October 30, 2023",
+   "Research firm",
+   "https://www.acronis.com/en/tru/posts/knight-an-analysis-of-cyclops-ransomware-successor.md"
+  ],
+  "upt": [
+   "Uptycs",
+   "Cyclops Ransomware and Stealer Combo: Exploring a Dual Threat",
+   "June 5, 2023",
+   "Research firm",
+   "https://uptycs.com/blog/cyclops-ransomware-stealer-combo"
+  ],
+  "kpmg": [
+   "KPMG in India",
+   "Knight Ransomware – Menacing Cross-Platforms Threat (PDF)",
+   "December 2023",
+   "Security advisory",
+   "https://assets.kpmg.com/content/dam/kpmg/in/pdf/2023/12/kpmg-ctip-knight-ransomware-05-dec-2023.pdf"
+  ],
+  "trip": [
+   "BleepingComputer",
+   "Knight ransomware distributed in fake Tripadvisor complaint emails",
+   "August 12, 2023",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/knight-ransomware-distributed-in-fake-tripadvisor-complaint-emails/"
+  ],
+  "sale": [
+   "BleepingComputer, quoting KELA",
+   "Knight ransomware source code for sale after leak site shuts down",
+   "February 20, 2024",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/knight-ransomware-source-code-for-sale-after-leak-site-shuts-down/"
+  ],
+  "bmw": [
+   "The Cyber Express",
+   "Knight Ransomware Group Claims Cyberattack on BMW Munique Motors",
+   "October 17, 2023",
+   "News report",
+   "https://thecyberexpress.com/cyberattack-on-bmw-munique-motors/"
+  ],
+  "dec": [
+   "Ransomware.live",
+   "Listing for Decarie Motors Inc",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/RGVjYXJpZSBNb3RvcnMgSW5jQGtuaWdodA=="
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Knight leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/knight"
+  ]
+ }
+}

@@ -1,0 +1,251 @@
+{
+ "group": "Helix",
+ "reviewed": "2026-12-27",
+ "level": "New, partly documented",
+ "kind": "Data theft and extortion group",
+ "lede": "Helix tricks employees over the phone, copies files from their company’s cloud accounts and threatens to publish them.[[rq]][[tc]] Google believes it is one of several names used by the same set of criminals.[[gtig]]",
+ "facts": [
+  [
+   "First seen",
+   "First public report in July 2026; WatchGuard records April[[bc]][[wg]]"
+  ],
+  [
+   "Linked to",
+   "BlackFile, Redact, Pink and Falcon, which Google tracks together as UNC6671[[gtig]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Phone calls that trick staff into approving a sign-in[[rq]]"
+  ],
+  [
+   "Main target",
+   "Files in Microsoft SharePoint[[rq]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It threatens to publish stolen data unless it is paid[[tc]]"
+  ]
+ ],
+ "statep": [
+  "We found no government or research report tying Helix to any state. This is a gap in what has been published, not proof that there is no link."
+ ],
+ "findings": [
+  [
+   "Is it a new group?",
+   "Probably a new name for an existing one",
+   "Google sees shared phishing pages, targets and infrastructure across five names, and thinks one coordinated group is most likely. It says other explanations are possible, such as partners splitting off.[[gtig]] ReliaQuest saw links to BlackFile and ShinyHunters but did not confirm them.[[rq]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location.",
+   0
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "It demands payment to keep stolen data private.[[tc]] Google counted more than US$10 million paid to BlackFile, a related name, between January and May 2026.[[gtig]] We found no figure for Helix itself.",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Not reported",
+   "The research we read describes theft of cloud data, not ransomware.[[rq]][[gtig]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Many industries",
+   "Phishing sites Google links to Helix targets were aimed at sectors including health care, finance, transportation, real estate and energy.[[gtig]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Have we turned off device code sign-in where we do not need it?",
+   "This is the sign-in method Helix abuses. ReliaQuest calls disabling it the most effective single step.[[rq]]"
+  ],
+  [
+   "Can staff verify a caller who says they are a manager or the help desk?",
+   "Helix has posed as an employee’s manager, with a faked caller ID.[[rq]] Google describes help desk impersonation across the related names.[[gtig]]"
+  ],
+  [
+   "Would we notice a new sign-in app added to an account?",
+   "Helix usually registered its own authenticator app within minutes of getting in.[[rq]]"
+  ],
+  [
+   "Can SharePoint be opened only from devices we manage?",
+   "The sign-ins ReliaQuest studied came from unmanaged devices.[[rq]]"
+  ],
+  [
+   "After an extortion message, do we check every account and not just the sender’s?",
+   "Helix has used one account to take data and a different one to send the demand.[[rq]]"
+  ]
+ ],
+ "technote": "ReliaQuest describes these methods without technique numbers. We matched them to MITRE ATT&CK ourselves. ReliaQuest confirmed a phone call in one case and considers similar trickery likely in the others.[[rq]]",
+ "tech": [
+  [
+   "Getting in",
+   "T1566.004",
+   "Spearphishing Voice",
+   "Calls posing as the employee’s manager.[[rq]]"
+  ],
+  [
+   "Getting in",
+   "T1528",
+   "Steal Application Access Token",
+   "The employee is led to enter a device code, which hands over a signed-in session without a password.[[rq]]"
+  ],
+  [
+   "Taking control",
+   "T1098.005",
+   "Device Registration",
+   "The attacker’s own authenticator app is added to the account.[[rq]]"
+  ],
+  [
+   "Staying hidden",
+   "T1090",
+   "Proxy",
+   "Connections come through home internet addresses in the target’s own city.[[rq]]"
+  ],
+  [
+   "Stealing data",
+   "T1213.002",
+   "Data from Information Repositories: Sharepoint",
+   "Scripts list SharePoint sites and copy files in bulk.[[rq]]"
+  ],
+  [
+   "Demanding payment",
+   "T1657",
+   "Financial Theft",
+   "The demand arrives by Microsoft Teams and email from a second hijacked account.[[rq]]"
+  ]
+ ],
+ "events": [
+  [
+   "April 2026",
+   "BlackFile, a group with similar methods, shuts down.[[rq]]"
+  ],
+  [
+   "July 2026",
+   "ReliaQuest publishes the first detailed report on Helix.[[bc]][[rq]]"
+  ],
+  [
+   "August 2026",
+   "Helix lists Uber Freight and others on a leak site.[[fw]][[bs]] Google ties Helix to the criminals behind BlackFile.[[sw]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Uber Freight, United States",
+   "August 2026",
+   "Confirmed. The company said someone accessed part of its systems without permission and that the incident was contained. It did not say what information was involved.[[fw]]",
+   "Helix claimed nearly one million files. The company had not verified that, and Google did not name it as a confirmed victim of the wider group.[[fw]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Canadian claims.</b> Helix listed Morguard and Westland Insurance in August 2026.[[bs]] We found no public statement from either organization confirming an attack. Treat the listings as claims.",
+  "<b>How the names fit together.</b> Google says splintered partners or shared phishing services could also explain the overlaps.[[gtig]]",
+  "<b>Which tracking number applies.</b> Ransomware.live shows Helix with the label UNC7761,[[rlive]] while Google’s report places it under UNC6671.[[gtig]] We found no public explanation for the difference."
+ ],
+ "sources": {
+  "rq": [
+   "ReliaQuest",
+   "Helix, a New Name in the Data Extortion Ecosystem?",
+   "July 10, 2026",
+   "Research firm",
+   "https://reliaquest.com/blog/threat-spotlight-helix-new-name-in-data-extortion-ecosystem"
+  ],
+  "gtig": [
+   "Google Threat Intelligence Group",
+   "UNC6671 Rebrands: Multi-Brand Vishing Extortion Targets Financial Services and Enterprise Cloud Environments",
+   "August 6, 2026",
+   "Research firm",
+   "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments"
+  ],
+  "sw": [
+   "SecurityWeek",
+   "Vishing Extortion Group UNC6671 Rebrands After Making Millions",
+   "August 7, 2026",
+   "News report",
+   "https://www.securityweek.com/vishing-extortion-group-unc6671-rebrands-after-making-millions/"
+  ],
+  "bc": [
+   "BleepingComputer",
+   "New Helix vishing group emerges in SharePoint data theft attacks",
+   "July 9, 2026",
+   "News report",
+   "https://bleepingcomputer.com/news/security/new-helix-vishing-group-emerges-in-sharepoint-data-theft-attacks"
+  ],
+  "fw": [
+   "FreightWaves",
+   "Uber Freight confirms cyber incident after hackers claim nearly 1 million files",
+   "August 13, 2026",
+   "News report",
+   "https://www.freightwaves.com/news/uber-freight-confirms-cyber-incident-after-hackers-claim-nearly-1-million-files"
+  ],
+  "tc": [
+   "TechCrunch",
+   "Uber Freight reportedly investigating after hacking group claims data breach",
+   "August 12, 2026",
+   "News report",
+   "https://techcrunch.com/2026/08/12/uber-freight-reportedly-investigating-after-hacking-group-claims-data-breach/"
+  ],
+  "bs": [
+   "Breachsense",
+   "Helix: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.breachsense.com/ransomware-groups/helix/"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Helix: ransomware tracker entry",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://www.watchguard.com/wgrd-red-cell/ransomware-tracker/helix"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Helix: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/helix"
+  ]
+ }
+}

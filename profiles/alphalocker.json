@@ -1,0 +1,220 @@
+{
+ "group": "Alphalocker",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Ransomware group also known as Alpha",
+ "lede": "A ransomware group usually called Alpha, whose leak site is named MYDATA.[[ne]] Symantec found that its program closely resembles NetWalker, a ransomware operation broken up by police in 2021.[[sym]] It is not ALPHV, also known as BlackCat.[[ne]]",
+ "facts": [
+  [
+   "First seen",
+   "February 2023, Symantec says; May 2023 in other research[[sym]][[ne]]"
+  ],
+  [
+   "Also called",
+   "Alpha, Alpha Locker, MyData[[wg]]"
+  ],
+  [
+   "Linked to",
+   "Code similar to NetWalker[[sym]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Status",
+   "No listings since February 2026[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It demands payment in bitcoin and threatens to publish data[[wg]][[ne]]"
+  ]
+ ],
+ "statep": [
+  "We found no government or research report tying the group to a state. This is a gap in what has been published, not proof that there is no link."
+ ],
+ "findings": [
+  [
+   "Is it NetWalker again?",
+   "Possibly, not proven",
+   "Symantec saw strong overlaps in the code and payment site. It says former NetWalker developers may be behind it, or someone may have obtained and changed the old program.[[sym]]",
+   3
+  ],
+  [
+   "Is it the AlphaLocker of 2016?",
+   "We found nothing linking them",
+   "An older kit of that name was sold for about US$65 and built on free sample code.[[tp]] A tracker’s description of today’s group matches that older kit,[[rlive]] and appears to mix the two up.",
+   2
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location.",
+   0
+  ],
+  [
+   "How does it work?",
+   "It locks files and publishes stolen data",
+   "Victims are sent to a private site to talk and pay.[[ne]] In attacks Symantec saw, the group relied on ordinary Windows tools.[[sym]]",
+   3
+  ],
+  [
+   "How large are its demands?",
+   "Small, in the cases seen",
+   "Netenrich recorded a demand of about 0.27 bitcoin in one case, and called the group’s demands inconsistent.[[ne]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Many industries, the United States most",
+   "Professional services, technology and manufacturing lead its listings.[[rlive]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "We found no arrest tied to this group.",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Would we notice normal Windows tools being used in odd ways?",
+   "Symantec saw the group use four common tools, including PsExec to move between computers.[[sym]]"
+  ],
+  [
+   "Do we limit who can run remote administration tools?",
+   "PsExec, a legitimate Microsoft tool, was the main way the attackers spread.[[sym]]"
+  ],
+  [
+   "Do we keep a backup that an attacker on our network cannot reach?",
+   "The group encrypts files on the systems it reaches.[[sym]][[wg]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers. We matched them to the tools and behaviour Symantec describes. How the group first gets in is not described in what we read.",
+ "tech": [
+  [
+   "Taking control",
+   "T1059.001",
+   "PowerShell",
+   "Used to load the ransomware.[[sym]]"
+  ],
+  [
+   "Taking control",
+   "T1021.002",
+   "SMB/Windows Admin Shares",
+   "PsExec used to move between computers.[[sym]]"
+  ],
+  [
+   "Locking systems",
+   "T1489",
+   "Service Stop",
+   "Stops programs and services before encrypting.[[sym]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Files get a random eight-character extension.[[ne]]"
+  ]
+ ],
+ "events": [
+  [
+   "January 2021",
+   "An international police operation takes down NetWalker.[[sym]]"
+  ],
+  [
+   "February 2023",
+   "Symantec’s earliest sighting of Alpha.[[sym]]"
+  ],
+  [
+   "June 2023",
+   "Its ransom note uses the name Alpha Locker.[[ne]]"
+  ],
+  [
+   "January 2024",
+   "Its MYDATA leak site is reported, with six victims.[[ne]]"
+  ],
+  [
+   "February 2024",
+   "Symantec publishes its comparison with NetWalker.[[sym]]"
+  ],
+  [
+   "February 2026",
+   "Its last listing on the tracker.[[rlive]]"
+  ]
+ ],
+ "unknown": [
+  "<b>The Levelwear and Accolade Group claim.</b> The tracker’s listing combines both names with a Taiwanese company and gives the country as Taiwan.[[lev]] We found no public statement confirming an attack.",
+  "<b>Who runs it.</b> Symantec set out two possibilities and did not choose between them.[[sym]]",
+  "<b>How it gets in.</b> We found no published account of its first step into a network."
+ ],
+ "sources": {
+  "sym": [
+   "Symantec",
+   "Alpha Ransomware Emerges From NetWalker Ashes",
+   "February 16, 2024",
+   "Research firm",
+   "https://www.security.com/threat-intelligence/alpha-netwalker-ransomware"
+  ],
+  "ne": [
+   "Netenrich",
+   "Alpha Ransomware: A Deep Dive Into Its Operations",
+   "January 29, 2024",
+   "Research firm",
+   "https://netenrich.com/blog/alpha-ransomware-a-deep-dive-into-its-operations"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Alpha Locker: ransomware tracker entry",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/alpha-locker"
+  ],
+  "tp": [
+   "Threatpost",
+   "Criminals Peddling Affordable AlphaLocker Ransomware",
+   "May 5, 2016",
+   "News report",
+   "https://threatpost.com/criminals-peddling-affordable-alphalocker-ransomware"
+  ],
+  "lev": [
+   "Ransomware.live",
+   "Listing for Accolade Group and Levelwear",
+   "January 24, 2024",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/YWNjb2xhZGUtZ3JvdXAuY29tICsgbGV2ZWx3ZWFyLmNvbSArVGFpd2FuICBtaWNyb2VsZWN0cm9uaWNzKENSTSkuQGFscGhhbG9ja2Vy"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Alphalocker leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/alphalocker"
+  ]
+ }
+}

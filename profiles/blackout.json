@@ -1,0 +1,190 @@
+{
+ "group": "Blackout",
+ "reviewed": "2026-12-27",
+ "level": "Very little known",
+ "thin": true,
+ "kind": "Ransomware group with few known victims",
+ "lede": "Blackout became known in February 2024 for an attack on a French hospital.[[lmi]][[eu1]] It has listed a small number of organizations since then, including some in late 2026.[[metal]] We found no detailed study of it by a security firm.",
+ "facts": [
+  [
+   "First seen",
+   "February 2024[[wg]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not known"
+  ],
+  [
+   "Status",
+   "Active, with new listings in late 2026[[metal]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It demanded a ransom from a French hospital and published data when it was not paid[[lmi]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "What does it want?",
+   "Money",
+   "A spokesperson told the site Zataz that the group had assumed the hospital had the budget to pay, according to Le Monde Informatique.[[lmi]]",
+   2
+  ],
+  [
+   "How does it work?",
+   "It locks systems and publishes stolen data",
+   "More than 100 servers and workstations were reported encrypted at the hospital.[[lmi]]",
+   2
+  ],
+  [
+   "Where is it based?",
+   "Not established",
+   "SOCRadar’s tracker gives Russia as its source country, without showing evidence.[[socr]] We do not treat that as established.",
+   1
+  ],
+  [
+   "How does it get in?",
+   "Not known",
+   "We found no published account of how it entered any victim’s network.",
+   0
+  ],
+  [
+   "Who does it go after?",
+   "No clear pattern",
+   "Its listings are spread over many countries and sectors, including health care and professional services.[[rlive]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "attacks": [
+  [
+   "Armentières hospital, France",
+   "February 2024",
+   "Confirmed. The emergency department closed for a time. The hospital said stolen files concerned about 300,000 patients.[[eu1]]",
+   "Blackout claimed it. Two experts told Agence France-Presse the group was responsible, after early signs had pointed to LockBit.[[eu1]]"
+  ],
+  [
+   "Suzlon Energy, India",
+   "November 2026",
+   "The company confirmed a cyber incident and said critical business applications were not affected.[[suz]]",
+   "Blackout listed it on November 23, 2026, the day it was disclosed.[[suzsoc]][[suz]] The report on the company’s statement names no attacker.[[suz]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether the Canadian claim is real.</b> The group said it got into the network of metal7.com, a Canadian manufacturer, in February 2024.[[metal]] We found no public statement from the company confirming it.",
+  "<b>Whether it is one group throughout.</b> Ransomware.live files the 2024 and 2026 listings together.[[metal]] One SOCRadar page describes the group as having no earlier history before November 2026,[[suzsoc]] which does not fit the 2024 record. The name is a common word, so a second group using it cannot be ruled out.",
+  "<b>Dates of some claims.</b> Ransomware.live places two listings in July 2026,[[metal]] while Breachsense dates them to 2025.[[bs]]",
+  "<b>How much hospital data leaked.</b> A security researcher counted records of more than 950,000 patients.[[lmi]] The hospital’s figure was about 300,000.[[eu1]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "lmi": [
+   "Le Monde Informatique",
+   "Piratage de l’hôpital d’Armentières : près d’1 million de données patients publiées (in French)",
+   "February 27, 2024",
+   "News report",
+   "https://www.lemondeinformatique.fr/actualites/lire-piratage-de-l-hopital-d-armentieres-pres-d-1-million-de-donnees-patients-publiees-93082.html"
+  ],
+  "eu1": [
+   "Europe 1, with Agence France-Presse",
+   "Cyberattaque à l’hôpital d’Armentières : les fichiers dérobés concernent environ 300 000 patients (in French)",
+   "February 28, 2024",
+   "News report",
+   "https://www.europe1.fr/societe/cyberattaque-a-lhopital-darmentieres-les-fichiers-derobes-concernent-environ-300000-patients-4233194"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Blackout: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/blackout"
+  ],
+  "metal": [
+   "Ransomware.live",
+   "Listing for metal7.com, with recent Blackout listings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/bWV0YWw3LmNvbUBibGFja291dA"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Blackout: ransomware tracker entry",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/blackout"
+  ],
+  "socr": [
+   "SOCRadar",
+   "Blackout: ransomware group page",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://ransomware.socradar.io/groups/blackout"
+  ],
+  "suzsoc": [
+   "SOCRadar",
+   "Suzlon Energy: alleged Blackout listing",
+   "November 2026",
+   "Security vendor tracker",
+   "https://socradar.io/data-breach/suzlon-energy-blackout-ransomware-2026/"
+  ],
+  "suz": [
+   "Cyber Security News",
+   "Suzlon Energy Cyberattack: Company Confirms Critical Infrastructure Operational",
+   "November 24, 2026",
+   "News report",
+   "https://cybersecuritynews.com/suzlon-energy-cyberattack/"
+  ],
+  "bs": [
+   "Breachsense",
+   "Blackout: victim list",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://www.breachsense.com/ransomware-groups/blackout/"
+  ]
+ }
+}

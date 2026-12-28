@@ -1,0 +1,149 @@
+{
+ "group": "Qiulong",
+ "reviewed": "2026-12-27",
+ "level": "Very little known",
+ "thin": true,
+ "kind": "Extortion group that targeted medical clinics",
+ "lede": "Qiulong was active for about two months in 2024, mostly against health clinics in Brazil. It published intimate patient photos and medical records.[[rlive]][[istoe]][[tecno]]",
+ "facts": [
+  [
+   "First listing",
+   "April 2024[[rlive]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not known[[istoe]]"
+  ],
+  [
+   "Status",
+   "Last known listing June 2024[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "A clinic linked to its leaks reported a demand for cryptocurrency[[istoe]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "How does it put pressure on victims?",
+   "It exposes patients and families",
+   "It leaked nude photos of patients.[[istoe]] Ransomware.live says it also published identity documents of victims’ relatives.[[rlive]]",
+   2
+  ],
+  [
+   "Does it lock systems?",
+   "Probably",
+   "A lawyer for one surgeon described a ransomware attack.[[tecno]] We found no technical study of its software.",
+   2
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "The security firm ISH said it had no further information about the group.[[tecno]]",
+   2
+  ],
+  [
+   "Who does it go after?",
+   "Health clinics, nearly all in Brazil",
+   "WatchGuard lists one organization outside Brazil, a health care provider in Canada.[[wg]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "Police in two Brazilian states said they were investigating in 2024.[[istoe]] We found no arrest.",
+   2
+  ]
+ ],
+ "attacks": [
+  [
+   "Plastic surgery clinic in Curitiba, Brazil",
+   "December 2023",
+   "Confirmed by the clinic’s lawyer, who said its computers were attacked and it was then extorted. It reported this to police and Brazil’s data protection authority.[[istoe]]",
+   "Press reports tie the case to Qiulong’s April 2024 leak.[[istoe]][[tecno]] The surgeon said the photos he saw were not of his patients.[[tecno]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether the Canadian claim is real.</b> The group said it spent weeks inside the network of Indigo ENT Group, a health care provider in Coquitlam, British Columbia, and took thousands of patient records.[[indigo]] We found no public statement from the clinic or a regulator confirming this.",
+  "<b>How it gets in.</b> ISH said it was not clear how the Brazilian attacks happened.[[istoe]]",
+  "<b>Whether it is gone.</b> No new listings have appeared since June 2024.[[rlive]] It may have stopped or changed names."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "rlive": [
+   "Ransomware.live",
+   "Qiulong: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/qiulong"
+  ],
+  "istoe": [
+   "IstoÉ",
+   "Hackers invadem sistema de clínicas de cirurgia plástica e vazam fotos de pacientes nus (in Portuguese)",
+   "April 30, 2024, updated May 3, 2024",
+   "News report",
+   "https://istoe.com.br/hackers-invadem-sistema-de-clinicas-de-cirurgia-plastica-e-vazam-fotos-de-pacientes-nus/"
+  ],
+  "tecno": [
+   "Tecnoblog",
+   "Clínicas brasileiras sofrem vazamento de fotos de pacientes nus (in Portuguese)",
+   "April 29, 2024",
+   "News report",
+   "https://tecnoblog.net/noticias/clinicas-brasileiras-sofrem-vazamento-de-fotos-de-pacientes-nus/"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Qiulong: ransomware tracker entry",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://www.watchguard.com/es/wgrd-red-cell/ransomware-tracker/qiulong"
+  ],
+  "indigo": [
+   "Ransomware.live",
+   "Listing for www.indigoent.ca",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/d3d3LmluZGlnb2VudC5jYUBxaXVsb25n"
+  ]
+ }
+}

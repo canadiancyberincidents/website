@@ -1,0 +1,232 @@
+{
+ "group": "AiLock",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Ransomware-for-rent group",
+ "lede": "A criminal group, first reported in March 2025, that steals data, locks files and rents its ransomware to partners.[[s2w]][[rp]] It also threatens to report victims to regulators and tell their competitors.[[zs]] Its software is well studied, but how it gets in is not publicly known.[[rp]]",
+ "facts": [
+  [
+   "First seen",
+   "March 2025[[s2w]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not publicly established[[rp]]"
+  ],
+  [
+   "Most-listed country",
+   "United States, about 44% of listings[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It sets a deadline to pay and threatens to publish stolen data[[zs]]"
+  ]
+ ],
+ "statep": [
+  "We found no government or research report tying AiLock to any state. This is a gap in what has been published, not proof that there is no link."
+ ],
+ "findings": [
+  [
+   "Does it really use artificial intelligence?",
+   "No evidence of it",
+   "The group promotes itself as AI-assisted. Red Piranha says no published analysis has found an AI component, and calls it branding.[[rp]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location.",
+   0
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "Its note gives victims 72 hours to respond and five days to pay.[[zs]]",
+   3
+  ],
+  [
+   "How does it work?",
+   "It steals data, then locks files",
+   "It runs one site for negotiating and another for publishing stolen data.[[s2w]] Its software also reaches shared network folders.[[rp]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Many industries",
+   "Professional services, technology and manufacturing lead its listings.[[rlive]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Do we know when we must report a breach, before someone else reports it for us?",
+   "AiLock’s note threatens to tell regulators about the breach and to alert competitors.[[zs]]"
+  ],
+  [
+   "Does remote access need a second factor, and is unused remote access turned off?",
+   "Fortra recommends both in its advice on AiLock.[[fortra]] How the group actually gets in is not publicly known.[[rp]]"
+  ],
+  [
+   "Do we keep secure backups off site?",
+   "AiLock locks files and says it will destroy the recovery tool if it is not paid.[[fortra]]"
+  ],
+  [
+   "Can one computer reach every shared folder?",
+   "AiLock’s software looks for shared network folders.[[rp]] Red Piranha recommends separating parts of the network.[[rp]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed by Red Piranha, based largely on S2W’s study of the software. They describe what the program does once it runs. No source we read shows how the attackers first get in.",
+ "tech": [
+  [
+   "Exploring",
+   "T1083, T1135",
+   "File and Directory Discovery, Network Share Discovery",
+   "Searches for files and shared network folders.[[rp]]"
+  ],
+  [
+   "Taking control",
+   "T1134.001",
+   "Token Impersonation/Theft",
+   "Borrows the permissions of another user on the computer.[[rp]]"
+  ],
+  [
+   "Locking systems",
+   "T1489",
+   "Service Stop",
+   "Stops services and programs before locking files.[[rp]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Locks smaller files completely and larger ones in part.[[rp]]"
+  ],
+  [
+   "Demanding payment",
+   "T1657",
+   "Financial Theft",
+   "Demands payment under threat of publication and of reports to regulators.[[rp]]"
+  ]
+ ],
+ "events": [
+  [
+   "March 2025",
+   "Zscaler publishes the group’s ransom note, the first public trace of it.[[s2w]]"
+  ],
+  [
+   "April 2025",
+   "Two victims are identified.[[s2w]]"
+  ],
+  [
+   "July 2025",
+   "S2W publishes a study of the software. The group had moved its sites after they were exposed.[[s2w]]"
+  ],
+  [
+   "March 2026",
+   "It claims an attack on England Hockey.[[esp]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "England Hockey, United Kingdom",
+   "March 2026",
+   "The organization confirmed an incident and said it was investigating. It had not confirmed that data was taken.[[esp]]",
+   "AiLock claimed about 129 GB.[[esp]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Canadian claims.</b> We found no public statement from Eeyou Communications Network or Solutions Extreme Technology confirming an AiLock attack. Treat those listings as claims.",
+  "<b>Whether Solutions Extreme Technology is Canadian.</b> Ransomware.live lists it under Canada, but Breachsense describes it as a New Jersey company.[[bsse]] We could not settle which is right.",
+  "<b>How it gets in.</b> Red Piranha says this has not been established. Phishing and stolen passwords are assumptions based on how similar groups work.[[rp]]",
+  "<b>Who runs it.</b> We found no report naming its operators, their language or their location."
+ ],
+ "sources": {
+  "s2w": [
+   "S2W",
+   "AiLock Ransomware Analysis Report: Techniques, Tactics, and Indicators",
+   "July 8, 2025",
+   "Research firm",
+   "https://s2w.inc/en/resource/detail/871"
+  ],
+  "zs": [
+   "Zscaler ThreatLabz",
+   "CXO Monthly Roundup, March 2025",
+   "Covers March 2025",
+   "Research firm",
+   "https://www.zscaler.com/cxorevolutionaries/insights/cxo-monthly-roundup-march-2025-ai-security-report-coffeeloader-analysis-and-more"
+  ],
+  "fortra": [
+   "Fortra",
+   "AiLock ransomware: What you need to know",
+   "July 9, 2025",
+   "Security vendor blog",
+   "https://www.fortra.com/blog/ailock-ransomware"
+  ],
+  "rp": [
+   "Red Piranha",
+   "Threat Intelligence Report, June 23 to 29, 2026",
+   "June 2026",
+   "Research firm",
+   "https://redpiranha.net/news/threat-intelligence-report-jun-23-jun-29-2026"
+  ],
+  "esp": [
+   "eSecurity Planet",
+   "AiLock Ransomware Claims England Hockey Data Breach",
+   "March 13, 2026",
+   "News report",
+   "https://www.esecurityplanet.com/threats/ailock-ransomware-claims-england-hockey-data-breach/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "AiLock: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/AiLock"
+  ],
+  "bsse": [
+   "Breachsense",
+   "Solutions Extreme data breach",
+   "March 18, 2026",
+   "Leak-site tracker",
+   "https://breachsense.com/breaches/solutions-extreme-data-breach/"
+  ]
+ }
+}

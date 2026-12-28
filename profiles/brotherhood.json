@@ -1,0 +1,162 @@
+{
+ "group": "Brotherhood",
+ "reviewed": "2026-12-27",
+ "level": "Very little known",
+ "thin": true,
+ "kind": "Data extortion group, apparently inactive",
+ "lede": "Brotherhood appeared in October 2025 with ten victims at once[[cd1]] and has listed no one since January 2026.[[rlive]] At least two of its listings had already been claimed by other groups.[[comp]][[sar]]",
+ "facts": [
+  [
+   "First seen",
+   "October 2025[[cd1]][[wg]]"
+  ],
+  [
+   "Also called",
+   "The Brotherhood, Brohood[[cd2]][[wg]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not known"
+  ],
+  [
+   "Status",
+   "No new listings since January 6, 2026[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It splits stolen files into free and paid sets and has posted its negotiations with a victim[[cd2]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Did it carry out the attacks it claims?",
+   "Unclear for at least two",
+   "Sarcoma listed Woodmen Valley Chapel six months before Brotherhood did.[[sar]][[rlive]] PEAR took credit for the Motility Software breach,[[comp]] which Brotherhood also listed.[[rlive]] It may have obtained data from others, but we found no research that settles this.",
+   2
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "It has complained in public about a victim who did not meet its terms.[[cd2]]",
+   2
+  ],
+  [
+   "Does it lock systems?",
+   "Not established",
+   "It is often called a ransomware group,[[cd1]] but WatchGuard classes it as a data broker.[[wg]] We found no study of any ransomware.",
+   2
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "Its leak site says very little about it.[[cd1]]",
+   0
+  ],
+  [
+   "Who does it go after?",
+   "Small and mid-sized organizations in several countries",
+   "The United States and Australia lead its listings, and professional services is the largest group.[[rlive]] The size is our reading of the names listed.",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "attacks": [
+  [
+   "Motility Software Solutions, United States",
+   "August 2025",
+   "Confirmed. Part of its systems was locked, and 766,670 people were notified.[[comp]]",
+   "Weak. PEAR took credit,[[comp]] and Brotherhood listed the company in October.[[rlive]] The company did not verify PEAR’s claim.[[comp]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Canadian claims.</b> We found no public statement from Integlia or Sternthal Montigny Greenberg St-Germain confirming an attack. Treat the listings as claims.",
+  "<b>How it gets data.</b> No source we read describes a break-in. Files posted for one Australian company were dated July 2025, three months before the listing.[[cd1]]",
+  "<b>Whether it is gone.</b> Its leak site was unavailable when Ransomware.live last checked.[[rlive]] Groups like this can return or change names."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "cd1": [
+   "Cyber Daily",
+   "Exclusive: Brotherhood ransomware group claims cyber attack on WA trade supplier",
+   "October 13, 2025",
+   "News report",
+   "https://www.cyberdaily.au/security/12762-exclusive-brotherhood-ransomware-group-claims-cyber-attack-on-wa-trade-supplier"
+  ],
+  "cd2": [
+   "Cyber Daily",
+   "Exclusive: Ransomware newcomer The Brotherhood claims two Aussie victims in one day",
+   "November 20, 2025",
+   "News report",
+   "https://www.cyberdaily.au/security/12917-exclusive-ransomware-newcomer-the-brotherhood-claims-two-aussie-victims-in-one-day"
+  ],
+  "comp": [
+   "Comparitech",
+   "Auto dealership software company notifies 767,000 people of data breach claimed by ransomware gang",
+   "October 1, 2025",
+   "News report",
+   "https://www.comparitech.com/news/auto-dealership-software-company-notifies-767000-people-of-data-breach-claimed-by-ransomware-gang/"
+  ],
+  "sar": [
+   "Ransomware.live",
+   "Sarcoma listing for Woodmen Valley Chapel",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/V29vZG1lbiBWYWxsZXkgQ2hhcGVsQHNhcmNvbWE="
+  ],
+  "wg": [
+   "WatchGuard",
+   "BrotherHood: ransomware tracker entry",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://www.watchguard.com/fr/wgrd-red-cell/ransomware-tracker/brotherhood"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Brotherhood: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/brotherhood"
+  ]
+ }
+}

@@ -1,0 +1,208 @@
+{
+ "group": "Dragonransomware",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Pro-Russian hacktivist group with basic ransomware",
+ "lede": "Better known as Dragon RaaS, this group grew out of Stormous, a pro-Russian hacking group. It mostly defaces poorly protected websites and sometimes locks their files.[[s1]] We found no evidence that it is connected to DragonForce, which has its own profile on this site.",
+ "facts": [
+  [
+   "First seen",
+   "July 2024[[s1]]"
+  ],
+  [
+   "Also called",
+   "Dragon RaaS, DragonRansom, Dragon Team[[s1]]"
+  ],
+  [
+   "Linked to",
+   "Stormous[[s1]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Website flaws, weak or default passwords, stolen logins[[s1]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "part",
+   "Its notes ask for about US$300, but most of its activity is defacing websites[[s1]]"
+  ]
+ ],
+ "statep": [
+  "SentinelOne calls the group pro-Russian because of its roots in Stormous, which targets organizations it sees as hostile to Russia.[[s1]] Taking a side is not the same as working for a government. We found no report that a state runs, pays or shelters it."
+ ],
+ "findings": [
+  [
+   "Is it a new group?",
+   "Probably an offshoot",
+   "SentinelOne found its Windows ransomware nearly identical to one used by Stormous, with the same payment channels.[[s1]] StealthMole also sees it as a branch or brand of a larger group, but calls that a matter of probability.[[sm]]",
+   3
+  ],
+  [
+   "Is it the same as DragonForce?",
+   "No link found",
+   "SentinelOne’s and StealthMole’s reports on this group do not connect the two.[[s1]][[sm]]",
+   3
+  ],
+  [
+   "How dangerous is it?",
+   "Less than it claims",
+   "It advertised unique, very fast ransomware. SentinelOne found lightly changed existing code, used only occasionally.[[s1]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Small organizations with weak security",
+   "Many countries are affected, and SentinelOne names Canada among those often seen.[[s1]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "Its messages mix broken English with some Russian elements.[[sm]] That does not show where its members are.",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Are our website software, themes and plugins up to date?",
+   "The group and its allies use known flaws in WordPress add-ons and web server software.[[s1]]"
+  ],
+  [
+   "Have we changed default passwords on our website control panel?",
+   "Default and easily guessed administrator passwords are among its ways in.[[s1]]"
+  ],
+  [
+   "Would one break-in expose all our sites?",
+   "One exposed hosting panel can let the group hit several websites at once, each then claimed as a separate victim.[[s1]]"
+  ],
+  [
+   "Do we keep a clean copy of our website somewhere else?",
+   "Its web tool can encrypt a site’s whole folder and replace the page with a ransom message.[[s1]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers, which we matched to SentinelOne’s findings. SentinelOne describes the ways in as shared by several allied groups.[[s1]]",
+ "tech": [
+  [
+   "Getting in",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Known flaws in WordPress themes and plugins and in LiteSpeed web servers.[[s1]]"
+  ],
+  [
+   "Getting in",
+   "T1110",
+   "Brute Force",
+   "Password guessing.[[s1]]"
+  ],
+  [
+   "Getting in",
+   "T1078",
+   "Valid Accounts",
+   "Default administrator passwords, and logins stolen by malware.[[s1]]"
+  ],
+  [
+   "Taking control",
+   "T1505.003",
+   "Server Software Component: Web Shell",
+   "A script placed on the website to control it and encrypt files.[[s1]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Website folders, and Windows computers in some cases.[[s1]]"
+  ],
+  [
+   "Locking systems",
+   "T1491.002",
+   "Defacement: External Defacement",
+   "Web pages replaced with the group’s message.[[s1]]"
+  ]
+ ],
+ "events": [
+  [
+   "July 2024",
+   "Its Telegram channel opens.[[s1]]"
+  ],
+  [
+   "October 2024",
+   "It claims an attack on a private university in Yemen and announces a ransomware service the next day.[[s1]][[sm]]"
+  ],
+  [
+   "December 2024",
+   "The last month in which Ransomware.live recorded listings.[[rlive]]"
+  ],
+  [
+   "March 2025",
+   "It announces several more victims.[[s1]]"
+  ]
+ ],
+ "unknown": [
+  "<b>What “victim” means here.</b> Many of its claims are defaced websites,[[s1]] which is not the same as a break-in to an organization’s internal systems.",
+  "<b>Canadian claims.</b> We found no public statement from Phantom Security Group, a security company in the Toronto area, confirming an attack. The listing says its files were encrypted.[[ph]]",
+  "<b>Whether it is still active.</b> Ransomware.live has recorded nothing since December 2024,[[rlive]] but SentinelOne saw claims in 2025,[[s1]] so the trackers do not show everything."
+ ],
+ "sources": {
+  "s1": [
+   "SentinelOne",
+   "Dragon RaaS: Pro-Russian Hacktivist Group Aims to Build on “The Five Families” Cybercrime Reputation",
+   "March 19, 2025",
+   "Research firm",
+   "https://sentinelone.com/blog/dragon-raas-pro-russian-hacktivist-group-aims-to-build-on-the-five-families-cybercrime-reputation"
+  ],
+  "sm": [
+   "StealthMole",
+   "The Storm Behind the Dragon: Unmasking the Infrastructure Powering Dragon Ransom",
+   "August 5, 2025",
+   "Research firm",
+   "https://stealthmole-intelligence-hub.blogspot.com/2025/08/the-storm-behind-dragon-unmasking.html"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Dragonransomware: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/dragonransomware"
+  ],
+  "ph": [
+   "Ransomware.live",
+   "Listing for phantomsecurity.ca",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/cGhhbnRvbXNlY3VyaXR5LmNhQGRyYWdvbnJhbnNvbXdhcmU"
+  ]
+ }
+}

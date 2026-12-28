@@ -1,0 +1,261 @@
+{
+ "group": "Blackmatter",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Defunct ransomware-for-rent group",
+ "lede": "BlackMatter operated for about four months in 2021 and hit US food and farm businesses, among others.[[csa]][[hhs22]] US agencies call it a possible new name for DarkSide, the group behind the Colonial Pipeline attack.[[csa]][[emsi]]",
+ "facts": [
+  [
+   "First seen",
+   "July 2021[[csa]]"
+  ],
+  [
+   "Linked to",
+   "DarkSide, possibly the same operation renamed[[csa]]"
+  ],
+  [
+   "Likely base",
+   "Likely Eastern Europe; Russian-speaking[[hhs22]]"
+  ],
+  [
+   "Common ways in",
+   "Access bought from other criminals, such as remote desktop and VPN logins[[hhs21]]"
+  ],
+  [
+   "Status",
+   "Said it was closing on November 1, 2021[[hhs22]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Ransom demands ran from US$80,000 to US$15 million[[csa]]"
+  ]
+ ],
+ "statep": [
+  "We found no government or research report tying BlackMatter to a state. This is a gap in what has been published, not proof that there is no link.",
+  "The Canadian Centre for Cyber Security said in 2021 that Russia almost certainly lets cybercriminals operate with near impunity if they avoid targets at home. It says this of cybercriminals in general, not BlackMatter in particular.[[cccs]]"
+ ],
+ "findings": [
+  [
+   "Was it DarkSide under a new name?",
+   "Likely, but not proven",
+   "US agencies say it is possible.[[csa]] Emsisoft found that its first version was almost identical to DarkSide’s last.[[tt]] The Cyber Centre calls it a successor to several groups, DarkSide among them.[[cccs]]",
+   4
+  ],
+  [
+   "Where was it based?",
+   "Likely Eastern Europe",
+   "That is the view of US health officials, who also describe the group as Russian-speaking.[[hhs22]] They give no country.",
+   4
+  ],
+  [
+   "What did it want?",
+   "Money",
+   "It rented out its ransomware and shared the payments with affiliates.[[emsi]] It also offered US$3,000 to US$100,000 for access to company networks.[[emsi]]",
+   4
+  ],
+  [
+   "Who did it go after?",
+   "Large companies",
+   "It advertised for targets with over US$100 million in yearly revenue,[[emsi]] though US health officials noted that most victims were far smaller.[[hhs21]]",
+   4
+  ],
+  [
+   "Did it spare critical services?",
+   "No",
+   "It said it would avoid hospitals and critical infrastructure.[[emsi]] US agencies then reported attacks on critical infrastructure,[[csa]] and health officials counted at least four health-related victims.[[hhs22]]",
+   4
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "When it closed, the group blamed police pressure and said some members were “no longer available”.[[hhs22]] That is its own account.",
+   4
+  ]
+ ],
+ "checks": [
+  [
+   "Does every remote login and key account need a second factor?",
+   "US agencies recommended this, above all for webmail, VPNs and critical systems.[[csa]]"
+  ],
+  [
+   "Could an intruder wipe our backups?",
+   "BlackMatter erased or reformatted backup systems. US agencies advised offline backups that cannot be changed.[[csa]]"
+  ],
+  [
+   "Can one stolen account reach every shared drive?",
+   "BlackMatter used stolen credentials to find computers across the network and lock shared folders from a distance.[[csa]]"
+  ],
+  [
+   "Would we notice a remote-support tool we did not install?",
+   "Attackers used ordinary remote-access software, often on trial accounts, to keep their way in.[[csa]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed in the October 2021 advisory from three US agencies. Phishing comes from a US health department briefing.",
+ "tech": [
+  [
+   "Getting in",
+   "T1566",
+   "Phishing",
+   "Listed by US health officials.[[hhs21]]"
+  ],
+  [
+   "Staying in",
+   "T1133",
+   "External Remote Services",
+   "Ordinary remote-access software, often on trial accounts.[[csa]]"
+  ],
+  [
+   "Taking control",
+   "T1003.001",
+   "LSASS Memory",
+   "Passwords taken from Windows memory.[[csa]]"
+  ],
+  [
+   "Looking around",
+   "T1018",
+   "Remote System Discovery",
+   "All computers in the Windows directory listed.[[csa]]"
+  ],
+  [
+   "Spreading",
+   "T1021.002",
+   "SMB/Windows Admin Shares",
+   "Shared folders reached across the network.[[csa]]"
+  ],
+  [
+   "Stealing data",
+   "T1567",
+   "Exfiltration Over Web Service",
+   "Data taken for extortion.[[csa]]"
+  ],
+  [
+   "Locking systems",
+   "T1486, T1561",
+   "Data Encrypted for Impact, Disk Wipe",
+   "Shared files, Linux systems and VMware servers encrypted; backups wiped.[[csa]]"
+  ]
+ ],
+ "events": [
+  [
+   "July 2021",
+   "BlackMatter appears on Russian-language crime forums.[[emsi]]"
+  ],
+  [
+   "September 2021",
+   "Olympus and the US farm co-operative New Cooperative are hit.[[olympus]][[newcoop]]"
+  ],
+  [
+   "October 18, 2021",
+   "Three US agencies publish a joint warning.[[csa]]"
+  ],
+  [
+   "October 2021",
+   "Emsisoft reveals it had quietly helped victims recover files for free, until the group fixed the flaw.[[tt]]"
+  ],
+  [
+   "November 1, 2021",
+   "The group says it is shutting down. Its remaining victims are moved to LockBit’s site.[[hhs22]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "New Cooperative, United States",
+   "September 2021",
+   "Confirmed. The Iowa farm co-operative said it took its systems offline to contain a cyberattack.[[newcoop]]",
+   "BlackMatter claimed it and demanded US$5.9 million.[[newcoop]]"
+  ],
+  [
+   "Olympus, Europe, Middle East and Africa",
+   "September 2021",
+   "Partly confirmed. The company reported a potential cyber security incident and suspended data transfers. It did not say it was ransomware.[[olympus]]",
+   "A ransom note on its computers claimed to be from BlackMatter.[[olympus]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Canadian claims.</b> We found no public statement from Diamond Schmitt or Armour Transportation Systems confirming a BlackMatter attack. Treat those listings as claims.",
+  "<b>Who ran it.</b> We found no public charge against anyone for running BlackMatter.",
+  "<b>Whether REvil was involved.</b> US health officials list both DarkSide and REvil as suspected predecessors.[[hhs22]] The evidence for DarkSide is stronger.[[tt]][[hhs21]]"
+ ],
+ "sources": {
+  "csa": [
+   "CISA, FBI and NSA",
+   "BlackMatter Ransomware, AA21-291A (PDF)",
+   "October 18, 2021",
+   "Government",
+   "https://www.ic3.gov/CSA/2021/211019.pdf"
+  ],
+  "hhs22": [
+   "US Department of Health and Human Services",
+   "Reduced Threat Posed by BlackMatter: analyst note (PDF)",
+   "January 28, 2022",
+   "Government",
+   "https://www.hhs.gov/sites/default/files/reduced-threat-posed-by-blackmatter-analyst-note.pdf"
+  ],
+  "hhs21": [
+   "US Department of Health and Human Services",
+   "Demystifying BlackMatter (PDF)",
+   "September 2, 2021",
+   "Government",
+   "https://www.hhs.gov/sites/default/files/demystifying-blackmatter.pdf"
+  ],
+  "cccs": [
+   "Canadian Centre for Cyber Security",
+   "Cyber threat bulletin: The ransomware threat in 2021",
+   "Updated December 9, 2021",
+   "Government",
+   "https://cyber.gc.ca/en/guidance/cyber-threat-bulletin-ransomware-threat-2021"
+  ],
+  "emsi": [
+   "Emsisoft",
+   "Ransomware Profile: BlackMatter",
+   "September 20, 2021",
+   "Research firm",
+   "https://www.emsisoft.com/en/blog/39121/ransomware-profile-blackmatter/"
+  ],
+  "tt": [
+   "TechTarget, quoting Emsisoft",
+   "Emsisoft cracked BlackMatter ransomware, recovered victims’ data",
+   "October 25, 2021",
+   "News report",
+   "https://www.techtarget.com/searchsecurity/news/252508633/Emsisoft-cracked-BlackMatter-ransomware-recovered-victims-data"
+  ],
+  "olympus": [
+   "TechCrunch",
+   "Technology giant Olympus hit by BlackMatter ransomware",
+   "September 12, 2021",
+   "News report",
+   "https://techcrunch.com/2021/09/12/technology-giant-olympus-hit-by-blackmatter-ransomware/?mid=1"
+  ],
+  "newcoop": [
+   "CyberScoop",
+   "Ransomware gang strikes Iowa agriculture business New Cooperative, the latest hack on food supply chain",
+   "September 20, 2021",
+   "News report",
+   "https://cyberscoop.com/blackmatter-new-cooperative-ransomware-iowa/"
+  ]
+ }
+}

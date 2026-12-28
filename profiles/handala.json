@@ -1,0 +1,285 @@
+{
+ "group": "Handala",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Iranian state hacking front, posing as activists",
+ "lede": "Handala presents itself as a pro-Palestinian activist group.[[sweek]] The US Justice Department says Iran’s intelligence ministry controlled its websites and used them to publicize hacks, leak data and threaten people.[[doj]] It is not a ransomware gang.[[rlive]]",
+ "facts": [
+  [
+   "First seen",
+   "Late 2023[[cp]]"
+  ],
+  [
+   "Also called",
+   "Handala Hack; run by the group known as Void Manticore, Red Sandstorm or Banished Kitten[[cp]]"
+  ],
+  [
+   "Likely base",
+   "Iran[[doj]][[cp]]"
+  ],
+  [
+   "Common ways in",
+   "Stolen VPN accounts, and IT suppliers[[cp]]"
+  ],
+  [
+   "Main target",
+   "Israel; US companies too[[cp]]"
+  ]
+ ],
+ "stateh": "State ties: Iran’s intelligence ministry, the US government says",
+ "state": [
+  [
+   "Run by a state",
+   "yes",
+   "The US Justice Department says Iran’s Ministry of Intelligence and Security controlled its websites[[doj]]"
+  ],
+  [
+   "Paid or directed by a state",
+   "yes",
+   "Check Point ties the hackers behind it to the same ministry[[cp]]"
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "yes",
+   "The ministry used the sites for psychological operations, the US says[[doj]]"
+  ],
+  [
+   "Criminal, for profit",
+   "none",
+   "A June 2025 claim said the aim was political, not ransom[[ddw]]"
+  ]
+ ],
+ "statep": [
+  "The US seized four websites in March 2026, including two in Handala’s name. The FBI linked them through shared leak sites and Iranian internet addresses.[[doj]]",
+  "Canada’s Rapid Response Mechanism, which tracks foreign interference online, also calls Handala Iran-linked. It cites other researchers for the tie to Iranian intelligence.[[rrm]]"
+ ],
+ "findings": [
+  [
+   "Who is behind it?",
+   "Iran’s intelligence ministry",
+   "The US government says so.[[doj]] Check Point reached the same view from its own research.[[cp]]",
+   4
+  ],
+  [
+   "What does it want?",
+   "To frighten and embarrass opponents of Iran",
+   "The Justice Department describes leaks, publishing of personal details and death threats to dissidents and journalists.[[doj]]",
+   4
+  ],
+  [
+   "Does it lock systems for ransom?",
+   "No, it destroys or leaks",
+   "Check Point found several wiping methods used at once. One used encryption software, but to cause damage.[[cp]]",
+   3
+  ],
+  [
+   "Can its claims be trusted?",
+   "Not on their own",
+   "SecurityWeek notes some claims are hard to verify or look exaggerated.[[patel]] Others, such as Stryker, involved real damage.[[tc]]",
+   2
+  ],
+  [
+   "Has it affected people in Canada?",
+   "Yes, at least one",
+   "A Canadian resident was among five Iran International journalists it targeted in July 2025. Images of their driver’s licence and permanent resident card were leaked.[[rrm]]",
+   4
+  ],
+  [
+   "Has anyone been caught?",
+   "No arrest found",
+   "The US seized websites[[doj]] and offered a reward for information.[[patel]]",
+   4
+  ]
+ ],
+ "checks": [
+  [
+   "Does every VPN and administrator login need a second factor?",
+   "The hackers behind Handala mainly use stolen VPN accounts.[[cp]]"
+  ],
+  [
+   "Who could wipe all our devices at once, and is that account well protected?",
+   "At Stryker, the attackers reportedly used an administrator account and Microsoft Intune, a device management tool, to erase laptops and phones.[[tc]]"
+  ],
+  [
+   "What could our IT supplier’s account do inside our network?",
+   "Check Point says IT and service providers are targeted to reach others.[[cp]]"
+  ],
+  [
+   "Do we have a plan for staff whose personal details are leaked?",
+   "The group has published identity documents and personal details of journalists and others.[[rrm]][[doj]]"
+  ]
+ ],
+ "technote": "MITRE ATT&CK technique numbers come from Check Point’s March 2026 report, except the Stryker row, which we matched ourselves.",
+ "tech": [
+  [
+   "Getting in",
+   "T1133, T1078.002",
+   "External Remote Services, Domain Accounts",
+   "Stolen VPN accounts.[[cp]]"
+  ],
+  [
+   "Getting in",
+   "T1199",
+   "Trusted Relationship",
+   "IT and service providers targeted.[[cp]]"
+  ],
+  [
+   "Taking control",
+   "T1003.001",
+   "LSASS Memory",
+   "Passwords taken from Windows memory.[[cp]]"
+  ],
+  [
+   "Taking control",
+   "T1021.001",
+   "Remote Desktop Protocol",
+   "Used to move between computers.[[cp]]"
+  ],
+  [
+   "Destroying data",
+   "T1485, T1561.002",
+   "Data Destruction, Disk Structure Wipe",
+   "Custom wiping programs, plus files deleted by hand.[[cp]]"
+  ],
+  [
+   "Destroying data",
+   "T1072",
+   "Software Deployment Tools",
+   "Device management used to erase laptops and phones at Stryker.[[tc]]"
+  ]
+ ],
+ "events": [
+  [
+   "Late 2023",
+   "The Handala name comes into use.[[cp]]"
+  ],
+  [
+   "July 2025",
+   "It leaks personal details of Iran International journalists, including a Canadian resident.[[rrm]]"
+  ],
+  [
+   "March 11, 2026",
+   "It claims a destructive attack on US medical technology company Stryker.[[doj]][[tc]]"
+  ],
+  [
+   "March 19, 2026",
+   "The US announces it has seized four websites and names Iran’s intelligence ministry.[[doj]]"
+  ],
+  [
+   "March 2026",
+   "The FBI confirms its director’s personal email was accessed, after Handala claims it.[[patel]]"
+  ],
+  [
+   "September 2026",
+   "Group-IB links Handala to spying software that is controlled through Telegram.[[thn]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Stryker, United States",
+   "March 2026",
+   "Confirmed. Internal Microsoft systems disrupted. The company saw no sign of ransomware or malware.[[tc]]",
+   "The group claimed it.[[tc]] The US cites that claim without naming the company.[[doj]]"
+  ],
+  [
+   "Iran International, news outlet",
+   "July 2025",
+   "Personal documents of its journalists were published.[[rrm]]",
+   "Canada’s Rapid Response Mechanism describes it as a Handala operation.[[rrm]]"
+  ],
+  [
+   "FBI director’s personal email",
+   "March 2026",
+   "Confirmed. The FBI said no government information was involved.[[patel]]",
+   "The group claimed it. The FBI’s statement spoke only of “malicious actors.”[[patel]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether QHR Ltd is Canadian.</b> Ransomware.live lists it under Canada.[[qhr]] Another report calls it an Israeli staffing company.[[ddw]] Handala’s post named it straight after two job sites,[[qhr]] one of them described as Israeli.[[jobp]] The Canadian label looks like a mistake. We found no confirmation of the claim.",
+  "<b>Current activity.</b> A tracker shows no new listings since April 2026.[[rlive]] That does not mean its operators have stopped."
+ ],
+ "sources": {
+  "doj": [
+   "US Department of Justice",
+   "Justice Department Disrupts Iranian Cyber Enabled Psychological Operations",
+   "March 19, 2026",
+   "Government",
+   "https://www.justice.gov/opa/pr/justice-department-disrupts-iranian-cyber-enabled-psychological-operations"
+  ],
+  "rrm": [
+   "Rapid Response Mechanism Canada, Global Affairs Canada",
+   "Iran-linked hacker group doxes journalists and amplifies leaked information through AI chatbots",
+   "Checked December 27, 2026",
+   "Government",
+   "https://www.international.gc.ca/transparency-transparence/rapid-response-mechanism-mecanisme-reponse-rapide/iran-hack-piratage-iranien.aspx"
+  ],
+  "cp": [
+   "Check Point Research",
+   "Handala Hack: Unveiling Group’s Modus Operandi",
+   "March 12, 2026",
+   "Research firm",
+   "https://research.checkpoint.com/2026/handala-hack-unveiling-groups-modus-operandi/"
+  ],
+  "tc": [
+   "TechCrunch",
+   "Stryker says it’s restoring systems after pro-Iran hackers wiped thousands of employee devices",
+   "March 17, 2026",
+   "News report",
+   "https://techcrunch.com/2026/03/17/stryker-says-its-restoring-systems-after-pro-iran-hackers-wiped-thousands-of-employee-devices/"
+  ],
+  "sweek": [
+   "SecurityWeek",
+   "US Confirms Handala Link to Iran Government Amid Takedown of Hackers’ Sites",
+   "March 20, 2026",
+   "News report",
+   "https://www.securityweek.com/us-confirms-handala-link-to-iran-government-amid-takedown-of-hackers-sites/amp/"
+  ],
+  "patel": [
+   "SecurityWeek",
+   "FBI Confirms Kash Patel Email Hack as US Offers $10M Reward for Hackers",
+   "March 30, 2026",
+   "News report",
+   "https://www.securityweek.com/fbi-confirms-kash-patel-email-hack-as-us-offers-10m-reward-for-hackers/amp/"
+  ],
+  "thn": [
+   "The Hacker News, quoting Group-IB",
+   "Iran-Linked Handala Hack Tied to HEAVYGRAM Telegram Backdoor That Can Steal Passwords",
+   "September 17, 2026",
+   "News report",
+   "https://thehackernews.com/2026/09/iran-linked-handala-hack-tied-to.html?hl=en_US"
+  ],
+  "ddw": [
+   "Cybersecurity News Everyday, reposting DailyDarkWeb",
+   "Major Israeli Staffing Firms JobPlace and QHR Allegedly Breached by Handala Group",
+   "June 26, 2025",
+   "News report",
+   "https://www.hendryadrian.com/major-israeli-staffing-firms-jobplace-and-qhr-allegedly-breached-by-handala-group/"
+  ],
+  "qhr": [
+   "Ransomware.live",
+   "QHR Ltd: listing",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/UUhSIEx0ZEBoYW5kYWxh"
+  ],
+  "jobp": [
+   "Ransomware.live",
+   "JobPlace Ltd: listing",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/Sm9iUGxhY2UgTHRkQGhhbmRhbGE="
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Handala: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/handala"
+  ]
+ }
+}

@@ -1,0 +1,274 @@
+{
+ "group": "Daixin",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Ransomware and data extortion group, known for hitting hospitals",
+ "lede": "Daixin Team is a criminal group that steals data and locks systems, and US agencies warned in 2022 that it was mainly targeting health care.[[csa]] In 2023 it claimed the attack that disrupted five southwestern Ontario hospitals.[[secweek]]",
+ "facts": [
+  [
+   "First seen",
+   "June 2022[[csa]]"
+  ],
+  [
+   "Also called",
+   "Daixin Team[[csa]]"
+  ],
+  [
+   "Likely base",
+   "Not established"
+  ],
+  [
+   "Common ways in",
+   "VPN servers, through unpatched flaws or stolen passwords[[csa]]"
+  ],
+  [
+   "Most-listed industry",
+   "Health care[[rmob]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "US agencies describe a cybercrime group carrying out ransomware and data extortion[[csa]]"
+  ]
+ ],
+ "statep": [
+  "We found no government or research report tying Daixin to any state. This is a gap in what has been published, not proof that there is no link."
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not established",
+   "The US advisory does not say where the group operates, and we found no reliable report that does.",
+   0
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "It threatens to release patient data if a ransom is not paid.[[csa]] After the OakBend attack in Texas, the hospital’s spokesman said the demand was in the tens of millions of dollars.[[oakbend]]",
+   4
+  ],
+  [
+   "How does it work?",
+   "It steals data, then locks servers",
+   "It has encrypted servers used for health records, diagnostics and imaging.[[csa]]",
+   4
+  ],
+  [
+   "Where did its ransomware come from?",
+   "Probably leaked Babuk code",
+   "The US advisory passes this on from outside reporting. It is not presented as the agencies’ own finding.[[csa]]",
+   2
+  ],
+  [
+   "Who does it go after?",
+   "Health care first, but not only",
+   "US agencies said mainly health care.[[csa]] It has also claimed hotels, an airline and a Texas water district.[[rmob]]",
+   4
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "Police in Ontario, the FBI and INTERPOL were reported to be investigating the hospital attack.[[ctv]]",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Does every VPN and administrator account need a second factor?",
+   "In the Ontario hospital attack, the intruder used three administrator accounts, none with multi-factor authentication.[[ipc]]"
+  ],
+  [
+   "Are any old VPN servers still running or unpatched?",
+   "US agencies tied one break-in to a likely unpatched VPN flaw and another to an old VPN without a second factor.[[csa]]"
+  ],
+  [
+   "If a shared IT provider is hit, who does what?",
+   "One shared network served the Ontario hospitals, and 192 of its virtual servers were encrypted.[[ipc]]"
+  ],
+  [
+   "Are we holding sensitive numbers we do not need?",
+   "About 20,000 social insurance numbers were in the stolen Bluewater Health data. Ontario’s privacy commissioner’s office was not satisfied that the hospital had the authority to collect them.[[ipc]]"
+  ],
+  [
+   "Would we notify people if their records were locked but not stolen?",
+   "The same decision found that encryption alone required notice under Ontario’s health privacy law.[[ipc]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Getting in",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "A likely unpatched VPN flaw in one case.[[csa]]"
+  ],
+  [
+   "Getting in",
+   "T1078",
+   "Valid Accounts",
+   "Stolen logins on an old VPN with no second factor.[[csa]]"
+  ],
+  [
+   "Getting in",
+   "T1598.002",
+   "Phishing for Information: Spearphishing Attachment",
+   "Believed to be how those VPN logins were obtained.[[csa]]"
+  ],
+  [
+   "Taking control",
+   "T1003, T1550.002",
+   "OS Credential Dumping, Pass the Hash",
+   "Used to gain administrator access.[[csa]]"
+  ],
+  [
+   "Taking control",
+   "T1098",
+   "Account Manipulation",
+   "Passwords reset on VMware servers.[[csa]]"
+  ],
+  [
+   "Stealing data",
+   "T1567",
+   "Exfiltration Over Web Service",
+   "Data taken out with Rclone in one case and Ngrok in another.[[csa]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Ransomware aimed at VMware ESXi servers.[[csa]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed in the US advisory. It dates from 2022, so newer methods may be missing.",
+ "events": [
+  [
+   "June 2022",
+   "US agencies date the group’s activity from this month at the latest.[[csa]]"
+  ],
+  [
+   "September 2022",
+   "OakBend Medical Center in Texas is attacked.[[oakbend]]"
+  ],
+  [
+   "October 2022",
+   "The FBI, CISA and the US health department publish a joint warning.[[csa]]"
+  ],
+  [
+   "October 2023",
+   "Five hospitals in southwestern Ontario lose access to shared systems.[[ipc]]"
+  ],
+  [
+   "November 2023",
+   "Daixin claims that attack and posts data.[[secweek]]"
+  ],
+  [
+   "April 2024",
+   "It claims an attack on Omni Hotels & Resorts.[[omni]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Five southwestern Ontario hospitals and their IT provider, TransForm",
+   "October 2023",
+   "Confirmed by the hospitals and Ontario’s privacy commissioner’s office. Data on 267,000 Bluewater Health patients was taken, along with data from the four other hospitals and a family health team. No ransom was paid.[[ipc]]",
+   "Daixin claimed it and posted data.[[secweek]] Neither the hospitals nor the commissioner’s decision named the attacker.[[secweek]][[ipc]]"
+  ],
+  [
+   "OakBend Medical Center, United States",
+   "September 2022",
+   "Confirmed. Data on up to 500,000 people was downloaded.[[oakbend]]",
+   "Daixin claimed responsibility.[[oakbend]]"
+  ],
+  [
+   "Omni Hotels & Resorts, United States",
+   "March 2024",
+   "Confirmed. Customer information was stolen, but not payment details.[[omni]]",
+   "Daixin claimed it, and said it held data on 3.5 million guests.[[omni]]"
+  ]
+ ],
+ "unknown": [
+  "<b>How the Ontario passwords were obtained.</b> The commissioner’s investigation could not determine it.[[ipc]]",
+  "<b>Who runs it, and from where.</b> We found no person publicly charged and no reliable location.",
+  "<b>How it works today.</b> Trackers have kept adding listings since 2024, but the detailed description of its methods is still the 2022 advisory.[[rlive]][[csa]]"
+ ],
+ "sources": {
+  "csa": [
+   "CISA, FBI and US Department of Health and Human Services",
+   "#StopRansomware: Daixin Team, advisory AA22-294A",
+   "October 21, 2022",
+   "Government",
+   "https://www.cisa.gov/news-events/cybersecurity-advisories/aa22-294a"
+  ],
+  "ipc": [
+   "Information and Privacy Commissioner of Ontario",
+   "PHIPA Decision 284",
+   "June 16, 2025",
+   "Regulator",
+   "https://decisions.ipc.on.ca/ipc-cipvp/phipa/en/521986/1/document.do"
+  ],
+  "secweek": [
+   "SecurityWeek",
+   "Ransomware Gang Leaks Data Allegedly Stolen From Canadian Hospitals",
+   "November 7, 2023",
+   "News report",
+   "https://www.securityweek.com/ransomware-gang-leaks-data-allegedly-stolen-from-canadian-hospitals/"
+  ],
+  "ctv": [
+   "CTV News Windsor",
+   "Notorious ransomware group claims responsibility for local hospitals cyberattack",
+   "November 2023",
+   "News report",
+   "https://windsor.ctvnews.ca/notorious-ransomware-group-claims-responsibility-for-local-hospitals-cyberattack-1.6630237"
+  ],
+  "oakbend": [
+   "GovInfoSecurity",
+   "Texas Hospital Says Ransomware Breach Affected 500,000",
+   "November 2022",
+   "News report",
+   "https://www.govinfosecurity.com/texas-hospital-says-ransomware-breach-affected-500000-a-20454"
+  ],
+  "omni": [
+   "SecurityWeek",
+   "Omni Hotels Says Personal Information Stolen in Ransomware Attack",
+   "April 2024",
+   "News report",
+   "https://www.securityweek.com/omni-hotels-says-personal-information-stolen-in-ransomware-attack/"
+  ],
+  "rmob": [
+   "Ransomware.live",
+   "Daixin: list of victims",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://m.ransomware.live/group/daixin"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Daixin leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/daixin"
+  ]
+ }
+}

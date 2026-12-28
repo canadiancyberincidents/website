@@ -1,0 +1,229 @@
+{
+ "group": "Frag",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Ransomware group that got in through backup servers",
+ "lede": "A ransomware group first described in November 2024, when Sophos saw it used after a break-in through a flaw in Veeam backup software.[[sophos]][[bleep]] It opened a leak site in February 2025.[[cyjax]] Blockchain researchers think it may be an extension of the Akira group.[[trm]]",
+ "facts": [
+  [
+   "First seen",
+   "November 2024 report; leak site from February 28, 2025[[bleep]][[cyjax]]"
+  ],
+  [
+   "Linked to",
+   "Possibly Akira and Fog[[trm]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Compromised VPN devices, then a flaw in Veeam backup servers[[sophos]]"
+  ],
+  [
+   "Status",
+   "No listings on the tracker since June 2025[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It demands payment and shows no political message, Cyjax says[[cyjax]]"
+  ]
+ ],
+ "statep": [
+  "We found no government or research report tying Frag to any state. This is a gap in what has been published, not proof that there is no link."
+ ],
+ "findings": [
+  [
+   "Is it part of Akira?",
+   "Possibly",
+   "TRM Labs found that both groups used the same small set of cryptocurrency wallets and the same payment service. It says Frag may be an extension of Akira.[[trm]] Sophos saw one cluster of activity behind cases involving Akira, Fog and Frag.[[sophos]] Neither finding proves they are the same people.",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location.",
+   0
+  ],
+  [
+   "How does it work?",
+   "It locks files and threatens to publish data",
+   "Cyjax judged that it likely does both.[[cyjax]] The attacker chooses how much of each file to encrypt.[[sophos]]",
+   3
+  ],
+  [
+   "Does it rent out its ransomware?",
+   "No sign of it",
+   "In March 2025 Cyjax found no recruiting of partners and no known forum presence.[[cyjax]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Mostly organizations in the United States",
+   "Of 27 early listings, 25 were in the United States, across many industries.[[cyjax]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Is our Veeam backup server patched and kept off the internet?",
+   "Veeam fixed the flaw, CVE-2024-40711, in September 2024. Attackers used it on unpatched servers exposed to the internet.[[bleep]] The US cyber agency CISA lists it as used in ransomware attacks.[[record]]"
+  ],
+  [
+   "Does every VPN login need a second factor?",
+   "TRM Labs says Frag often used stolen VPN passwords where there was no multi-factor authentication.[[trm]]"
+  ],
+  [
+   "Would we notice a new administrator account on a backup server?",
+   "In the Frag case Sophos handled, the attacker created two new accounts.[[sophos]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers. We matched them to what the reports describe; the reports do not list them. Most detail comes from a single case handled by Sophos.",
+ "tech": [
+  [
+   "Getting in",
+   "T1133",
+   "External Remote Services",
+   "A compromised VPN device.[[sophos]]"
+  ],
+  [
+   "Taking control",
+   "T1210",
+   "Exploitation of Remote Services",
+   "The Veeam flaw CVE-2024-40711.[[sophos]]"
+  ],
+  [
+   "Taking control",
+   "T1136.001",
+   "Create Account: Local Account",
+   "New local accounts, including an administrator.[[sophos]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Files are encrypted and given a new extension. Sophos says its software blocked this in the case it saw.[[sophos]]"
+  ]
+ ],
+ "events": [
+  [
+   "September 2024",
+   "Veeam releases a fix for CVE-2024-40711.[[bleep]]"
+  ],
+  [
+   "October 2024",
+   "CISA confirms the flaw is being exploited and marks it as used in ransomware attacks.[[record]]"
+  ],
+  [
+   "November 2024",
+   "Sophos’s report of a new ransomware called Frag is covered in the press.[[bleep]]"
+  ],
+  [
+   "February 2025",
+   "Frag’s leak site appears.[[cyjax]]"
+  ],
+  [
+   "March 2025",
+   "It has listed 27 organizations in about a month.[[cyjax]]"
+  ],
+  [
+   "June 2025",
+   "Its last listing on the tracker.[[rlive]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether Woodbine Hospitality is Canadian.</b> The tracker marks it as Canadian, but the group’s own post places it in Central New York,[[wood]] and the company’s website says its hotels are there.[[woodsite]] That listing is probably not a Canadian claim.",
+  "<b>Canadian claims.</b> We found no public statement from an organization on this site’s list confirming a Frag attack. Treat those listings as claims.",
+  "<b>How it chooses to get in.</b> Its ransom note says it exploits weaknesses in victims’ networks. Cyjax warned that this may be exaggerated.[[cyjax]]",
+  "<b>Whether it is gone.</b> The listings stopped in June 2025.[[rlive]] Ransomware groups can return or change names."
+ ],
+ "sources": {
+  "sophos": [
+   "Sophos X-Ops",
+   "Veeam exploit seen used again with a new ransomware: “Frag”",
+   "November 2024",
+   "Research firm",
+   "https://www.sophos.com/en-us/blog/veeam-exploit-seen-used-again-with-a-new-ransomware-frag"
+  ],
+  "bleep": [
+   "BleepingComputer",
+   "Critical Veeam RCE bug now used in Frag ransomware attacks",
+   "November 8, 2024",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/critical-veeam-rce-bug-now-used-in-frag-ransomware-attacks/amp/"
+  ],
+  "cyjax": [
+   "Cyjax",
+   "Frag explodes onto the scene: new DLS emerges for Frag ransomware",
+   "March 26, 2025",
+   "Research firm",
+   "https://www.cyjax.com/resources/blog/frag-explodes-onto-the-scene-new-dls-emerges-for-frag-ransomware"
+  ],
+  "trm": [
+   "TRM Labs",
+   "Nine Emerging Groups Shaping the Ransomware Landscape",
+   "October 6, 2025",
+   "Research firm",
+   "https://trmlabs.com/resources/blog/nine-emerging-groups-shaping-the-ransomware-landscape"
+  ],
+  "record": [
+   "The Record",
+   "CISA confirms Veeam vulnerability is being used in ransomware attacks",
+   "October 18, 2024",
+   "News report",
+   "https://therecord.media/veam-vulnerability-exploited-ransomware-cisa-kev"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Frag leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/frag"
+  ],
+  "wood": [
+   "Ransomware.live",
+   "Listing for Woodbine Hospitality",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/V29vZGJpbmUgSG9zcGl0YWxpdHlAZnJhZw"
+  ],
+  "woodsite": [
+   "Woodbine Hospitality Group",
+   "Company website",
+   "Checked December 27, 2026",
+   "Company website",
+   "https://www.woodbinehospitality.com/"
+  ]
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "group": "Losttrust",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Ransomware group, a likely rebrand of MetaEncryptor",
+ "lede": "LostTrust became widely known in September 2023, when it opened a leak site listing 53 victims.[[bleep]] It appears to be MetaEncryptor under a new name.[[bleep]] All its known listings carry the same date, and trackers mark it inactive.[[rlive]]",
+ "facts": [
+  [
+   "First seen",
+   "March 2023; leak site in September 2023[[bleep]]"
+  ],
+  [
+   "Linked to",
+   "MetaEncryptor, a likely earlier name[[bleep]]"
+  ],
+  [
+   "Likely base",
+   "Not established"
+  ],
+  [
+   "Common ways in",
+   "Not established"
+  ],
+  [
+   "Reported demands",
+   "From US$100,000 to millions[[bleep]]"
+  ],
+  [
+   "Status",
+   "Inactive, with no listings after September 2023[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It demanded ransom and leaked the data of some who did not pay[[bleep]]"
+  ]
+ ],
+ "statep": [
+  "LostTrust said its work was only commercial and had nothing to do with politics or intelligence agencies.[[bleep]] That is its own claim. We found no government or research report tying it to any state, which is a gap in what has been published, not proof."
+ ],
+ "findings": [
+  [
+   "Is it MetaEncryptor under a new name?",
+   "Probably",
+   "The two leak sites used the same template and description, and the encryptors are nearly identical.[[bleep]] SentinelOne also noted the resemblance, but both leak sites were active when it wrote and no victim was on both.[[s1]]",
+   3
+  ],
+  [
+   "Where did its ransomware come from?",
+   "Older families, SFile and Mindware",
+   "SentinelOne calls it an evolution of the two.[[s1]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not established",
+   "Neither report we read gives a location.",
+   0
+  ],
+  [
+   "What did it want?",
+   "Money",
+   "It described its members as former security testers who felt poorly paid.[[bleep]][[s1]] That is its own story.",
+   2
+  ],
+  [
+   "Who did it go after?",
+   "Many industries",
+   "Professional services and manufacturing lead its listings.[[rlive]] These are the group’s own claims, not confirmed attacks.",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Do we have backups that an intruder on our network cannot delete?",
+   "LostTrust’s ransomware deletes the backup copies that Windows keeps.[[s1]]"
+  ],
+  [
+   "Would we know if security logs were wiped or key services stopped?",
+   "It clears Windows logs and shuts down email and database services before locking files.[[s1]]"
+  ],
+  [
+   "Can one computer reach every shared drive?",
+   "It can find and encrypt shared network drives.[[s1]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Hiding",
+   "T1070.001",
+   "Clear Windows Event Logs",
+   "Application, security and system logs wiped.[[s1]]"
+  ],
+  [
+   "Locking systems",
+   "T1489",
+   "Service Stop",
+   "Email, database and other services shut down.[[s1]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Windows backup copies deleted.[[s1]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Local files and shared network drives encrypted.[[s1]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers. We matched them to what SentinelOne described. They cover only what the ransomware does once it runs; we found no report on how the attackers got in.",
+ "events": [
+  [
+   "August 2022",
+   "MetaEncryptor, the likely earlier name, is believed to have started.[[bleep]]"
+  ],
+  [
+   "March 2023",
+   "LostTrust begins attacking organizations.[[bleep]]"
+  ],
+  [
+   "September 2023",
+   "Its leak site opens with 53 victims.[[bleep]] Two Canadian companies are among them.[[mackie]][[doublev]]"
+  ],
+  [
+   "October 2023",
+   "BleepingComputer and SentinelOne publish the link to earlier ransomware.[[bleep]][[s1]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether the Canadian claims are true.</b> We found no public statement from Mackie Group or Double V Construction. The tracker says it has not verified either listing.[[mackie]][[doublev]]",
+  "<b>Whether the listings were its own work.</b> SentinelOne found that some victims had already been listed by Royal, LockBit or Medusa.[[s1]] It did not say which.",
+  "<b>When the attacks happened.</b> Every listing is dated September 26, 2023, the day trackers first saw them, so the attacks may be older.[[rlive]][[bleep]]",
+  "<b>What happened next.</b> Trackers show no LostTrust listings after 2023,[[rlive]] while the MetaEncryptor name has continued to appear.[[meta]] We found nothing that explains why."
+ ],
+ "sources": {
+  "bleep": [
+   "BleepingComputer",
+   "Meet LostTrust ransomware, a likely rebrand of the MetaEncryptor gang",
+   "October 1, 2023",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/meet-losttrust-ransomware-a-likely-rebrand-of-the-metaencryptor-gang/amp/"
+  ],
+  "s1": [
+   "SentinelOne",
+   "LostTrust Ransomware: Latest Multi-Extortion Threat Shares Traits with SFile and Mindware",
+   "October 5, 2023",
+   "Research firm",
+   "https://www.sentinelone.com/blog/losttrust-ransomware-latest-multi-extortion-threat-shares-traits-with-sfile-and-mindware/"
+  ],
+  "mackie": [
+   "Ransomware.live",
+   "Listing for Mackie Group",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/UHJvZmVzc2lvbmFsIE1vdmluZyBDb21wYW55IC0gTWFja2llIEdyb3VwQGxvc3R0cnVzdA=="
+  ],
+  "doublev": [
+   "Ransomware.live",
+   "Listing for Double V Construction",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/RG91YmxlIFYgQ29uc3RydWN0aW9uQGxvc3R0cnVzdA=="
+  ],
+  "meta": [
+   "Ransomware.live",
+   "Metaencryptor: group profile",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/metaencryptor"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "LostTrust leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/losttrust"
+  ]
+ }
+}

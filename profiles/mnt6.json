@@ -1,0 +1,155 @@
+{
+ "group": "Mnt6",
+ "reviewed": "2026-12-27",
+ "level": "Very little known",
+ "thin": true,
+ "kind": "Data theft and extortion group",
+ "lede": "Mnt6 listed three organizations over a few days in spring 2026, two of them Canadian, and nothing since.[[rlive]][[nzh]] One victim, in New Zealand, confirmed an attack that happened months before the listing.[[cd]]",
+ "facts": [
+  [
+   "First seen",
+   "March or April 2026[[rp]][[wg]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not known"
+  ],
+  [
+   "Status",
+   "No new listings since May 2, 2026[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Its site offers stolen data for sale in bitcoin[[rp]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "What does it want?",
+   "Money",
+   "It threatens to publish stolen data unless the victim gets in touch, and runs a page selling data for bitcoin.[[rp]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Not seen",
+   "As of May 10, 2026, Red Piranha knew of no Mnt6 ransomware sample.[[rp]] WatchGuard classes it as a data broker.[[wg]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location.",
+   0
+  ],
+  [
+   "How does it get in?",
+   "Not known",
+   "No source we read describes how it broke in.",
+   0
+  ],
+  [
+   "Who does it go after?",
+   "Too few listings to say",
+   "Its three listings are an electrical contractor in New Zealand and two Canadian companies.[[cd]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "attacks": [
+  [
+   "McKay, New Zealand",
+   "January 2026",
+   "Confirmed. One internal device was affected. The company told customers and authorities, and got a court order restricting use of the data.[[cd]]",
+   "Mnt6 listed it on April 30.[[cd]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Canadian claims.</b> We found no public statement from Photonic or Silfab Solar confirming an attack. Treat the listings as claims.",
+  "<b>When the data was taken.</b> McKay’s case shows that months can pass between an attack and a listing.[[cd]]",
+  "<b>Whether it is still active.</b> It has listed no one since early May 2026.[[rlive]] Groups like this can return or change names."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "rp": [
+   "Red Piranha",
+   "Threat Intelligence Report, May 5 to 11, 2026",
+   "May 2026",
+   "Research firm",
+   "https://redpiranha.net/news/threat-intelligence-report-may-5-may-11-2026"
+  ],
+  "cd": [
+   "Cyber Daily",
+   "Exclusive: Kiwi electrical contractor confirms cyber attack",
+   "May 4, 2026",
+   "News report",
+   "https://www.cyberdaily.au/security/13537-exclusive-kiwi-electrical-contractor-confirms-cyber-attack"
+  ],
+  "nzh": [
+   "New Zealand Herald",
+   "Cyber attack on Northland firm shows need for businesses to be prepared",
+   "May 11, 2026",
+   "News report",
+   "https://www.nzherald.co.nz/northern-advocate/news/cyber-attack-on-northland-firm-shows-need-for-businesses-to-be-prepared/FMX2G24AVRGAZC53ZNK7TSRJ4U/"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Mnt6: ransomware tracker entry",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://www.watchguard.com/node/117966"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Mnt6: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/mnt6"
+  ]
+ }
+}

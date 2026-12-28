@@ -1,0 +1,317 @@
+{
+ "group": "Gunra",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Ransomware-for-rent group",
+ "lede": "A criminal group that steals data, locks systems and, since early 2026, rents its ransomware to others. US and South Korean agencies issued a joint warning about it in August 2026.[[csa]]",
+ "facts": [
+  [
+   "First seen",
+   "April 2025[[csa]]"
+  ],
+  [
+   "Also called",
+   "Golden Community, an alias seen by the FBI[[csa]]"
+  ],
+  [
+   "Linked to",
+   "Appears based on, or strongly influenced by, Conti’s leaked code[[csa]]"
+  ],
+  [
+   "Likely base",
+   "Not known[[s2w]]"
+  ],
+  [
+   "Common ways in",
+   "Unpatched Fortinet firewalls, poorly secured VPNs[[csa]]"
+  ],
+  [
+   "Most-hit industry",
+   "Manufacturing, about 27% of listings[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: a possible technical link to North Korea, not settled",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   "No source says so. AhnLab found tools and servers in common with North Korean state hackers, cause unknown[[record]]"
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "The joint advisory calls its members “financially motivated cybercriminals”[[csa]]"
+  ]
+ ],
+ "statep": [
+  "In July 2026, the South Korean firm AhnLab said Gunra and a state-backed hacking group had hit South Korean targets in parallel, using the same software flaws and some of the same tools and servers.[[record]] News reports identify the state group as North Korea’s Lazarus, though CyberScoop notes that AhnLab’s report does not name it outright.[[scoop]] AhnLab said the two appear to be separate, with different goals.[[thn]]",
+  "The overlap could mean cooperation, shared infrastructure or a common supplier of access.[[record]] The US and South Korean advisory published 11 days later does not mention North Korea.[[csa]]"
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not known",
+   "S2W found it most active during Asian business hours, but said the sample was too small to name a country.[[s2w]]",
+   3
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "The advisory says first demands were generally very high, in the tens of millions of US dollars.[[csa]]",
+   4
+  ],
+  [
+   "How does it make money?",
+   "It rents out ransomware",
+   "A formal partner program began in January 2026. It also recruits security testers to break in for a share of the profits.[[csa]]",
+   4
+  ],
+  [
+   "Is it Conti under a new name?",
+   "Not established",
+   "Its ransomware appears to draw on Conti code that leaked in 2022.[[csa]] Anyone could have used that code.",
+   4
+  ],
+  [
+   "Who does it go after?",
+   "Many industries, in many regions",
+   "The advisory lists health care, finance, manufacturing and government among others.[[csa]] South Korea and Brazil are listed most on one tracker.[[rlive]]",
+   4
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Are our Fortinet firewalls patched against CVE-2024-55591 and CVE-2025-24472?",
+   "The FBI saw Gunra use both flaws, which let attackers get in and create an administrator account that lasts.[[csa]]"
+  ],
+  [
+   "Do any VPN or firewall accounts still use default passwords?",
+   "In one case, attackers used a default administrator login on a VPN that had no limit on attempts.[[csa]]"
+  ],
+  [
+   "Would we notice a change to our login system itself?",
+   "At one victim, attackers altered the login server so that a one-time code of their choice always worked.[[csa]]"
+  ],
+  [
+   "Do we check for administrator accounts nobody recognizes?",
+   "The advisory recommends reviewing servers, workstations and Active Directory for them.[[csa]]"
+  ],
+  [
+   "Are backups kept in a separate, disconnected place?",
+   "The advisory recommends several copies in a physically separate location.[[csa]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed in the joint advisory. This is a selection. Different partners may work differently.",
+ "tech": [
+  [
+   "Getting in",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Flaws in Fortinet firewalls and in VPN gateways.[[csa]]"
+  ],
+  [
+   "Getting in",
+   "T1078.001",
+   "Default Accounts",
+   "A default administrator login on a VPN.[[csa]]"
+  ],
+  [
+   "Taking control",
+   "T1556.006",
+   "Multi-Factor Authentication",
+   "A login server changed so the attackers could always pass the second check.[[csa]]"
+  ],
+  [
+   "Taking control",
+   "T1003.003",
+   "NTDS",
+   "Passwords taken from the Windows domain database.[[csa]]"
+  ],
+  [
+   "Spreading",
+   "T1021.001",
+   "Remote Desktop Protocol",
+   "Moving between computers with remote desktop.[[csa]]"
+  ],
+  [
+   "Stealing data",
+   "T1530",
+   "Data from Cloud Storage",
+   "Files pulled from OneDrive and SharePoint.[[csa]]"
+  ],
+  [
+   "Stealing data",
+   "T1567, T1048",
+   "Exfiltration Over Web Service, Exfiltration Over Alternative Protocol",
+   "Archives sent to the Mega storage service, or out by FTP.[[csa]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Versions for Windows and Linux.[[csa]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Built-in backup copies deleted.[[csa]]"
+  ]
+ ],
+ "events": [
+  [
+   "April 2025",
+   "The FBI first observes Gunra.[[csa]]"
+  ],
+  [
+   "July 2025",
+   "Trend Micro describes a Linux version, a sign the group is widening its targets.[[trend]] SGI Seoul Guarantee, a South Korean insurer, is hit by ransomware.[[sgi]]"
+  ],
+  [
+   "January 2026",
+   "It opens a formal program for partners.[[csa]]"
+  ],
+  [
+   "July 2026",
+   "AhnLab reports overlaps with hackers linked to North Korea’s Lazarus group.[[record]]"
+  ],
+  [
+   "August 10, 2026",
+   "The FBI, CISA, other US agencies and South Korea’s police publish a joint advisory.[[csa]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "SGI Seoul Guarantee, South Korea",
+   "July 2025",
+   "Confirmed. Ransomware disrupted its loan and phone-plan guarantees.[[sgi]]",
+   "Gunra reportedly claimed it in August and said it took 13.2 TB. The insurer said it had no evidence of a large leak.[[sgi2]]"
+  ],
+  [
+   "American Hospital Dubai, United Arab Emirates",
+   "Claimed mid-2025",
+   "Not confirmed. The hospital did not respond to Semafor or DataBreaches.net.[[semafor]][[dubai]]",
+   "Gunra claimed it took 450 million patient records.[[dubai]] Trend Micro says the group allegedly leaked about 40 TB from a Dubai hospital.[[trend]]"
+  ]
+ ],
+ "unknown": [
+  "<b>What the North Korean overlap means.</b> AhnLab rated a technical link as highly likely, but said more investigation is needed.[[record]]",
+  "<b>Whether locked files can be recovered.</b> The advisory notes a researcher finding that one Linux version had weak encryption keys, which may let some victims recover files.[[csa]] This may not apply to other versions.",
+  "<b>Who is behind each attack.</b> S2W says partners can use their own brand names, so new “groups” may turn out to be Gunra customers.[[s2w]]",
+  "<b>Canadian claims.</b> We found no public statement from MG Chemicals or ACCS Le Groupe confirming an attack. The tracker says these claims are not verified.[[mg]][[accs]]"
+ ],
+ "sources": {
+  "csa": [
+   "FBI, CISA, NSA and partners, with the Korean National Police Agency",
+   "#StopRansomware: Gunra Ransomware (PDF)",
+   "August 10, 2026",
+   "Government",
+   "https://www.ic3.gov/CSA/2026/260810.pdf"
+  ],
+  "s2w": [
+   "S2W",
+   "Inside the Ecosystem & Operations: Gunra Ransomware Group",
+   "May 13, 2026",
+   "Research firm",
+   "https://s2w.inc/en/resource/detail/1057"
+  ],
+  "record": [
+   "The Record, quoting AhnLab",
+   "North Korea’s Lazarus Group sharing tools with ransomware hackers, South Korean agencies warn",
+   "July 30, 2026",
+   "News report",
+   "https://therecord.media/north-korea-hackers-ransomware"
+  ],
+  "thn": [
+   "The Hacker News",
+   "Gunra Ransomware Exploits Fortinet FortiOS, FortiProxy Flaws to Breach Networks",
+   "August 11, 2026",
+   "News report",
+   "https://thehackernews.com/2026/08/gunra-ransomware-exploits-fortinet-and.html"
+  ],
+  "scoop": [
+   "CyberScoop",
+   "U.S., South Korean government agencies caution to be on lookout for Gunra ransomware gang",
+   "August 10, 2026",
+   "News report",
+   "https://cyberscoop.com/?p=90176"
+  ],
+  "trend": [
+   "Trend Micro",
+   "Gunra Ransomware Group Unveils Efficient Linux Variant",
+   "July 29, 2025",
+   "Research firm",
+   "https://www.trendaisecurity.com/en-gb/resources-insights/trendai-security-blog/gunra-ransomware-linux-variant"
+  ],
+  "sgi": [
+   "Asia Business Daily",
+   "SGI Seoul Guarantee Confirms Ransomware Attack",
+   "July 15, 2025",
+   "News report",
+   "https://view.asiae.co.kr/en/article/2025071518383881049"
+  ],
+  "sgi2": [
+   "Asia Business Daily",
+   "“No Contact Received from Hacker Group”",
+   "August 5, 2025",
+   "News report",
+   "https://view.asiae.co.kr/en/article/2025080519112082830"
+  ],
+  "semafor": [
+   "Semafor",
+   "Millions of Dubai patient records hacked",
+   "June 11, 2025",
+   "News report",
+   "https://www.semafor.com/article/06/11/2025/millions-of-dubai-patient-records-hacked"
+  ],
+  "dubai": [
+   "DataBreaches.net",
+   "Ransomware group Gunra claims to have exfiltrated 450 million patient records from American Hospital Dubai",
+   "Updated June 17, 2025",
+   "News report",
+   "https://databreaches.net/2025/06/04/ransomware-group-gunra-claims-to-have-exfiltrated-450-million-patient-records-from-american-hospital-dubai"
+  ],
+  "mg": [
+   "Ransomware.live",
+   "Listing for MG Chemicals",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/TUcgQ2hlbWljYWxzQGd1bnJh"
+  ],
+  "accs": [
+   "Ransomware.live",
+   "Listing for ACCS Le Groupe",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/QUNDUyBMZSBHcm91cGVAZ3VucmE"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Gunra leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/gunra"
+  ]
+ }
+}

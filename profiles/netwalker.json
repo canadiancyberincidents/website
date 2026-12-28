@@ -1,0 +1,337 @@
+{
+ "group": "Netwalker",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Defunct ransomware-for-rent group",
+ "lede": "NetWalker rented ransomware to other criminals and singled out health care during the COVID-19 pandemic.[[doj21]] One of its affiliates was a man from Gatineau, Quebec, who targeted 17 Canadian companies and was sentenced to prison in both Canada and the United States.[[rcmp]][[doj22]]",
+ "facts": [
+  [
+   "First seen",
+   "September 2019[[hhs]]"
+  ],
+  [
+   "Also called",
+   "Koko; operators tracked as Circus Spider[[hhs]]"
+  ],
+  [
+   "Likely base",
+   "Not established; operators described as Russian-speaking[[hhs]]"
+  ],
+  [
+   "Common ways in",
+   "Phishing, unpatched VPNs and web software, weak remote desktop passwords[[fbi]]"
+  ],
+  [
+   "Status",
+   "Disrupted by police in January 2021[[doj21]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Developers and affiliates split the ransom payments[[doj21]]"
+  ]
+ ],
+ "statep": [
+  "US health officials wrote in 2020 that there was speculation but no proof about who was behind NetWalker, and that a criminal group was likely.[[hhs]] We found no later official statement tying it to a state. That is a gap in what has been published, not proof that there is no link."
+ ],
+ "findings": [
+  [
+   "What did it want?",
+   "Money",
+   "Affiliates broke in, stole and locked data, then shared the ransom with the developers.[[doj21]] A legal analysis of the Ontario case says the developers’ share was up to 20%.[[clyde]]",
+   4
+  ],
+  [
+   "Where was it based?",
+   "Not established",
+   "US health officials called the operators Russian-speaking and said the software avoided systems in Russia and neighbouring countries.[[hhs]] That does not give a location. The affiliates convicted so far were from Canada and Romania.[[doj22]][[hulea]]",
+   4
+  ],
+  [
+   "What is the Canadian connection?",
+   "A convicted affiliate and 17 Canadian targets",
+   "Sebastien Vachon-Desjardins pleaded guilty in Brampton, Ontario and received seven years. Police seized 719 bitcoins and C$790,000.[[rcmp]] A US court then sentenced him to 20 years.[[doj22]]",
+   4
+  ],
+  [
+   "Who did it go after?",
+   "Hospitals, schools, towns and companies",
+   "US prosecutors say hospitals, emergency services, school districts and universities were among the victims.[[doj21]]",
+   4
+  ],
+  [
+   "Has anyone been caught?",
+   "Two affiliates sentenced",
+   "Besides Vachon-Desjardins, Daniel Christian Hulea of Romania was sentenced in the US in December 2024 to 20 years.[[hulea]] We found no report of a developer being arrested.",
+   4
+  ]
+ ],
+ "checks": [
+  [
+   "Are our VPN devices and web software fully patched?",
+   "The FBI saw NetWalker use known flaws in Pulse Secure VPNs and in Telerik web components.[[fbi]]"
+  ],
+  [
+   "Does remote access need a second factor?",
+   "Weak remote desktop passwords were one way in.[[fbi]] The Northwest Territories Power Corporation required multi-factor authentication for remote access after its attack.[[cabin20]]"
+  ],
+  [
+   "Could we run by hand if our computers were down for weeks?",
+   "The power corporation ran its Inuvik plant under manual control, with round-the-clock monitoring, until May 29.[[cabin20]]"
+  ],
+  [
+   "Would we notice an intruder before files are locked?",
+   "US prosecutors say attackers were often inside a network for days or weeks before the ransom note appeared.[[doj21]]"
+  ],
+  [
+   "Are our backups offline and protected from deletion?",
+   "The FBI recommended both.[[fbi]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers from MITRE’s NetWalker entry and a US health department report; we matched the data theft row to the FBI’s description. They describe activity in 2019 and 2020.",
+ "tech": [
+  [
+   "Getting in",
+   "T1566.001",
+   "Spearphishing Attachment",
+   "Emails on COVID-19 themes carrying a malicious script.[[fbi]][[hhs]]"
+  ],
+  [
+   "Getting in",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Known flaws in Pulse Secure VPNs and Telerik web components.[[fbi]][[hhs]]"
+  ],
+  [
+   "Getting in",
+   "T1078",
+   "Valid Accounts",
+   "Compromised remote desktop accounts.[[hhs]]"
+  ],
+  [
+   "Taking control",
+   "T1003",
+   "OS Credential Dumping",
+   "Administrator passwords harvested with tools such as Mimikatz.[[fbi]][[hhs]]"
+  ],
+  [
+   "Avoiding detection",
+   "T1059.001, T1055.001",
+   "PowerShell, Dynamic-link Library Injection",
+   "Ransomware run in memory and hidden inside a normal program.[[mitre]]"
+  ],
+  [
+   "Stealing data",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "Files uploaded to the sharing services MEGA and dropmefiles.[[fbi]]"
+  ],
+  [
+   "Locking systems",
+   "T1490, T1486",
+   "Inhibit System Recovery, Data Encrypted for Impact",
+   "Windows recovery copies deleted, then files encrypted.[[mitre]]"
+  ]
+ ],
+ "events": [
+  [
+   "September 2019",
+   "The ransomware is first discovered.[[hhs]]"
+  ],
+  [
+   "April 30, 2020",
+   "The Northwest Territories Power Corporation is attacked.[[cabinapr]]"
+  ],
+  [
+   "July 2020",
+   "The FBI warns that governments, schools, companies and health agencies are being hit.[[fbi]]"
+  ],
+  [
+   "August 2020",
+   "The RCMP opens an investigation at the FBI’s request.[[rcmp]]"
+  ],
+  [
+   "January 27, 2021",
+   "Vachon-Desjardins is arrested in Gatineau.[[doj22]] The US announces his charges, and Bulgaria seizes a NetWalker site on the dark web.[[doj21]]"
+  ],
+  [
+   "February 2022",
+   "The Ontario court sentences him to seven years.[[clyde]]"
+  ],
+  [
+   "October 2022",
+   "A US court sentences him to 20 years and orders him to forfeit US$21.5 million.[[doj22]]"
+  ],
+  [
+   "December 2024",
+   "A second affiliate, from Romania, is sentenced to 20 years.[[hulea]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Northwest Territories Power Corporation",
+   "April 2020",
+   "Confirmed. Email, website and billing went down; electricity systems kept working. The corporation says no data was taken and no ransom paid.[[cabinapr]][[cabin20]]",
+   "The corporation’s own investigation report identifies NetWalker.[[cabin20]] Who carried it out had not been established as of January 2021.[[cabin21]]"
+  ],
+  [
+   "College of Nurses of Ontario",
+   "September 2020",
+   "Confirmed. The regulator discovered the attack on September 8 and some services were still down weeks later.[[global]]",
+   "NetWalker listed it.[[itwc]] The statements we read name no group."
+  ],
+  [
+   "Xpertdoc, Quebec",
+   "2020",
+   "Confirmed. Its chief executive said damage was limited and no confidential client or personal information was compromised.[[global]]",
+   "NetWalker posted about it.[[global]]"
+  ],
+  [
+   "Canadian Tire store in Kelowna, B.C.",
+   "2020",
+   "Confirmed. The company said store computers were hit and store employees’ personal information was compromised. It said corporate networks were not affected.[[global]]",
+   "NetWalker published internal data from the store.[[global]]"
+  ],
+  [
+   "Nygard group, Manitoba",
+   "December 2020",
+   "Confirmed. The court-appointed receiver said ransomware found on December 12 permanently compromised the IT system.[[nyg]]",
+   "Weak. The report on the receiver’s notice says the attackers were not identified.[[nyg]] The date matches the last NetWalker listing on one tracker.[[rlive]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Who built it.</b> The people sentenced were affiliates. We found no public charge against a developer.",
+  "<b>Which Canadian organizations the convicted man attacked.</b> The RCMP and the legal summaries we read say 17 but name none.[[rcmp]][[clyde]] Do not assume that any organization listed here was one of them.",
+  "<b>Whether data left the power corporation.</b> Its investigators concluded that none did. Outside experts said the report could not support that certainty.[[cabin20]]"
+ ],
+ "sources": {
+  "rcmp": [
+   "Royal Canadian Mounted Police",
+   "Successful collaboration between the RCMP and the FBI leads to guilty plea and forfeiture of over $34 Million in assets",
+   "March 10, 2022",
+   "Police",
+   "https://newswire.ca/news-releases/successful-collaboration-between-the-rcmp-and-the-fbi-leads-to-guilty-plea-and-forfeiture-of-over-34-million-in-assets-865266069.html"
+  ],
+  "doj22": [
+   "US Department of Justice",
+   "Canadian National Sentenced in Connection with Ransomware Attacks Resulting in the Payment of Tens of Millions of Dollars in Ransoms",
+   "October 4, 2022",
+   "Government",
+   "https://www.justice.gov/archives/opa/pr/canadian-national-sentenced-connection-ransomware-attacks-resulting-payment-tens-millions"
+  ],
+  "doj21": [
+   "US Department of Justice",
+   "Department of Justice Launches Global Action Against NetWalker Ransomware",
+   "January 27, 2021",
+   "Government",
+   "https://www.justice.gov/opa/pr/department-justice-launches-global-action-against-netwalker-ransomware"
+  ],
+  "hulea": [
+   "US Department of Justice",
+   "Romanian National Sentenced to 20 Years in Prison in Connection with NetWalker Ransomware Attacks",
+   "December 19, 2024",
+   "Government",
+   "https://www.justice.gov/opa/pr/romanian-national-sentenced-20-years-prison-connection-netwalker-ransomware-attacks"
+  ],
+  "fbi": [
+   "FBI, posted by the American Hospital Association",
+   "Indicators Associated with Netwalker Ransomware, MI-000130-MW (PDF)",
+   "July 28, 2020",
+   "Government",
+   "https://www.aha.org/system/files/media/file/2020/08/FLASH-MI-000130-MW.pdf"
+  ],
+  "hhs": [
+   "US Department of Health and Human Services",
+   "NetWalker Ransomware (PDF)",
+   "September 24, 2020",
+   "Government",
+   "https://www.hhs.gov/sites/default/files/netwalker.pdf"
+  ],
+  "mitre": [
+   "MITRE ATT&CK",
+   "Netwalker, software S0457",
+   "Updated April 16, 2025",
+   "Research organization",
+   "https://attack.mitre.org/software/S0457/"
+  ],
+  "clyde": [
+   "Clyde & Co",
+   "Cybersecurity: A Promising Restitution Order",
+   "March 30, 2022",
+   "Law firm analysis",
+   "https://www.clydeco.com/en/insights/2022/03/cybersecurity-a-promising-restitution-order"
+  ],
+  "cabinapr": [
+   "Cabin Radio",
+   "NWT Power Corporation confirms ransomware attack",
+   "April 30, 2020",
+   "News report",
+   "https://cabinradio.ca/36092/news/nwt-power-corporation-confirms-ransomware-attack/"
+  ],
+  "cabin20": [
+   "Cabin Radio",
+   "NTPC still unsure how ransomware attack happened, documents show",
+   "December 21, 2020",
+   "News report",
+   "https://cabinradio.ca/51884/news/crime/ntpc-still-unsure-how-ransomware-attack-happened-documents-show/"
+  ],
+  "cabin21": [
+   "Cabin Radio",
+   "Canadian man charged in international NetWalker investigation",
+   "January 28, 2021",
+   "News report",
+   "https://cabinradio.ca/54607/news/crime/canadian-man-charged-in-international-netwalker-investigation/"
+  ],
+  "global": [
+   "Global News, The Canadian Press",
+   "‘Netwalker’ ransomware attacks pose challenge for businesses, organizations in Canada",
+   "September 27, 2020",
+   "News report",
+   "https://globalnews.ca/news/7362769/netwalker-ransomware-attacks-canada/"
+  ],
+  "itwc": [
+   "IT World Canada",
+   "Ontario nurses’ governing body hit by ransomware attack",
+   "September 2020",
+   "News report",
+   "https://itworldcanada.com/?p=435884"
+  ],
+  "nyg": [
+   "DataBreaches.net",
+   "Already in receivership, Nygard hit with ransomware that permanently compromised their IT system",
+   "January 23, 2021",
+   "News report",
+   "https://www.databreaches.net/already-in-receivership-nygard-hit-with-ransomware-that-permanently-compromised-their-it-system"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "NetWalker leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/netwalker"
+  ]
+ }
+}

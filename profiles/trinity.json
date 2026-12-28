@@ -1,0 +1,244 @@
+{
+ "group": "Trinity",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Ransomware group, possibly a rebrand",
+ "lede": "A ransomware group first seen around May 2024. US health officials warned health care organizations about it that October, and say it may be a newer version of a ransomware called 2023Lock.[[hhs]]",
+ "facts": [
+  [
+   "First seen",
+   "Around May 2024[[hhs]]"
+  ],
+  [
+   "Linked to",
+   "2023Lock and, less firmly, Venus[[hhs]][[cyble]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Phishing, unpatched software, weak or stolen remote desktop passwords[[hhs]]"
+  ],
+  [
+   "Status",
+   "No new listings since March 2025[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Steals data, locks systems and threatens to leak or sell the data[[hhs]]"
+  ]
+ ],
+ "statep": [
+  "The US health department’s profile does not name a country or a government behind Trinity.[[hhs]] This is a gap in what has been published, not proof that there is no link."
+ ],
+ "findings": [
+  [
+   "Is it an older group under a new name?",
+   "Possibly",
+   "US health officials found identical ransom notes and shared code with 2023Lock, and similarities with Venus.[[hhs]] Cyble calls the Venus link a possible connection, not a proven one.[[cyble]]",
+   4
+  ],
+  [
+   "Where is it based?",
+   "Not established",
+   "SOCRadar raises a possible Russian origin, but only through an older ransomware it believes is related.[[soc]] That is not direct evidence about Trinity.",
+   3
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "The ransom note gives victims 24 hours to get in touch before data is leaked or sold.[[hhs]]",
+   4
+  ],
+  [
+   "Who does it go after?",
+   "Varied, health care among them",
+   "Two of the seven victims US officials knew of in October 2024 were health care providers.[[hhs]] Professional services lead its tracker listings, followed by health care.[[rlive]]",
+   4
+  ],
+  [
+   "Can locked files be recovered?",
+   "No tool known in 2024",
+   "US health officials knew of no decryption tool in October 2024.[[hhs]]",
+   4
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Is remote desktop hidden behind a VPN with a second factor?",
+   "US health officials recommend this, and list weak or stolen remote desktop passwords as a likely way in.[[hhs]]"
+  ],
+  [
+   "Do we have offline, password-protected backups?",
+   "The ransomware tries to block recovery, and no free decryption tool was known in 2024.[[hhs]]"
+  ],
+  [
+   "Is our network divided so one break-in cannot reach everything?",
+   "Trinity scans networks to spread,[[cyble]] and officials advise separating them.[[hhs]]"
+  ],
+  [
+   "Would staff recognize and report a phishing email?",
+   "Phishing is among the entry methods officials list.[[hhs]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers listed in the US health department’s profile and in Cyble’s analysis. They mostly describe the ransomware itself, not how each break-in began.",
+ "tech": [
+  [
+   "Getting in",
+   "T1204.002",
+   "User Execution: Malicious File",
+   "Relies on someone opening a harmful file.[[hhs]]"
+  ],
+  [
+   "Taking control",
+   "T1134",
+   "Access Token Manipulation",
+   "Tries to borrow the rights of more powerful accounts.[[cyble]]"
+  ],
+  [
+   "Taking control",
+   "T1083, T1570",
+   "File and Directory Discovery, Lateral Tool Transfer",
+   "Searches for files and tries to spread across the network.[[hhs]][[cyble]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Encrypts files and adds the ending “.trinitylock”.[[hhs]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Deletes shadow copies, which Windows keeps for recovery.[[cyble]]"
+  ],
+  [
+   "Locking systems",
+   "T1491.001",
+   "Internal Defacement",
+   "Changes the desktop wallpaper.[[cyble]]"
+  ]
+ ],
+ "events": [
+  [
+   "May 2024",
+   "Cyble publishes an analysis of the new ransomware. Its leak site shows no victims yet.[[cyble]]"
+  ],
+  [
+   "October 2024",
+   "The US health department issues a warning to health care organizations.[[hhs]]"
+  ],
+  [
+   "December 2024",
+   "Trinity claims to have hit Spain’s tax agency. The agency says it found no evidence of that.[[eld]]"
+  ],
+  [
+   "March 2025",
+   "The last listing recorded by Ransomware.live.[[rlive]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Rocky Mountain Gastroenterology, United States",
+   "September 2024",
+   "Confirmed. The practice said someone accessed files and may have copied them, and notified 366,491 patients.[[hipaa]]",
+   "Trinity claimed 330 GB. RansomHub and Meow also claimed the practice, so who took what is unclear.[[db]]"
+  ],
+  [
+   "Spain’s tax agency",
+   "December 2024",
+   "Not confirmed. The agency said there was no evidence its systems or data were affected.[[eld]]",
+   "Trinity’s claim. Unnamed industry sources told elDiario.es the real victim was a small tax advisory firm in Málaga.[[eld]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Who runs it.</b> We found no report naming its operators or establishing where they are.",
+  "<b>How firm the family tree is.</b> Shared code and notes can mean the same people, a sale or copying. Cyble’s wording is cautious.[[cyble]]",
+  "<b>Whether its claims are accurate.</b> The Spanish case shows that it may name the wrong organization.[[eld]]",
+  "<b>Canadian claims.</b> We found no public statement from either Canadian organization on this site’s list confirming an attack. Treat those listings as claims."
+ ],
+ "sources": {
+  "hhs": [
+   "US Department of Health and Human Services",
+   "Trinity Ransomware: threat actor profile (PDF)",
+   "October 4, 2024",
+   "Government",
+   "https://www.hhs.gov/sites/default/files/trinity-ransomware-threat-actor-profile.pdf"
+  ],
+  "cyble": [
+   "Cyble",
+   "In the Shadow of Venus: Trinity Ransomware’s Covert Ties",
+   "May 10, 2024",
+   "Research firm",
+   "https://cyble.com/blog/in-the-shadow-of-venus-trinity-ransomwares-covert-ties/?web_view=true"
+  ],
+  "soc": [
+   "SOCRadar",
+   "Dark Web Profile: Trinity Ransomware",
+   "December 26, 2024",
+   "Research firm",
+   "https://socradar.io/blog/dark-web-profile-trinity-ransomware/"
+  ],
+  "hipaa": [
+   "HIPAA Journal",
+   "Rocky Mountain Gastroenterology Associates Data Breach Affects 366K Patients",
+   "December 20, 2024",
+   "News report",
+   "https://www.hipaajournal.com/rocky-mountain-gastroenterology-associates-data-breach/"
+  ],
+  "db": [
+   "DataBreaches.net",
+   "Rocky Mountain Gastroenterology appears to have been attacked by three different groups",
+   "October 21, 2024",
+   "News report",
+   "https://databreaches.net/2024/10/21/rocky-mountain-gastroenterology-appears-to-have-been-attacked-by-three-different-groups-more-than-169000-patients-affected"
+  ],
+  "eld": [
+   "elDiario.es",
+   "No hubo hackeo a la Agencia Tributaria: era una pequeña gestoría (in Spanish)",
+   "December 5, 2024",
+   "News report",
+   "https://www.eldiario.es/tecnologia/no-hubo-hackeo-agencia-tributaria-pequena-gestoria_1_11880406.html"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Trinity leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/trinity"
+  ]
+ }
+}

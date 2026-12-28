@@ -1,0 +1,212 @@
+{
+ "group": "Malas",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Ransomware group with a political message, known as MalasLocker",
+ "lede": "In spring 2023 this group locked Zimbra email servers around the world, then told victims to give money to charity instead of paying it.[[bleep]] It said it opposed corporations and economic inequality.[[bleep]][[scoop]]",
+ "facts": [
+  [
+   "First seen",
+   "End of March 2023[[bleep]]"
+  ],
+  [
+   "Also called",
+   "MalasLocker, a name given by BleepingComputer[[scoop]]"
+  ],
+  [
+   "Likely base",
+   "Not known; its site had a Spanish title[[bleep]]"
+  ],
+  [
+   "Way in",
+   "Unpatched Zimbra email servers[[td]][[kite]]"
+  ],
+  [
+   "Status",
+   "No new listings on trackers since 2023[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "part",
+   "It demanded a charitable donation, not a payment to itself, though victims could send it the money to pass on[[scoop]]"
+  ]
+ ],
+ "statep": [
+  "We found no government or research report tying this group to any state. It said it would attack companies in Russia as well as in the United States and Europe,[[scoop]] and Black Kite counted about 30% of its victims in Russia.[[kite]] This is a gap in what has been published, not proof that there is no link."
+ ],
+ "findings": [
+  [
+   "Is it a criminal gang or an activist group?",
+   "Not settled",
+   "BleepingComputer said its message reads more like hacktivism than ordinary ransomware.[[bleep]] The effect on victims was the same: locked email and stolen data.[[kite]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "The title of its site is Spanish for “We are bad… we can be worse”.[[bleep]] The slogan has been used in feminist protests.[[scoop]] Neither shows where its members are.",
+   2
+  ],
+  [
+   "Did paying a charity work?",
+   "Not confirmed",
+   "ThreatDown was skeptical and found no confirmation that donors received a way to unlock their files.[[td]]",
+   3
+  ],
+  [
+   "How did it get in?",
+   "Most likely through known Zimbra flaws",
+   "ThreatDown and Black Kite point to a flaw that already had a fix.[[td]][[kite]] BleepingComputer could not establish the method when it first reported on the attacks.[[bleep]]",
+   3
+  ],
+  [
+   "Who did it go after?",
+   "Smaller organizations running Zimbra",
+   "Italy and Russia were hit most.[[td]] ThreatDown thinks this reflects where vulnerable servers were, not a choice of target.[[td]] The group said it would mostly spare Latin America and Africa.[[scoop]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Do we, or our email provider, run Zimbra, and is it fully patched?",
+   "The flaw researchers tie to these attacks was fixed in February 2022, more than a year earlier.[[cisa]][[td]]"
+  ],
+  [
+   "Can the internet reach our email server’s management pages?",
+   "CISA advises against exposing management interfaces to the internet.[[cisa]]"
+  ],
+  [
+   "Would we notice unknown files on our mail server?",
+   "Victims found unfamiliar web files on their Zimbra servers, one of them based on a known remote-control script.[[bleep]]"
+  ],
+  [
+   "Is our email backed up somewhere separate?",
+   "The attacks encrypted the messages stored on the server.[[bleep]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers, which we matched to what researchers and victims reported. The program used to lock the files had not been found when the attacks were first reported.[[bleep]]",
+ "tech": [
+  [
+   "Getting in",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Known Zimbra flaws, including CVE-2022-24682.[[td]][[kite]]"
+  ],
+  [
+   "Taking control",
+   "T1505.003",
+   "Server Software Component: Web Shell",
+   "Suspicious web files left on Zimbra servers.[[bleep]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Email files locked using Age, an open encryption tool.[[bleep]]"
+  ]
+ ],
+ "events": [
+  [
+   "March 2023",
+   "Zimbra users begin reporting locked email near the end of the month.[[bleep]][[scoop]]"
+  ],
+  [
+   "April 2, 2023",
+   "A victim posts the ransom note on a Zimbra user forum.[[scoop]]"
+  ],
+  [
+   "May 2023",
+   "Its leak site is found. It names three companies and about 170 “defaulters”.[[bleep]][[scoop]]"
+  ],
+  [
+   "May 17, 2023",
+   "The transparency group DDoSecrets says the group hacked Harita Group, an Indonesian mining company, and leaked 510 GB of data.[[scoop]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Who is behind it.</b> WatchGuard notes one researcher’s suggestion of a link to Guacamaya, a hacktivist group, but treats it as unconfirmed.[[wg]]",
+  "<b>Canadian claims.</b> We found no public statement from any Canadian organization confirming an attack by this group. WatchGuard counts three Canadian listings without naming them.[[wg]]",
+  "<b>Links to earlier ransomware.</b> Attacks on QNAP storage devices in 2020 and 2022 used the same encryption tool and similar notes. BleepingComputer calls the link weak.[[bleep]]",
+  "<b>Dates.</b> WatchGuard gives every victim the same date in April 2023,[[wg]] so that is unlikely to be when each attack happened."
+ ],
+ "sources": {
+  "bleep": [
+   "BleepingComputer",
+   "MalasLocker ransomware targets Zimbra servers, demands charity donation",
+   "May 17, 2023",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/malaslocker-ransomware-targets-zimbra-servers-demands-charity-donation/"
+  ],
+  "scoop": [
+   "CyberScoop",
+   "A different kind of ransomware demand: Donate to charity to get your data back",
+   "May 18, 2023",
+   "News report",
+   "https://cyberscoop.com/ransomware-charity-malaslocker/"
+  ],
+  "td": [
+   "ThreatDown by Malwarebytes",
+   "Ransomware review: June 2023",
+   "June 9, 2023",
+   "Research firm",
+   "https://www.threatdown.com/blog/ransomware-review-june-2023/"
+  ],
+  "kite": [
+   "Black Kite",
+   "MalasLocker Ransomware: Exploiting Zimbra Servers for Charity and its Global Impact",
+   "Checked December 27, 2026",
+   "Research firm",
+   "https://blackkite.com/research/malaslocker-ransomware-targets-zimbra-servers-charity"
+  ],
+  "cisa": [
+   "CISA, United States",
+   "Threat Actors Exploiting Multiple CVEs Against Zimbra Collaboration Suite (AA22-228A)",
+   "August 16, 2022, revised November 10, 2022",
+   "Government advisory",
+   "https://www.cisa.gov/ncas/alerts/aa22-228a"
+  ],
+  "wg": [
+   "WatchGuard",
+   "MalasLocker: ransomware tracker entry",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/malaslocker"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Malas: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/malas"
+  ]
+ }
+}

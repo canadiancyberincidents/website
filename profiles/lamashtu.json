@@ -1,0 +1,170 @@
+{
+ "group": "Lamashtu",
+ "reviewed": "2026-12-27",
+ "level": "New, partly documented",
+ "kind": "New data-theft extortion group",
+ "lede": "An extortion group that surfaced in spring 2026. It says it steals data and threatens to publish it. In April 2026 the security firm Red Piranha found no sign that it also locks systems.[[rp]]",
+ "facts": [
+  [
+   "First seen",
+   "April 12, 2026 on trackers; WatchGuard lists claims from March[[rp]][[wg]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not confirmed[[rp]]"
+  ],
+  [
+   "Most-hit industry",
+   "Manufacturing, about 31% of listings[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It threatens to publish stolen data unless victims make contact; Malpedia calls it financially motivated[[malp]]"
+  ]
+ ],
+ "statep": [
+  "Red Piranha found no link to a state or a political cause.[[rp]] This is a gap in what has been published, not proof that there is no link."
+ ],
+ "findings": [
+  [
+   "What does it want?",
+   "Money, researchers say",
+   "No ransom amounts are posted publicly. Talks take place in private.[[rp]] Malpedia describes it as financially motivated.[[malp]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Not shown",
+   "In April 2026 Red Piranha found no locking program or ransom note.[[rp]] A tracker also says this has not been confirmed.[[rlive]]",
+   3
+  ],
+  [
+   "How does it get in?",
+   "Not known",
+   "Red Piranha thinks stolen passwords are most likely, then phishing. That is a judgment, not something it saw.[[rp]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "The name comes from a demon in Mesopotamian myth, which says nothing about where the group is.[[rp]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Many countries, Germany most",
+   "Manufacturers lead its listings. Germany has the most, followed by Malaysia.[[rlive]] Red Piranha saw no clear targeting pattern.[[rp]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Would we notice a very large upload leaving our network?",
+   "Data theft is the one method Red Piranha confirmed. It advises alerts for sustained, high-volume outgoing traffic.[[rp]]"
+  ],
+  [
+   "Does every VPN login need a second factor?",
+   "Red Piranha recommends it, and thinks stolen passwords are the group’s most likely way in.[[rp]]"
+  ],
+  [
+   "Do we have a plan for a data leak where nothing is locked?",
+   "No locking of systems had been confirmed for this group.[[rp]][[rlive]] WatchGuard says its pressure tactics include contacting victims’ clients and complaining to regulators.[[wg]]"
+  ]
+ ],
+ "events": [
+  [
+   "March 2026",
+   "The earliest claims in WatchGuard’s list.[[wg]]"
+  ],
+  [
+   "April 2026",
+   "Trackers begin recording its leak site.[[rp]] On April 14 it lists Pièces d’Auto Lacroix, a Quebec auto parts company.[[lac]]"
+  ]
+ ],
+ "unknown": [
+  "<b>The Lacroix claim.</b> The listing is for Pièces d’Auto Lacroix in Quebec.[[lac]] It should not be confused with the French electronics company Lacroix. We found no public statement from the Quebec company confirming an attack.",
+  "<b>When it started.</b> WatchGuard dates claims from March 24, 2026,[[wg]] while trackers first saw the site in mid-April.[[rp]]",
+  "<b>How much data it has taken.</b> Red Piranha’s report gives two different totals,[[rp]] and most amounts come from the group itself."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "rp": [
+   "Red Piranha",
+   "Threat Intelligence Report, April 21 to 27, 2026",
+   "April 2026",
+   "Research firm",
+   "https://redpiranha.net/news/threat-intelligence-report-april-21-april-27-2026"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Lamashtu: ransomware tracker entry",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://www.watchguard.com/wgrd-red-cell/ransomware-tracker/lamashtu"
+  ],
+  "malp": [
+   "Malpedia, Fraunhofer FKIE",
+   "Lamashtu (Threat Actor)",
+   "Checked December 27, 2026",
+   "Research database",
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/lamashtu"
+  ],
+  "lac": [
+   "Ransomware.live",
+   "Listing for Lacroix",
+   "April 14, 2026",
+   "Leak-site tracker",
+   "https://ransomware.live/id/TEFDUk9JWEBsYW1hc2h0dQ"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Lamashtu leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://ransomware.live/group/lamashtu"
+  ]
+ }
+}

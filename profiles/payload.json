@@ -1,0 +1,257 @@
+{
+ "group": "Payload",
+ "reviewed": "2026-12-27",
+ "level": "New, partly documented",
+ "kind": "Ransomware and extortion group",
+ "lede": "A ransomware group active since February 2026 that steals data and threatens to publish it.[[csn]][[sa]] Its tools borrow from Babuk, an older ransomware whose code leaked in 2021.[[csn]] In one case it took over a company’s Windows network without locking the Windows computers.[[sl]]",
+ "facts": [
+  [
+   "First seen",
+   "February 17, 2026[[csn]]"
+  ],
+  [
+   "Linked to",
+   "Uses code leaked from Babuk[[csn]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "A stolen password on a VPN, in the one case studied publicly[[sl]]"
+  ],
+  [
+   "Most-listed country",
+   "Germany, about 23% of listings[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It threatens to release stolen data if no ransom is paid[[sa]]"
+  ]
+ ],
+ "statep": [
+  "We found no government or research report tying Payload to any state. This is a gap in what has been published, not proof that there is no link."
+ ],
+ "findings": [
+  [
+   "Is it Babuk under a new name?",
+   "Not shown",
+   "Researchers at Derp.Ca found Babuk’s code in its tools, with changes.[[csn]] Babuk’s code has been public since 2021, so sharing it does not prove the same people are involved.",
+   2
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location.",
+   0
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "It sets deadlines and threatens to publish what it took.[[sa]]",
+   2
+  ],
+  [
+   "Does it lock systems?",
+   "It can, but not always",
+   "It has versions for Windows and Linux.[[csn]] In an April 2026 case, Kaspersky found no locked files on Windows computers, but did find a version for VMware servers.[[sl]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Many industries, manufacturing most",
+   "Manufacturing makes up about 28% of its listings. Germany and Switzerland are listed most.[[rlive]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Does every VPN login need a second factor that cannot be phished?",
+   "In the case Kaspersky studied, the attacker used a valid stolen account on the company’s VPN. Kaspersky recommends phishing-resistant sign-in.[[sl]]"
+  ],
+  [
+   "Would we notice a new policy applied to our whole Windows network?",
+   "The attacker used a network-wide Windows policy to post ransom notes and disable local administrator accounts.[[sl]]"
+  ],
+  [
+   "Do we keep enough login records to trace a break-in?",
+   "Kaspersky could not tell how the attacker moved through the network, because too little had been logged.[[sl]]"
+  ],
+  [
+   "Are our backups out of reach of someone who controls our network?",
+   "Payload’s ransomware tries to shut down common backup programs.[[csn]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers. Most come from Kaspersky’s report on a single case, a manufacturer in the Middle East in April 2026. We matched the last two to the behaviour reported.",
+ "tech": [
+  [
+   "Getting in",
+   "T1078, T1133",
+   "Valid Accounts, External Remote Services",
+   "A stolen account used on a VPN. How it was stolen is not known.[[sl]]"
+  ],
+  [
+   "Taking control",
+   "T1484.001",
+   "Group Policy Modification",
+   "A harmful policy applied across the whole Windows network. A second one turned off the Windows firewall.[[sl]]"
+  ],
+  [
+   "Stealing data",
+   "T1005",
+   "Data from Local System",
+   "Data taken from file servers and later published.[[sl]]"
+  ],
+  [
+   "Disrupting",
+   "T1531, T1491.001",
+   "Account Access Removal, Internal Defacement",
+   "Local administrator accounts disabled. Wallpaper, lock screens and login messages replaced with ransom notices.[[sl]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "A version for VMware ESXi servers was found in the same case.[[sl]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Stops backup services from Veeam, Acronis and others.[[csn]]"
+  ]
+ ],
+ "events": [
+  [
+   "February 2026",
+   "The group becomes active and its first victims appear on a leak site.[[csn]]"
+  ],
+  [
+   "March 2026",
+   "It claims Royal Bahrain Hospital.[[sa]]"
+  ],
+  [
+   "April 2026",
+   "A manufacturer in the Middle East is attacked through its VPN and Windows policies.[[sl]] The group claims the Rural Municipality of Gimli, Manitoba.[[dx]]"
+  ],
+  [
+   "September 2026",
+   "Kaspersky publishes its findings on the April case.[[sl]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Rural Municipality of Gimli, Manitoba",
+   "April 2026",
+   "Confirmed. A cybersecurity firm was brought in after a cyberattack.[[ctv]]",
+   "Payload claimed it on April 27, saying it locked files and took data.[[dx]] The news report we could open does not name an attacker.[[ctv]]"
+  ],
+  [
+   "Royal Bahrain Hospital, Bahrain",
+   "March 2026",
+   "Not confirmed. We found no statement from the hospital.",
+   "Payload claimed to have taken 110 GB.[[sa]]"
+  ],
+  [
+   "HWZ business school, Switzerland",
+   "August 2026",
+   "Confirmed. Student and alumni data was taken through an outside IT provider, which the school did not name.[[nw]]",
+   "Indirect. Payload listed Qualiflex Datacenter that month, and Picus says the school was reportedly among the customers affected.[[picus]]"
+  ]
+ ],
+ "unknown": [
+  "<b>What was taken in Gimli.</b> We found no public statement on whether personal information was stolen, or on who was responsible.",
+  "<b>How it is organized.</b> One report says it probably rents its ransomware to partners.[[sa]] We found no proof.",
+  "<b>Whether one case is typical.</b> The Kaspersky case is the only detailed public account we found of a break-in. Kaspersky could not say whether leaving Windows files unlocked was planned or the attack was cut short.[[sl]]",
+  "<b>A similar name.</b> This site also lists claims from 2021 by Payloadbin. We found nothing that connects the two."
+ ],
+ "sources": {
+  "sl": [
+   "Kaspersky Securelist",
+   "Group Policy hijacked: PAYLOAD ransomware weaponizes Active Directory GPO",
+   "September 21, 2026",
+   "Research firm",
+   "https://securelist.com/tr/payload-ransomware-via-group-policy/121335/"
+  ],
+  "csn": [
+   "Cybersecurity News, citing Derp.Ca",
+   "New Payload Ransomware Uses Babuk-Style Encryption",
+   "March 17, 2026",
+   "News report",
+   "https://cybersecuritynews.com/new-payload-ransomware-uses-babuk-style-encryption/"
+  ],
+  "sa": [
+   "Security Affairs",
+   "Payload Ransomware claims the hack of Royal Bahrain Hospital",
+   "March 15, 2026",
+   "News report",
+   "https://securityaffairs.com/189467/cyber-crime/payload-ransomware-claims-the-hack-of-royal-bahrain-hospital.html"
+  ],
+  "picus": [
+   "Picus Security",
+   "How Payload Ransomware Works and How to Test Your Defenses",
+   "November 20, 2026",
+   "Research firm",
+   "https://www.picussecurity.com/resource/blog/how-payload-ransomware-works-and-how-to-test-your-defenses"
+  ],
+  "ctv": [
+   "CTV News",
+   "Manitoba community hit by cyberattack",
+   "April 29, 2026",
+   "News report",
+   "https://www.ctvnews.ca/winnipeg/article/manitoba-community-hit-by-cyberattack/"
+  ],
+  "dx": [
+   "DeXpose",
+   "Payload Ransomware Strikes Rural Municipality of Gimli",
+   "April 27, 2026",
+   "Leak-site tracker",
+   "https://www.dexpose.io/payload-ransomware-strikes-rural-municipality-of-gimli/"
+  ],
+  "nw": [
+   "Netzwoche",
+   "Hacker greifen HWZ-Daten über externen Dienstleister ab (in German)",
+   "August 26, 2026",
+   "News report",
+   "https://www.netzwoche.ch/news/2026-08-26/hacker-greifen-hwz-daten-ueber-externen-dienstleister-ab"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Payload: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/payload"
+  ]
+ }
+}

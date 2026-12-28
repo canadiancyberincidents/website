@@ -1,0 +1,258 @@
+{
+ "group": "Threeam",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Ransomware group, better known as 3AM",
+ "lede": "A ransomware group first reported in September 2023, when an attacker used it as a backup after another ransomware was blocked.[[sym]] Researchers think it likely grew out of the former Conti crime group.[[intr]][[sophos]]",
+ "facts": [
+  [
+   "First seen",
+   "Reported September 2023[[sym]]; its own site says mid-August 2023[[rlive]]"
+  ],
+  [
+   "Also called",
+   "3AM, ThreeAM[[rlive]]"
+  ],
+  [
+   "Linked to",
+   "Conti, and Royal, later called BlackSuit (assessed as likely)[[intr]][[bleep24]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Fake IT support calls after a flood of email[[sophos]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It steals files, threatens to sell them and demands payment[[sym]]"
+  ]
+ ],
+ "statep": [
+  "We found no government or research report tying 3AM to any state. This is a gap in what has been published, not proof that there is no link.",
+  "Intrinsec places it close to Russian-speaking ransomware groups.[[intr]] That describes who its operators may work with. It is not evidence of a government role."
+ ],
+ "findings": [
+  [
+   "Is it a new group?",
+   "Probably not entirely",
+   "Intrinsec says it likely works under a former Conti team that became Royal.[[intr]] It based this on overlaps in servers, communication channels and methods.[[bleep24]] Symantec, which found it first, did not know if its authors had ties to known groups.[[sym]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "The research points to a Russian-speaking criminal network, not to a country.[[intr]]",
+   3
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "Its ransom note says data was stolen and will be sold if the victim does not pay.[[sym]]",
+   3
+  ],
+  [
+   "How does it work?",
+   "It steals data, then tries to lock systems",
+   "In a 2025 case, about 868 GB was taken before the ransomware was launched.[[sophos]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Manufacturing, professional services and health care most",
+   "These lead its listings on one tracker, and the United States is the most-listed country.[[rlive]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Do staff know how our real IT team will contact them?",
+   "In the 2025 case, a caller showed the company’s own IT phone number and talked an employee into granting remote access.[[sophos]]"
+  ],
+  [
+   "Do we limit which remote-support tools can run?",
+   "The attackers used Microsoft Quick Assist, then installed another remote-management tool.[[sophos]]"
+  ],
+  [
+   "Is every server covered by security software?",
+   "The ransomware was launched from the one server that had no protection.[[sophos]]"
+  ],
+  [
+   "Does remote desktop need a second factor?",
+   "It did in this case, and Sophos says that blocked the attackers’ remote desktop sessions.[[sophos]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers. We matched them to what Symantec and Sophos describe. Each report covers one attack, so other attacks may look different.",
+ "tech": [
+  [
+   "Getting in",
+   "T1566.004",
+   "Spearphishing Voice",
+   "A phone call posing as IT support, during a burst of 24 emails in about three minutes.[[sophos]]"
+  ],
+  [
+   "Taking control",
+   "T1219",
+   "Remote Access Software",
+   "Quick Assist first, then a commercial remote-management tool.[[sophos]]"
+  ],
+  [
+   "Taking control",
+   "T1136",
+   "Create Account",
+   "New accounts added to keep access.[[sym]][[sophos]]"
+  ],
+  [
+   "Avoiding detection",
+   "T1564.006",
+   "Run Virtual Instance",
+   "A small hidden virtual machine carried the backdoor.[[sophos]]"
+  ],
+  [
+   "Stealing data",
+   "T1048",
+   "Exfiltration Over Alternative Protocol",
+   "Files sent to an attacker’s FTP server in 2023.[[sym]]"
+  ],
+  [
+   "Stealing data",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "About 868 GB sent to the Backblaze storage service in 2025.[[sophos]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "The ransomware is written in the Rust programming language.[[sym]]"
+  ],
+  [
+   "Locking systems",
+   "T1490",
+   "Inhibit System Recovery",
+   "Built-in Windows backup copies deleted.[[sym]]"
+  ]
+ ],
+ "events": [
+  [
+   "September 2023",
+   "Symantec reports 3AM after seeing it in a single attack, where LockBit ransomware had been blocked.[[sym]]"
+  ],
+  [
+   "January 2024",
+   "Intrinsec publishes its findings linking 3AM to the former Conti network.[[intr]] It also describes a test in which automated X accounts were likely used to shame a victim.[[bleep24]]"
+  ],
+  [
+   "March 2024",
+   "3AM claims the attack on Kootenai Health, a US hospital system.[[koot]]"
+  ],
+  [
+   "Early 2025",
+   "Sophos handles an attack that starts with a fake IT call. The attackers are inside for nine days before launching the ransomware, which is mostly stopped.[[sophos]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Kootenai Health, United States",
+   "February and March 2024",
+   "Confirmed. 464,088 people affected.[[koot]]",
+   "3AM claimed it and published a 22 GB archive. The hospital did not say who was responsible.[[koot]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Its exact relationship to Royal and BlackSuit.</b> Sophos cites other researchers who call 3AM a rebrand of them.[[sophos]] Intrinsec describes it as working under the same network.[[intr]] Those are not the same thing.",
+  "<b>Ties to Black Basta.</b> Sophos says leaked Black Basta chats mention 3AM and suggest a connection.[[sophos]] How close it was is not clear.",
+  "<b>When HSJ Lawyers was attacked, if it was.</b> The listing appeared in May 2026, but the tracker estimates an attack in September 2025.[[hsj]] We found no public statement from the firm.",
+  "<b>The other Canadian claim.</b> The tracker describes thecsi.com as a company in Scarborough, Ontario, and says the listing was taken off the leak site in December 2026.[[csi]] It does not say why. We found no confirmation of an attack."
+ ],
+ "sources": {
+  "sym": [
+   "Symantec",
+   "3AM: New Ransomware Family Used As Fallback in Failed LockBit Attack",
+   "September 13, 2023",
+   "Research firm",
+   "https://security.com/threat-intelligence/3am-ransomware-lockbit"
+  ],
+  "sophos": [
+   "Sophos",
+   "A familiar playbook with a twist: 3AM ransomware actors dropped virtual machine with vishing and Quick Assist",
+   "Checked December 27, 2026",
+   "Research firm",
+   "https://www.sophos.com/en-us/blog/a-familiar-playbook-with-a-twist-3am-ransomware-actors-dropped-virtual-machine-with-vishing-and-quick-assist"
+  ],
+  "intr": [
+   "Intrinsec",
+   "ThreeAM ransomware",
+   "January 19, 2024",
+   "Research firm",
+   "https://www.intrinsec.com/?p=227679"
+  ],
+  "bleep24": [
+   "BleepingComputer, quoting Intrinsec",
+   "Researchers link 3AM ransomware to Conti, Royal cybercrime gangs",
+   "January 20, 2024",
+   "News report",
+   "https://www.bleepingcomputer.com/news/security/researchers-link-3am-ransomware-to-conti-royal-cybercrime-gangs/"
+  ],
+  "koot": [
+   "SecurityWeek",
+   "460k Impacted by Kootenai Health Ransomware Attack",
+   "August 14, 2024",
+   "News report",
+   "https://www.securityweek.com/460k-impacted-by-kootenai-health-ransomware-attack/"
+  ],
+  "hsj": [
+   "Ransomware.live",
+   "Listing for hsjlawyers.com",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://ransomware.live/id/aHNqbGF3eWVycy5jb21AdGhyZWVhbQ"
+  ],
+  "csi": [
+   "Ransomware.live",
+   "Listing for thecsi.com",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/dGhlY3NpLmNvbUB0aHJlZWFt"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "ThreeAM leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/threeam"
+  ]
+ }
+}

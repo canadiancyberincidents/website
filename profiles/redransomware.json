@@ -1,0 +1,210 @@
+{
+ "group": "Redransomware",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Ransomware group, also called Red CryptoApp",
+ "lede": "A small group that locked systems and published stolen data in the first half of 2024 on a leak site titled “Wall of Shame”.[[net]][[rlive]] Trackers show nothing new from it since June 2024.[[rlive]]",
+ "facts": [
+  [
+   "First seen",
+   "Early 2024; one researcher sees signs of activity from December 2023[[net]]"
+  ],
+  [
+   "Also called",
+   "Red Ransomware, Red CryptoApp[[socr]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not reliably known[[proven]]"
+  ],
+  [
+   "Status",
+   "Appears inactive since June 2024[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Its negotiation page showed one victim a demand of US$5 million[[net]]"
+  ]
+ ],
+ "statep": [
+  "We found no government or research report tying this group to any state. This is a gap in what has been published, not proof that there is no link."
+ ],
+ "findings": [
+  [
+   "Is it an older group under a new name?",
+   "Not established",
+   "Part of its ransom note matches one used by the Maze group in 2020. Netenrich’s researcher said more evidence is needed before calling it a spin-off.[[net]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "Proven Data, an incident response firm, says there is no reliable public information on its origin.[[proven]]",
+   3
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "Victims were sent to a private chat page showing the demand, a deadline and a Bitcoin address.[[net]]",
+   3
+  ],
+  [
+   "How does it work?",
+   "It locks files and threatens to publish data",
+   "A sample tested by PCrisk encrypted files and left a note saying private data had been downloaded.[[pcrisk]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Mostly the United States, in many industries",
+   "Software and manufacturing stood out among its first victims. Canada, Denmark, India, Italy, Singapore and Spain also appeared.[[net]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Could we recover without paying?",
+   "PCrisk lists no free decryptor for this ransomware,[[pcrisk]] and Proven Data knows of no trusted public one.[[proven]]"
+  ],
+  [
+   "If we had to shut systems down, could we keep working?",
+   "Targus, a company the group later claimed, had its business interrupted by the steps it took to contain an intrusion.[[sec]][[sc]]"
+  ],
+  [
+   "Do we know what data our IT provider holds for us?",
+   "The one Canadian organization trackers show for this group is described as a full-service IT provider.[[k2]] That claim is not verified.[[k2]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers, which we matched to what researchers reported. How the group gets in, moves around and takes data has not been published.",
+ "tech": [
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Files are encrypted and given a new ending that carries the group’s name.[[pcrisk]][[net]]"
+  ]
+ ],
+ "events": [
+  [
+   "February 2024",
+   "A ransom note is dated February 18, and attacks likely begin around this time.[[net]]"
+  ],
+  [
+   "March 2024",
+   "Its leak site appears with data from 11 victims.[[net]]"
+  ],
+  [
+   "April 2024",
+   "It claims an attack on Targus, a maker of mobile accessories.[[sc]]"
+  ],
+  [
+   "June 2024",
+   "Its last known listing.[[rlive]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Targus, United States",
+   "April 2024",
+   "Confirmed. Parent company B. Riley Financial told the US securities regulator that it had discovered on April 5 that an intruder had gained access to some Targus file systems.[[sec]]",
+   "The group listed Targus on its leak site. The company’s filing names no attacker, and the parent had not commented on the claim when it was reported.[[sec]][[sc]]"
+  ]
+ ],
+ "unknown": [
+  "<b>How it gets in.</b> SOCRadar mentions phishing and software flaws,[[socr]] but Proven Data says its entry methods are not reliably known.[[proven]]",
+  "<b>Canadian claims.</b> We found no public statement from K2 Systems confirming an attack. Ransomware.live says it does not verify such listings.[[k2]]",
+  "<b>Whether it is gone.</b> It has been quiet since June 2024.[[rlive]] Groups like this can return or change names."
+ ],
+ "sources": {
+  "net": [
+   "Netenrich",
+   "Red CryptoApp: a new ransomware threat group",
+   "April 3, 2024, updated July 31, 2025",
+   "Research firm",
+   "https://netenrich.com/blog/red-cryptoapp-ransomware-new-threat-group"
+  ],
+  "socr": [
+   "SOCRadar",
+   "Dark Web Profile: Red Ransomware",
+   "April 2024, updated 2026",
+   "Research firm",
+   "https://socradar.io/blog/dark-web-profile-red-ransomware/"
+  ],
+  "proven": [
+   "Proven Data",
+   "Red Ransomware: How RedCryptoApp Attacks, Encrypts Data, and Extorts Organizations",
+   "Checked December 27, 2026",
+   "Incident response firm",
+   "https://www.provendata.com/blog/red-ransomware"
+  ],
+  "pcrisk": [
+   "PCrisk",
+   "REDCryptoApp ransomware: removal and decryption options",
+   "March 28, 2024",
+   "Security website",
+   "https://www.pcrisk.com/removal-guides/29510-redcryptoapp-ransomware"
+  ],
+  "sec": [
+   "B. Riley Financial, filed with the US SEC",
+   "Form 8-K on the Targus incident",
+   "April 8, 2024",
+   "Company filing",
+   "https://www.sec.gov/Archives/edgar/data/1464790/000121390024031252/ea0203500-8k_briley.htm"
+  ],
+  "sc": [
+   "SC Media",
+   "Red Ransomware takes credit for Targus attack",
+   "April 22, 2024",
+   "News report",
+   "https://scworld.com/brief/red-ransomware-takes-credit-for-targus-attack"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Redransomware: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/redransomware"
+  ],
+  "k2": [
+   "Ransomware.live",
+   "Listing for K2systems.ca",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/SzJzeXN0ZW1zLmNhQHJlZHJhbnNvbXdhcmU"
+  ]
+ }
+}

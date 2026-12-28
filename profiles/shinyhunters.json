@@ -1,0 +1,370 @@
+{
+ "group": "Shinyhunters",
+ "reviewed": "2026-12-27",
+ "level": "Well documented",
+ "kind": "Data theft and extortion group",
+ "lede": "Usually written ShinyHunters. It steals customer data, often from online business services, and threatens to publish it unless paid. US prosecutors say the group formed by January 2020 and was based in France.[[doj26]] Later activity under the name may involve different people.",
+ "facts": [
+  [
+   "First seen",
+   "By January 2020[[doj26]]"
+  ],
+  [
+   "Also called",
+   "Google uses UNC6240 for extortion under this name; Unit 42 uses Bling Libra[[thnjan]][[unit]]"
+  ],
+  [
+   "Likely base",
+   "Originally France, prosecutors say;[[doj26]] suspects have since been held in several countries[[nextgov]]"
+  ],
+  [
+   "Common ways in",
+   "Phone calls posing as IT staff, fake login pages, stolen access tokens[[gtig]][[thnjan]][[telus]]"
+  ],
+  [
+   "Most-hit industry",
+   "Technology, by one tracker’s count[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "US prosecutors call it a financially motivated group of cybercriminals[[doj26]]"
+  ]
+ ],
+ "statep": [
+  "We found no government statement or research report tying ShinyHunters to a state. That is a gap in what is published, not proof that there is no link."
+ ],
+ "findings": [
+  [
+   "Is it one group?",
+   "Probably not a fixed one",
+   "Prosecutors say one accused man took up the name for his own activity by 2023, after the original 2020 to 2021 hacking.[[doj26]] Google tracks similar attacks under several labels, in case separate groups are copying each other.[[thnjan]]",
+   4
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "An FBI official said in 2026 that the group and its associates had breached more than 140 organizations and collected at least $70 million (US).[[thnrey]]",
+   4
+  ],
+  [
+   "How does it get in?",
+   "Often by phone",
+   "Callers pose as IT support and talk staff into approving a harmful app or entering their login on a fake page.[[gtig]][[thnjan]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Mainly it steals data",
+   "A ransomware program called ShinySp1d3r was reported in development in November 2025, by the related Scattered Lapsus$ Hunters alliance.[[unit]]",
+   3
+  ],
+  [
+   "How is it linked to Lapsus$ and Scattered Spider?",
+   "They have worked under a shared banner",
+   "Trustwave describes Scattered Lapsus$ Hunters as a joint identity, with ShinyHunters figures appearing to lead.[[slh]] Shared targets and methods were noted earlier in 2025.[[thnslh]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "Yes, one conviction and several arrests",
+   "A French member was sentenced in the US to three years in January 2024.[[raoult]] Two other French men, held in France, are charged in the US; those charges are not proven.[[doj26]] Dutch police arrested an alleged member in September 2026.[[occrp]]",
+   4
+  ]
+ ],
+ "checks": [
+  [
+   "How would staff check that a caller is really from IT?",
+   "Google saw callers pose as IT support to get into Salesforce accounts.[[gtig]] The Cyber Centre advises confirming such requests through a separate channel.[[cccs]]"
+  ],
+  [
+   "Do we use passkeys or security keys, at least for administrators?",
+   "Attackers have collected one-time codes over the phone and through fake pages.[[thnjan]] The Cyber Centre recommends sign-in methods that resist this.[[cccs]]"
+  ],
+  [
+   "Would we notice a new sign-in device added to an account?",
+   "In attacks seen in January 2026, stolen logins were used to register the attacker’s own device.[[thnjan]]"
+  ],
+  [
+   "Who can connect apps to our Salesforce or other cloud data?",
+   "Google advises limiting that power to a few trusted administrators and keeping a list of approved apps.[[gtig]]"
+  ],
+  [
+   "Do we review and cancel unused access tokens held by outside vendors?",
+   "The group said it reached Telus Digital with credentials found in data from an earlier breach at another company.[[telus]] The Cyber Centre advises reviewing integrations and revoking unused tokens.[[cccs]]"
+  ]
+ ],
+ "technote": "We matched these MITRE ATT&CK technique numbers to the methods described; the sources do not list them. Several clusters use this name or style, so no single attack will show every row.",
+ "tech": [
+  [
+   "Getting in",
+   "T1566.004",
+   "Spearphishing Voice",
+   "Phone calls posing as IT support.[[gtig]]"
+  ],
+  [
+   "Getting in",
+   "T1528",
+   "Steal Application Access Token",
+   "Staff persuaded to approve a harmful app connected to Salesforce.[[gtig]]"
+  ],
+  [
+   "Taking control",
+   "T1098.005",
+   "Device Registration",
+   "The attacker’s own device added for sign-in approval.[[thnjan]]"
+  ],
+  [
+   "Taking control",
+   "T1078",
+   "Valid Accounts",
+   "Collected logins used to move into Okta and Microsoft 365.[[gtig]]"
+  ],
+  [
+   "Stealing data",
+   "T1213",
+   "Data from Information Repositories",
+   "Records exported from Salesforce,[[gtig]] and files from SharePoint and OneDrive in related activity.[[thnjan]]"
+  ]
+ ],
+ "events": [
+  [
+   "2020 to 2021",
+   "Data is stolen from more than 60 companies and offered for sale.[[raoult]][[doj26]]"
+  ],
+  [
+   "January 2024",
+   "A French member is sentenced in Seattle to three years in prison.[[raoult]]"
+  ],
+  [
+   "June 2025",
+   "Google describes phone-based theft from Salesforce customers, followed by extortion in the ShinyHunters name.[[gtig]]"
+  ],
+  [
+   "August 2025",
+   "A Telegram channel combines the ShinyHunters, Scattered Spider and Lapsus$ names.[[thnslh]]"
+  ],
+  [
+   "May 2026",
+   "Instructure, maker of the Canvas learning platform, says it reached an agreement with the hackers. It does not say whether it paid.[[canvas]]"
+  ],
+  [
+   "September and October 2026",
+   "After data on FBI staff is stolen from the bureau’s jobs site, an alleged member is arrested in the Netherlands and a Canadian man in Pennsylvania.[[nextgov]]"
+  ],
+  [
+   "December 2026",
+   "The US unseals charges against two French men accused of belonging to the group.[[doj26]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Canada Life",
+   "April 2026",
+   "Confirmed. Up to 70,000 people affected through one employee’s account.[[clife]][[bpm]]",
+   "Canada Life told the Globe and Mail that ShinyHunters was responsible, according to a trade publication.[[bpm]]"
+  ],
+  [
+   "Canada Goose",
+   "February 2026",
+   "Confirmed that past customer transaction data was published. The company saw no sign its own systems were breached.[[goose]]",
+   "The group posted the data. The company attributes it to a breach at a third party.[[hibpg]]"
+  ],
+  [
+   "Telus Digital",
+   "March 2026",
+   "Confirmed. Unauthorized access to a limited number of systems.[[telus]]",
+   "The group claimed almost 1 petabyte of data and a $65 million demand. Those figures are its own.[[telus]]"
+  ],
+  [
+   "Instructure (Canvas)",
+   "April and May 2026",
+   "Confirmed. Two separate breaches.[[canvas]]",
+   "The group claimed data on 275 million people. Instructure said it made an agreement with the hackers.[[canvas]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Who uses the name today.</b> The Record says the group stayed highly active despite the arrests.[[record]] It is unclear how today’s members relate to the original ones.",
+  "<b>The size of the Canada Life breach.</b> The company gave a figure of up to 70,000 people.[[bpm]] Have I Been Pwned counted more than 200,000 email addresses in the published data.[[hibpl]] A forum seller’s later claim of 5.5 million records is unverified.[[ibm]]",
+  "<b>The Canadian arrest.</b> A Canadian man who worked in ransom negotiation faces US extortion conspiracy charges. CyberScoop found the charges do not name ShinyHunters; the link rests on timing and an FBI statement.[[scoop]] The charges are not proven."
+ ],
+ "sources": {
+  "doj26": [
+   "US Department of Justice",
+   "Two Members of ShinyHunters Hacking Group and Founders of BreachForums Indicted",
+   "December 21, 2026",
+   "Government",
+   "https://justice.gov/opa/pr/two-members-shinyhunters-hacking-group-and-founders-breachforums-indicted"
+  ],
+  "raoult": [
+   "US Attorney’s Office, Western District of Washington",
+   "Member of notorious international hacking crew sentenced to prison",
+   "January 9, 2024",
+   "Government",
+   "https://www.justice.gov/usao-wdwa/pr/member-notorious-international-hacking-crew-sentenced-prison"
+  ],
+  "cccs": [
+   "Canadian Centre for Cyber Security",
+   "AL26-010: Cyber criminals’ social engineering-enabled compromise of enterprise SaaS environments",
+   "May 1, 2026",
+   "Government",
+   "https://cyber.gc.ca/en/alerts-advisories/al26-010-cyber-criminals-social-engineering-enabled-compromise-enterprise-saas-environments"
+  ],
+  "gtig": [
+   "Google Threat Intelligence Group",
+   "The Cost of a Call: From Voice Phishing to Data Extortion",
+   "June 4, 2025, updated August 2025",
+   "Research firm",
+   "https://cloud.google.com/blog/topics/threat-intelligence/voice-phishing-data-extortion"
+  ],
+  "thnjan": [
+   "The Hacker News, quoting Mandiant",
+   "Mandiant Finds ShinyHunters-Style Vishing Attacks Stealing MFA to Breach SaaS Platforms",
+   "January 31, 2026",
+   "News report",
+   "https://thehackernews.com/2026/01/mandiant-finds-shinyhunters-using.html"
+  ],
+  "unit": [
+   "Palo Alto Networks Unit 42",
+   "The Golden Scale: ’Tis the Season for Unwanted Gifts",
+   "November 26, 2025",
+   "Research firm",
+   "https://unit42.paloaltonetworks.com/new-shinysp1d3r-ransomware/"
+  ],
+  "slh": [
+   "Infosecurity Magazine, quoting Trustwave",
+   "Scattered Spider, ShinyHunters and LAPSUS$ Form Unified Collective",
+   "Checked December 27, 2026",
+   "News report",
+   "https://www.infosecurity-magazine.com/news/scattered-spider-shinyhunters/"
+  ],
+  "thnslh": [
+   "The Hacker News, quoting ReliaQuest",
+   "Cybercrime Groups ShinyHunters, Scattered Spider Join Forces in Extortion Attacks on Businesses",
+   "August 12, 2025",
+   "News report",
+   "https://thehackernews.com/2025/08/cybercrime-groups-shinyhunters.html?m=1"
+  ],
+  "thnrey": [
+   "The Hacker News",
+   "ShinyHunters Suspect Rey Reportedly Detained in Jordan, Helping FBI Identify Group Members",
+   "October 4, 2026",
+   "News report",
+   "https://thehackernews.com/2026/10/shinyhunters-suspect-rey-reportedly.html"
+  ],
+  "nextgov": [
+   "Nextgov/FCW",
+   "FBI arrests another ShinyHunters suspect after massive breach of employee data",
+   "October 2026",
+   "News report",
+   "https://www.nextgov.com/cybersecurity/2026/10/fbi-arrests-another-shinyhunters-suspect-after-massive-breach-employee-data/416532/"
+  ],
+  "occrp": [
+   "OCCRP",
+   "Dutch Police Arrest Alleged Member of Hacking Group that Targeted FBI",
+   "September 30, 2026",
+   "News report",
+   "https://www.occrp.org/en/news/dutch-police-arrest-alleged-member-of-hacking-group-that-targeted-fbi"
+  ],
+  "scoop": [
+   "CyberScoop",
+   "Canadian cybersecurity executive arrested in federal extortion case",
+   "October 10, 2026",
+   "News report",
+   "https://www.cyberscoop.com/edward-dubrovsky-cypfer-arrested-fbi-extortion-charges/"
+  ],
+  "record": [
+   "The Record",
+   "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+   "December 21, 2026",
+   "News report",
+   "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed"
+  ],
+  "clife": [
+   "Canada Life",
+   "Canada Life recently identified a cyber incident",
+   "Checked December 27, 2026",
+   "Victim’s notice",
+   "https://www.canadalife.com/about-us/news-highlights/news/canada-life-recently-identified-a-cyber-incident.html"
+  ],
+  "bpm": [
+   "Benefits and Pensions Monitor",
+   "Canada Life breach exposes data of up to 70,000 people, mostly customers",
+   "April 21, 2026",
+   "News report",
+   "https://www.benefitsandpensionsmonitor.com/benefits/group-health/canada-life-breach-exposes-data-of-up-to-70000-people-mostly-customers/393412"
+  ],
+  "hibpl": [
+   "Have I Been Pwned",
+   "Canada Life Data Breach",
+   "May 13, 2026",
+   "Breach notification service",
+   "https://haveibeenpwned.com/breach/CanadaLife"
+  ],
+  "ibm": [
+   "Insurance Business Canada",
+   "Canada Life breach: threat actor claims 5.5 million records now for sale",
+   "June 22, 2026",
+   "News report",
+   "https://www.insurancebusinessmag.com/ca/news/breaking-news/canada-life-breach-threat-actor-claims-5-5-million-records-now-for-sale-579646.aspx"
+  ],
+  "goose": [
+   "TechRadar",
+   "Canada Goose confirms data leak, around 600,000 customers thought to be affected",
+   "February 16, 2026",
+   "News report",
+   "https://www.techradar.com/pro/security/canada-goose-confirms-data-leak-around-600-000-customers-thought-to-be-affected"
+  ],
+  "hibpg": [
+   "Have I Been Pwned",
+   "Canada Goose Data Breach",
+   "February 17, 2026",
+   "Breach notification service",
+   "https://haveibeenpwned.com/breach/CanadaGoose"
+  ],
+  "telus": [
+   "TechRadar",
+   "Telus Digital confirms breach, hackers allegedly stole almost 1 petabyte of data",
+   "March 13, 2026",
+   "News report",
+   "https://www.techradar.com/pro/security/telus-digital-confirms-breach-hackers-allegedly-stole-almost-1-petabyte-of-data"
+  ],
+  "canvas": [
+   "TechCrunch",
+   "Instructure strikes deal with hackers who breached it twice",
+   "May 12, 2026",
+   "News report",
+   "https://techcrunch.com/2026/05/12/instructure-strikes-deal-with-hackers-who-breached-it-twice/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "ShinyHunters: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/shinyhunters"
+  ]
+ }
+}

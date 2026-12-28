@@ -1,0 +1,187 @@
+{
+ "group": "Ralord",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "kind": "Early name of the Nova ransomware group",
+ "lede": "RALord was a ransomware-for-rent group that appeared in March 2025 and was renamed Nova within weeks.[[cyjax]][[attack]] For what it did next, see the profile for Nova.",
+ "facts": [
+  [
+   "First seen",
+   "March 2025[[cyjax]]"
+  ],
+  [
+   "Now called",
+   "Nova, since April 2025[[attack]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not known; it relied on partners to supply access[[cyjax]]"
+  ],
+  [
+   "Status",
+   "No listings under this name since April 2025[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "It offered to share ransoms with partners and sold data listings[[cyjax]]"
+  ]
+ ],
+ "statep": [
+  "We found no government or research report tying RALord to any state. This is a gap in what has been published, not proof that there is no link."
+ ],
+ "findings": [
+  [
+   "Is it still active?",
+   "Not under this name",
+   "By April 30, 2025 its site had been renamed Nova, with 15 listings carried over.[[cyjax]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "Its site was in English and Russian. Cyjax says that could point to a Russian-speaking country, but does not confirm it.[[cyjax]]",
+   3
+  ],
+  [
+   "How did it make money?",
+   "It shared ransoms with partners",
+   "It offered partners 85% of each ransom. It said it would do the encrypting itself, so partners mainly had to supply access.[[cyjax]]",
+   3
+  ],
+  [
+   "How did it pressure victims?",
+   "It locked files and threatened to publish data",
+   "Its ransomware left a note with no set price and a chat address.[[sonic]] Its site used countdown timers and data samples.[[cyjax]]",
+   3
+  ],
+  [
+   "Who did it go after?",
+   "No clear pattern",
+   "Cyjax thought its targeting was likely opportunistic. Its first named victims were in France, Argentina and Brazil.[[cyjax]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "March 22, 2025",
+   "The date of its first victim listing.[[cyjax]]"
+  ],
+  [
+   "April 11, 2025",
+   "SonicWall describes the service as Nova, spreading ransomware called RALord.[[sonic]]"
+  ],
+  [
+   "April 27, 2025",
+   "RALord lists Diallog, a Canadian telecom company.[[listr]] Nova lists it the next day.[[listn]]"
+  ],
+  [
+   "April 30, 2025",
+   "Cyjax reports that the group has rebranded as Nova.[[cyjax]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Diallog Telecommunications, Ontario",
+   "April 2025",
+   "Confirmed. The company found unauthorized access on April 26 and told Canada’s privacy commissioner. Customer names, addresses and call records may have been seen.[[diallog]]",
+   "Listed by RALord on April 27.[[listr]] The company’s notice does not name an attacker.[[diallog]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether it was tied to RA World.</b> The names are alike, and Cyjax called a link possible but not confirmed.[[cyjax]] The group, as Nova, has denied one.[[dbr]]",
+  "<b>One attack or two on Diallog.</b> The RALord and Nova listings came a day apart, and the tracker marks each as a possible duplicate.[[listr]][[listn]] They most likely describe the same event.",
+  "<b>Its early claims.</b> As of late March 2025, none of its first listed victims had publicly confirmed an attack.[[cyjax]]"
+ ],
+ "sources": {
+  "cyjax": [
+   "Cyjax",
+   "ARaaStocracy: RALord ransomware emerges with new DLS",
+   "Updated April 30, 2025",
+   "Research firm",
+   "https://www.cyjax.com/resources/blog/araastocracy-ralord-ransomware-emerges-with-new-dls"
+  ],
+  "attack": [
+   "AttackIQ",
+   "Analyzing Nova Ransomware",
+   "July 31, 2026",
+   "Research firm",
+   "https://www.attackiq.com/2026/07/31/analyzing-nova-ransomware/"
+  ],
+  "sonic": [
+   "SonicWall",
+   "Nova RaaS: The Ransomware That Spares Schools and Nonprofits, For Now",
+   "April 11, 2025",
+   "Research firm",
+   "https://www.sonicwall.com/blog/nova-raas-the-ransomware-that-spares-schools-and-nonprofits-for-now"
+  ],
+  "diallog": [
+   "Diallog Telecommunications",
+   "Security Notice",
+   "Updated April 30, 2025",
+   "Victim’s notice",
+   "https://diallog.com/?p=266780"
+  ],
+  "listr": [
+   "Ransomware.live",
+   "RALord listing for DIALLOG",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/RElBTExPRyBjb21wYW55QHJhbG9yZA"
+  ],
+  "listn": [
+   "Ransomware.live",
+   "Nova listing for DIALLOG",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/RElBTExPR0Bub3Zh"
+  ],
+  "dbr": [
+   "DataBreaches.net",
+   "Breaking: Dos-Op exposes the Nova RaaS gang",
+   "Updated December 2, 2025",
+   "News report",
+   "https://databreaches.net/2025/11/30/breaking-dos-op-exposes-the-nova-raas-gang/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "RALord leak-site postings",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/ralord"
+  ]
+ }
+}
