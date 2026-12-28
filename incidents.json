@@ -4192,7 +4192,9 @@
    "date": "2025-12-25",
    "org": "Leduc County",
    "title": "Ransomware hits Leduc County administration in Alberta",
+   "title_fr": "Un rançongiciel frappe l’administration du comté de Leduc, en Alberta",
    "summary": "Some IT systems disabled; others taken offline during forensic work.",
+   "summary_fr": "Certains systèmes informatiques désactivés; d’autres mis hors ligne pendant l’analyse judiciaire.",
    "sector": "Municipal",
    "province": "AB",
    "status": "confirmed",
@@ -4201,13 +4203,23 @@
      "name": "Leduc County",
      "url": "https://www.leduc-county.com/county-government/cybersecurity-incident-updates"
     }
-   ]
+   ],
+   "facts": {
+    "people": "About 55 people",
+    "people_fr": "Environ 55 personnes",
+    "data": [
+     "unspecified"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2025-12-18",
    "org": "Eastern Townships School Board",
    "title": "Eastern Townships School Board shuts network after cyberattack",
-   "summary": "Schools stayed open; the board said at the time that no personal data was taken.",
+   "title_fr": "La commission scolaire Eastern Townships ferme son réseau après une cyberattaque",
+   "summary": "Schools stayed open. The board first said no personal data was taken; in February 2026 it said files with staff information, and possibly that of parents and students, had been published on the dark web.",
+   "summary_fr": "Les écoles sont restées ouvertes. La commission a d’abord dit qu’aucune donnée personnelle n’avait été prise; en février 2026, elle a indiqué que des fichiers contenant des renseignements d’employés, et peut-être de parents et d’élèves, avaient été publiés sur le Web clandestin.",
    "sector": "Education",
    "province": "QC",
    "status": "confirmed",
@@ -4215,14 +4227,26 @@
     {
      "name": "The Pulse of the Eastern Townships",
      "url": "https://publisherpt.substack.com/p/breaking-etsb-computer-network-under"
+    },
+    {
+     "name": "Sherbrooke Record",
+     "url": "https://www.sherbrookerecord.com/etsb-reports-some-personal-info-caught-up-in-dec-18-cyberattack/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2025-12-12",
    "org": "Pornhub (Aylo)",
    "title": "Pornhub confirms premium-member data taken; group demands payment",
+   "title_fr": "Pornhub confirme le vol de données de membres Premium; un groupe exige un paiement",
    "summary": "The viewing-history data came from analytics service Mixpanel; how it was taken is disputed.",
+   "summary_fr": "Les données sur l’historique de visionnement provenaient du service d’analyse Mixpanel; la façon dont elles ont été prises est contestée.",
    "sector": "Technology",
    "province": "QC",
    "status": "confirmed",
@@ -4231,7 +4255,15 @@
      "name": "TechCrunch",
      "url": "https://techcrunch.com/2025/12/16/hacking-group-says-its-extorting-pornhub-after-stealing-users-viewing-data/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact"
+    ],
+    "other": "viewing and search activity",
+    "other_fr": "activité de visionnement et de recherche",
+    "attack": "supplier"
+   }
   },
   {
    "date": "2025-12-03",
@@ -4253,7 +4285,9 @@
    "date": "2025-12-01",
    "org": "Crisis24 OnSolve CodeRED (Quebec municipal alert users)",
    "title": "CodeRED alert-platform breach exposes data of Quebec town's subscribers",
+   "title_fr": "La fuite de la plateforme d’alerte CodeRED expose les données d’abonnés d’une ville québécoise",
    "summary": "Baie-D'Urfé says provider data was stolen in November; town systems unaffected.",
+   "summary_fr": "Baie-D’Urfé indique que des données du fournisseur ont été volées en novembre; les systèmes de la ville ne sont pas touchés.",
    "sector": "Municipal",
    "province": "QC",
    "status": "affects",
@@ -4269,7 +4303,9 @@
    "date": "2025-11-23",
    "org": "CFLX 95,5 FM",
    "title": "Sherbrooke community radio hijacked via compromised broadcast gear",
+   "title_fr": "Une radio communautaire de Sherbrooke piratée par l’entremise d’équipement de diffusion compromis",
    "summary": "Hateful audio aired over regular programming.",
+   "summary_fr": "Des propos haineux ont été diffusés à la place de la programmation habituelle.",
    "sector": "Media",
    "province": "QC",
    "status": "confirmed",
@@ -4277,14 +4313,23 @@
     {
      "name": "TVA Nouvelles",
      "url": "https://www.tvanouvelles.ca/2025/11/25/des-radios-communautaires-quebecoises-piratees"
+    },
+    {
+     "name": "INCYBER NEWS",
+     "url": "https://incyber.org/article/canada-radio-victime-piratage-diffuse-message-haine/"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2025-11-23",
    "org": "CJMC Bleu-FM",
    "title": "Gaspésie radio station signal hijacked with hateful audio",
+   "title_fr": "Le signal d’une radio gaspésienne détourné pour diffuser des propos haineux",
    "summary": "Station disconnected and reset transmission equipment.",
+   "summary_fr": "La station a débranché et réinitialisé son équipement de transmission.",
    "sector": "Media",
    "province": "QC",
    "status": "confirmed",
@@ -4293,13 +4338,18 @@
      "name": "Les éditions Le Soir Gaspé",
      "url": "https://leseditionslesoirgaspe.ca/2025/12/03/quand-les-pirates-attaquent-nos-ondes/"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2025-11-20",
    "org": "BioPharma Services Inc.",
    "title": "Ransomware encrypts servers at Toronto clinical research firm",
+   "title_fr": "Un rançongiciel chiffre des serveurs d’une entreprise torontoise de recherche clinique",
    "summary": "Study participants' personal and health data later found affected.",
+   "summary_fr": "On a constaté plus tard que des données personnelles et de santé de participants à des études étaient touchées.",
    "sector": "Health",
    "province": "ON",
    "status": "confirmed",
@@ -4307,14 +4357,31 @@
     {
      "name": "KonBriefing",
      "url": "https://konbriefing.com/en-topics/cyber-attacks-canada.html"
+    },
+    {
+     "name": "BioPharma Services",
+     "url": "https://biopharmaservices.com/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob",
+     "health",
+     "bank"
+    ],
+    "other": "gender and race or ethnicity",
+    "other_fr": "genre et race ou origine ethnique",
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2025-11-15",
    "org": "OnSolve CodeRED (Quebec municipalities)",
    "title": "CodeRED emergency alert platform breach affects Quebec municipalities",
+   "title_fr": "Une fuite touchant la plateforme d’alerte CodeRED concerne des municipalités du Québec",
    "summary": "Contact details and account passwords of alert subscribers may have been exposed.",
+   "summary_fr": "Les coordonnées et les mots de passe des comptes d’abonnés aux alertes ont peut-être été exposés.",
    "sector": "Technology",
    "province": "QC",
    "status": "confirmed",
@@ -4324,13 +4391,22 @@
      "url": "https://www.ville.mont-royal.qc.ca/en/news/in-brief/codered-alert-system-external-cybersecurity-incident"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "data": [
+     "contact",
+     "password"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2025-11-05",
    "org": "Microbix Biosystems",
    "title": "Microbix discloses ransomware attack and data theft on corporate server",
-   "summary": "",
+   "title_fr": "Microbix annonce une attaque par rançongiciel et un vol de données sur un serveur de l’entreprise",
+   "summary": "The server held employee data and commercially sensitive information; the company says at least some of its data was copied.",
+   "summary_fr": "Le serveur contenait des données sur les employés et des renseignements commerciaux sensibles; l’entreprise dit qu’au moins une partie de ses données a été copiée.",
    "sector": "Health",
    "province": "ON",
    "status": "confirmed",
@@ -4339,13 +4415,23 @@
      "name": "Investing News (press release)",
      "url": "https://investingnews.com/microbix-addresses-cybersecurity-incident/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "other": "commercially sensitive company information",
+    "other_fr": "renseignements commerciaux sensibles de l’entreprise",
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2025-11-01",
    "org": "Kelsey School Division",
    "title": "Ransomware gang claims attack on Manitoba's Kelsey School Division",
+   "title_fr": "Un groupe de rançongiciel revendique une attaque contre la division scolaire Kelsey, au Manitoba",
    "summary": "Internet cut and systems taken offline; ransomware gang claimed data theft.",
+   "summary_fr": "Internet coupé et systèmes mis hors ligne; un groupe de rançongiciel a affirmé avoir volé des données.",
    "sector": "Education",
    "province": "MB",
    "status": "confirmed",
@@ -4359,13 +4445,16 @@
      "url": "https://www.comparitech.com/news/ransomware-gang-says-it-breached-a-manitoba-school-division-stole-data/"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {}
   },
   {
    "date": "2025-10-23",
    "org": "Toys \"R\" Us Canada",
    "title": "Toys R Us Canada says hackers copied customer records",
+   "title_fr": "Toys R Us Canada dit que des pirates ont copié des dossiers de clients",
    "summary": "Breach found July 30, disclosed October.",
+   "summary_fr": "Fuite découverte le 30 juillet et divulguée en octobre.",
    "sector": "Retail",
    "province": "ON",
    "status": "confirmed",
@@ -4374,7 +4463,13 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/11490919/toys-r-us-data-breach"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2025-10-23",

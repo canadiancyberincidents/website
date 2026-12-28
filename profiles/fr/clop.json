@@ -1,0 +1,397 @@
+{
+ "group": "Clop",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de vol de données et d’extorsion",
+ "lede": "Un groupe criminel connu pour s’introduire dans des logiciels d’entreprise très répandus, voler les données de nombreuses organisations à la fois et exiger un paiement. Le Centre canadien pour la cybersécurité dit qu’il est très probablement basé dans un ancien pays soviétique.[[cccs]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Février 2019[[hhs]]"
+  ],
+  [
+   "Autres noms",
+   "Cl0p. Lié à TA505 et à FIN11[[sophos]]"
+  ],
+  [
+   "Base probable",
+   "Un ancien pays soviétique (CEI)[[cccs]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Failles inconnues de logiciels de transfert de fichiers et d’entreprise, hameçonnage[[cisa]][[gtig]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Technologie, environ 19 % des inscriptions[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : les États-Unis cherchent des preuves, nous n’en avons trouvé aucune de publique",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "part",
+   "Les États-Unis offrent jusqu’à 10 millions de dollars pour de l’information reliant ses attaques à un gouvernement étranger[[cleo]]"
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   "Le Centre pour la cybersécurité dit que certains États protègent des cybercriminels, mais ne nomme pas Clop[[outlook]]"
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Le Centre pour la cybersécurité le dit motivé par l’argent[[cccs]]"
+  ]
+ ],
+ "statep": [
+  "La récompense montre que le gouvernement américain veut en savoir plus sur un lien possible. Elle n’en est pas la preuve. Bitdefender a écrit en 2023 que le gouvernement américain soupçonne un lien.[[bitdef]]",
+  "Clop dit n’avoir aucun intérêt politique et supprimer les données prises à des gouvernements. Bitdefender a noté que cela ne peut pas être vérifié de façon indépendante.[[bitdef]]"
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Très probablement dans un ancien pays soviétique",
+   "Le Centre pour la cybersécurité dit que le groupe est russophone et très probablement basé dans la Communauté des États indépendants. Il ne nomme aucun pays.[[cccs]]",
+   4
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Le Centre pour la cybersécurité le dit motivé par l’argent.[[cccs]] Les autorités sanitaires américaines disent que le gain financier semble être son but principal.[[hhs]]",
+   4
+  ],
+  [
+   "Comment gagne-t-il de l’argent?",
+   "Il vole des données et menace de les publier",
+   "Depuis 2021, il mise surtout sur le vol plutôt que sur le verrouillage de systèmes, disaient des organismes américains en 2023.[[cisa]] Coveware a estimé qu’il pourrait tirer de 75 à 100 millions de dollars américains des attaques MOVEit de 2023, même si peu de victimes devaient payer.[[coveware]] GuidePoint a plus tard compté au moins 34,3 millions de dollars américains en six paiements confirmés.[[gpsec]]",
+   4
+  ],
+  [
+   "Qui vise-t-il?",
+   "Les utilisateurs de tout logiciel qu’il arrive à percer",
+   "Ses plus grandes campagnes ont touché les utilisateurs d’un seul produit à la fois.[[gpsec]] Les États-Unis comptent le plus d’inscriptions sur un site de suivi, suivis du Canada.[[rlive]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Oui, des suspects",
+   "L’Ukraine a arrêté six personnes en 2021 sans expliquer leur rôle.[[record21]] En décembre 2026, une personne de nationalité ukrainienne a été envoyée de la Géorgie à la Corée du Sud. La police sud-coréenne la soupçonne de diriger le blanchiment d’argent de Clop.[[ktimes]] Nous n’avons trouvé aucun signalement de condamnation.",
+   2
+  ]
+ ],
+ "checks": [
+  [
+   "Lesquels de nos systèmes de transfert de fichiers et d’entreprise sont accessibles depuis Internet?",
+   "Les campagnes de Clop ont utilisé des failles d’Accellion, de GoAnywhere, de MOVEit, de Cleo et d’Oracle E-Business Suite.[[gpsec]]"
+  ],
+  [
+   "Quand un correctif urgent paraît, cherchons-nous aussi des signes d’une intrusion antérieure?",
+   "Google dit que la faille d’Oracle a peut-être été utilisée dès le 9 août 2025, des semaines avant l’existence d’un correctif.[[gtig]]"
+  ],
+  [
+   "Quelles données nos fournisseurs détiennent-ils ou transfèrent-ils pour nous?",
+   "Les données de Toronto ont été atteintes par l’entremise d’un fournisseur externe.[[record23]]"
+  ],
+  [
+   "Les cadres savent-ils quoi faire d’un courriel d’extorsion?",
+   "En 2025, les attaquants ont écrit à des cadres de nombreuses organisations à partir de centaines de comptes piratés, ou plus.[[gtig]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Une faille inconnue de MOVEit Transfer, CVE-2023-34362, utilisée à partir du 27 mai 2023.[[cisa]] Plus tard, des failles d’Oracle E-Business Suite.[[gtig]]"
+  ],
+  [
+   "Accès initial",
+   "T1566",
+   "Phishing",
+   "De grandes quantités de courriels ciblés envoyés aux employés d’une organisation.[[cisa]]"
+  ],
+  [
+   "Maintien de l’accès",
+   "T1505.003",
+   "Server Software Component: Web Shell",
+   "Pages de contrôle cachées placées sur des serveurs : DEWMODE sur des appareils Accellion et LEMURLOOT sur MOVEit.[[cisa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1055",
+   "Process Injection",
+   "Logiciel malveillant Truebot utilisé pour charger d’autre code.[[cisa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1105",
+   "Ingress Tool Transfer",
+   "FlawedAmmyy, un outil d’accès à distance qui, selon des organismes américains, servirait à télécharger d’autres logiciels malveillants.[[cisa]]"
+  ],
+  [
+   "Propagation",
+   "T1021.002",
+   "Remote Services: SMB/Windows Admin Shares",
+   "Tentatives de prise de contrôle du serveur Active Directory, qui gère les comptes d’utilisateurs, suivies de l’utilisation de Cobalt Strike, un outil d’intrusion.[[cisa]]"
+  ],
+  [
+   "Vol de données",
+   "T1041",
+   "Exfiltration Over C2 Channel",
+   "Données envoyées par le propre canal de contrôle des attaquants.[[cisa]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Utilisé dans des attaques antérieures. Depuis 2021, le groupe mise surtout sur le vol seul.[[cisa]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK cités dans l’avis américain de 2023, sauf T1486, que nous avons associé au chiffrement qu’il décrit.[[cisa]] Les lignes sur l’hameçonnage et les logiciels malveillants proviennent surtout d’attaques plus anciennes; une campagne contre un logiciel peut donc ne comporter que les première, troisième et septième lignes.",
+ "events": [
+  [
+   "Février 2019",
+   "Le rançongiciel est vu pour la première fois.[[hhs]] Ce mois-là, il verrouille 720 systèmes informatiques dans quatre universités et entreprises sud-coréennes, selon la police de ce pays.[[ktimes]]"
+  ],
+  [
+   "Juin 2021",
+   "L’Ukraine arrête six personnes dans une opération menée avec la Corée du Sud et les États-Unis.[[record21]]"
+  ],
+  [
+   "Janvier 2023",
+   "Il exploite une faille inconnue du logiciel de transfert de fichiers GoAnywhere et revendique environ 130 victimes en 10 jours.[[cisa]] Il avait fait de même avec le produit d’Accellion en 2020 et 2021.[[cccs]]"
+  ],
+  [
+   "Mai 2023",
+   "La campagne MOVEit commence.[[cisa]] Emsisoft compte plus tard 2 773 organisations touchées.[[cleo]]"
+  ],
+  [
+   "Décembre 2024",
+   "Il dit à BleepingComputer être derrière des vols de données passant par le logiciel de transfert de fichiers Cleo.[[cleo]]"
+  ],
+  [
+   "Septembre 2025",
+   "Des courriels d’extorsion commencent à circuler au sujet de données prises dans Oracle E-Business Suite. Ils utilisent le nom Clop, mais Google n’attribue pas officiellement la campagne à un groupe connu.[[gtig]]"
+  ],
+  [
+   "Juin 2026",
+   "Une faille des logiciels Windchill et FlexPLM de PTC est divulguée. Des courriels d’extorsion suivent en juillet, et CyberScoop rapporte que Clop est responsable.[[cyberscoop]] Une entreprise de sécurité a dit en juillet que l’attaquant n’était pas confirmé, même si les méthodes ressemblaient à celles de Clop.[[bleepptc]]"
+  ],
+  [
+   "Décembre 2026",
+   "Une personne de nationalité ukrainienne que la police sud-coréenne soupçonne de diriger son blanchiment d’argent est extradée de la Géorgie vers la Corée du Sud.[[ktimes]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Gouvernement de la Nouvelle-Écosse",
+   "Mai à juin 2023",
+   "Confirmé. Des renseignements personnels ont été pris par l’entremise de MOVEit.[[ns]] La province a plus tard estimé que 100 000 personnes étaient touchées.[[nsrep]]",
+   "Clop a dit avoir effacé les données prises à des gouvernements dans les attaques MOVEit.[[ctv]] Le rapport de la province ne nomme aucun groupe.[[nsrep]]"
+  ],
+  [
+   "Ville de Toronto",
+   "Mars 2023",
+   "Confirmé. Des données de la Ville ont été consultées par l’entremise d’un fournisseur externe.[[record23]]",
+   "Le groupe a publié le nom de la Ville sur son site de fuite.[[record23]]"
+  ],
+  [
+   "Institut Michener, Ontario",
+   "Mai 2023",
+   "Confirmé. Des données d’étudiants, d’employés et de diplômés ont été exposées.[[michener]]",
+   "Le groupe a publié son nom sur son site de fuite en juin 2023.[[rlive]] L’institut n’a nommé aucun attaquant.[[michener]]"
+  ],
+  [
+   "Bombardier, Québec",
+   "Février 2021",
+   "Confirmé. Environ 130 employés au Costa Rica ont été touchés, par l’entremise d’une application externe de transfert de fichiers.[[bomb]]",
+   "Le groupe a publié des données qui, selon lui, provenaient de l’entreprise.[[bomb]]"
+  ],
+  [
+   "Université de Phoenix, États-Unis",
+   "Août 2025",
+   "Confirmé. 3 489 274 personnes touchées par l’entremise d’Oracle E-Business Suite.[[phoenix]]",
+   "Le groupe a publié le nom de l’université et a revendiqué l’attaque.[[phoenix]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Si Clop, TA505 et FIN11 sont les mêmes personnes.</b> Des organismes américains considèrent que Clop et TA505 ne font qu’un,[[cisa]] mais Sophos note que d’autres n’y voient qu’un recoupement.[[sophos]]",
+  "<b>S’il loue son rançongiciel.</b> Le Centre pour la cybersécurité et les autorités sanitaires américaines décrivent un service de location.[[cccs]][[hhs]] Sophos dit que le groupe qu’elle suit sous le nom de GOLD TAHOE n’exploiterait pas Clop de cette façon.[[tahoe]]",
+  "<b>Qui a mené les attaques contre Oracle.</b> Google a trouvé le nom Clop, des adresses de contact et des signes de FIN11, mais n’a fait aucune attribution officielle.[[gtig]]",
+  "<b>Si les données gouvernementales volées ont vraiment été effacées.</b> Un analyste des menaces d’Emsisoft a dit qu’il faut présumer que cette affirmation est fausse.[[ctv]]"
+ ],
+ "sources": {
+  "cccs": [
+   "Centre canadien pour la cybersécurité",
+   "Profile: TA505 / CL0P ransomware",
+   "11 juillet 2023",
+   "Gouvernement",
+   "https://cyber.gc.ca/en/guidance/profile-ta505-cl0p-ransomware"
+  ],
+  "outlook": [
+   "Centre canadien pour la cybersécurité",
+   "Ransomware Threat Outlook 2025 to 2027",
+   "28 janvier 2026",
+   "Gouvernement",
+   "https://www.cyber.gc.ca/en/guidance/ransomware-threat-outlook-2025-2027"
+  ],
+  "cisa": [
+   "FBI et CISA",
+   "CL0P Ransomware Gang Exploits CVE-2023-34362 MOVEit Vulnerability (PDF)",
+   "7 juin 2023",
+   "Gouvernement",
+   "https://www.ic3.gov/CSA/2023/230607.pdf"
+  ],
+  "hhs": [
+   "Département de la Santé et des Services sociaux des États-Unis",
+   "Clop Ransomware: analyst note (PDF)",
+   "4 janvier 2023",
+   "Gouvernement",
+   "https://www.hhs.gov/sites/default/files/clop-ransomware-analyst-note-tlpclear.pdf"
+  ],
+  "gtig": [
+   "Google Threat Intelligence Group et Mandiant",
+   "Oracle E-Business Suite Zero-Day Exploited in Widespread Extortion Campaign",
+   "9 octobre 2025",
+   "Entreprise de recherche",
+   "https://cloud.google.com/blog/topics/threat-intelligence/oracle-ebusiness-suite-zero-day-exploitation"
+  ],
+  "sophos": [
+   "Sophos",
+   "Clop at the top",
+   "Mis à jour le 21 juillet 2023",
+   "Entreprise de recherche",
+   "https://www.sophos.com/en-us/blog/clop-at-the-top"
+  ],
+  "tahoe": [
+   "Sophos",
+   "GOLD TAHOE threat profile",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://www.sophos.com/en-us/threat-profiles/gold-tahoe"
+  ],
+  "gpsec": [
+   "GuidePoint Security",
+   "The Economics of Clop’s Zero-Day Campaigns",
+   "4 mars 2026",
+   "Entreprise de recherche",
+   "https://www.guidepointsecurity.com/blog/the-economics-of-clops-zero-day-campaigns"
+  ],
+  "bitdef": [
+   "Bitdefender",
+   "US Offers $10 Million Bounty for Info on Clop Ransomware Gang",
+   "19 juin 2023",
+   "Blogue d’un fournisseur de sécurité",
+   "https://www.bitdefender.com/en-us/blog/hotforsecurity/us-offers-10-million-bounty-for-info-on-clop-ransomware-gang"
+  ],
+  "cleo": [
+   "BleepingComputer",
+   "Clop ransomware claims responsibility for Cleo data theft attacks",
+   "15 décembre 2024",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/clop-ransomware-claims-responsibility-for-cleo-data-theft-attacks/"
+  ],
+  "coveware": [
+   "BleepingComputer, citant Coveware",
+   "Clop gang to earn over $75 million from MOVEit extortion attacks",
+   "21 juillet 2023",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/clop-gang-to-earn-over-75-million-from-moveit-extortion-attacks/"
+  ],
+  "bleepptc": [
+   "BleepingComputer",
+   "Clop ransomware targets Windchill, FlexPLM in data theft attacks",
+   "24 juillet 2026",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/clop-ransomware-targets-windchill-flexplm-in-data-theft-attacks/"
+  ],
+  "cyberscoop": [
+   "CyberScoop",
+   "The long tail of Clop’s PTC hack is just beginning to emerge",
+   "19 août 2026",
+   "Article de presse",
+   "https://cyberscoop.com/clop-zero-day-attacks-ptc-windchill-flexplm/"
+  ],
+  "record21": [
+   "The Record",
+   "Ukrainian police arrest Clop ransomware members, seize server infrastructure",
+   "16 juin 2021",
+   "Article de presse",
+   "https://therecord.media/ukrainian-police-arrest-clop-ransomware-members-seize-server-infrastructure/"
+  ],
+  "ktimes": [
+   "The Korea Times",
+   "Ukrainian money laundering suspect in ransomware case extradited to Korea",
+   "25 décembre 2026",
+   "Article de presse",
+   "https://www.koreatimes.co.kr/southkorea/law-crime/20261225/ukrainian-money-laundering-suspect-in-ransomware-case-extradited-to-korea"
+  ],
+  "record23": [
+   "The Record",
+   "City of Toronto and Virgin confirm hackers accessed data through file transfer systems",
+   "23 mars 2023",
+   "Article de presse",
+   "https://therecord.media/toronto-virgin-clop-hack-goanywhere"
+  ],
+  "ns": [
+   "Gouvernement de la Nouvelle-Écosse",
+   "Global Privacy Breach Impacts Nova Scotia",
+   "4 juin 2023",
+   "Avis de la victime",
+   "https://news.novascotia.ca/en/2023/06/04/global-privacy-breach-impacts-nova-scotia"
+  ],
+  "nsrep": [
+   "Gouvernement de la Nouvelle-Écosse",
+   "Cyber Security Attack: MOVEit public report (PDF)",
+   "Mai 2024",
+   "Gouvernement",
+   "https://novascotia.ca/privacy-breach/docs/cyber-security-attack-moveit-public-report.pdf"
+  ],
+  "ctv": [
+   "La Presse Canadienne, sur CTV News",
+   "Cyber gang behind N.S. breach says it erased stolen data, but experts urge caution",
+   "7 juin 2023",
+   "Article de presse",
+   "https://atlantic.ctvnews.ca/cyber-gang-behind-n-s-breach-says-it-erased-stolen-data-but-experts-urge-caution-1.6431680"
+  ],
+  "michener": [
+   "Michener Institute",
+   "Update on cybersecurity incident at Michener",
+   "2023",
+   "Avis de la victime",
+   "https://michener.ca/update-on-cybersecurity-incident-at-michener/"
+  ],
+  "bomb": [
+   "SecurityWeek",
+   "Hackers Leak Data Stolen From Jet Maker Bombardier",
+   "24 février 2021",
+   "Article de presse",
+   "https://www.securityweek.com/hackers-leak-data-stolen-jet-maker-bombardier/"
+  ],
+  "phoenix": [
+   "Infosecurity Magazine",
+   "Clop Ransomware Group Linked to 3.5m University of Phoenix Breach",
+   "Sans date, vers décembre 2025",
+   "Article de presse",
+   "https://infosecurity-magazine.com/news/university-phoenix-breach-clop"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Clop leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/clop"
+  ]
+ }
+}
