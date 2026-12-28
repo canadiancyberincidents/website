@@ -38,8 +38,11 @@
   .empty{@apply py-8 text-slate-600 dark:text-slate-400}
   .navl{@apply flex min-h-12 flex-col items-center justify-center gap-0.5 rounded-xl px-2 text-[13px] font-semibold whitespace-nowrap text-slate-700 no-underline hover:bg-slate-100 aria-[current=page]:bg-slate-900 aria-[current=page]:text-white md:min-h-11 md:flex-row md:gap-1.5 md:rounded-full md:px-3.5 md:text-[15px] dark:text-slate-200 dark:hover:bg-slate-800 dark:aria-[current=page]:bg-amber-300 dark:aria-[current=page]:text-slate-900}
   /* Map: six colour steps, one hue. Light mode gets darker with more incidents, dark mode gets brighter. */
-  .m0{--m:#cbd5e1}.m1{--m:#efa05c}.m2{--m:#dd7d2c}.m3{--m:#b85a10}.m4{--m:#873d08}.m5{--m:#552403}
-  .dark .m0{--m:#475569}.dark .m1{--m:#7d4316}.dark .m2{--m:#aa5b1a}.dark .m3{--m:#d97a2b}.dark .m4{--m:#f3a765}.dark .m5{--m:#fbd3ae}
+  :root{--s0:#cbd5e1;--s1:#efa05c;--s2:#dd7d2c;--s3:#b85a10;--s4:#873d08;--s5:#552403}
+  .dark{--s0:#475569;--s1:#7d4316;--s2:#aa5b1a;--s3:#d97a2b;--s4:#f3a765;--s5:#fbd3ae}
+  .m0,.k0{--m:var(--s0)}.m1,.k1{--m:var(--s1)}.m2,.k2{--m:var(--s2)}.m3,.k3{--m:var(--s3)}.m4,.k4{--m:var(--s4)}.m5,.k5{--m:var(--s5)}
+  /* The switch above the map: .m is the total, .r the rate. */
+  [data-show=r] .r0{--m:var(--s0)}[data-show=r] .r1{--m:var(--s1)}[data-show=r] .r2{--m:var(--s2)}[data-show=r] .r3{--m:var(--s3)}[data-show=r] .r4{--m:var(--s4)}[data-show=r] .r5{--m:var(--s5)}
   .mreg,.mini{fill:var(--m)}
   .mreg path{@apply stroke-white dark:stroke-slate-900;stroke-width:2;stroke-linejoin:round}
   .mreg:hover path,.mreg:focus-visible path{@apply stroke-slate-900 dark:stroke-white;stroke-width:3.5}
@@ -55,3 +58,4 @@
   .footl{@apply inline-flex min-h-11 items-center gap-2 font-semibold text-slate-200 no-underline hover:text-white hover:underline md:min-h-9}
 }
 @media (width >= 40rem){.mlab{font-size:27px}}
+[data-show=n] .show-r,[data-show=r] .show-n,#mapsw[hidden]{display:none}

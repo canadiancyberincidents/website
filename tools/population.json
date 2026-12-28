@@ -1,0 +1,7 @@
+{
+ "asOf": "October 1, 2026",
+ "source": "Statistics Canada, Table 17-10-0009-01",
+ "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901",
+ "canada": 41859936,
+ "people": {"NL": 553156, "PE": 183586, "NS": 1105798, "NB": 886694, "QC": 9071046, "ON": 16283081, "MB": 1519968, "SK": 1281014, "AB": 5117816, "BC": 5717969, "YT": 50602, "NT": 45973, "NU": 43233}
+}

@@ -66,7 +66,7 @@ ${urls.map(([u,d])=>`<url><loc>${SITE}${u}</loc><lastmod>${d}</lastmod></url>`).
 `);
 /* map/index.html: the numbers are worked out here, so this has to run after every change to incidents.json. */
 let map=page({attrs:'data-page="map"',title:'Map of cyberattacks and data breaches by province',path:'/map/',desc:'Heat map of confirmed cyberattacks and data breaches in Canada since 2020, with figures for every province and territory.'});
-map=swap(map,/<p class="empty min-h-screen" role="status">[^<]*<\/p>/,mapHTML(data,JSON.parse(readFileSync(join(root,'tools','provinces.json'),'utf8'))));
+map=swap(map,/<p class="empty min-h-screen" role="status">[^<]*<\/p>/,mapHTML(data,...['provinces.json','population.json'].map(f=>JSON.parse(readFileSync(join(root,'tools',f),'utf8')))));
 map=swap(map,/id="n-map"/,'id="n-map" aria-current="page"');
 rootFiles.set('map/index.html',map);
 /* 404.html: index.html with its own text, no canonical address, and kept out of search results. */

@@ -174,13 +174,14 @@ function yearBars(list,ys){
   const n=ys.map(y=>list.filter(i=>i.date.startsWith(y)).length),max=Math.max(1,...n);
   return '<ul role="list">'+ys.map((y,k)=>`<li class="mb-2 grid grid-cols-[3em_minmax(0,1fr)_2.5em] items-center gap-2.5 text-[15px] leading-tight"><span>${y}</span><span aria-hidden="true" class="flex h-3.5 overflow-hidden rounded-sm bg-slate-100 dark:bg-slate-800"><i class="block h-full ${SOLID}" style="width:${n[k]/max*100}%"></i></span><span class="text-right font-bold">${n[k]}</span></li>`).join('')+'</ul>';
 }
-/* Map page: its content is already in the HTML (tools/map.mjs). This adds the label that follows the pointer. */
+/* Map page: its content is already in the HTML (tools/map.mjs). This adds the switch between totals and rates, and the label that follows the pointer. */
 function mapTip(){
   const map=$('map'),tip=$('tip');if(!map||!tip)return;
+  const sw=$('mapsw'),btns=[...sw.children];sw.hidden=false;
+  btns.forEach(b=>b.addEventListener('click',()=>{$('mapfig').dataset.show=b.dataset.show;btns.forEach(x=>x.setAttribute('aria-pressed',x===b))}));
   const box=map.parentElement,hide=()=>{tip.hidden=true};
   const show=(a,x,y)=>{
-    const [n,c,yr]=a.dataset.tip.split('|');tip.replaceChildren();
-    [[n,'font-bold'],[c,''],[yr,'']].forEach(([t,k])=>{const d=document.createElement('div');d.textContent=t;d.className=k;tip.append(d)});
+    tip.replaceChildren(...a.dataset.tip.split('|').map((t,n)=>{const d=document.createElement('div');d.textContent=t;if(!n)d.className='font-bold';return d}));
     tip.hidden=false;const r=box.getBoundingClientRect();
     tip.style.left=Math.max(4,Math.min(x-r.left+14,r.width-tip.offsetWidth-4))+'px';
     tip.style.top=Math.max(4,y-r.top-tip.offsetHeight-12)+'px';

@@ -53,6 +53,7 @@ The site is static files, with no build step on the host and no server code:
 | `tools/build-groups.mjs` | Writes `groups/`, `map/`, `sitemap.xml` and `404.html`. |
 | `tools/map.mjs` | Turns the data into the HTML of the map page. |
 | `tools/provinces.json` | Province and territory outlines, simplified from [Natural Earth](https://www.naturalearthdata.com/) (public domain). |
+| `tools/population.json` | Population of each province and territory, for the rates on the map page. |
 | `tools/profile.mjs` | Turns a file in `profiles/` into the HTML of its page. |
 
 `index.html` holds the Heroicons as inline SVG, loads `assets/site.css`, then fetches `incidents.json` and draws the page in the browser. Navigation uses URL fragments (`#river`, `#years`, `#year-2026`, `#month-2026-12`, `#province-ON`, `#stats`, `#submit`, `#faq`, `#privacy`), so every view has its own link.
@@ -74,6 +75,8 @@ To add an icon, add its `<symbol>` to the list at the top of `<body>` in `index.
 ### Map page
 
 `/map/` shades each province and territory by its number of confirmed and reported incidents, then lists figures for each one. The numbers are written into the page by `node tools/build-groups.mjs`, so run it after every change to `incidents.json`. Incidents without a province, and all leak-site claims, are left off the map.
+
+The rates per 100,000 people divide every mapped incident since 2020 by the population in `tools/population.json`. Statistics Canada publishes new estimates every quarter ([Table 17-10-0009-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901)); updating them once a year is enough. The build stops if the provinces and territories don't add up to the figure for Canada. A place with fewer than five incidents is shown in grey with an asterisk, because one more would change its rate a lot.
 
 ### Group pages
 
