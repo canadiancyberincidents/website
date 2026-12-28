@@ -21,7 +21,8 @@
      "name": "Hacked.com",
      "url": "https://hacked.com/news/pointclickcare-christmas-outage-senior-care-records/"
     }
-   ]
+   ],
+   "same_as": "2026-12-25 PointClickCare"
   },
   {
    "date": "2026-12-26",
@@ -36,7 +37,8 @@
      "name": "The Next Web",
      "url": "https://thenextweb.com/news/pointclickcare-security-incident-nursing-homes-records"
     }
-   ]
+   ],
+   "same_as": "2026-12-25 PointClickCare"
   },
   {
    "date": "2026-12-26",
@@ -104,7 +106,8 @@
      "name": "Castanet",
      "url": "https://www.castanet.net/news/West-Kelowna/642182/Some-West-Kelowna-systems-remain-offline-due-to-cyberattack"
     }
-   ]
+   ],
+   "same_as": "2026-12-14 City of West Kelowna"
   },
   {
    "date": "2026-12-23",
@@ -149,7 +152,8 @@
      "name": "MobileSyrup",
      "url": "https://mobilesyrup.com/2026/12/23/mcmaster-university-data-breach-exposes-addresses-sins-more/"
     }
-   ]
+   ],
+   "same_as": "2026-12-10 McMaster University"
   },
   {
    "date": "2026-12-23",
@@ -183,7 +187,8 @@
      "name": "Today in BC",
      "url": "https://todayinbc.com/2026/12/23/alberta-government-works-to-enhance-security-for-online-systems/"
     }
-   ]
+   ],
+   "same_as": "2026-12-16 Government of Alberta"
   },
   {
    "date": "2026-12-22",
@@ -213,7 +218,8 @@
      "name": "CTV News",
      "url": "https://www.ctvnews.ca/edmonton/article/some-alberta-government-systems-websites-offline-for-upgrades-after-cyberattack/"
     }
-   ]
+   ],
+   "same_as": "2026-12-16 Government of Alberta"
   },
   {
    "date": "2026-12-21",
@@ -323,7 +329,8 @@
      "name": "Government of Alberta",
      "url": "https://www.alberta.ca/cybersecurity-incident"
     }
-   ]
+   ],
+   "same_as": "2026-12-16 Government of Alberta"
   },
   {
    "date": "2026-12-18",
@@ -440,7 +447,8 @@
      "name": "The Record",
      "url": "https://therecord.media/canada-alberta-cyberattack-data"
     }
-   ]
+   ],
+   "same_as": "2026-12-16 Government of Alberta"
   },
   {
    "date": "2026-12-17",
@@ -455,7 +463,8 @@
      "name": "OPC",
      "url": "https://priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261217"
     }
-   ]
+   ],
+   "same_as": "2026-11-17 Bell Canada"
   },
   {
    "date": "2026-12-17",
@@ -553,7 +562,8 @@
      "name": "BNN Bloomberg",
      "url": "https://bnnbloomberg.ca/business/technology/2026/12/17/17000-files-corrupted-in-nova-scotia-health-cybersecurity-breach"
     }
-   ]
+   ],
+   "same_as": "2026-11-30 Government of Nova Scotia"
   },
   {
    "date": "2026-12-16",
@@ -640,7 +650,8 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/12194843/loblaw-class-action-data-breach/"
     }
-   ]
+   ],
+   "same_as": "2026-03-10 Loblaw"
   },
   {
    "date": "2026-12-14",
@@ -851,7 +862,8 @@
      "name": "CBC News",
      "url": "https://www.cbc.ca/lite/story/9.7453318"
     }
-   ]
+   ],
+   "same_as": "2026-12-02 Cape Breton Regional Municipality"
   },
   {
    "date": "2026-12-08",
@@ -1051,7 +1063,8 @@
      "name": "CentralAlbertaOnline",
      "url": "https://centralalbertaonline.com/articles/lacombe-police-suspend-crime-stoppers-participation-after-data-breach"
     }
-   ]
+   ],
+   "same_as": "2026-10-18 Crime Stoppers (via Navigate360)"
   },
   {
    "date": "2026-12-02",
@@ -1599,7 +1612,8 @@
      "name": "OPC",
      "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261026/"
     }
-   ]
+   ],
+   "same_as": "2026-03-10 Loblaw"
   },
   {
    "date": "2026-10-22",
@@ -1697,7 +1711,8 @@
      "name": "CTV News",
      "url": "https://www.ctvnews.ca/ottawa/article/criminal-court-traffic-ticket-info-accessed-in-cyber-attack-targeting-police-in-kingston-ont/"
     }
-   ]
+   ],
+   "same_as": "2025-01-03 Kingston Police"
   },
   {
    "date": "2026-09-29",
@@ -2840,7 +2855,8 @@
      "name": "CIRO",
      "url": "https://www.ciro.ca/newsroom/publications/canadian-investment-regulatory-organization-update-regarding-unauthorized-access-some-canadian"
     }
-   ]
+   ],
+   "same_as": "2025-08-11 Canadian Investment Regulatory Organization (CIRO)"
   },
   {
    "date": "2026-01-12",
@@ -4032,7 +4048,8 @@
      "name": "Office of the Privacy Commissioner of Canada",
      "url": "https://www.priv.gc.ca/en/opc-news/speeches-and-statements/2025/s-d_20250120/"
     }
-   ]
+   ],
+   "same_as": "2024-12-28 PowerSchool"
   },
   {
    "date": "2025-01-15",
@@ -10049,7 +10066,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/id/Um9ja3kgVmlldyBDb3VudHlAQmFycmFjdWRh"
     }
-   ]
+   ],
+   "related": "2026-12-16 Rocky View County"
   },
   {
    "date": "2026-12-18",
@@ -10075,7 +10093,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/id/VGjDqcOidHJlIGZyYW7Dp2FpcyBkZSBUb3JvbnRvQFdhbGxzdHJlZXQ"
     }
-   ]
+   ],
+   "related": "2026-11-26 Théâtre français de Toronto"
   },
   {
    "date": "2026-12-17",
@@ -10192,7 +10211,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/id/U3RhdGUgb2YgQWxiZXJ0YSBbVVBEQVRFXUBhenVy"
     }
-   ]
+   ],
+   "related": "2026-12-16 Government of Alberta"
   },
   {
    "date": "2026-12-13",
@@ -10231,7 +10251,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/id/U3RhdGUgb2YgQWxiZXJ0YSAoQ2FuYWRhKUBhenVy"
     }
-   ]
+   ],
+   "related": "2026-12-16 Government of Alberta"
   },
   {
    "date": "2026-12-12",
@@ -10426,7 +10447,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/map/CA"
     }
-   ]
+   ],
+   "related": "2026-11-17 Bell Canada"
   },
   {
    "date": "2026-12-07",
@@ -11271,7 +11293,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/map/CA"
     }
-   ]
+   ],
+   "related": "2026-10-25 York University"
   },
   {
    "date": "2026-11-11",
@@ -11479,7 +11502,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/map/CA"
     }
-   ]
+   ],
+   "related": "2026-10-29 Sunnybrook Health Sciences Centre"
   },
   {
    "date": "2026-10-28",
@@ -11713,7 +11737,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/map/CA"
     }
-   ]
+   ],
+   "related": "2026-09-18 Canadian Mennonite University"
   },
   {
    "date": "2026-10-11",
@@ -11752,7 +11777,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/map/CA"
     }
-   ]
+   ],
+   "related": "2026-08-28 Saskatoon Tribal Council"
   },
   {
    "date": "2026-10-09",
@@ -11856,7 +11882,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/map/CA"
     }
-   ]
+   ],
+   "related": "2026-09-16 Nipigon District Memorial Hospital"
   },
   {
    "date": "2026-10-03",
@@ -12233,7 +12260,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/map/CA"
     }
-   ]
+   ],
+   "related": "2026-08-24 Commission de la construction du Québec"
   },
   {
    "date": "2026-08-31",
@@ -12727,7 +12755,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/map/CA"
     }
-   ]
+   ],
+   "related": "2026-07-09 Loyalist College"
   },
   {
    "date": "2026-08-03",
@@ -13042,7 +13071,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/unsafe"
     }
-   ]
+   ],
+   "related": "2026-04-17 CCR Solutions"
   },
   {
    "date": "2026-07-17",
@@ -13123,7 +13153,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/chaos"
     }
-   ]
+   ],
+   "related": "2026-01-26 Sleeman Breweries"
   },
   {
    "date": "2026-07-13",
@@ -13221,7 +13252,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/cmdorganization"
     }
-   ]
+   ],
+   "related": "2026-06-17 Mount Royal University"
   },
   {
    "date": "2026-07-06",
@@ -13238,7 +13270,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/chaos"
     }
-   ]
+   ],
+   "related": "2026-06-23 Air Creebec"
   },
   {
    "date": "2026-07-02",
@@ -13251,7 +13284,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/moneymessage"
     }
-   ]
+   ],
+   "related": "2026-06-08 X-Copper"
   },
   {
    "date": "2026-07-01",
@@ -13511,7 +13545,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/Icarus"
     }
-   ]
+   ],
+   "related": "2026-06-12 Klue"
   },
   {
    "date": "2026-06-18",
@@ -14069,7 +14104,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/genesis"
     }
-   ]
+   ],
+   "related": "2026-03-19 CarePoint Health"
   },
   {
    "date": "2026-05-08",
@@ -15058,7 +15094,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/coinbasecartel"
     }
-   ]
+   ],
+   "related": "2026-02-15 Canada Goose"
   },
   {
    "date": "2026-03-07",
@@ -15339,7 +15376,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/shinyhunters"
     }
-   ]
+   ],
+   "related": "2026-02-15 Canada Goose"
   },
   {
    "date": "2026-02-24",
@@ -15441,7 +15479,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/dragonforce"
     }
-   ]
+   ],
+   "related": "2026-04-17 CCR Solutions"
   },
   {
    "date": "2026-02-16",
@@ -15522,7 +15561,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/akira"
     }
-   ]
+   ],
+   "related": "2026-01-26 Ardene"
   },
   {
    "date": "2026-02-12",
@@ -16437,7 +16477,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/qilin"
     }
-   ]
+   ],
+   "related": "2025-12-18 Eastern Townships School Board"
   },
   {
    "date": "2025-12-22",
@@ -17063,7 +17104,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/qilin"
     }
-   ]
+   ],
+   "related": "2025-11-20 BioPharma Services Inc."
   },
   {
    "date": "2025-11-26",
@@ -17714,7 +17756,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/qilin"
     }
-   ]
+   ],
+   "related": "2025-11-05 Microbix Biosystems"
   },
   {
    "date": "2025-10-28",
@@ -17931,7 +17974,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/BrainCipher"
     }
-   ]
+   ],
+   "related": "2025-09-10 Oxford County"
   },
   {
    "date": "2025-10-19",
@@ -18973,7 +19017,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/akira"
     }
-   ]
+   ],
+   "related": "2025-07-20 Colabor Group"
   },
   {
    "date": "2025-08-22",
@@ -19139,7 +19184,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/incransom"
     }
-   ]
+   ],
+   "related": "2025-07-21 Town of Devon"
   },
   {
    "date": "2025-07-28",
@@ -19837,7 +19883,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/worldleaks"
     }
-   ]
+   ],
+   "related": "2025-05-27 Eastern Platinum (Eastplats)"
   },
   {
    "date": "2025-06-11",
@@ -20526,7 +20573,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/ralord"
     }
-   ]
+   ],
+   "related": "2025-04-26 Diallog"
   },
   {
    "date": "2025-04-25",
@@ -21062,7 +21110,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/blacksuit"
     }
-   ]
+   ],
+   "related": "2025-02-27 Town of Orangeville"
   },
   {
    "date": "2025-03-27",
@@ -21079,7 +21128,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/incransom"
     }
-   ]
+   ],
+   "related": "2025-02-25 City of Fort St. John"
   },
   {
    "date": "2025-03-27",
@@ -21415,7 +21465,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/hunters"
     }
-   ]
+   ],
+   "related": "2025-03-02 Cablevision"
   },
   {
    "date": "2025-03-17",
@@ -21551,7 +21602,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/ransomhub"
     }
-   ]
+   ],
+   "related": "2025-02-13 Town of Hinton"
   },
   {
    "date": "2025-03-04",
@@ -21602,7 +21654,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/play"
     }
-   ]
+   ],
+   "related": "2025-02-22 Ganong"
   },
   {
    "date": "2025-02-27",
@@ -22674,7 +22727,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/rhysida"
     }
-   ]
+   ],
+   "related": "2024-12-02 Pembina Trails School Division"
   },
   {
    "date": "2025-01-31",
@@ -23036,7 +23090,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/blackbasta"
     }
-   ]
+   ],
+   "related": "2024-12-12 Avril"
   },
   {
    "date": "2025-01-10",
@@ -23070,7 +23125,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/rhysida"
     }
-   ]
+   ],
+   "related": "2025-03-15 Qualinet"
   },
   {
    "date": "2025-01-10",
@@ -23827,7 +23883,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/rhysida"
     }
-   ]
+   ],
+   "related": "2024-11-01 Delmar International"
   },
   {
    "date": "2024-11-29",
@@ -24048,7 +24105,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/termite"
     }
-   ]
+   ],
+   "related": "2024-10-17 Conseil scolaire Viamonde"
   },
   {
    "date": "2024-11-14",
@@ -25179,7 +25237,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/hunters"
     }
-   ]
+   ],
+   "related": "2024-08-13 AutoCanada"
   },
   {
    "date": "2024-09-16",
@@ -25277,7 +25336,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/ransomhub"
     }
-   ]
+   ],
+   "related": "2024-08-26 Park'N Fly"
   },
   {
    "date": "2024-09-04",
@@ -25796,7 +25856,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/fog"
     }
-   ]
+   ],
+   "related": "2024-07-23 City of Cold Lake"
   },
   {
    "date": "2024-07-25",
@@ -25967,7 +26028,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/akira"
     }
-   ]
+   ],
+   "related": "2024-06-15 Federated Co-op Limited"
   },
   {
    "date": "2024-07-05",
@@ -26473,7 +26535,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/incransom"
     }
-   ]
+   ],
+   "related": "2024-06-15 Hands TheFamilyHelpNetwork.ca"
   },
   {
    "date": "2024-05-22",
@@ -26486,7 +26549,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/incransom"
     }
-   ]
+   ],
+   "related": "2024-05-01 First Nations Health Authority"
   },
   {
    "date": "2024-05-22",
@@ -26537,7 +26601,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/lockbit3"
     }
-   ]
+   ],
+   "related": "2024-04-28 London Drugs"
   },
   {
    "date": "2024-05-18",
@@ -27291,7 +27356,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/akira"
     }
-   ]
+   ],
+   "related": "2024-03-14 Radiant Logistics (Canadian operations)"
   },
   {
    "date": "2024-04-02",
@@ -27342,7 +27408,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/incransom"
     }
-   ]
+   ],
+   "related": "2024-03-15 Barrie and Community Family Health Team"
   },
   {
    "date": "2024-03-26",
@@ -27666,7 +27733,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/cloak"
     }
-   ]
+   ],
+   "related": "2024-03-15 Town of Ponoka"
   },
   {
    "date": "2024-03-03",
@@ -27883,7 +27951,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/hunters"
     }
-   ]
+   ],
+   "related": "2024-01-11 Town of Greater Napanee"
   },
   {
    "date": "2024-02-16",
@@ -27951,7 +28020,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/alphv"
     }
-   ]
+   ],
+   "related": "2023-11-15 Trans-Northern Pipelines Inc."
   },
   {
    "date": "2024-02-12",
@@ -28104,7 +28174,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/akira"
     }
-   ]
+   ],
+   "related": "2024-01-05 Toronto Zoo"
   },
   {
    "date": "2024-01-24",
@@ -28408,7 +28479,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/8base"
     }
-   ]
+   ],
+   "related": "2023-12-17 Socadis"
   },
   {
    "date": "2023-12-20",
@@ -28758,7 +28830,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/medusa"
     }
-   ]
+   ],
+   "related": "2023-11-15 Moneris"
   },
   {
    "date": "2023-11-13",
@@ -28805,7 +28878,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/akira"
     }
-   ]
+   ],
+   "related": "2023-10-15 Michael Garron Hospital"
   },
   {
    "date": "2023-11-08",
@@ -29129,7 +29203,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/lockbit3"
     }
-   ]
+   ],
+   "related": "2023-09-12 Pelmorex Corp. (The Weather Network)"
   },
   {
    "date": "2023-09-21",
@@ -29583,7 +29658,8 @@
      "name": "ransomwatch (joshhighet) posts.json",
      "url": "https://raw.githubusercontent.com/joshhighet/ransomwatch/main/posts.json"
     }
-   ]
+   ],
+   "related": "2023-07-20 Yamaha Canada Music"
   },
   {
    "date": "2023-07-20",
@@ -29674,7 +29750,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/clop"
     }
-   ]
+   ],
+   "related": "2023-05-31 Barrick"
   },
   {
    "date": "2023-07-03",
@@ -29765,7 +29842,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/clop"
     }
-   ]
+   ],
+   "related": "2023-05-18 Michener Institute of Education at UHN"
   },
   {
    "date": "2023-06-06",
@@ -29942,7 +30020,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/nokoyawa"
     }
-   ]
+   ],
+   "related": "2023-04-03 Canadian Nurses Association"
   },
   {
    "date": "2023-05-22",
@@ -29968,7 +30047,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/snatch"
     }
-   ]
+   ],
+   "related": "2023-04-03 Canadian Nurses Association"
   },
   {
    "date": "2023-05-22",
@@ -30072,7 +30152,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/alphv"
     }
-   ]
+   ],
+   "related": "2023-04-03 Constellation Software Inc."
   },
   {
    "date": "2023-05-03",
@@ -30193,7 +30274,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/blackbasta"
     }
-   ]
+   ],
+   "related": "2023-04-15 Yellow Pages Canada"
   },
   {
    "date": "2023-04-19",
@@ -30362,7 +30444,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/clop"
     }
-   ]
+   ],
+   "related": "2023-01-30 InvestorCOM Inc."
   },
   {
    "date": "2023-03-23",
@@ -30375,7 +30458,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/clop"
     }
-   ]
+   ],
+   "related": "2023-03-01 Cineplex"
   },
   {
    "date": "2023-03-23",
@@ -30414,7 +30498,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/clop"
     }
-   ]
+   ],
+   "related": "2023-03-15 City of Toronto"
   },
   {
    "date": "2023-03-23",
@@ -30509,7 +30594,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/clop"
     }
-   ]
+   ],
+   "related": "2023-03-15 Onex"
   },
   {
    "date": "2023-03-11",
@@ -30600,7 +30686,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/lockbit3"
     }
-   ]
+   ],
+   "related": "2023-02-08 Indigo Books & Music"
   },
   {
    "date": "2023-02-21",
@@ -30730,7 +30817,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/vicesociety"
     }
-   ]
+   ],
+   "related": "2023-01-01 Okanagan College"
   },
   {
    "date": "2023-01-25",
@@ -30743,7 +30831,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/alphv"
     }
-   ]
+   ],
+   "related": "2022-12-27 Copper Mountain Mining"
   },
   {
    "date": "2023-01-21",
@@ -30769,7 +30858,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/royal"
     }
-   ]
+   ],
+   "related": "2022-12-02 Livingston International"
   },
   {
    "date": "2022-12-31",
@@ -30782,7 +30872,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/lockbit3"
     }
-   ]
+   ],
+   "related": "2022-12-18 Hospital for Sick Children (SickKids)"
   },
   {
    "date": "2022-12-30",
@@ -30951,7 +31042,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/blackbasta"
     }
-   ]
+   ],
+   "related": "2022-11-06 Maple Leaf Foods"
   },
   {
    "date": "2022-11-28",
@@ -30994,7 +31086,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/lockbit3"
     }
-   ]
+   ],
+   "related": "2022-11-14 City of Westmount"
   },
   {
    "date": "2022-11-19",
@@ -31189,7 +31282,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/hive"
     }
-   ]
+   ],
+   "related": "2022-08-20 Bell Technical Solutions"
   },
   {
    "date": "2022-09-11",
@@ -31319,7 +31413,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/lockbit3"
     }
-   ]
+   ],
+   "related": "2022-07-20 Town of St. Marys"
   },
   {
    "date": "2022-07-19",
@@ -31410,7 +31505,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/alphv"
     }
-   ]
+   ],
+   "related": "2022-05-31 CMC Electronics"
   },
   {
    "date": "2022-05-27",
@@ -31492,7 +31588,8 @@
      "name": "ransomwatch (joshhighet) posts.json",
      "url": "https://raw.githubusercontent.com/joshhighet/ransomwatch/main/posts.json"
     }
-   ]
+   ],
+   "related": "2021-12-24 Saskatchewan Liquor and Gaming Authority (SLGA)"
   },
   {
    "date": "2022-05-02",
@@ -31557,7 +31654,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/quantum"
     }
-   ]
+   ],
+   "related": "2022-03-31 Elgin County"
   },
   {
    "date": "2022-04-22",
@@ -31687,7 +31785,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/conti"
     }
-   ]
+   ],
+   "related": "2022-02-25 Aluminerie Alouette"
   },
   {
    "date": "2022-03-07",
@@ -32236,7 +32335,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/revil"
     }
-   ]
+   ],
+   "related": "2021-09-15 Ronmor Holdings"
   },
   {
    "date": "2021-09-26",
@@ -32443,7 +32543,8 @@
      "name": "ransomwatch (joshhighet) posts.json",
      "url": "https://raw.githubusercontent.com/joshhighet/ransomwatch/main/posts.json"
     }
-   ]
+   ],
+   "related": "2021-03-25 Region of Durham"
   },
   {
    "date": "2021-09-09",
@@ -32721,7 +32822,8 @@
      "url": "https://www.ransomware.live/group/clop"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "related": "2021-02-15 Bombardier"
   },
   {
    "date": "2021-02-01",
@@ -32734,7 +32836,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/darkside"
     }
-   ]
+   ],
+   "related": "2021-04-02 Home Hardware Stores"
   },
   {
    "date": "2021-02-01",
@@ -32747,7 +32850,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/darkside"
     }
-   ]
+   ],
+   "related": "2021-02-14 Discount Car and Truck Rentals"
   },
   {
    "date": "2020-12-23",
@@ -32799,7 +32903,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/egregor"
     }
-   ]
+   ],
+   "related": "2020-12-01 TransLink"
   },
   {
    "date": "2020-11-01",
@@ -32825,7 +32930,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/ransomexx"
     }
-   ]
+   ],
+   "related": "2020-10-19 Société de transport de Montréal (STM)"
   },
   {
    "date": "2020-08-19",
@@ -32838,7 +32944,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/doppelpaymer"
     }
-   ]
+   ],
+   "related": "2020-08-19 TFI International (Canpar, Loomis Express, ICS Courier)"
   },
   {
    "date": "2020-08-01",
@@ -32851,7 +32958,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/darkside"
     }
-   ]
+   ],
+   "related": "2020-08-16 Brookfield Residential"
   },
   {
    "date": "2020-08-01",
@@ -32864,7 +32972,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/netwalker"
     }
-   ]
+   ],
+   "related": "2020-09-15 Canadian Tire (Kelowna store)"
   },
   {
    "date": "2020-07-31",
@@ -32877,7 +32986,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/conti"
     }
-   ]
+   ],
+   "related": "2020-07-31 Manitoulin Transport"
   },
   {
    "date": "2020-07-01",
@@ -32890,7 +33000,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/pysa"
     }
-   ]
+   ],
+   "related": "2020-07-19 Durham Radio"
   },
   {
    "date": "2020-06-01",
@@ -32903,7 +33014,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/revil"
     }
-   ]
+   ],
+   "related": "2020-06-12 Goodman Mintz LLP"
   },
   {
    "date": "2020-04-30",
@@ -32916,7 +33028,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/netwalker"
     }
-   ]
+   ],
+   "related": "2020-04-30 Northwest Territories Power Corporation"
   }
  ]
 }

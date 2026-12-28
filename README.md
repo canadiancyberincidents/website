@@ -9,6 +9,7 @@ Live site: **https://canadiancyberincidents.com**
 - **River**: every item, newest first, grouped by month and day, with filters (all, confirmed, accidental leaks, leak-site claims) and search by organization, sector, province or threat group.
 - **Years and months**: browse any year or month, with a bar chart of items per month.
 - **Sectors**: 14 pages, such as `/sector/health/`, each with its incidents, leak-site claims, provinces and most active groups. Every item is on exactly one of them.
+- **Incidents**: a page for each one, such as `/incident/pointclickcare-2026-12-25/`, with a timeline of its updates and further reports, its sources, and leak-site claims that may be about it.
 - **Map**: a heat map of Canada, with figures for every province and territory.
 - **Stats**: totals and charts by year, sector, province and ransomware group.
 - **Leak groups**: a list of every group at `/groups/`, and a page for each one (such as `/groups/qilin/`) with its claims, dates, sectors and the reported incidents that name it. Groups we have researched also have a written profile: possible state ties, motives, targets, methods, history and open questions, with numbered sources. Group names across the site link to these pages.
@@ -46,7 +47,7 @@ The site is static files, with no build step on the host and no server code:
 | `tools/template.html` | Layout and icons shared by every page. |
 | `assets/views.js` | Turns the data into the HTML of each page and list. Used by the build script, and by the browser when someone filters or searches. |
 | `assets/app.js` | What runs in the browser: filters, search, the tip form, the map switch and the light/dark button. |
-| `index.html`, `years/`, `year/`, `month/`, `province/`, `sectors/`, `sector/`, `stats/`, `submit/`, `faq/`, `privacy/` | Generated: the pages. Don't edit by hand. |
+| `index.html`, `years/`, `year/`, `month/`, `province/`, `sectors/`, `sector/`, `incident/`, `stats/`, `submit/`, `faq/`, `privacy/` | Generated: the pages. Don't edit by hand. |
 | `updated.json` | Generated: the "Last updated" text, so that not every page changes with every entry. |
 | `assets/site.css` | Generated: the compiled styles. Don't edit by hand. |
 | `tools/site.css` | The Tailwind CSS source for `assets/site.css`. |
@@ -81,6 +82,7 @@ Add `--check` to see whether anything is out of date. **The site does not show a
 | `/years/`, `/year/2026/`, `/month/2026-12/` | By date. A month without entries has no page |
 | `/province/ontario/` | One for each province and territory |
 | `/sectors/`, `/sector/health/` | By sector |
+| `/incident/pointclickcare-2026-12-25/` | One per incident |
 | `/map/`, `/stats/`, `/submit/`, `/faq/`, `/privacy/` | |
 | `/groups/`, `/groups/qilin/` | Leak groups |
 
@@ -105,6 +107,15 @@ To add an icon, add its `<symbol>` to the list at the top of `<body>` in `tools/
 `/map/` shades each province and territory by its number of confirmed and reported incidents, then lists figures for each one. Incidents without a province, and all leak-site claims, are left off the map.
 
 The rates per 100,000 people divide every mapped incident since 2020 by the population in `tools/population.json`. Statistics Canada publishes new estimates every quarter ([Table 17-10-0009-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901)); updating them once a year is enough. The build stops if the provinces and territories don't add up to the figure for Canada. A place with fewer than five incidents is shown in grey with an asterisk, because one more would change its rate a lot.
+
+### Incident pages
+
+Every incident has a page, at an address made from its organization and date. Two fields in `incidents.json` add other entries to it. Both hold the date and organization of the incident, exactly as written there, and the build stops if they match nothing:
+
+- `same_as`, on another incident entry: an update, a notice or a further report of the same incident.
+- `related`, on a leak-site claim: a claim against the same organization that may be about this incident.
+
+If you correct the date or name of an incident, its address changes. To keep the old one, add `"id"` with the last part of the old address, such as `"id": "pointclickcare-2026-12-25"`, and correct the entries that point to it. Pages with only a headline are marked `noindex` and left out of `sitemap.xml`.
 
 ### Sector pages
 

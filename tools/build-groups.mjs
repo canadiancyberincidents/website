@@ -1,4 +1,4 @@
-/* Writes every page of the site from incidents.json and tools/template.html: index.html, years/, year/, month/, province/, sectors/, sector/, stats/,
+/* Writes every page of the site from incidents.json and tools/template.html: index.html, years/, year/, month/, province/, sectors/, sector/, incident/, stats/,
    submit/, faq/, privacy/, groups/ and map/, plus updated.json, sitemap.xml, 404.html and the inline script's hash in _headers.
    Run after changing incidents.json, the template, assets/views.js or a profile:   node tools/build-groups.mjs
    Check that everything is up to date without writing:                             node tools/build-groups.mjs --check */
@@ -76,6 +76,7 @@ for(const {group,date} of data.claims){
 /* Everything written, by path. Pages with thin (few entries) stay out of the sitemap and out of search results. */
 const files=new Map(),urls=[];
 for(const p of views.pages()){
+  if(files.has(p.path.slice(1)+'index.html'))throw Error(`Two pages would share ${p.path}. Add an "id" to one of the entries in incidents.json.`);
   files.set(p.path.slice(1)+'index.html',page({...p,attrs:p.page?`data-page="${p.page}"`:''}));
   if(!p.thin)urls.push([p.path,p.fresh?added:p.lastmod]);
 }
@@ -115,12 +116,12 @@ const hash=createHash('sha256').update(inline[0][1]).digest('base64');
 files.set('_headers',swap(readFileSync(join(root,'_headers'),'utf8'),/'sha256-[^']*'/,`'sha256-${hash}'`));
 
 const bad=views.badLinks();
-if(bad.length)throw Error(`incidents.json: "same_as" must be the date and organization of exactly one counted entry. Check: ${bad.join('; ')}`);
+if(bad.length)throw Error(`incidents.json: "same_as" and "related" must be the date and organization of exactly one incident that has its own page. Check: ${bad.join('; ')}`);
 const unlisted=views.newSectors();
 if(unlisted.length)console.warn(`Note: no sector page lists ${unlisted.map(l=>`"${l}"`).join(', ')}, so those entries are under "Other sectors". Add the label to SECTORS in assets/views.js.`);
 const changed=[...files].filter(([f,h])=>!existsSync(join(root,f))||readFileSync(join(root,f),'utf8')!==h).map(([f])=>f);
 /* Folders of pages that no longer exist, such as a renamed group. */
-const stale=['groups','year','month','province','sector'].flatMap(d=>existsSync(join(root,d))?readdirSync(join(root,d),{withFileTypes:true}).filter(e=>e.isDirectory()&&!files.has(`${d}/${e.name}/index.html`)).map(e=>`${d}/${e.name}`):[]);
+const stale=['groups','year','month','province','sector','incident'].flatMap(d=>existsSync(join(root,d))?readdirSync(join(root,d),{withFileTypes:true}).filter(e=>e.isDirectory()&&!files.has(`${d}/${e.name}/index.html`)).map(e=>`${d}/${e.name}`):[]);
 if(check){
   if(changed.length||stale.length){console.error(`Out of date: ${[...changed,...stale].join(', ')}\nRun: node tools/build-groups.mjs`);process.exit(1)}
   console.log(`All ${files.size} generated files are up to date (${groups.size} leak groups, ${urls.length} addresses in sitemap.xml).`);

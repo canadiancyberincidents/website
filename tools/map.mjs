@@ -25,6 +25,7 @@ function stats(data,pop,views){
     const rate=round(l.length/pop.people[code]*1e5),few=l.length<FEW;
     return{code,name,n:l.length,step:step(l.length),rate:rate.toFixed(1)+(few?'*':''),few,rstep:few?0:RSTEPS.findLastIndex(([from])=>rate>=from),byYear:years.map(y=>l.filter(i=>i.date.startsWith(y)).length),thisYear:l.filter(i=>i.date.startsWith(now)).length,lastYear:l.filter(i=>i.date.startsWith(String(now-1))).length,top,tops,latest:l.reduce((a,b)=>!a||b.date>a.date?b:a,null)};
   }).sort((a,b)=>b.n-a.n||a.name.localeCompare(b.name));
+  rows.forEach(r=>{if(r.latest)r.latestUrl=views.incidentUrl(r.latest)});
   const placed=rows.reduce((t,r)=>t+r.n,0);
   return{rows,years,now,placed,unplaced:conf.length-placed,claims:data.claims.length,all:round(placed/pop.canada*1e5).toFixed(1)};
 }
@@ -49,7 +50,7 @@ function card(r,outlines,years,now,placed){
 <div class="flex-1"><h3 class="text-lg leading-tight font-extrabold" id="h-${r.code}">${esc(r.name)} <span class="mute font-semibold">${r.code}</span></h3><p class="mt-1 text-3xl leading-none font-extrabold">${num(r.n)}</p><p class="mute mt-1 text-sm">${r.n===1?'incident':'incidents'} since ${years[0]}</p></div></div>
 <dl class="mt-3 divide-y divide-slate-200 text-[15px] dark:divide-slate-800">${row(`In ${now}`,num(r.thisYear))}${row(`In ${now-1}`,num(r.lastYear))}${row('Per 100,000 people',r.rate)}${row('Share of mapped incidents',placed?(r.n/placed*100<1&&r.n?'under 1%':Math.round(r.n/placed*100)+'%'):'0%')}${row('Top sector',sector)}</dl>
 <ul role="list" class="mt-3 grid grid-flow-col gap-1 text-center text-[12px]" aria-label="Incidents by year">${years.map((k,n)=>`<li><span class="flex h-12 flex-col items-center justify-end border-b border-slate-400 dark:border-slate-600"><b class="font-semibold" aria-hidden="true">${r.byYear[n]||''}</b><i class="bar block w-full max-w-6 bg-slate-900 dark:bg-amber-300" style="height:${r.byYear[n]/max*62}%"></i></span><span class="mute" aria-hidden="true">’${k.slice(2)}</span><span class="sr-only">${k}: ${r.byYear[n]}</span></li>`).join('')}</ul>
-${r.latest?`<p class="mt-3 text-[15px] leading-snug"><span class="mute">Latest, ${day(r.latest)}:</span> <a class="lnk" href="${esc(r.latest.sources[0].url)}">${esc(r.latest.title)}</a></p><p class="mt-auto pt-3"><a class="btn w-full" href="/province/${r.name.toLowerCase().replaceAll(' ','-')}/">${r.n===1?'See the incident':`See all ${num(r.n)} incidents`}<span class="sr-only"> in ${esc(r.name)}</span></a></p>`:'<p class="mute mt-3 text-[15px]">Nothing recorded yet.</p>'}
+${r.latest?`<p class="mt-3 text-[15px] leading-snug"><span class="mute">Latest, ${day(r.latest)}:</span> <a class="lnk" href="${r.latestUrl}">${esc(r.latest.title)}</a></p><p class="mt-auto pt-3"><a class="btn w-full" href="/province/${r.name.toLowerCase().replaceAll(' ','-')}/">${r.n===1?'See the incident':`See all ${num(r.n)} incidents`}<span class="sr-only"> in ${esc(r.name)}</span></a></p>`:'<p class="mute mt-3 text-[15px]">Nothing recorded yet.</p>'}
 </section>`;
 }
 export function mapHTML(data,outlines,pop,views){

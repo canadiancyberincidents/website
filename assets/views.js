@@ -22,8 +22,27 @@ export const stamp=d=>{
 const isCl=i=>i.status==='claimed';
 /* What the totals count: each incident once per organization. Updates, government notices and further reports of a listed incident (same_as) are shown but not counted. */
 export const counts=i=>!isCl(i)&&i.status!=='update'&&i.status!=='notice'&&!i.same_as;
-/* Checked by the build script: every same_as must be the date and organization of one entry that is counted. */
-export const badLinks=()=>ALL.filter(i=>i.same_as&&ALL.filter(x=>counts(x)&&x.date+' '+x.org===i.same_as).length!==1).map(i=>`${i.date} ${i.org}`);
+/* Incident pages. An entry's key is its date and organization. same_as on an incident, and related on a claim, hold the key of the entry whose page they belong on. */
+const keyOf=i=>i.date+' '+i.org;
+const isMain=i=>!isCl(i)&&!i.same_as;
+let MAIN=new Map(),PARTS=new Map(),CLAIMS=new Map(),SAMEORG=new Map();
+const push=(m,k,v)=>m.has(k)?m.get(k).push(v):m.set(k,[v]);
+const plain=s=>s.normalize('NFKD').replace(/[\u0300-\u036f]/g,'');
+/* The same organization under small differences of spelling, for "Other incidents". */
+const orgKey=s=>plain(s).toLowerCase().replace(/\(.*?\)/g,' ').replace(/\b(inc|ltd|corp|canada|holdings)\b/g,' ').replace(/[^a-z0-9]/g,'')||s;
+/* The address has the organization and the date, so it stays the same when other entries are added. "id" in incidents.json overrides it. */
+export const incidentUrl=i=>`/incident/${i.id||slug(plain(i.org)).slice(0,60).replace(/-[^-]*$/,m=>slug(plain(i.org)).length>60?'':m)+'-'+(i.approx?i.date.slice(0,7):i.date)}/`;
+const mainOf=i=>isMain(i)?i:MAIN.get(isCl(i)?i.related:i.same_as);
+function setIncidents(){
+  MAIN=new Map();PARTS=new Map();CLAIMS=new Map();SAMEORG=new Map();
+  for(const i of ALL){
+    if(isCl(i)){if(i.related)push(CLAIMS,i.related,i)}
+    else if(i.same_as)push(PARTS,i.same_as,i);
+    else{MAIN.set(keyOf(i),i);push(SAMEORG,orgKey(i.org),i)}
+  }
+}
+/* Checked by the build script: every same_as and related must be the key of exactly one entry with its own page. */
+export const badLinks=()=>ALL.filter(i=>{const k=isCl(i)?i.related:i.same_as;return k&&ALL.filter(x=>isMain(x)&&keyOf(x)===k).length!==1}).map(keyOf);
 /* Sectors. Our incidents and the tracker's claims use different labels, so each page gathers the labels that belong together and every item is on exactly one page.
    [address, name, how it reads after "in", labels]. The tracker files most construction firms under manufacturing, mining under energy, and media and telecom under technology. */
 export const SECTORS=[
@@ -83,13 +102,14 @@ function linkGroups(text){
 }
 
 const timeEl=(i,d)=>`<time datetime="${esc(i.approx?i.date.slice(0,7):i.date)}">${fmtDay(d)}</time>`;
+const further=i=>i.same_as&&i.status!=='update'&&i.status!=='notice';
 function itemHTML(i,lvl){
-  const s=i.sources||[],t=TAG[i.status];
-  /* The headline already links to the source, so a group named only there gets its link on the line below. */
+  const s=i.sources||[],t=TAG[i.status],main=mainOf(i),home=main?incidentUrl(main):safe(s[0]?.url),more=main===i?(PARTS.get(keyOf(i))||[]).length+(CLAIMS.get(keyOf(i))||[]).length:0;
+  /* The headline already is a link, so a group named only there gets its link on the line below. */
   const inSum=new Set(mentions(i.summary).map(m=>m.slug)),named=[...new Map(mentions(i.title).filter(m=>!inSum.has(m.slug)).map(m=>[m.slug,m])).values()];
-  return `<article class="max-w-[80ch] py-4 first:pt-0 last:pb-0"><h${lvl} class="text-lg leading-snug font-bold text-pretty"><a class="hover:underline" href="${safe(s[0]?.url)}">${esc(i.title)}</a></h${lvl}>${i.summary?`<p class="mute mt-1">${linkGroups(i.summary)}</p>`:''}<p class="mute mt-1.5 text-sm">${t?`<span class="mr-1.5 inline-block rounded px-1.5 text-[13px] font-bold ${t[1]}">${t[0]}</span>`:''}${i.same_as?`<span class="mr-1.5 inline-block rounded px-1.5 text-[13px] font-bold ${TAG.notice[1]}">Further report</span>`:''}${i.sector?`<a class="hover:underline" href="${url.sector(i.sector)}">${esc(i.sector)}</a>`:''}${i.sector&&i.province?' · ':''}${PROV[i.province]?`<a class="hover:underline" href="${url.province(i.province)}"><abbr class="no-underline" title="${esc(PROV[i.province])}">${esc(i.province)}</abbr></a>`:''}${named.map(m=>' · Group: '+groupLink(m.slug,m.text)).join('')}${s.length?`<span class="sr-only">. Sources:</span><span aria-hidden="true"> — </span>`:''}${s.map(x=>`<a class="lnk" href="${safe(x.url)}">${esc(x.name)}</a>`).join(', ')}</p></article>`;
+  return `<article class="max-w-[80ch] py-4 first:pt-0 last:pb-0"><h${lvl} class="text-lg leading-snug font-bold text-pretty"><a class="hover:underline" href="${home}">${esc(i.title)}</a></h${lvl}>${i.summary?`<p class="mute mt-1">${linkGroups(i.summary)}</p>`:''}<p class="mute mt-1.5 text-sm">${t?`<span class="mr-1.5 inline-block rounded px-1.5 text-[13px] font-bold ${t[1]}">${t[0]}</span>`:''}${further(i)?`<span class="mr-1.5 inline-block rounded px-1.5 text-[13px] font-bold ${TAG.notice[1]}">Further report</span>`:''}${i.sector?`<a class="hover:underline" href="${url.sector(i.sector)}">${esc(i.sector)}</a>`:''}${i.sector&&i.province?' · ':''}${PROV[i.province]?`<a class="hover:underline" href="${url.province(i.province)}"><abbr class="no-underline" title="${esc(PROV[i.province])}">${esc(i.province)}</abbr></a>`:''}${named.map(m=>' · Group: '+groupLink(m.slug,m.text)).join('')}${s.length?`<span class="sr-only">. Sources:</span><span aria-hidden="true"> — </span>`:''}${s.map(x=>`<a class="lnk" href="${safe(x.url)}">${esc(x.name)}</a>`).join(', ')}${more?` · <a class="lnk" href="${home}">Timeline<span class="sr-only"> for ${esc(i.org)}</span></a>`:''}</p></article>`;
 }
-function claimHTML(c){return `<li><a class="font-semibold text-slate-900 underline decoration-slate-400 hover:decoration-current dark:text-slate-100 dark:decoration-slate-500" href="${safe(c.sources?.[0]?.url)}">${esc(c.org)}</a> (${groupLink(slug(c.group||''),c.group||'Unknown')}${c.sector&&c.sector!=='Unknown'?', '+esc(c.sector):''})</li>`}
+function claimHTML(c){return `<li><a class="font-semibold text-slate-900 underline decoration-slate-400 hover:decoration-current dark:text-slate-100 dark:decoration-slate-500" href="${safe(c.sources?.[0]?.url)}">${esc(c.org)}</a> (${groupLink(slug(c.group||''),c.group||'Unknown')}${c.sector&&c.sector!=='Unknown'?', '+esc(c.sector):''}${c.related&&MAIN.has(c.related)?`, <a class="lnk" href="${incidentUrl(MAIN.get(c.related))}">reported incident<span class="sr-only"> at ${esc(c.org)}</span></a>`:''})</li>`}
 /* lvl: heading level for the day, so headings never skip a level */
 function daysHTML(list,lvl=3){
   const days={};
@@ -138,7 +158,7 @@ function river(){
   const last=[];const now=D.updated.slice(0,7);let [y,m]=now.split('-').map(Number);
   for(let n=0;n<24;n++){last.unshift(`${y}-${String(m).padStart(2,'0')}`);if(--m===0){m=12;y--}}
   const nc=ALL.filter(counts).length,nk=ALL.filter(isCl).length;
-  return `<h1 class="h1">Canadian cyber incidents</h1><p class="sub">Every reported cyberattack, breach and ransomware claim hitting Canadian organizations since 2020, newest first. Each item links to its source.</p>
+  return `<h1 class="h1">Canadian cyber incidents</h1><p class="sub">Every reported cyberattack, breach and ransomware claim hitting Canadian organizations since 2020, newest first. Each incident has its own page with its sources.</p>
   ${split(`${figs([fig(nc.toLocaleString('en-CA'),'confirmed or reported',true),fig(nk.toLocaleString('en-CA'),'leak-site claims'),fig(`<span class="text-xl sm:text-2xl">${esc(stamp(D).day)}</span>`,'last updated'+(stamp(D).time?' at '+esc(stamp(D).time):''))],true)}
   ${colsHTML(last,cnt,last.map(k=>k.endsWith('-01')?`<span class="sm:max-xl:hidden">J</span><span class="max-sm:hidden xl:hidden">${k.slice(0,4)}</span>`:MON[+k.slice(5)-1][0]),last.map(url.month),{names:last.map(mname),caption:'Incidents and claims by month',months:true})}
   <p class="mt-4"><a class="btn w-full" href="/map/">${ic('MapIcon')}See the map by province</a></p>
@@ -159,14 +179,14 @@ function yearView(y){
   const ms=MON.map((_,n)=>`${y}-${String(n+1).padStart(2,'0')}`),t=tally(list,i=>i.date.slice(0,7));
   const nc=list.filter(counts).length,ys=years(),ix=ys.indexOf(y);
   return `<nav class="mt-5 flex justify-between gap-2" aria-label="Previous and next year">${ix>0?prevBtn(url.year(ys[ix-1]),ys[ix-1]):'<span></span>'}${ix<ys.length-1?nextBtn(url.year(ys[ix+1]),ys[ix+1]):'<span></span>'}</nav>
-  <h1 class="h1">Canadian cyber incidents in ${y}</h1><p class="sub">Cyberattacks, data breaches and ransomware claims affecting Canadian organizations in ${y}, newest first. Each item links to its source.</p>${split(figs([fig(nc,'confirmed or reported',true),fig(list.filter(isCl).length,'leak-site claims')],true)+colsHTML(ms,t,MON.map(m=>m[0]),ms.map(url.month),{names:ms.map(mname),caption:'Incidents and claims by month'}),toolbar({type:'year',key:y}))}`;
+  <h1 class="h1">Canadian cyber incidents in ${y}</h1><p class="sub">Cyberattacks, data breaches and ransomware claims affecting Canadian organizations in ${y}, newest first. Each incident has its own page with its sources.</p>${split(figs([fig(nc,'confirmed or reported',true),fig(list.filter(isCl).length,'leak-site claims')],true)+colsHTML(ms,t,MON.map(m=>m[0]),ms.map(url.month),{names:ms.map(mname),caption:'Incidents and claims by month'}),toolbar({type:'year',key:y}))}`;
 }
 /* One month. Months without entries have no page, so the buttons skip them. */
 function monthView(k){
   const [y]=k.split('-'),list=scoped({type:'month',key:k}),ix=MONTHS.indexOf(k),pk=MONTHS[ix-1],nk=MONTHS[ix+1];
   const nc=list.filter(counts).length,ms=MON.map((_,n)=>`${y}-${String(n+1).padStart(2,'0')}`);
   return `<nav class="mt-5 flex flex-wrap justify-between gap-2" aria-label="Previous and next month">${pk?prevBtn(url.month(pk),mname(pk)):'<span></span>'}<a class="btn" href="${url.year(y)}">All of ${y}</a>${nk?nextBtn(url.month(nk),mname(nk)):'<span></span>'}</nav>
-  <h1 class="h1">Canadian cyber incidents in ${mname(k)}</h1><p class="sub">Cyberattacks, data breaches and ransomware claims affecting Canadian organizations in ${mname(k)}, newest first. Each item links to its source.</p>${split(figs([fig(nc,'confirmed or reported',true),fig(list.filter(isCl).length,'leak-site claims')],true)+colsHTML(ms,tally(ALL,i=>i.date.slice(0,7)),MON.map(m=>m[0]),ms.map(url.month),{names:ms.map(mname),caption:'All of '+y,now:k}),toolbar({type:'month',key:k}))}`;
+  <h1 class="h1">Canadian cyber incidents in ${mname(k)}</h1><p class="sub">Cyberattacks, data breaches and ransomware claims affecting Canadian organizations in ${mname(k)}, newest first. Each incident has its own page with its sources.</p>${split(figs([fig(nc,'confirmed or reported',true),fig(list.filter(isCl).length,'leak-site claims')],true)+colsHTML(ms,tally(ALL,i=>i.date.slice(0,7)),MON.map(m=>m[0]),ms.map(url.month),{names:ms.map(mname),caption:'All of '+y,now:k}),toolbar({type:'month',key:k}))}`;
 }
 /* One province or territory.  */
 function provinceView(p){
@@ -196,6 +216,25 @@ function sectorView([key,name,phrase]){
   <h1 class="h1">Cyber incidents in ${phrase}</h1><p class="sub">Canadian incidents since ${ys[0]}, newest first.${labels.length>1?` Includes entries labelled ${labels.map(l=>esc(l.toLowerCase())).join(', ').replace(/, ([^,]*)$/,' and $1')}.`:''} ${note}</p>${split(`${figs([fig(conf.length.toLocaleString('en-CA'),'confirmed or reported',true),fig(cl.length.toLocaleString('en-CA'),'leak-site claims'),fig(conf.filter(i=>i.date.startsWith(now)).length,'confirmed in '+now),fig(cl.filter(i=>i.date.startsWith(now)).length,'claims in '+now)],true)}
   ${colsHTML(ys,tally(list,i=>i.date.slice(0,4)),ys.map(y=>`<span class="xl:hidden">${y}</span><span class="max-xl:hidden">${'\u2019'+y.slice(2)}</span>`),ys.map(url.year),{names:ys,caption:'Incidents and claims by year'})}
   ${Object.keys(prov).length?box('Confirmed incidents by province',hbars(prov,k=>PROV[k]||k,6,k=>`<a class="lnk" href="${url.province(k)}">${esc(PROV[k]||k)}</a>`)):''}${Object.keys(grp).length?box('Leak groups with the most claims',hbars(grp,k=>k,6,k=>groupLink(slug(k),k))):''}`,toolbar({type:'sector',key}))}`;
+}
+/* One incident: what is known, every report of it in date order, and leak-site claims that may be about it. */
+const kindOf=i=>i.status==='accidental'?'Accidental or improper exposure':i.status==='affects'?'Foreign company, affects Canadians':i.status==='notice'?'Government notice':'Confirmed or reported incident';
+function incidentView(i){
+  const parts=PARTS.get(keyOf(i))||[],cl=(CLAIMS.get(keyOf(i))||[]).slice().sort((a,b)=>a.date.localeCompare(b.date)),others=SAMEORG.get(orgKey(i.org)).filter(x=>x!==i);
+  /* Entries are stored newest first, so reversing keeps the order within a day. */
+  const all=ALL.filter(x=>x===i||parts.includes(x)).reverse().sort((a,b)=>a.date.localeCompare(b.date));
+  const groups=[...new Map([...all.flatMap(x=>[...mentions(x.title),...mentions(x.summary)]).filter(m=>GROUPS[m.slug]).map(m=>[m.slug,m.slug])]).keys()];
+  const src=new Set(all.flatMap(x=>x.sources.map(s=>s.url))).size;
+  const row=(a,b)=>`<div class="border-t border-slate-200 py-2.5 first:border-0 first:pt-0 last:pb-0 dark:border-slate-800"><dt class="mute text-sm">${a}</dt><dd class="font-semibold break-words">${b}</dd></div>`;
+  const report=x=>{const t=TAG[x.status];return `<li class="relative border-l-2 border-slate-300 pb-6 pl-6 last:pb-0 dark:border-slate-700"><i class="bar absolute top-1.5 -left-[7px] size-3 rounded-full bg-slate-900 dark:bg-amber-300" aria-hidden="true"></i><p class="mute text-sm font-bold"><time datetime="${esc(x.approx?x.date.slice(0,7):x.date)}">${fmtFull(x)}${x.approx?', day unknown':''}</time>${t?` <span class="ml-1.5 inline-block rounded px-1.5 text-[13px] ${t[1]}">${t[0]}</span>`:''}${further(x)?` <span class="ml-1.5 inline-block rounded px-1.5 text-[13px] ${TAG.notice[1]}">Further report</span>`:''}</p>${x===i&&all.length===1?'':`<h3 class="mt-1 text-lg leading-snug font-bold text-pretty">${esc(x.title)}</h3>`}${x.summary?`<p class="mt-1 max-w-[70ch]">${linkGroups(x.summary)}</p>`:x===i&&all.length===1?'<p class="mt-1 max-w-[70ch]">We have no more details than the headline. See the source.</p>':''}<p class="mt-1.5 text-[15px]"><span class="mute">${x.sources.length===1?'Source':'Sources'}:</span> ${x.sources.map(s=>`<a class="lnk" href="${safe(s.url)}">${esc(s.name)}</a>`).join(', ')}</p></li>`};
+  const sec=(h,b)=>`<section class="mt-8"><h2 class="h2 !mt-0">${h}</h2>${b}</section>`,k=i.date.slice(0,7);
+  return `<nav class="mt-5" aria-label="Month"><a class="btn" href="${url.month(k)}">${ic('ArrowLeftIcon','!size-4')}${mname(k)}</a></nav>
+  <p class="mute mt-6 font-bold sm:mt-8">${esc(i.org)}</p><h1 class="h1 !mt-1 max-w-[26ch] !text-3xl sm:!text-4xl">${esc(i.title)}</h1>
+  <div class="mt-6 grid gap-6 lg:grid-cols-[minmax(0,1fr)_20rem] lg:items-start lg:gap-10"><div>
+  <section><h2 class="h2 !mt-0">${all.length>1?'Timeline':'What was reported'}</h2><ol role="list" class="ml-1.5">${all.map(report).join('')}</ol></section>
+  ${cl.length?sec('Leak-site claims',`<p class="mb-3 max-w-[70ch]">${cl.length===1?'A ransomware or extortion group has':'Ransomware or extortion groups have'} named this organization. ${cl.length===1?'The claim':'Each claim'} may be about this incident, but that is not confirmed, and claims can be exaggerated or false.</p><ul role="list" class="space-y-2">${cl.map(c=>`<li class="card px-4 py-3"><b>${groupLink(slug(c.group||''),c.group||'Unknown')}</b> named \u201c${esc(c.org)}\u201d <span class="mute">(${fmtFull(c)})</span>. <a class="lnk" href="${safe(c.sources[0].url)}">${esc(c.sources[0].name)}</a></li>`).join('')}</ul>`):''}
+  ${others.length?sec('Other incidents at this organization',`<ul role="list" class="space-y-2">${others.map(x=>`<li><a class="lnk" href="${incidentUrl(x)}">${esc(x.title)}</a> <span class="mute">(${fmtFull(x)})</span></li>`).join('')}</ul>`):''}
+  </div><aside class="card p-4 sm:p-5" aria-label="Key facts"><dl>${row('Organization',esc(i.org))}${row('Discovered or first reported',fmtFull(i))}${all.length>1?row('Latest entry',fmtFull(all[all.length-1])):''}${row('Type',kindOf(i))}${i.sector?row('Sector',`<a class="lnk" href="${url.sector(i.sector)}">${esc(i.sector)}</a>`):''}${PROV[i.province]?row('Province or territory',`<a class="lnk" href="${url.province(i.province)}">${esc(PROV[i.province])}</a>`):''}${groups.length?row(groups.length===1?'Group named in reports':'Groups named in reports',groups.map(g=>groupLink(g,GROUPS[g])).join(', ')):''}${row('Sources',src)}</dl><p class="mute mt-4 border-t border-slate-200 pt-4 text-sm dark:border-slate-800">Being attacked does not by itself mean an organization did something wrong. Is something here incorrect, or do you know more? <a class="lnk" href="${esc(mailHref('Incident page',`Correction: ${i.org}, ${i.date}`))}">Email us</a>.</p></aside></div>`;
 }
 /* Stats */
 function hbars(t,label,limit=12,link){
@@ -231,6 +270,7 @@ function faqView(){
     ['What do the labels mean?','<b>Affects Canadians</b>: a foreign company\u2019s breach that reached people in Canada. <b>Update</b>: a significant development in an incident already listed. <b>Gov. notice</b>: a government statement. <b>Accidental / improper</b>: personal information was exposed without a hack, for example records sent or published by mistake, a database left open, or a list shared without permission. These are counted as confirmed. <b>Further report</b>: another report of an incident already listed.'],
     ['How are incidents counted?','Each incident counts once for each organization it hit. <b>Updates</b>, <b>government notices</b> and entries marked <b>Further report</b> (another report of an incident already listed) appear in the list but are not added to the totals, so a page can show more entries than incidents. When a supplier is breached, each affected organization counts, but departments of the same government count together. Leak-site claims are always counted separately.'],
     ['Is the list complete?','No. Many incidents are never made public. Public trackers recorded few Canadian victims before 2023, so early years are under-counted and some early claim dates are approximate. Anonymized victims are left out.'],
+    ['What is on an incident\u2019s own page?','Every report we list about it, in date order with sources, and any leak-site claim that names the same organization and may be about the same incident. Select a headline to open it.'],
     ['What date is shown for an incident?','The day it was discovered or first publicly reported, which can be well after the attack itself. When the day is unknown, the list says so.'],
     ['How do I report an incident that is missing?','Use <a class="lnk" href="/submit/">Submit a tip</a> or email us. A tip is added only if a public source confirms it.'],
     ['Something is wrong. How do I get it corrected?',`Email ${mailLink('FAQ','Correction request')} with the organization, the date of the entry, what is wrong and, if you can, a public source showing the correct information.`],
@@ -307,7 +347,7 @@ export function groupView(name,hasProfile){
 
 export function init(d){
   D=d;ALL=[...d.incidents,...d.claims];mail=d.contact_email||mail;
-  MONTHS=[...new Set(ALL.map(i=>i.date.slice(0,7)))].sort();setGroups();
+  MONTHS=[...new Set(ALL.map(i=>i.date.slice(0,7)))].sort();setGroups();setIncidents();
 }
 /* Every page except the map, the group pages and 404. nav: the menu item to mark. crumbs: the path to the page. thin: too few entries to be worth a search result. */
 export function pages(){
@@ -322,6 +362,10 @@ export function pages(){
     ...Object.keys(PROV).map(p=>{const l=scoped({type:'province',key:p}),w=(p==='NT'?'the ':'')+PROV[p];return{path:url.province(p),nav:'map',scope:{type:'province',key:p},title:`Cyberattacks and data breaches in ${w}`,desc:`Cyberattacks and data breaches at organizations in ${w} since 2020: ${sum(l)}, newest first, each linked to its source.`,html:provinceView(p),crumbs:[['Map','/map/'],[PROV[p],url.province(p)]],thin:!l.length}}),
     {path:'/sectors/',nav:'sectors',title:'Canadian cyberattacks and data breaches by sector',desc:'Canadian cyberattacks, data breaches and ransomware claims by sector since 2020: health, education, government, retail, finance and more.',html:sectorsView(),crumbs:[['Sectors','/sectors/']],fresh:true},
     ...SECTORS.map(s=>{const[k,name,phrase]=s,l=scoped({type:'sector',key:k});return{path:`/sector/${k}/`,nav:'sectors',scope:{type:'sector',key:k},title:k==='other'?'Cyberattacks in other Canadian sectors':`Cyberattacks in Canadian ${phrase}`,desc:`Cyberattacks and data breaches in Canadian ${phrase} since 2020: ${sum(l)}, newest first, each linked to its source.`.replace('Canadian other','other Canadian'),html:sectorView(s),crumbs:[['Sectors','/sectors/'],[name,`/sector/${k}/`]],thin:l.length<3,lastmod:l.map(i=>i.date).sort().pop()}}),
+    ...[...MAIN.values()].map(i=>{
+      const k=keyOf(i),parts=PARTS.get(k)||[],cl=CLAIMS.get(k)||[],path=incidentUrl(i),m=mname(i.date.slice(0,7)),what=i.status==='accidental'?'data exposure':i.status==='notice'?'cyber notice':'cyber incident';
+      const last=[i,...parts,...cl].map(x=>x.date).sort().pop();
+      return{path,title:`${i.org}: ${what}, ${m}`,desc:`${i.title}. ${i.summary?i.summary.replace(/\.?$/,'. '):''}Timeline and sources.`,html:incidentView(i),crumbs:[[m,url.month(i.date.slice(0,7))],[i.org,path]],thin:!i.summary&&!parts.length&&!cl.length,lastmod:last}}),
     {path:'/stats/',nav:'stats',title:'Canadian cyberattack and data breach statistics',desc:'Canadian cyberattack, data breach and ransomware statistics since 2020: totals by year, sector, province and ransomware group.',html:statsView(),crumbs:[['Stats','/stats/']],fresh:true},
     {path:'/submit/',title:'Submit a tip about a Canadian cyber incident',desc:'Know of a Canadian cyberattack or data breach that is not listed? Send a tip. Every tip is checked against a public source.',html:submitView(),crumbs:[['Submit a tip','/submit/']]},
     {path:'/faq/',title:'Questions about the list of Canadian cyber incidents',desc:'How the list of Canadian cyber incidents is put together, what the labels mean and how to ask for a correction.',html:faqView(),crumbs:[['FAQ','/faq/']]},
