@@ -1,0 +1,168 @@
+{
+ "group": "Apos",
+ "reviewed": "2026-12-27",
+ "level": "Very little known",
+ "thin": true,
+ "kind": "Data extortion group, quiet since 2025",
+ "lede": "Apos, or Apos Security, is described as a group that steals data and threatens to publish or sell it, instead of locking systems.[[rlive]] We found trackers recording its claims, but no detailed study of it.",
+ "facts": [
+  [
+   "First seen",
+   "April 2024 or November 2024; trackers differ[[rlive]][[wg]]"
+  ],
+  [
+   "Also called",
+   "Apos Security[[wg]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not known"
+  ],
+  [
+   "Status",
+   "No new listings since August 2025[[bs]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "part",
+   "Trackers describe it as a data broker that threatens to publish or sell what it takes[[rlive]][[wg]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "What does it do?",
+   "Steals data and threatens to publish or sell it",
+   "That is how Ransomware.live describes it. WatchGuard also classes it as a data broker.[[rlive]][[wg]]",
+   2
+  ],
+  [
+   "Does it lock systems?",
+   "Not its focus, trackers say",
+   "Ransomware.live says it relies on stolen data more than on locking files.[[rlive]]",
+   2
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location.",
+   0
+  ],
+  [
+   "How does it get in?",
+   "Not known",
+   "No source we read describes its methods.",
+   0
+  ],
+  [
+   "Who does it go after?",
+   "Brazil and the United States most, among those it named",
+   "Technology and health care are among the industries listed.[[rlive]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "attacks": [
+  [
+   "Auxis, United States",
+   "November 2024",
+   "Confirmed. The company reported a break-in by hackers to Maine’s attorney general.[[me]]",
+   "Apos listed the company in January 2025.[[rlive]] Maine’s public entry does not name an attacker.[[me]]"
+  ],
+  [
+   "Lawton Partners, Canada",
+   "June 2025",
+   "Not confirmed. We found no public statement from the company.",
+   "Apos listed it on June 12, 2025. The tracker gives no detail of what was taken and says listings are unverified.[[law]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether the Lawton Partners claim is real.</b> Neither tracker we read says what data was involved.[[law]][[bsl]] A listing alone does not prove a breach.",
+  "<b>When it started.</b> Ransomware.live’s first entries date from April 2024, WatchGuard gives November 2024 and Breachsense shows April 2023.[[rlive]][[wg]][[bs]]",
+  "<b>Whether it is gone.</b> Trackers show nothing new since August 2025.[[bs]] Groups can return or change names."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "rlive": [
+   "Ransomware.live",
+   "Apos: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/apos"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Apos Security: ransomware tracker entry",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://www.watchguard.com/node/99531"
+  ],
+  "bs": [
+   "Breachsense",
+   "Apos: victims named",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.breachsense.com/ransomware-groups/apos/"
+  ],
+  "me": [
+   "Office of the Maine Attorney General",
+   "Data breach notification: Auxis Investment Holdings, LLC",
+   "Breach dated November 21, 2024",
+   "Government",
+   "https://www.maine.gov/agviewer/content/ag/985235c7-cb95-4be2-8792-a1252b4f8318/30d3e527-9a54-4cd7-9599-1d15bd0f00fc.html"
+  ],
+  "law": [
+   "Ransomware.live",
+   "Listing for Lawton Partners",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/TGF3dG9uIFBhcnRuZXJzQGFwb3M"
+  ],
+  "bsl": [
+   "Breachsense",
+   "Lawton Partners data breach claim",
+   "June 13, 2025",
+   "Leak-site tracker",
+   "https://www.breachsense.com/breaches/lawton-partners-data-breach/"
+  ]
+ }
+}

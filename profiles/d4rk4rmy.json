@@ -1,0 +1,219 @@
+{
+ "group": "D4rk4rmy",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "thin": true,
+ "kind": "Data extortion group, quiet since 2025",
+ "lede": "D4rk4rmy was active for a short time in 2025 and named well-known financial firms, including Onex.[[bs]] Two of the organizations it named said they had found no sign of a break-in.[[rhc]][[mag]] Its claims need extra caution.",
+ "facts": [
+  [
+   "First seen",
+   "June or July 2025; reports differ[[cyf]][[wg]]"
+  ],
+  [
+   "Also called",
+   "DarkArmy[[wg]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not known"
+  ],
+  [
+   "Status",
+   "No new listings since August 2025[[bs]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "part",
+   "It threatens to publish stolen data and offers hacking for hire.[[cd]] CYFIRMA also calls it politically themed[[cyf]]"
+  ]
+ ],
+ "statep": [
+  "CYFIRMA describes anti-capitalist messages on its leak site.[[cyf]] That is about its image. We found no report linking it to a government. This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Are its claims reliable?",
+   "Doubtful in at least two cases",
+   "Magellan Financial Group found no evidence of a breach.[[mag]] The owner of the Monte Carlo casino said no intrusion had been detected at that stage.[[rhc]]",
+   2
+  ],
+  [
+   "What does it want?",
+   "Money, with political messaging",
+   "Cyble describes a business offering partners a base salary and half of ransom payments.[[cyb]] CYFIRMA calls it politically themed.[[cyf]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Unclear",
+   "CYFIRMA says it combines locking files with leaks, but also says it moved away from locking files.[[cyf]] We found no published study of its software.",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location.",
+   0
+  ],
+  [
+   "Who does it go after?",
+   "Financial firms most, among those it named",
+   "Technology, professional services, transport and hospitality follow.[[rlive]] It says it avoids hospitals and non-profits.[[cd]] That is its own claim.",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "July 2025",
+   "Its first listings appear on trackers.[[wg]] AhnLab reports it as a new group.[[asec]]"
+  ],
+  [
+   "August 2025",
+   "It names the Monte Carlo casino’s owner, Magellan, Onex and other financial firms. Its listings then stop.[[bs]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Onex, Canada",
+   "August 2025",
+   "Not confirmed. We found no statement from Onex about this claim.",
+   "The group listed “Onex Canada Asset Management.” The tracker shows no detail of what was taken and flags a possible duplicate entry.[[onex]]"
+  ],
+  [
+   "Monte-Carlo Société des Bains de Mer, Monaco",
+   "August 2025",
+   "Not confirmed as a break-in. The company said the claim involved a very limited number of contacts, that no intrusion had been detected, and that it had filed a complaint.[[rhc]]",
+   "The group listed it and published what it said was a contact list of staff and customers.[[rhc]]"
+  ],
+  [
+   "Magellan Financial Group, Australia",
+   "August 2025",
+   "Denied after investigation. The company and outside experts found no evidence of a breach or of data being taken.[[mag]]",
+   "The group claimed to have 85 GB of data, but gave no sample.[[cd]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether the Onex claim is new.</b> In March 2023 Onex confirmed that data was exposed through a provider’s GoAnywhere file-transfer system, after the Clop group listed it.[[tnd]] We found nothing that connects that incident to the 2025 claim.",
+  "<b>Who is behind it.</b> We found no report naming its operators or their location.",
+  "<b>Whether it is gone.</b> It has posted nothing since August 2025.[[bs]] Groups can return or change names."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "bs": [
+   "Breachsense",
+   "D4rk4rmy: victims named",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.breachsense.com/ransomware-groups/d4rk4rmy/"
+  ],
+  "rhc": [
+   "Red Hot Cyber, quoting the company",
+   "The Monte Carlo Casino wrote to RHC: “At this stage, no intrusion has been detected.”",
+   "August 6, 2025",
+   "News report, with victim’s statement",
+   "https://www.redhotcyber.com/en/post/the-monte-carlo-casino-wrote-to-rhc-at-this-stage-no-intrusion-has-been-detected"
+  ],
+  "mag": [
+   "Magellan Financial Group",
+   "Cybersecurity update",
+   "Checked December 27, 2026",
+   "Company’s notice",
+   "https://magellanfinancialgroup.com/cybersecurity-update"
+  ],
+  "cyf": [
+   "CYFIRMA",
+   "Tracking Ransomware: July 2025",
+   "August 8, 2025",
+   "Research firm",
+   "https://www.cyfirma.com/research/tracking-ransomware-july-2025/"
+  ],
+  "wg": [
+   "WatchGuard",
+   "D4rk4rmy: ransomware tracker entry",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://www.watchguard.com/wgrd-red-cell/ransomware-tracker/d4rk4rmy"
+  ],
+  "cd": [
+   "Cyber Daily",
+   "Exclusive: Magellan Financial Group investigating ransomware claims",
+   "August 11, 2025",
+   "News report",
+   "https://www.cyberdaily.au/security/12486-exclusive-magellan-financial-group-investigating-ransomware-claims"
+  ],
+  "cyb": [
+   "Cyble",
+   "Ransomware Landscape July 2025: Qilin Stays on Top as New Threats Emerge",
+   "August 12, 2025",
+   "Research firm",
+   "https://cyble.com/blog/ransomware-groups-july-2025-attacks/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "D4rk4rmy: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/d4rk4rmy"
+  ],
+  "asec": [
+   "AhnLab ASEC",
+   "Ransom & Dark Web Issues Week 2, July 2025",
+   "July 10, 2025",
+   "Research firm",
+   "https://asec.ahnlab.com/en/88986/"
+  ],
+  "onex": [
+   "Ransomware.live",
+   "Listing for Onex Canada Asset Management",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/T05FWCBDQU5BREEgQVNTRVQgTUFOQUdFTUVOVCBJTkNAZDRyazRybXk"
+  ],
+  "tnd": [
+   "Tech Newsday",
+   "Canada’s Onex acknowledges being caught by GoAnywhere MFT compromise",
+   "March 15, 2023",
+   "News report",
+   "https://technewsday.com/breaking-news-canadas-onex-acknowledges-being-caught-by-goanywhere-mft-compromise/"
+  ]
+ }
+}

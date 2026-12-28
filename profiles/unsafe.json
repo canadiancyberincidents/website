@@ -1,0 +1,236 @@
+{
+ "group": "Unsafe",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "thin": true,
+ "kind": "Leak site that appears to reuse other groups’ stolen data",
+ "lede": "Unsafe posts stolen data and pressures the organizations it names. Researchers found that most of its early victims had already been attacked by other ransomware groups.[[js]] It went quiet for about two years, then returned in 2026.[[cd]]",
+ "facts": [
+  [
+   "First seen",
+   "Late 2022[[wg]][[cd]]"
+  ],
+  [
+   "Also called",
+   "UnSafeLeaks, UnsafeBlog, Unsafe Security Blog[[wgh]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not known; it may often reuse data others stole[[js]][[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none shown, though one firm raised it as a possibility",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   "JUMPSEC listed a politically motivated, state-supported actor as one of four possibilities, with no direct evidence[[js]]"
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "part",
+   "WatchGuard describes it as a broker of stolen data[[wg]]"
+  ]
+ ],
+ "statep": [
+  "JUMPSEC’s other possibilities were an offshoot of a known group, a coordinated effort to extort people privately, and a low-skilled actor who had obtained data. It said naming the operators was not the main point.[[js]]",
+  "We found no other report of a state link. This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Does it break in itself?",
+   "Often not, researchers believe",
+   "JUMPSEC traced most early victims to attacks by REvil or ALPHV (BlackCat), some from 2021.[[js]] Ransomware.live also says it seems to recycle other groups’ leaks.[[rlive]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Disputed",
+   "JUMPSEC and WatchGuard say it does not.[[js]][[wg]] Cybernews describes it as a ransomware-for-rent group that does.[[cn]] We found no published case showing it.",
+   3
+  ],
+  [
+   "How does it apply pressure?",
+   "Personal attacks on leaders",
+   "Its early posts used executives’ private lives, including a divorce and drug use, to embarrass them.[[js]]",
+   3
+  ],
+  [
+   "Does paying end it?",
+   "Perhaps not",
+   "Some victims had never appeared on a leak site. JUMPSEC thinks they had probably paid once and were being extorted again.[[js]]",
+   3
+  ],
+  [
+   "What does it say about itself?",
+   "That it is a security researcher",
+   "It claims to be a penetration tester that does not support illegal activity.[[cd]] That is its own claim.",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "If our data was stolen before, are we ready for someone else to post it?",
+   "Most early Unsafe victims had been hit earlier by other groups.[[js]]"
+  ],
+  [
+   "Do we know which suppliers hold our staff or partner data?",
+   "Deutsche Bank tied the 2026 claim to an incident at an outside provider, not its own network.[[cn]]"
+  ],
+  [
+   "Do our leaders keep personal files off work devices?",
+   "JUMPSEC advises keeping personal and company devices and data apart.[[js]]"
+  ]
+ ],
+ "events": [
+  [
+   "Late 2022",
+   "The site appears. WatchGuard dates its first listings to October; Cybernews says December.[[wg]][[cn]]"
+  ],
+  [
+   "June 2023",
+   "JUMPSEC publishes its study of the site and calls the approach “compound extortion.”[[js]]"
+  ],
+  [
+   "2024 and 2025",
+   "It is largely inactive.[[cd]]"
+  ],
+  [
+   "June 2026",
+   "It returns.[[wg]]"
+  ],
+  [
+   "July 2026",
+   "It claims Deutsche Bank, which says its own systems were not affected.[[cn]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "CCR Solutions, Canada",
+   "Reported April 2026",
+   "Confirmed. The company reported a breach to the state of Massachusetts that exposed Social Security numbers of 13 residents there.[[ccr]]",
+   "Unsafe listed it in July 2026.[[ccru]] DragonForce had already listed it in February.[[ccrd]] The state’s entry names no attacker, and came before the Unsafe listing.[[ccr]]"
+  ],
+  [
+   "Deutsche Bank, Germany",
+   "July 2026",
+   "The bank confirmed an incident at an outside German service provider and said there was no sign its own systems were affected.[[cn]]",
+   "Unsafe claimed it had breached the bank and posted samples.[[cn]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether today’s Unsafe is the same people as in 2022.</b> WatchGuard says the group re-emerged and that it is still collecting information.[[wg]]",
+  "<b>Whether the CCR Solutions data is new.</b> Two groups named the company five months apart.[[ccrd]][[ccru]] That could mean reused data, but no source we read shows it.",
+  "<b>Whether a second listing is Canadian.</b> Trackers disagree on the country of a software company listed in August 2026.[[bs]][[con]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "js": [
+   "JUMPSEC",
+   "Compound Extortion: UnSafeLeaks",
+   "June 27, 2023",
+   "Research firm",
+   "https://www.jumpsec.com/guides/compound-extortion-unsafeleaks-ransomware-threats/"
+  ],
+  "cd": [
+   "Cyber Daily",
+   "Major German bank says a third party may have been hit following claims of ransomware attack",
+   "July 15, 2026",
+   "News report",
+   "https://www.cyberdaily.au/security/13907-major-german-bank-says-a-third-party-may-have-been-hit-following-claims-of-ransomware-attack"
+  ],
+  "cn": [
+   "Cybernews",
+   "Deutsche Bank data breach fears rise after ransomware group posts “evidence”",
+   "Updated July 8, 2026",
+   "News report",
+   "https://cybernews.com/security/deutsche-bank-ransomware-data-breach/"
+  ],
+  "wg": [
+   "WatchGuard",
+   "UnSafe: ransomware tracker entry",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://www.watchguard.com/wgrd-red-cell/ransomware-tracker/unsafe"
+  ],
+  "wgh": [
+   "WatchGuard",
+   "UnSafe: tracker entry with other names used",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/unsafe"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Unsafe: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/unsafe"
+  ],
+  "bs": [
+   "Breachsense",
+   "Unsafe: victims named",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.breachsense.com/ransomware-groups/unsafe/"
+  ],
+  "ccr": [
+   "Massachusetts Office of Consumer Affairs and Business Regulation",
+   "2026 Data Breach Notification Report (PDF), entry 2026-598",
+   "April 17, 2026 entry",
+   "Government",
+   "https://www.mass.gov/doc/data-breach-report-2026/download"
+  ],
+  "ccru": [
+   "Ransomware.live",
+   "Unsafe listing for CCR Solutions",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/Q0NSIFNvbHV0aW9uc0B1bnNhZmU"
+  ],
+  "ccrd": [
+   "Ransomware.live",
+   "DragonForce listing for CCR Solutions",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/Q0NSIFNvbHV0aW9uc0BkcmFnb25mb3JjZQ=="
+  ],
+  "con": [
+   "Ransomware.live",
+   "Unsafe listing from August 9, 2026",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/Q29uc3RlbGxhdGlvbiBIb21lQnVpbGRlciBTeXN0ZW1zQHVuc2FmZQ"
+  ]
+ }
+}

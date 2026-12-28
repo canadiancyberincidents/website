@@ -1,0 +1,161 @@
+{
+ "group": "Zawoo",
+ "reviewed": "2026-12-27",
+ "level": "Very little known",
+ "thin": true,
+ "kind": "New data-theft and ransomware group",
+ "lede": "Zawoo, also written ZaWoo, surfaced in August 2026 and named most of its victims within a few days.[[wg]] Trackers record who it lists, but we found no detailed study of how it works or who runs it.",
+ "facts": [
+  [
+   "First seen",
+   "August 2026[[wg]]"
+  ],
+  [
+   "Also called",
+   "ZaWoo, ZAWOOO[[wg]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not known"
+  ],
+  [
+   "Most-listed country",
+   "Germany[[rlive]][[bs]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "part",
+   "WatchGuard records it extorting victims directly and with stolen data. No ransom amounts are published[[wg]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "Does it lock systems?",
+   "Its software appears able to",
+   "WatchGuard classes it as file-locking ransomware, links it to the older Babuk family and lists samples of it.[[wg]] AhnLab describes its attacks as data extortion.[[asec]]",
+   3
+  ],
+  [
+   "Is it the original Babuk?",
+   "Not shown",
+   "WatchGuard gives a link to Babuk but no explanation on the page.[[wg]] Babuk’s ransomware-building tool leaked in 2021, and other groups have reused it.[[gp]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "SOCRadar’s page lists Myanmar, but gives no evidence and says it holds no intelligence data on the group.[[soc]] We do not treat that as established.",
+   1
+  ],
+  [
+   "How does it get in?",
+   "Not known",
+   "No source we read describes a specific case.",
+   0
+  ],
+  [
+   "Who does it go after?",
+   "Mostly Germany and France so far",
+   "Its listings cover many industries, with technology, professional services and manufacturing near the top.[[rlive]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Whether the Canadian claim is real.</b> Zawoo listed Acqbuilt, a construction company, on August 30, 2026.[[acq]] SOCRadar said the claim was unverified, and we found no public statement from the company.[[acq]]",
+  "<b>When its attacks began.</b> Ransomware.live estimates a first attack in July 2026, weeks before the listings appeared.[[rlive]] That date is an estimate.",
+  "<b>How many victims there are.</b> Trackers give different totals.[[rlive]][[bs]][[soc]] SOCRadar’s list includes some victims more than once under different names.[[soc]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "wg": [
+   "WatchGuard",
+   "ZaWoo: ransomware tracker entry",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://www.watchguard.com/wgrd-red-cell/ransomware-tracker/zawoo"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "ZaWoo: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/zawoo"
+  ],
+  "bs": [
+   "Breachsense",
+   "ZaWoo: victims named",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.breachsense.com/ransomware-groups/zawoo/"
+  ],
+  "asec": [
+   "AhnLab ASEC",
+   "Ransom & Dark Web Issues Week 1, September 2026",
+   "September 3, 2026",
+   "Research firm",
+   "https://asec.ahnlab.com/en/95223/"
+  ],
+  "soc": [
+   "SOCRadar",
+   "ZaWoo: group page",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://ransomware.socradar.io/groups/zawoo"
+  ],
+  "acq": [
+   "SOCRadar",
+   "AcqBuilt Data Breach",
+   "August 30, 2026",
+   "Security vendor tracker",
+   "https://socradar.io/data-breach/acqbuilt-zawoo-2026/"
+  ],
+  "gp": [
+   "GuidePoint Security",
+   "Ongoing report: Babuk2 (Babuk-Bjorka)",
+   "January 29, 2025",
+   "Research firm",
+   "https://www.guidepointsecurity.com/blog/ongoing-report-babuk2-babuk-bjorka/"
+  ]
+ }
+}

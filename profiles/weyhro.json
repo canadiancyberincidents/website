@@ -1,0 +1,204 @@
+{
+ "group": "Weyhro",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "thin": true,
+ "kind": "Data extortion group, later linked to selling hacking tools",
+ "lede": "Weyhro opened a leak site in early 2025 and named victims until August that year.[[bs]] In December 2025, a seller using the same name offered a tool for controlling hacked computers. Researchers think it is the same operator.[[sl]]",
+ "facts": [
+  [
+   "First seen",
+   "2024 on a criminal forum; leak site in early 2025[[cyb]][[bs]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not known"
+  ],
+  [
+   "Status",
+   "No new listings since August 2025[[bs]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "part",
+   "WatchGuard records it extorting victims, and a seller of the same name charges for hacking tools[[wg]][[sl]]"
+  ]
+ ],
+ "statep": [
+  "The seller bars use of the tool in the Commonwealth of Independent States, a group of former Soviet countries.[[sl]] That does not show a tie to any government. This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "What does it do?",
+   "Steals data and threatens to publish it",
+   "WatchGuard classes it as a data broker that uses direct and double extortion.[[wg]]",
+   2
+  ],
+  [
+   "Does it lock systems?",
+   "Not established",
+   "News and trackers often call it ransomware.[[sl]][[rlive]] We found no published study of a program that locks files.",
+   2
+  ],
+  [
+   "Did it move into selling tools?",
+   "Probably",
+   "SecurityLab reports that researchers tied the December 2025 seller to the group by timing and shared infrastructure.[[sl]] We could not open the original research.",
+   2
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "It has been active on the criminal forums XSS and Exploit.[[cyb]] That does not show a location.",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Mostly the United States",
+   "Manufacturing is the most common industry among those it named.[[rlive]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "2024",
+   "The name first appears on the XSS forum.[[cyb]]"
+  ],
+  [
+   "December 2024 to February 2025",
+   "Dates given for the attacks on its first five named victims, in Italy, Canada and the United States.[[cyb]]"
+  ],
+  [
+   "March 2025",
+   "Trackers record its first listings.[[bs]]"
+  ],
+  [
+   "August 2025",
+   "Its last listings appear.[[bs]]"
+  ],
+  [
+   "December 2025",
+   "A seller called Weyhro advertises a hacking tool by subscription.[[sl]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Community Services of Missouri, United States",
+   "July 2025",
+   "Confirmed. It reported a security incident on a server that held clients’ names and Social Security numbers.[[csm]]",
+   "Weyhro claimed it in August 2025.[[claim]] The organization’s notice does not name an attacker.[[csm]]"
+  ],
+  [
+   "Adriatic Glass & Mirrors, Canada",
+   "May 2025",
+   "Not confirmed. We found no public statement from the company.",
+   "Weyhro listed it on May 31, 2025. The tracker does not say what data was involved, and has not verified the claim.[[adr]]"
+  ]
+ ],
+ "unknown": [
+  "<b>How many Canadian victims it has claimed.</b> WatchGuard also lists a Canadian information technology company from February 2025.[[wg]] Another tracker places the company it lists for that date in the United States.[[rlive]]",
+  "<b>Whether it still extorts victims.</b> Trackers show no new listings since August 2025,[[bs]] but the name was in use on a criminal forum that December.[[sl]]",
+  "<b>Who runs it.</b> We found no report naming its operators."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "bs": [
+   "Breachsense",
+   "Weyhro: victims named",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.breachsense.com/ransomware-groups/weyhro/"
+  ],
+  "sl": [
+   "SecurityLab.ru, reporting on Lumma Labs research",
+   "Report on the Weyhro C2 hacking tool (in Russian)",
+   "December 15, 2025",
+   "News report",
+   "https://www.securitylab.ru/news/567228.php"
+  ],
+  "cyb": [
+   "Cyble",
+   "Ransomware Attack Levels Remain High as Major Change Looms",
+   "April 4, 2025",
+   "Research firm",
+   "https://cyble.com/blog/ransomware-attack-levels-remain-high-as-major-change-looms/"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Weyhro: ransomware tracker entry",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/weyhro"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Weyhro: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/weyhro"
+  ],
+  "csm": [
+   "Community Services of Missouri, via ACCESS Newswire",
+   "Notice of Data Breach",
+   "October 6, 2025",
+   "Victim’s notice",
+   "https://markets.financialcontent.com/worldnow.ktul/article/accwirecq-2025-10-6-notice-of-data-breach"
+  ],
+  "claim": [
+   "Claim Depot",
+   "Community Services of Missouri data breach",
+   "October 10, 2025",
+   "Legal news site",
+   "https://www.claimdepot.com/data-breach/community-services-of-missouri-2025"
+  ],
+  "adr": [
+   "Ransomware.live",
+   "Listing for Adriatic Glass & Mirrors",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/QWRyaWF0aWMgR2xhc3MgJiBNaXJyb3JzQHdleWhybw"
+  ]
+ }
+}

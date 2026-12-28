@@ -1,0 +1,157 @@
+{
+ "group": "Gammax",
+ "reviewed": "2026-12-27",
+ "level": "Very little known",
+ "thin": true,
+ "kind": "New data-theft and ransomware group",
+ "lede": "Gammax began listing victims in July 2026.[[rlive]] Security firms have noted it as a new name, but we found no detailed study of it. The one “Canadian” claim on this site may be about a business in Florida.[[soc]]",
+ "facts": [
+  [
+   "First seen",
+   "July 2026[[wg]]"
+  ],
+  [
+   "Also called",
+   "GammaX[[wg]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Not known"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "part",
+   "WatchGuard records it extorting victims directly and with stolen data. No ransom amounts are published[[wg]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "What does it do?",
+   "Names victims and threatens to publish their data",
+   "In one post it said a full leak would follow unless the company got in touch.[[dex]]",
+   2
+  ],
+  [
+   "Does it lock systems?",
+   "Reported, but not shown in detail",
+   "WatchGuard classes it as file-locking ransomware.[[wg]] AhnLab counts it among new data-stealing and ransomware groups.[[asec]] Neither page describes a case.",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location.",
+   0
+  ],
+  [
+   "How does it get in?",
+   "Not known",
+   "SOCRadar lists phishing, weak remote desktop access and leaked passwords, but points to no case or evidence.[[socg]] We do not treat that as established.",
+   1
+  ],
+  [
+   "Who does it go after?",
+   "No clear pattern",
+   "It has named few victims, in several countries. The United States appears most.[[rlive]][[bs]]",
+   2
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Whether its Canadian claim is Canadian.</b> Trackers label RE/MAX 1st Choice as Canadian.[[rlive]][[soc]] The group’s own post, as SOCRadar relays it, describes a South Florida brokerage.[[soc]] Breachsense lists it under the United States.[[bs]]",
+  "<b>Whether its claims are real.</b> We found no public statement from an organization confirming a Gammax attack.",
+  "<b>Whether it is still active.</b> Breachsense recorded no new victims in the 30 days before December 23, 2026.[[bs]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "rlive": [
+   "Ransomware.live",
+   "Gammax: group page",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/gammax"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Gammax: ransomware tracker entry",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://www.watchguard.com/wgrd-red-cell/ransomware-tracker/gammax"
+  ],
+  "soc": [
+   "SOCRadar",
+   "RE/MAX 1st Choice: victim listing",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://ransomware.socradar.io/victims/re-max-1st-choice-gammax-70b8ddbf"
+  ],
+  "socg": [
+   "SOCRadar",
+   "Gammax: group page",
+   "Checked December 27, 2026",
+   "Security vendor tracker",
+   "https://ransomware.socradar.io/groups/gammax"
+  ],
+  "dex": [
+   "DeXpose",
+   "Gammax Ransomware Attack on RE/MAX 1st Choice",
+   "August 1, 2026",
+   "Security vendor blog",
+   "https://www.dexpose.io/gammax-ransomware-attack-on-re-max-1st-choice/"
+  ],
+  "asec": [
+   "AhnLab ASEC",
+   "July 2026 Ransomware Trend Report",
+   "August 24, 2026",
+   "Research firm",
+   "https://asec.ahnlab.com/en/95112"
+  ],
+  "bs": [
+   "Breachsense",
+   "Gammax: victims named",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.breachsense.com/ransomware-groups/gammax/"
+  ]
+ }
+}

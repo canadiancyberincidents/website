@@ -1,0 +1,201 @@
+{
+ "group": "IMNCrew",
+ "reviewed": "2026-12-27",
+ "level": "Partly documented",
+ "thin": true,
+ "kind": "Ransomware and data-theft group, quiet since 2025",
+ "lede": "IMNCrew, or IMN Crew, was first identified in March 2025. It started by stealing data and later began locking files too.[[srm]] Most of what is known comes from one firm, S-RM. Trackers show no new listings since September 2025.[[bs]]",
+ "facts": [
+  [
+   "First seen",
+   "Late March 2025[[srm]]"
+  ],
+  [
+   "Also called",
+   "IMN Crew[[srm]]"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Firewalls, VPNs and other systems facing the internet[[srm]]"
+  ],
+  [
+   "Status",
+   "No new listings since September 2025[[bs]]"
+  ]
+ ],
+ "stateh": "State ties: nothing published either way",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "S-RM judges it likely driven by money. It demands payment in cryptocurrency[[srm]]"
+  ]
+ ],
+ "statep": [
+  "This is a gap in what has been published, not evidence that there is no link."
+ ],
+ "findings": [
+  [
+   "What does it want?",
+   "Money",
+   "S-RM says it demands cryptocurrency, notably Bitcoin, and threatens to publish what it took.[[srm]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Yes, on Windows",
+   "S-RM saw only Windows machines affected, and thinks the software was probably made with another group’s leaked tool.[[srm]]",
+   3
+  ],
+  [
+   "Where is it based?",
+   "Not known",
+   "Its messages are polite, and S-RM says the writer may be posing as British or American.[[srm]] That does not show where it is.",
+   3
+  ],
+  [
+   "Is it an older group under a new name?",
+   "Possibly, not confirmed",
+   "Commands in one case contained “moisha,” the name of an extortion group from 2022. S-RM could not confirm a connection.[[srm]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "Smaller organizations",
+   "The first five victims were small or mid-sized, or had fewer than 1,000 employees. S-RM thinks it looks for exposed systems, not particular targets.[[srm]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Are our firewalls and VPNs patched and closed to anything that does not need them?",
+   "S-RM says the group gets in through systems facing the internet.[[srm]]"
+  ],
+  [
+   "Would we notice someone moving between computers with remote desktop?",
+   "That is how S-RM saw it spread after recovering stored passwords.[[srm]]"
+  ],
+  [
+   "Would we notice a backup tool we did not install?",
+   "The group used Restic, a legitimate backup program, to copy data out.[[srm]]"
+  ]
+ ],
+ "technote": "S-RM did not list technique numbers. We matched its description to MITRE ATT&CK codes. It draws on a small number of early cases.",
+ "tech": [
+  [
+   "Getting in",
+   "T1190, T1133",
+   "Exploit Public-Facing Application, External Remote Services",
+   "Firewalls, VPNs and similar systems facing the internet.[[srm]]"
+  ],
+  [
+   "Taking control",
+   "T1555",
+   "Credentials from Password Stores",
+   "Saved passwords recovered with LaZagne.[[srm]]"
+  ],
+  [
+   "Taking control",
+   "T1021.001",
+   "Remote Desktop Protocol",
+   "Remote desktop used to reach other computers.[[srm]]"
+  ],
+  [
+   "Stealing data",
+   "T1560",
+   "Archive Collected Data",
+   "Files gathered into zip archives. Restic was used to send data out.[[srm]]"
+  ],
+  [
+   "Locking systems",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Windows files locked after data was taken.[[srm]]"
+  ]
+ ],
+ "events": [
+  [
+   "March 2025",
+   "The group is first identified.[[srm]]"
+  ],
+  [
+   "April 2025",
+   "It opens a leak site around April 15. S-RM counts five named victims.[[srm]]"
+  ],
+  [
+   "September 2025",
+   "Its last listing on trackers names Jansen Furniture.[[jan]][[bs]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether its Canadian claim is Canadian.</b> Ransomware.live labels Jansen Furniture as Canadian.[[jan]] Breachsense lists it in the Netherlands,[[bs]] and the company’s contact page gives a phone number with the Dutch country code.[[jc]] We found no statement from the company about an attack.",
+  "<b>Whether it is gone.</b> A quiet leak site does not prove that. Groups can return or change names.",
+  "<b>Whether it keeps its word.</b> S-RM could not tell if it honours agreements.[[srm]]"
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "srm": [
+   "S-RM",
+   "Ransomware in focus: Meet IMN Crew",
+   "April 24, 2025",
+   "Research firm",
+   "https://www.s-rminform.com/latest-thinking/ransomware-in-focus-meet-imn-crew"
+  ],
+  "bs": [
+   "Breachsense",
+   "IMNCrew: victims named",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.breachsense.com/ransomware-groups/imncrew/"
+  ],
+  "jan": [
+   "Ransomware.live",
+   "Listing for Jansen Furniture",
+   "Checked December 27, 2026",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/SmFuc2VuZnVybml0dXJlLmNvbUBJTU5DcmV3"
+  ],
+  "jc": [
+   "Jansen Furniture",
+   "Contact page",
+   "Checked December 27, 2026",
+   "Company website",
+   "https://jansenfurniture.com/contact/"
+  ]
+ }
+}
