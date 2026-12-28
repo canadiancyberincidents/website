@@ -42,19 +42,25 @@ if($('gq')){
   $('gq').addEventListener('input',draw);addEventListener('pageshow',draw);draw();
 }
 
-/* Tip form: builds an email; nothing is stored on the site. */
-$('tip')?.addEventListener('submit',e=>{
+/* Tip and correction forms: each builds an email; nothing is stored on the site. p is the start of the field ids. */
+const mailForm=(form,p,subject,what)=>$(form)?.addEventListener('submit',e=>{
   const mail=e.target.dataset.mail;
   e.preventDefault();
-  const v={org:$('t-org').value.trim(),date:$('t-date').value,what:$('t-what').value.trim(),url:$('t-url').value.trim()};
-  const bad=[['org',!v.org,'Enter the organization affected.'],['what',!v.what,'Describe what happened.'],['url',v.url&&!/^https?:\/\//.test(v.url),'Start the link with https://']].filter(([f,no,t])=>{$('e-'+f).textContent=no?t:'';no?$('t-'+f).setAttribute('aria-invalid','true'):$('t-'+f).removeAttribute('aria-invalid');return no});
-  if(bad.length){$('t-msg').className='';$('t-msg').textContent='';$('t-'+bad[0][0]).focus();return}
-  const body=['Organization: '+v.org,v.date&&'Date: '+v.date,'What happened: '+v.what,v.url&&'Source: '+v.url].filter(Boolean).join('\n');
-  const href=`mailto:${mail}?subject=${encodeURIComponent('[Tip form] New tip: '+v.org)}&body=${encodeURIComponent(body)}`;
+  const v={kind:$(p+'kind')?.value,org:$(p+'org').value.trim(),date:$(p+'date').value,what:$(p+'what').value.trim(),url:$(p+'url').value.trim()};
+  const bad=[['org',!v.org,'Enter the organization affected.'],['what',!v.what,what[1]],['url',v.url&&!/^https?:\/\//.test(v.url),'Start the link with https://']].filter(([f,no,t])=>{$('e-'+f).textContent=no?t:'';no?$(p+f).setAttribute('aria-invalid','true'):$(p+f).removeAttribute('aria-invalid');return no});
+  if(bad.length){$('t-msg').className='';$('t-msg').textContent='';$(p+bad[0][0]).focus();return}
+  const body=[v.kind&&'About: '+v.kind,'Organization: '+v.org,v.date&&'Date: '+v.date,what[0]+v.what,v.url&&'Source: '+v.url].filter(Boolean).join('\n');
+  const href=`mailto:${mail}?subject=${encodeURIComponent(subject+v.org)}&body=${encodeURIComponent(body)}`;
   const a=document.createElement('a');a.href=href;a.click();
   $('t-msg').className='mt-4 rounded-lg border border-amber-300 bg-amber-300 px-3.5 py-3 text-slate-900';
-  $('t-msg').innerHTML=`Your email app should open with the tip ready. Press Send there to submit it. If nothing opened, <a class="font-bold underline" href="${esc(href)}">open the email again</a> or write to ${esc(mail)}.`;
+  $('t-msg').innerHTML=`Your email app should open with the message ready. Press Send there to submit it. If nothing opened, <a class="font-bold underline" href="${esc(href)}">open the email again</a> or write to ${esc(mail)}.`;
 });
+mailForm('tip','t-','[Tip form] New tip: ',['What happened: ','Describe what happened.']);
+mailForm('fix','f-','[Correction] ',['What is wrong or missing: ','Tell us what is wrong or what to add.']);
+/* "Correct this" links carry the organization and date after the #. */
+if($('fix')&&location.hash){
+  try{const [org,date]=decodeURIComponent(location.hash.slice(1)).split('|');$('f-org').value=org;if(/^\d{4}-\d\d-\d\d$/.test(date))$('f-date').value=date}catch(e){}
+}
 
 /* Map page: this adds the switch between totals and rates, and the label that follows the pointer. */
 function mapTip(){

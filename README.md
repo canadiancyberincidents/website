@@ -14,6 +14,7 @@ Live site: **https://canadiancyberincidents.com**
 - **Stats**: totals and charts by year, sector, province and ransomware group.
 - **Leak groups**: a list of every group at `/groups/`, and a page for each one (such as `/groups/qilin/`) with its claims, dates, sectors and the reported incidents that name it. Groups we have researched also have a written profile: possible state ties, motives, targets, methods, history and open questions, with numbered sources. Group names across the site link to these pages.
 - **Submit a tip**: a form that opens the visitor's email app with a pre-filled tip.
+- **Corrections**: the corrections policy, a form that opens a pre-filled email, and the public responses to claims found so far.
 - **FAQ** and **Privacy** pages.
 
 It works on phones, tablets and desktops, with light and dark modes.
@@ -47,7 +48,7 @@ The site is static files, with no build step on the host and no server code:
 | `tools/template.html` | Layout and icons shared by every page. |
 | `assets/views.js` | Turns the data into the HTML of each page and list. Used by the build script, and by the browser when someone filters or searches. |
 | `assets/app.js` | What runs in the browser: filters, search, the tip form, the map switch and the light/dark button. |
-| `index.html`, `years/`, `year/`, `month/`, `province/`, `sectors/`, `sector/`, `incident/`, `stats/`, `submit/`, `faq/`, `privacy/` | Generated: the pages. Don't edit by hand. |
+| `index.html`, `years/`, `year/`, `month/`, `province/`, `sectors/`, `sector/`, `incident/`, `stats/`, `submit/`, `corrections/`, `faq/`, `privacy/` | Generated: the pages. Don't edit by hand. |
 | `updated.json` | Generated: the "Last updated" text, so that not every page changes with every entry. |
 | `assets/site.css` | Generated: the compiled styles. Don't edit by hand. |
 | `tools/site.css` | The Tailwind CSS source for `assets/site.css`. |
@@ -83,7 +84,7 @@ Add `--check` to see whether anything is out of date. **The site does not show a
 | `/province/ontario/` | One for each province and territory |
 | `/sectors/`, `/sector/health/` | By sector |
 | `/incident/pointclickcare-2026-12-25/` | One per incident |
-| `/map/`, `/stats/`, `/submit/`, `/faq/`, `/privacy/` | |
+| `/map/`, `/stats/`, `/submit/`, `/corrections/`, `/faq/`, `/privacy/` | |
 | `/groups/`, `/groups/qilin/` | Leak groups |
 
 Months with fewer than three entries are marked `noindex` and left out of `sitemap.xml`. Pages carry [schema.org](https://schema.org) data: the home page describes the site and the dataset, the others their place in the site.
@@ -116,6 +117,16 @@ Every incident has a page, at an address made from its organization and date. Tw
 - `related`, on a leak-site claim: a claim against the same organization that may be about this incident.
 
 If you correct the date or name of an incident, its address changes. To keep the old one, add `"id"` with the last part of the old address, such as `"id": "pointclickcare-2026-12-25"`, and correct the entries that point to it. Pages with only a headline are marked `noindex` and left out of `sitemap.xml`.
+
+### Responses to claims
+
+When an organization named in a leak-site claim has answered it in public, add `response` to the claim. The label, note and link appear beside the claim and on `/corrections/`:
+
+```json
+"response": {"status": "disputed", "note": "One short line in your own words.", "source": {"name": "Publisher", "url": "https://..."}}
+```
+
+`status` is `disputed`, `investigating`, `confirmed` or `false`. Use `false` only when the claim has been shown to be untrue, not just denied. The source must be public.
 
 ### Sector pages
 

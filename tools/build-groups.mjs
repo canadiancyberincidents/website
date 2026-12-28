@@ -1,5 +1,5 @@
 /* Writes every page of the site from incidents.json and tools/template.html: index.html, years/, year/, month/, province/, sectors/, sector/, incident/, stats/,
-   submit/, faq/, privacy/, groups/ and map/, plus updated.json, sitemap.xml, 404.html and the inline script's hash in _headers.
+   submit/, corrections/, faq/, privacy/, groups/ and map/, plus updated.json, sitemap.xml, 404.html and the inline script's hash in _headers.
    Run after changing incidents.json, the template, assets/views.js or a profile:   node tools/build-groups.mjs
    Check that everything is up to date without writing:                             node tools/build-groups.mjs --check */
 import {readFileSync,writeFileSync,mkdirSync,readdirSync,existsSync,rmSync} from 'node:fs';
@@ -117,6 +117,8 @@ files.set('_headers',swap(readFileSync(join(root,'_headers'),'utf8'),/'sha256-[^
 
 const bad=views.badLinks();
 if(bad.length)throw Error(`incidents.json: "same_as" and "related" must be the date and organization of exactly one incident that has its own page. Check: ${bad.join('; ')}`);
+const replies=views.badReplies();
+if(replies.length)throw Error(`incidents.json: a "response" needs a status (disputed, false, investigating or confirmed), a note and an https source. Check: ${replies.join('; ')}`);
 const unlisted=views.newSectors();
 if(unlisted.length)console.warn(`Note: no sector page lists ${unlisted.map(l=>`"${l}"`).join(', ')}, so those entries are under "Other sectors". Add the label to SECTORS in assets/views.js.`);
 const changed=[...files].filter(([f,h])=>!existsSync(join(root,f))||readFileSync(join(root,f),'utf8')!==h).map(([f])=>f);
