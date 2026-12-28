@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-28",
- "last_added": "2026-12-28T06:14:53-05:00",
+ "last_added": "2026-12-28T18:47:19-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
@@ -2972,6 +2972,26 @@
    ],
    "facts": {
     "unread": true
+   }
+  },
+  {
+   "date": "2026-08-06",
+   "org": "CFLX 95,5 FM",
+   "title": "Sherbrooke community radio station says its computer data was stolen",
+   "title_fr": "Une radio communautaire de Sherbrooke dit s’être fait voler ses données informatiques",
+   "summary": "Files disappeared in two episodes over the preceding days, the station's manager said; it was the second attack in under a year.",
+   "summary_fr": "Des fichiers ont disparu en deux temps au cours des jours précédents, selon la gestionnaire de la station; c’était la deuxième attaque en moins d’un an.",
+   "sector": "Media",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/nouvelle/2273979/cyberattaque-radio-cflx-deuxieme"
+    }
+   ],
+   "facts": {
+    "attack": "unauthorized"
    }
   },
   {
