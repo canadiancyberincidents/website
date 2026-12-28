@@ -163,7 +163,6 @@
   ]
  ],
  "unknown": [
-  "<b>Whether Woodbine Hospitality is Canadian.</b> The tracker marks it as Canadian, but the group’s own post places it in Central New York,[[wood]] and the company’s website says its hotels are there.[[woodsite]] That listing is probably not a Canadian claim.",
   "<b>Canadian claims.</b> We found no public statement from an organization on this site’s list confirming a Frag attack. Treat those listings as claims.",
   "<b>How it chooses to get in.</b> Its ransom note says it exploits weaknesses in victims’ networks. Cyjax warned that this may be exaggerated.[[cyjax]]",
   "<b>Whether it is gone.</b> The listings stopped in June 2025.[[rlive]] Ransomware groups can return or change names."
@@ -210,20 +209,6 @@
    "Checked December 27, 2026",
    "Leak-site tracker",
    "https://www.ransomware.live/group/frag"
-  ],
-  "wood": [
-   "Ransomware.live",
-   "Listing for Woodbine Hospitality",
-   "Checked December 27, 2026",
-   "Leak-site tracker",
-   "https://www.ransomware.live/id/V29vZGJpbmUgSG9zcGl0YWxpdHlAZnJhZw"
-  ],
-  "woodsite": [
-   "Woodbine Hospitality Group",
-   "Company website",
-   "Checked December 27, 2026",
-   "Company website",
-   "https://www.woodbinehospitality.com/"
   ]
  }
 }

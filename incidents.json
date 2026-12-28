@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-27",
- "last_added": "2026-12-27T14:18:14-05:00",
+ "last_added": "2026-12-27T21:05:10-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
@@ -2450,6 +2450,21 @@
    ]
   },
   {
+   "date": "2026-04-17",
+   "org": "CCR Solutions",
+   "title": "Event services company reports breach exposing Social Security numbers",
+   "summary": "Reported to Massachusetts, where 13 residents were affected. The entry names no attacker.",
+   "sector": "Professional services",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Massachusetts breach report 2026 (entry 2026-598)",
+     "url": "https://www.mass.gov/doc/data-breach-report-2026/download"
+    }
+   ]
+  },
+  {
    "date": "2026-04-01",
    "org": "Duc (Duales)",
    "title": "Fintech app left 360,000 ID files on an open server for ~5 years",
@@ -3525,6 +3540,21 @@
     {
      "name": "Global News",
      "url": "https://globalnews.ca/news/11170144/powerschool-data-breach-school-boards-ransom-demands"
+    }
+   ]
+  },
+  {
+   "date": "2025-04-26",
+   "org": "Diallog",
+   "title": "Telecom provider finds intruder in internal systems",
+   "summary": "Customer names, addresses and call records may have been seen; the federal privacy commissioner was told.",
+   "sector": "Telecom",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Diallog",
+     "url": "https://diallog.com/security-notice/"
     }
    ]
   },
@@ -7068,6 +7098,21 @@
    "approx": 1
   },
   {
+   "date": "2023-03-15",
+   "org": "Onex",
+   "title": "Onex says company data was exposed through file-transfer provider",
+   "summary": "Part of the GoAnywhere compromise; Onex said its own systems were not directly breached.",
+   "sector": "Finance",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Tech Newsday",
+     "url": "https://technewsday.com/breaking-news-canadas-onex-acknowledges-being-caught-by-goanywhere-mft-compromise/"
+    }
+   ]
+  },
+  {
    "date": "2023-03-03",
    "org": "Uniboard",
    "title": "Wood products maker Uniboard reportedly hit by cyberattack",
@@ -9356,30 +9401,6 @@
   },
   {
    "date": "2020-07-15",
-   "org": "Royal Military College Saint-Jean",
-   "title": "Military college hit by malware; DoppelPaymer later leaks data",
-   "summary": "Ransomware gang posted files it claimed came from the Royal Military College of Canada in August 2020.",
-   "sector": "Education",
-   "province": "QC",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "Insurance Business Canada",
-     "url": "https://insurancebusinessmag.com/ca/news/cyber/malware-infects-canadian-military-training-school-system-227663.aspx"
-    },
-    {
-     "name": "Global News",
-     "url": "https://globalnews.ca/news/7283754/student-financial-rmc-data-leak-cyber-attack"
-    },
-    {
-     "name": "Cyble",
-     "url": "https://blog.cyble.com/2020/08/18/dopplepaymer-ransomware-operators-allegedly-struck-royal-military-college-of-canada/"
-    }
-   ],
-   "approx": 1
-  },
-  {
-   "date": "2020-07-15",
    "org": "Wattpad",
    "title": "Wattpad investigates breach of up to 270M user records",
    "summary": "",
@@ -9397,6 +9418,29 @@
     }
    ],
    "approx": 1
+  },
+  {
+   "date": "2020-07-03",
+   "org": "Royal Military College of Canada",
+   "title": "Military college network knocked offline by malware",
+   "summary": "Kingston college, with its Saint-Jean campus also affected. DoppelPaymer later posted files it said were the college’s; National Defence did not confirm that.",
+   "sector": "Education",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Insurance Business Canada",
+     "url": "https://insurancebusinessmag.com/ca/news/cyber/malware-infects-canadian-military-training-school-system-227663.aspx"
+    },
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/7283754/student-financial-rmc-data-leak-cyber-attack"
+    },
+    {
+     "name": "Cyble",
+     "url": "https://blog.cyble.com/2020/08/18/dopplepaymer-ransomware-operators-allegedly-struck-royal-military-college-of-canada/"
+    }
+   ]
   },
   {
    "date": "2020-06-29",
@@ -9429,6 +9473,21 @@
     {
      "name": "SecurityWeek",
      "url": "https://www.securityweek.com/e-learning-platform-oneclass-exposed-data-students-lecturers"
+    }
+   ]
+  },
+  {
+   "date": "2020-06-12",
+   "org": "Goodman Mintz LLP",
+   "title": "Accounting firm’s files locked by REvil ransomware",
+   "summary": "Alberta’s privacy commissioner says about 10 GB was taken; the firm did not pay.",
+   "sector": "Professional services",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-154.pdf"
     }
    ]
   },
@@ -9505,6 +9564,21 @@
     }
    ],
    "approx": 1
+  },
+  {
+   "date": "2020-04-30",
+   "org": "Northwest Territories Power Corporation",
+   "title": "Power corporation shuts down IT systems after ransomware attack",
+   "summary": "NetWalker ransomware hit its website and email; electricity systems kept working.",
+   "sector": "Utilities",
+   "province": "NT",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Cabin Radio",
+     "url": "https://cabinradio.ca/36092/news/nwt-power-corporation-confirms-ransomware-attack/"
+    }
+   ]
   },
   {
    "date": "2020-04-15",
@@ -12636,19 +12710,6 @@
    "org": "Stewart Belland & Associates Inc.",
    "group": "Cmdorganization",
    "sector": "Professional Services",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live",
-     "url": "https://www.ransomware.live/map/CA"
-    }
-   ]
-  },
-  {
-   "date": "2026-07-30",
-   "org": "RE/MAX 1st Choice",
-   "group": "Gammax",
-   "sector": "Retail & E-Commerce",
    "status": "claimed",
    "sources": [
     {
@@ -18465,23 +18526,6 @@
    ]
   },
   {
-   "date": "2025-09-16",
-   "org": "Jansenfurniture.com",
-   "group": "IMNCrew",
-   "sector": "Retail & E-Commerce",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live",
-     "url": "https://www.ransomware.live/id/SmFuc2VuZnVybml0dXJlLmNvbUBJTU5DcmV3"
-    },
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/IMNCrew"
-    }
-   ]
-  },
-  {
    "date": "2025-09-15",
    "org": "RGR Sportswear",
    "group": "Play",
@@ -19537,23 +19581,6 @@
    ]
   },
   {
-   "date": "2025-06-26",
-   "org": "QHR Ltd",
-   "group": "Handala",
-   "sector": "Technology",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live",
-     "url": "https://www.ransomware.live/id/UUhSIEx0ZEBoYW5kYWxh"
-    },
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/handala"
-    }
-   ]
-  },
-  {
    "date": "2025-06-24",
    "org": "motorsport-de-la-capitale",
    "group": "Lynx",
@@ -20406,23 +20433,6 @@
   },
   {
    "date": "2025-04-28",
-   "org": "DIALLOG",
-   "group": "Nova",
-   "sector": "Technology",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live",
-     "url": "https://www.ransomware.live/id/RElBTExPR0Bub3Zh"
-    },
-    {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/nova"
-    }
-   ]
-  },
-  {
-   "date": "2025-04-28",
    "org": "Hpital Glengarry Memorial Hospital (clglen.local)",
    "group": "Incransom",
    "sector": "Healthcare",
@@ -21136,23 +21146,6 @@
    "sources": [
     {
      "name": "ransomware.live",
-     "url": "https://www.ransomware.live/group/frag"
-    }
-   ]
-  },
-  {
-   "date": "2025-03-24",
-   "org": "Woodbine Hospitality",
-   "group": "Frag",
-   "sector": "Hospitality",
-   "status": "claimed",
-   "sources": [
-    {
-     "name": "ransomware.live",
-     "url": "https://www.ransomware.live/id/V29vZGJpbmUgSG9zcGl0YWxpdHlAZnJhZw"
-    },
-    {
-     "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/frag"
     }
    ]
@@ -26370,9 +26363,9 @@
   },
   {
    "date": "2024-05-30",
-   "org": "www.indigoent.ca",
+   "org": "Indigo ENT Group",
    "group": "Qiulong",
-   "sector": "Professional Services",
+   "sector": "Healthcare",
    "status": "claimed",
    "sources": [
     {
@@ -26690,7 +26683,7 @@
   },
   {
    "date": "2024-05-03",
-   "org": "Coinmoma",
+   "org": "Coinmama",
    "group": "Flocker",
    "sector": "Financial Services",
    "status": "claimed",
@@ -31753,10 +31746,14 @@
   {
    "date": "2022-01-25",
    "org": "The British Columbia Institute Of Technology",
-   "group": "Hiveleak",
-   "sector": "Unknown",
+   "group": "Hive",
+   "sector": "Education",
    "status": "claimed",
    "sources": [
+    {
+     "name": "ransomware.live group page",
+     "url": "https://www.ransomware.live/group/hive"
+    },
     {
      "name": "ransomwatch (joshhighet) posts.json",
      "url": "https://raw.githubusercontent.com/joshhighet/ransomwatch/main/posts.json"
@@ -32744,13 +32741,13 @@
   {
    "date": "2020-11-01",
    "org": "Colliers International Group",
-   "group": "Netflim",
+   "group": "Nefilim",
    "sector": "Professional Services",
    "status": "claimed",
    "sources": [
     {
-     "name": "ransomware.live group page",
-     "url": "https://www.ransomware.live/group/netflim"
+     "name": "Insurance Business Canada",
+     "url": "https://www.insurancebusinessmag.com/ca/news/cyber/colliers-international-group-gets-slammed-by-cyberattack-244294.aspx"
     }
    ]
   },

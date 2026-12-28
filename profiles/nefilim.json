@@ -1,9 +1,9 @@
 {
- "group": "Netflim",
+ "group": "Nefilim",
  "reviewed": "2026-12-27",
  "level": "Well documented",
- "kind": "Almost certainly Nefilim, a defunct ransomware group",
- "lede": "“Netflim” appears to be a misspelling of Nefilim, a ransomware group active from March 2020 to about October 2021.[[trend]][[charge]] We found no separate group called Netflim, so this page describes Nefilim. It favoured large companies in the United States, Canada and Australia.[[plea]]",
+ "kind": "Defunct ransomware group",
+ "lede": "A ransomware group active from March 2020 to about October 2021.[[trend]][[charge]] It favoured large companies in the United States, Canada and Australia, stole their data and threatened to publish it.[[plea]]",
  "facts": [
   [
    "First seen",
@@ -11,7 +11,7 @@
   ],
   [
    "Also called",
-   "Nephilim; press reports also wrote Netfilim and Netfilm[[s1]][[itwc]][[ib]]"
+   "Nephilim; press reports and trackers also wrote Netfilim, Netfilm and Netflim[[s1]][[itwc]][[ib]]"
   ],
   [
    "Likely base",
@@ -59,9 +59,9 @@
  ],
  "findings": [
   [
-   "Why is it called Netflim here?",
-   "A label carried over from a tracker",
-   "This site’s listing under the name came from Ransomware.live, and its target is Colliers. IT World Canada reported the same claim using both Netfilim and Nefilim.[[itwc]] In another case, DataBreaches.net pointed out that Netfilim was a wrong spelling of Nefilim.[[db]] That the two names mean one group is our conclusion.",
+   "Why is the name spelled so many ways?",
+   "They appear to be one group",
+   "The Colliers claim was reported under Netfilim, Netfilm and Nefilim,[[itwc]][[ib]] and the tracker that recorded it wrote Netflim. In another case, DataBreaches.net pointed out that Netfilim was a wrong spelling of Nefilim.[[db]] That these are one group is our conclusion.",
    2
   ],
   [
@@ -203,7 +203,6 @@
   ]
  ],
  "unknown": [
-  "<b>The tracker label.</b> Ransomware.live has a page for Nefilim,[[rlive]] but we could not open one for Netflim. We cannot say who first used that spelling.",
   "<b>How many victims there were.</b> A US prosecutor put the number at about 1,500 worldwide.[[bleep]] The tracker lists far fewer.[[rlive]]",
   "<b>What happened at Colliers.</b> The company has not publicly linked its incident to this group in anything we found."
  ],

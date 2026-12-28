@@ -152,7 +152,7 @@
   ]
  ],
  "unknown": [
-  "<b>The “Coinmoma” claim.</b> The tracker marks it as Canadian but links it to coinmama.com.[[cm]] Coinmama is a cryptocurrency platform described as based in Israel, bought in 2022 by Wellfield, a Toronto company.[[well]] We found no public statement confirming this attack.",
+  "<b>The Coinmama claim.</b> The tracker spells it “Coinmoma”, marks it as Canadian and links it to coinmama.com.[[cm]] Coinmama is a cryptocurrency platform described as based in Israel, bought in 2022 by Wellfield, a Toronto company.[[well]] We found no public statement confirming this attack.",
   "<b>Whether it runs attacks itself.</b> In the Bitfinex case, a researcher said the group had gathered logins from other breaches and presented them as a new one.[[block]]",
   "<b>How it gets in.</b> We found no published investigation of an actual Flocker attack."
  ],
