@@ -57,7 +57,14 @@
      "name": "iNFOnews",
      "url": "https://infonews.ca/news/8018643/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "account"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-12-25",
@@ -72,7 +79,8 @@
      "name": "DysruptionHub",
      "url": "https://dysruptionhub.com/pointclickcare-senior-care-records-outage/"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2026-12-24",
@@ -91,7 +99,14 @@
      "name": "CP24",
      "url": "https://www.cp24.com/news/canada/2026/12/25/hellofresh-says-hackers-used-ai-to-access-customer-data-across-its-brands/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "account"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-12-24",
@@ -122,7 +137,12 @@
      "name": "CKAJ",
      "url": "https://ckaj.org/cyberattaques-la-liste-des-detaillants-sallonge/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ]
+   }
   },
   {
    "date": "2026-12-23",
@@ -137,7 +157,12 @@
      "name": "CKAJ",
      "url": "https://ckaj.org/cyberattaques-la-liste-des-detaillants-sallonge/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ]
+   }
   },
   {
    "date": "2026-12-23",
@@ -168,7 +193,14 @@
      "name": "BNN Bloomberg",
      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/23/ikea-canada-warns-customers-of-data-breach-involving-product-reviews/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "account"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-12-23",
@@ -203,7 +235,13 @@
      "name": "CTV News",
      "url": "https://www.ctvnews.ca/kitchener/article/cambridge-confirms-some-residents-may-be-impacted-by-icreate-breach/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-12-22",
@@ -234,7 +272,8 @@
      "name": "Banking Day",
      "url": "https://www.bankingday.com/dye-durham-breached-mortgage-settlements-affected"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2026-12-21",
@@ -253,7 +292,10 @@
      "name": "eSentire",
      "url": "https://www.esentire.com/security-advisories/clickdimensions-application-secrets-abused-to-access-microsoft-cloud-environments"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-12-21",
@@ -272,7 +314,13 @@
      "name": "BNN Bloomberg",
      "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/23/ransomware-attack-forces-city-of-sault-ste-marie-to-take-online-property-tax-service-offline/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2026-12-21",
@@ -291,7 +339,10 @@
      "name": "The Chronicle-Journal",
      "url": "https://www.chroniclejournal.com/life/national_life/canadian-blood-services-responding-to-cybersecurity-breach-donor-centres-still-open/article_cf783767-b27f-5614-8d62-19587ae379d6.html"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-12-19",
@@ -310,7 +361,13 @@
      "name": "CybersecurityNews.ca",
      "url": "https://cybersecuritynews.ca/breaches/sleep-country-canada-customer-information-taken"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-12-19",
@@ -349,7 +406,14 @@
      "name": "The Circuitry",
      "url": "https://thecircuitry.to/brief/4ca11ac7-5856-446e-b58d-c0216c101f48"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "account"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-12-18",
@@ -368,7 +432,14 @@
      "name": "Fraser Valley Today",
      "url": "https://fraservalleytoday.ca/2026/12/20/cybersecurity-incident-in-langley/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Up to 364 calendar subscribers",
+    "data": [
+     "contact"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-12-18",
@@ -383,7 +454,15 @@
      "name": "North Island Gazette",
      "url": "https://northislandgazette.com/2026/12/18/port-hardy-seaplane-operator-affected-by-data-hack/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob",
+     "account"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-12-18",
@@ -398,7 +477,14 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/12200184/bc-ferries-mobile-app-security-vulnerability/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "3 customers",
+    "data": [
+     "contact"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-12-17",
@@ -413,7 +499,10 @@
      "name": "Renoworks (Newswire)",
      "url": "https://www.newswire.ca/news-releases/renoworks-discloses-cybersecurity-incident-835545487.html"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-12-17",
@@ -428,7 +517,14 @@
      "name": "CybersecurityNews.ca",
      "url": "https://cybersecuritynews.ca/breaches/trevi-customer-contact-and-order-details-exposed-through-yotpo-breach"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "account"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-12-17",
@@ -470,7 +566,7 @@
    "date": "2026-12-17",
    "org": "FreshBooks",
    "title": "FreshBooks pulls accounting platform offline over security threat",
-   "summary": "Toronto-based invoicing service isolated systems for days; says no sign customer data was affected so far.",
+   "summary": "Toronto-based invoicing service isolated its systems for days; it says there is no indication customer data was accessed.",
    "sector": "Technology",
    "province": "ON",
    "status": "confirmed",
@@ -478,8 +574,17 @@
     {
      "name": "BleepingComputer",
      "url": "https://bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat"
+    },
+    {
+     "name": "FreshBooks",
+     "url": "https://support.freshbooks.com/hc/en-us/articles/51288418846861-December-2026-Incident-Frequently-Asked-Questions-FAQ"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ]
+   }
   },
   {
    "date": "2026-12-17",
@@ -498,7 +603,13 @@
      "name": "BNN Bloomberg",
      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/17/esso-mobil-gift-card-services-temporarily-unavailable-following-cybersecurity-incident/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-12-17",
@@ -513,7 +624,13 @@
      "name": "Leon's Furniture Limited (via 6ix)",
      "url": "https://6ix.com/news/lfl-reports-cybersecurity-incident"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-12-17",
@@ -528,7 +645,15 @@
      "name": "Avee Health notice",
      "url": "https://www.avee.health/security-notice-dec-2026"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob",
+     "health"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-12-17",
@@ -543,7 +668,14 @@
      "name": "MobileSyrup",
      "url": "https://mobilesyrup.com/2026/12/18/casper-endy-indigo-latest-hit-by-data-breaches/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "account"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-12-17",
@@ -586,7 +718,8 @@
      "name": "Canada Outages",
      "url": "https://canadaoutages.ca/incidents/xacte-platform-outage-2026-12-16/"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2026-12-16",
@@ -601,7 +734,8 @@
      "name": "theBreaker.news",
      "url": "https://bobmackin.substack.com/p/exclusive-busters-towing-confirms"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2026-12-16",
@@ -616,7 +750,17 @@
      "name": "CityNews",
      "url": "https://edmonton.citynews.ca/2026/12/16/alberta-cybersecurity-breach/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Up to about 350,000 people",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "health"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-12-16",
@@ -635,7 +779,10 @@
      "name": "CJWE",
      "url": "https://cjwe.ca/2026/12/21/rocky-view-county-hit-by-ransomware-attack-services-still-disrupted/"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2026-12-16",
@@ -666,7 +813,15 @@
      "name": "The North West Company (GlobeNewswire)",
      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420644/0/en/the-north-west-company-inc-announces-third-party-service-provider-data-security-incident.html"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "card",
+     "account"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-12-14",
@@ -681,7 +836,14 @@
      "name": "Calgary Herald via Yahoo News",
      "url": "https://ca.news.yahoo.com/bow-valley-college-cybersecurity-incident-215750118.html"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "sin"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-12-14",
@@ -700,7 +862,14 @@
      "name": "TMC Insight",
      "url": "https://insight.tmcnet.com/insight/moneris-confirms-unauthorized-access-amid-outages-4afd09"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "card"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-12-14",
@@ -719,7 +888,13 @@
      "name": "Castanet",
      "url": "https://castanet.net/news/West-Kelowna/641084/City-of-West-Kelowna-reports-cyber-security-breach"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-12-13",
@@ -738,7 +913,14 @@
      "name": "CP24",
      "url": "https://www.cp24.com/news/money/2026/12/14/flair-airlines-warns-of-scam-emails-after-customer-data-accessed-in-breach/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-12-12",
@@ -753,7 +935,13 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/12194112/indigo-cyberattack/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-12-11",
@@ -768,7 +956,8 @@
      "name": "Town of Whitecourt",
      "url": "https://www.whitecourt.ca/your-town/news-events/news/post/investigation-of-cybersecurity-incident-ongoing"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2026-12-11",
@@ -783,13 +972,20 @@
      "name": "Broadcast Dialogue",
      "url": "https://broadcastdialogue.com/cbc-radio-canada-confirms-email-breach-and-phishing-campaign/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "A limited number of account holders",
+    "data": [
+     "contact"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-12-11",
    "org": "CMHA Manitoba and Winnipeg",
    "title": "CMHA Manitoba investigating unauthorized system access",
-   "summary": "",
+   "summary": "Clients were told that details of the mental-health support they received were accessed.",
    "sector": "Health",
    "province": "MB",
    "status": "confirmed",
@@ -797,14 +993,24 @@
     {
      "name": "CBC",
      "url": "https://www.cbc.ca/news/canada/manitoba/cmha-manitoba-cybersecurity-incident-9.7457116"
+    },
+    {
+     "name": "CBC via Yahoo News Canada",
+     "url": "https://ca.news.yahoo.com/timeline-major-canadian-cyberattacks-2026-090000085.html"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "health"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-12-10",
    "org": "McMaster University",
    "title": "McMaster student and staff data posted online",
-   "summary": "",
+   "summary": "The university learned of it on Nov. 27 and offers 24 months of credit monitoring to people whose sensitive information may be involved.",
    "sector": "Education",
    "province": "ON",
    "status": "confirmed",
@@ -813,7 +1019,16 @@
      "name": "McMaster",
      "url": "https://news.mcmaster.ca/incident-december-2026/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "More than 1,000 people",
+    "data": [
+     "contact",
+     "sin",
+     "school"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-12-09",
@@ -832,7 +1047,13 @@
      "name": "CTV News",
      "url": "https://www.ctvnews.ca/atlantic/new-brunswick/article/nb-government-webpages-disabled-amid-cybersecurity-threat-return-online/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-12-09",
@@ -847,7 +1068,8 @@
      "name": "LCBO",
      "url": "https://lcbo.com/content/dbwl/en/basepage/home/updates/update-on-unavailability-of-lcbo-websites.html"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2026-12-09",
@@ -878,7 +1100,14 @@
      "name": "Collingwood General and Marine Hospital",
      "url": "https://cgmh.on.ca/news-article/cybersecurity-incident"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Some hospital staff",
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-12-08",
@@ -893,13 +1122,19 @@
      "name": "WCB Nova Scotia",
      "url": "https://www.wcb.ns.ca/news/2026/wcb-nova-scotia-advises-data-breach"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-12-08",
    "org": "CGI",
    "title": "CGI takes US-government-hosted systems offline after suspected access attempt",
-   "summary": "",
+   "summary": "The state of Illinois says there is no evidence of a leak; the shutdown affected its accounting system and those of several other states.",
    "sector": "Technology",
    "province": "QC",
    "status": "confirmed",
@@ -908,13 +1143,18 @@
      "name": "Illinois Comptroller",
      "url": "https://illinoiscomptroller.gov/newsroom/press-releases/sams-restoration-underway"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ]
+   }
   },
   {
    "date": "2026-12-05",
    "org": "Willful",
    "title": "Willful estate-planning details exposed via email vendor",
-   "summary": "",
+   "summary": "The online will service says its own systems were not breached. Contact details, birth years, pet names and first names of executors were exposed; no SINs or financial data.",
    "sector": "Legal",
    "province": "ON",
    "status": "confirmed",
@@ -922,8 +1162,20 @@
     {
      "name": "CBC",
      "url": "https://www.cbc.ca/news/business/willful-cyberattack-data-breach-9.7464819"
+    },
+    {
+     "name": "Yahoo News Canada",
+     "url": "https://ca.news.yahoo.com/willful-says-customer-accessed-data-203918809.html"
     }
-   ]
+   ],
+   "facts": {
+    "other": "names of executors and beneficiaries",
+    "data": [
+     "contact",
+     "dob"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-12-04",
@@ -938,7 +1190,14 @@
      "name": "Bitcoin Well (TheNewswire)",
      "url": "https://www.thenewswire.com/press-releases/1k6WF5GXd-bitcoin-well-announces-cyber-security-incident.html"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "id"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-12-04",
@@ -957,7 +1216,8 @@
      "name": "Data Breaches Digest",
      "url": "https://www.dbdigest.com/2026/11/data-breaches-digest-week-49-2026.html"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2026-12-04",
@@ -976,7 +1236,8 @@
      "name": "La Tribune",
      "url": "https://www.latribune.ca/actualites/actualites-locales/sherbrooke/2026/12/07/luniversite-de-sherbrooke-visee-par-une-cyberattaque-276VUTACMND7BFVEOBGS4SLQDQ/"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2026-12-03",
@@ -995,7 +1256,14 @@
      "name": "Linformatique.org",
      "url": "https://www.linformatique.org/les-libraires-piratage-factures-clients-quebec/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "account"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-12-03",
@@ -1018,7 +1286,12 @@
      "name": "The Cyber Express",
      "url": "https://thecyberexpress.com/canada-cyberattacks-armed-forces-portal/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ]
+   }
   },
   {
    "date": "2026-12-03",
@@ -1033,7 +1306,14 @@
      "name": "EnBeauce",
      "url": "https://www.enbeauce.com/actualites-nationale/quelque-100%E2%80%89000-clients-d%E2%80%99energir-affectes-par-une-cyberattaque/42371"
     }
-   ]
+   ],
+   "facts": {
+    "people": "About 100,000 customer accounts",
+    "data": [
+     "contact",
+     "account"
+    ]
+   }
   },
   {
    "date": "2026-12-03",
@@ -1048,7 +1328,13 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/12178026/doordash-ai-cyberattack/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-12-03",
@@ -1083,7 +1369,13 @@
      "name": "Edmonton Journal (Yahoo News)",
      "url": "https://ca.news.yahoo.com/beaumont-says-information-secure-despite-195750555.html"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-12-02",
@@ -1102,7 +1394,10 @@
      "name": "Frequency News",
      "url": "https://www.frequencynews.ca/news/ransomware-attack-investigation-continues-at-cape-breton-regional-municipality-as-experts-warn-of-scams/"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2026-11-30",
@@ -1121,7 +1416,11 @@
      "name": "Al Jazeera",
      "url": "https://aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks"
     }
-   ]
+   ],
+   "facts": {
+    "people": "About 4,600 people and organizations",
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-11-30",
@@ -1136,13 +1435,19 @@
      "name": "Nova Scotia",
      "url": "https://news.novascotia.ca/en/2026/12/17/government-responding-cyberattack"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ],
+    "attack": "login"
+   }
   },
   {
    "date": "2026-11-27",
    "org": "TOPS Telecommunications",
    "title": "Kelowna telecom outage after automated attack via supplier software",
-   "summary": "",
+   "summary": "Attackers used a flaw in the phone-system vendor’s software; the company found no evidence that sensitive data was stolen.",
    "sector": "Telecom",
    "province": "BC",
    "status": "confirmed",
@@ -1151,13 +1456,19 @@
      "name": "iNFOnews",
      "url": "https://infonews.ca/news/8000436/kelowna-based-telecom-restoring-phone-service-after-ai-attack/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-11-27",
    "org": "Pacific Blue Cross",
    "title": "Pacific Blue Cross incident disrupts website and claims",
-   "summary": "",
+   "summary": "Members were told to hold on to claims; the insurer did not say whether sensitive information was breached.",
    "sector": "Insurance",
    "province": "BC",
    "status": "confirmed",
@@ -1166,7 +1477,8 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/12170225/pacific-blue-cross-cyberincident/"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2026-11-26",
@@ -1185,7 +1497,12 @@
      "name": "LeMagIT",
      "url": "https://www.lemagit.fr/actualites/366655735/Cyberhebdo-du-4-decembre-2026-de-mal-en-pis"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact"
+    ]
+   }
   },
   {
    "date": "2026-11-26",
@@ -1204,13 +1521,22 @@
      "name": "SecurityWeek",
      "url": "https://securityweek.com/easydns-data-breach-impacts-customer-information"
     }
-   ]
+   ],
+   "facts": {
+    "people": "About 100,000 active users notified",
+    "data": [
+     "contact",
+     "card",
+     "password"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-11-25",
    "org": "Staples Canada",
    "title": "Staples Canada reports a second e-commerce breach",
-   "summary": "",
+   "summary": "Accessed Nov. 25 on staples.ca: contact details, order summaries, and the first few digits and expiry dates of cards. No passwords or security codes.",
    "sector": "Retail",
    "province": "ON",
    "status": "confirmed",
@@ -1218,8 +1544,20 @@
     {
      "name": "CBC",
      "url": "https://www.cbc.ca/news/business/staples-canada-data-breach-nov-25-9.7453159"
+    },
+    {
+     "name": "MoneySense",
+     "url": "https://www.moneysense.ca/news/staples-data-breach-customer-info-exposed/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "account",
+     "card"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-11-23",
@@ -1238,7 +1576,15 @@
      "name": "CTV News",
      "url": "https://www.ctvnews.ca/toronto/article/pizza-pizza-notifies-customers-of-breach-possibly-affecting-checkout-info/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Under 1% of customers, by the company’s estimate",
+    "data": [
+     "contact",
+     "card"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-11-23",
@@ -1257,7 +1603,15 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/12181781/interac-ai-cyberattack/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Fewer than 3,600 customers and 4,300 employees of financial institutions",
+    "data": [
+     "contact",
+     "card"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-11-22",
@@ -1272,13 +1626,18 @@
      "name": "CityNews",
      "url": "https://vancouver.citynews.ca/2026/12/03/globe-and-mail-says-customers-contact-info-exposed-in-recent-cybersecurity-breach/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact"
+    ]
+   }
   },
   {
    "date": "2026-11-20",
    "org": "Sault Ste. Marie Police",
    "title": "Sault police auction site may have exposed ~5,000 users' names",
-   "summary": "",
+   "summary": "Only names could have been seen, through a website flaw that has since been fixed; no emails or phone numbers.",
    "sector": "Justice",
    "province": "ON",
    "status": "confirmed",
@@ -1287,7 +1646,14 @@
      "name": "Sault Police",
      "url": "https://saultpolice.ca/sault-police-report-potential-privacy-breach-to-information-and-privacy-commissioner-of-ontario/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Nearly 5,000 registered users",
+    "data": [
+     "contact"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-11-19",
@@ -1306,13 +1672,20 @@
      "name": "TechCrunch",
      "url": "https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "account"
+    ],
+    "attack": "login"
+   }
   },
   {
    "date": "2026-11-18",
    "org": "KPMG Canada",
    "title": "Some KPMG Canada clients' tax documents accessed",
-   "summary": "",
+   "summary": "The firm is contacting affected clients and says the documents are not available online.",
    "sector": "Professional services",
    "province": "ON",
    "status": "confirmed",
@@ -1325,7 +1698,14 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/12157485/kpmg-canada-breach/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Some clients",
+    "data": [
+     "bank"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-11-18",
@@ -1344,13 +1724,16 @@
      "name": "iPhone in Canada",
      "url": "https://www.iphoneincanada.ca/2026/11/23/bell-mts-email-hack-virgin-plus-data-breach/"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-11-17",
    "org": "Bell Canada",
    "title": "Bell says agentic hacker stole enterprise customer data",
-   "summary": "",
+   "summary": "Names, contact details and account details were in the dataset; Bell says no passwords or highly sensitive information were included.",
    "sector": "Telecom",
    "province": "QC",
    "status": "confirmed",
@@ -1363,7 +1746,14 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/12162247/bell-cyber-security-incident-personal-info-accessed/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "account"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-11-13",
@@ -1378,7 +1768,15 @@
      "name": "Region of Durham",
      "url": "https://www.durham.ca/regional-government/departments/corporate-services/icreate/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "account",
+     "password"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-11-10",
@@ -1393,7 +1791,12 @@
      "name": "Le Placoteux",
      "url": "https://leplacoteux.com/incident-de-cybersecurite-a-la-ville-de-saint-pascal/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ]
+   }
   },
   {
    "date": "2026-11-10",
@@ -1408,13 +1811,19 @@
      "name": "CambridgeToday",
      "url": "https://www.cambridgetoday.ca/local-news/data-breach-prompts-warning-to-regions-website-users-13129471"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-11-05",
    "org": "IRCC",
    "title": "Immigration department breach hits ~18,000 access-card holders",
-   "summary": "",
+   "summary": "People who hold department access cards were affected and have been notified.",
    "sector": "Government",
    "province": "",
    "status": "confirmed",
@@ -1427,7 +1836,15 @@
      "name": "CP24",
      "url": "https://cp24.com/news/canada/2026/12/07/immigration-department-says-personal-data-of-about-18000-people-hit-by-cyberattack"
     }
-   ]
+   ],
+   "facts": {
+    "people": "About 18,000 people",
+    "other": "access-card photos and security levels",
+    "data": [
+     "contact",
+     "dob"
+    ]
+   }
   },
   {
    "date": "2026-11-03",
@@ -1442,7 +1859,16 @@
      "name": "CBC",
      "url": "https://www.cbc.ca/news/canada/british-columbia/educationplanner-bc-cybersecurity-incident-9.7419937"
     }
-   ]
+   ],
+   "facts": {
+    "other": "citizenship and visa status",
+    "data": [
+     "contact",
+     "dob",
+     "school"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-11-01",
@@ -1457,7 +1883,15 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/12160464/staples-print-hack/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "account",
+     "password"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-10-30",
@@ -1476,7 +1910,11 @@
      "name": "The Logic",
      "url": "https://thelogic.co/briefing/bay-street-law-firm-says-hackers-accessed-information-related-to-clients/"
     }
-   ]
+   ],
+   "facts": {
+    "other": "client files",
+    "attack": "login"
+   }
   },
   {
    "date": "2026-10-30",
@@ -1495,13 +1933,17 @@
      "name": "Bressler Risk Blog",
      "url": "https://bresslerriskblog.com/four-canadian-law-firms-hacked-new-york-state-bar-on-ai-ethics-for-lawyers-florida-lawyer-ai-ethics-opinion-seeking-comments/"
     }
-   ]
+   ],
+   "facts": {
+    "other": "client revenue reports",
+    "attack": "login"
+   }
   },
   {
    "date": "2026-10-30",
    "org": "School District 23 (Central Okanagan)",
    "title": "Phishing via four hijacked accounts shuts SD23 email",
-   "summary": "",
+   "summary": "The accounts were used to send phishing emails to students and staff; the district shut down Gmail access.",
    "sector": "Education",
    "province": "BC",
    "status": "confirmed",
@@ -1510,7 +1952,14 @@
      "name": "Castanet",
      "url": "https://www.castanetkamloops.net/edition/news-story-636237-1-.htm"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Four accounts were hijacked",
+    "data": [
+     "contact"
+    ],
+    "attack": "login"
+   }
   },
   {
    "date": "2026-10-29",
@@ -1529,7 +1978,13 @@
      "name": "Canadian Healthcare Technology",
      "url": "https://www.canhealth.com/2026/12/02/sunnybrook-hit-by-cyber-attack-hospital-says/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "health"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-10-28",
@@ -1544,7 +1999,12 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/12083829/canada-government-ai-hack-attempt/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ]
+   }
   },
   {
    "date": "2026-10-25",
@@ -1563,7 +2023,19 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/12142570/york-university-data-theft/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob",
+     "health",
+     "bank",
+     "id",
+     "school",
+     "work"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-10-23",
@@ -1578,7 +2050,14 @@
      "name": "Castanet",
      "url": "https://www.castanet.net/news/Kelowna/640105/Kelowna-Gospel-Mission-donor-records-accessed-in-security-breach"
     }
-   ]
+   ],
+   "facts": {
+    "other": "donation history",
+    "data": [
+     "contact"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-10-23",
@@ -1597,7 +2076,13 @@
      "name": "Bressler Risk Blog",
      "url": "https://bresslerriskblog.com/four-canadian-law-firms-hacked-new-york-state-bar-on-ai-ethics-for-lawyers-florida-lawyer-ai-ethics-opinion-seeking-comments/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "login"
+   }
   },
   {
    "date": "2026-10-23",
@@ -1636,7 +2121,11 @@
      "name": "CBC",
      "url": "https://www.cbc.ca/news/canada/canadian-cyberattacks-2026-9.7471534"
     }
-   ]
+   ],
+   "facts": {
+    "other": "client files",
+    "attack": "login"
+   }
   },
   {
    "date": "2026-10-20",
@@ -1651,7 +2140,10 @@
      "name": "Journal de Québec",
      "url": "https://www.journaldequebec.com/2026/11/18/plus-de-la-moitie-des-clients-dhydro-doivent-changer-leur-mot-de-passe"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "login"
+   }
   },
   {
    "date": "2026-10-18",
@@ -1666,13 +2158,22 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/12122683/crime-stoppers-cyber-breach-navigate360/"
     }
-   ]
+   ],
+   "facts": {
+    "other": "content of tips",
+    "data": [
+     "contact",
+     "dob",
+     "sin"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-10-15",
    "org": "oxio (Cogeco)",
    "title": "oxio customer data exposed through third-party account provider",
-   "summary": "",
+   "summary": "Contact details and account notes of current and former customers were accessed at a vendor in October; no passwords or card data.",
    "sector": "Telecom",
    "province": "QC",
    "status": "confirmed",
@@ -1681,7 +2182,14 @@
      "name": "MobileSyrup",
      "url": "https://mobilesyrup.com/2026/11/13/cogeco-owned-oxio-data-breach-customer-data/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "account"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-10-13",
@@ -1696,7 +2204,14 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/12106695/more-rewards-customer-data-accessed-cybersecurity-breach-pattison/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-10-02",
@@ -1746,7 +2261,13 @@
      "name": "CTV News",
      "url": "https://ctvnews.ca/atlantic/prince-edward-island/article/health-pei-says-unauthorized-person-accessed-file-from-2011-in-cybersecurity-incident"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-09-22",
@@ -1761,7 +2282,13 @@
      "name": "CTV News",
      "url": "https://www.ctvnews.ca/ottawa/article/ncc-says-website-database-accessed-in-privacy-breach/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-09-21",
@@ -1780,7 +2307,18 @@
      "name": "CP24",
      "url": "https://www.cp24.com/news/canada/2026/10/15/personal-information-of-students-parents-and-staff-stolen-by-criminal-actors-in-burnaby-cyberattack/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob",
+     "id",
+     "school",
+     "health",
+     "work"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2026-09-18",
@@ -1795,7 +2333,18 @@
      "name": "CMU notice",
      "url": "https://media.cmu.ca/incident-notice"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "bank",
+     "school",
+     "work"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-09-16",
@@ -1814,7 +2363,10 @@
      "name": "Canadian Healthcare Technology",
      "url": "https://www.canhealth.com/2026/09/23/cyber-attack-at-nipigon-district-hospital/"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2026-09-15",
@@ -1829,7 +2381,8 @@
      "name": "NTV",
      "url": "https://ntv.ca/news/metrobus-reports-cybersecurity-incident-on-its-internal-network/"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2026-09-13",
@@ -1844,7 +2397,13 @@
      "name": "CTV News",
      "url": "https://www.ctvnews.ca/windsor/article/increasingly-sophisticated-data-breach-affecting-williams-food-equipment-puts-customers-on-alert/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "account"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-09-11",
@@ -1859,7 +2418,15 @@
      "name": "Daily Hive",
      "url": "https://dailyhive.com/canada/telus-security-incident"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "account",
+     "card"
+    ],
+    "attack": "login"
+   }
   },
   {
    "date": "2026-09-10",
@@ -1878,7 +2445,15 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/12068230/privacy-commissioner-investigation-drivers-licence-hack/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Tens of millions of ID records, by press estimates",
+    "data": [
+     "contact",
+     "id"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-09-08",
@@ -1893,7 +2468,14 @@
      "name": "Lakewood Medical Centre",
      "url": "https://www.lakewoodmedical.ca/lakewoodnews"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "health"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2026-09-04",
@@ -1916,7 +2498,13 @@
      "name": "Fuites Infos",
      "url": "https://fuitesinfos.fr/article/2026-09-14-communauto"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-09-04",
@@ -1931,7 +2519,10 @@
      "name": "CityNews",
      "url": "https://toronto.citynews.ca/2026/09/04/pearson-airport-x-account-hacked/"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "hijack"
+   }
   },
   {
    "date": "2026-09-02",
@@ -1962,7 +2553,17 @@
      "name": "MBC Radio",
      "url": "https://www.mbcradio.com/2026/10/saskatoon-tribal-council-investigating-cybersecurity-incident"
     }
-   ]
+   ],
+   "facts": {
+    "other": "child and family service records",
+    "data": [
+     "id",
+     "health",
+     "bank",
+     "work"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-08-26",
@@ -1981,7 +2582,16 @@
      "name": "Kaseya",
      "url": "https://www.kaseya.com/blog/the-week-in-breach-news-09-02-26/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "About 75,000 customers",
+    "data": [
+     "contact",
+     "account",
+     "password"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-08-25",
@@ -1996,7 +2606,14 @@
      "name": "Notice",
      "url": "https://www.thechildrensfoundation.ca/post/cybersecurity-incident-notification"
     }
-   ]
+   ],
+   "facts": {
+    "other": "child and family files",
+    "data": [
+     "contact"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2026-08-24",
@@ -2011,7 +2628,14 @@
      "name": "CCQ",
      "url": "https://www.ccq.org/fr-CA/Incident/Incident-de-cybersecurite-aout-2026"
     }
-   ]
+   ],
+   "facts": {
+    "people": "About 685,000 people being notified",
+    "data": [
+     "sin",
+     "unspecified"
+    ]
+   }
   },
   {
    "date": "2026-08-20",
@@ -2030,7 +2654,13 @@
      "name": "CP24",
      "url": "https://www.cp24.com/local/toronto/2026/08/20/sickkids-responding-to-cybersecurity-incident-which-compromised-personal-information-of-current-former-employees/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-08-10",
@@ -2049,7 +2679,10 @@
      "name": "CTV News",
      "url": "https://www.ctvnews.ca/winnipeg/article/manitobas-largest-hospital-still-working-to-recover-from-ransomware-attack/"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2026-08-10",
@@ -2064,7 +2697,8 @@
      "name": "Delta Optimist",
      "url": "https://www.delta-optimist.com/local-news/delta-school-district-reports-website-cyber-attack-12721085"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2026-08-06",
@@ -2079,7 +2713,8 @@
      "name": "AM800 CKLW",
      "url": "https://www.am800cklw.com/news/cyberattack-hits-the-windsor-essex-childrens-aid-society/"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2026-07-30",
@@ -2094,7 +2729,8 @@
      "name": "Fortune",
      "url": "https://fortune.com/2026/08/03/bitcoin-owners-116-million-hack-coldcard-coinkite-exploit/"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2026-07-23",
@@ -2113,7 +2749,10 @@
      "name": "CBC News (via Yahoo)",
      "url": "https://ca.news.yahoo.com/timeline-major-canadian-cyberattacks-2026-090000085.html"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-07-23",
@@ -2128,7 +2767,10 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/11998250/data-breach-montreal-borough-anjou/"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-07-22",
@@ -2143,7 +2785,10 @@
      "name": "CityNews",
      "url": "https://toronto.citynews.ca/2026/07/24/yves-francois-blanchet-has-regained-control-of-his-x-account-which-had-been-hacked/"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "hijack"
+   }
   },
   {
    "date": "2026-07-15",
@@ -2158,7 +2803,18 @@
      "name": "Neopharm Labs notice (Mass.gov)",
      "url": "https://www.mass.gov/doc/2026-1673-neopharm-labs-inc/download"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "sin",
+     "bank",
+     "health",
+     "id",
+     "work"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2026-07-09",
@@ -2173,7 +2829,13 @@
      "name": "InQuinte",
      "url": "https://www.inquinte.ca/2026/12/loyalist-college-provides-update-on-cyber-attack-over-summer/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2026-07-07",
@@ -2188,7 +2850,14 @@
      "name": "City of Belleville",
      "url": "https://www.belleville.ca/news/posts/city-of-belleville-issues-statement-regarding-privacy-matter/"
     }
-   ]
+   ],
+   "facts": {
+    "other": "property details",
+    "data": [
+     "contact"
+    ],
+    "attack": "exposed"
+   }
   },
   {
    "date": "2026-07-07",
@@ -2203,7 +2872,10 @@
      "name": "Winnipeg Free Press",
      "url": "https://www.winnipegfreepress.com/breakingnews/2026/07/09/city-of-winkler-hit-by-cyberattack"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-06-23",
@@ -2222,7 +2894,21 @@
      "name": "CBC",
      "url": "https://www.cbc.ca/news/canada/sudbury/air-creebec-airline-cyber-attack-hacking-dark-web-personal-information-breach-security-9.7438193"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "health",
+     "bank",
+     "card",
+     "password",
+     "id",
+     "work"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-06-20",
@@ -2237,7 +2923,14 @@
      "name": "London Hydro",
      "url": "https://www.londonhydro.com/data"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "account"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-06-17",
@@ -2256,7 +2949,16 @@
      "name": "BleepingComputer",
      "url": "https://bleepingcomputer.com/news/security/mount-royal-university-confirms-breach-as-hackers-claim-attack"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "school",
+     "bank",
+     "work"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2026-06-12",
@@ -2271,7 +2973,10 @@
      "name": "Klue",
      "url": "https://klue.com/blog/an-update-on-recent-klue-security-incident"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "login"
+   }
   },
   {
    "date": "2026-06-11",
@@ -2286,7 +2991,14 @@
      "name": "Global News timeline",
      "url": "https://globalnews.ca/news/12191602/canada-cyber-attacks-security-2026/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "dob",
+     "health"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-06-08",
@@ -2301,7 +3013,16 @@
      "name": "CityNews (SeekYourSounds)",
      "url": "https://www.seekyoursounds.com/news/toronto/toronto-x-copper-june-data-breach"
     }
-   ]
+   ],
+   "facts": {
+    "other": "legal case details",
+    "data": [
+     "contact",
+     "dob",
+     "id"
+    ],
+    "attack": "login"
+   }
   },
   {
    "date": "2026-06-01",
@@ -2316,7 +3037,13 @@
      "name": "City of Thorold",
      "url": "https://www.thorold.ca/news/news/update-on-the-cybersecurity-incident/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-06-01",
@@ -2331,7 +3058,10 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/11908099/lindsay-jail-cyber-issues/"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-05-20",
@@ -2350,7 +3080,13 @@
      "name": "CTV News",
      "url": "https://www.ctvnews.ca/saskatoon/article/think-before-you-click-the-link-kinsmen-warns-hackers-nabbed-donor-data/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-05-07",
@@ -2369,7 +3105,15 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/11840444/canadian-universities-data-leak/"
     }
-   ]
+   ],
+   "facts": {
+    "other": "messages",
+    "data": [
+     "contact",
+     "school"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-04-30",
@@ -2388,13 +3132,17 @@
      "name": "CTV News / The Canadian Press",
      "url": "https://www.ctvnews.ca/edmonton/alberta-legislature/article/alberta-elections-officials-say-more-than-550-people-accessed-renegade-voter-database/"
     }
-   ]
+   ],
+   "facts": {
+    "other": "voter list details",
+    "attack": "exposed"
+   }
   },
   {
    "date": "2026-04-30",
    "org": "Somerset West CHC",
    "title": "Ottawa community health centre servers encrypted, health data stolen",
-   "summary": "",
+   "summary": "Found April 30. Names, contact details, health card numbers, diagnoses and test results may be involved; the centre has seen no sign of fraud.",
    "sector": "Health",
    "province": "ON",
    "status": "confirmed",
@@ -2403,7 +3151,17 @@
      "name": "Somerset West CHC",
      "url": "https://www.swchc.on.ca/cyber-incident"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob",
+     "id",
+     "health",
+     "work"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2026-04-28",
@@ -2418,7 +3176,8 @@
      "name": "Comparitech",
      "url": "https://www.comparitech.com/news/stelia-aerospace-confirms-cyber-attack-on-north-american-systems-2-07-million-ransom-issued/"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2026-04-28",
@@ -2433,7 +3192,8 @@
      "name": "Winnipeg Free Press",
      "url": "https://www.winnipegfreepress.com/breakingnews/2026/04/28/rm-of-gimli-hit-by-cyber-attack"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2026-04-22",
@@ -2448,7 +3208,15 @@
      "name": "Global News timeline",
      "url": "https://globalnews.ca/news/12191602/canada-cyber-attacks-security-2026/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Nearly 6 million people worldwide, according to media reports",
+    "data": [
+     "contact",
+     "id"
+    ],
+    "attack": "login"
+   }
   },
   {
    "date": "2026-04-20",
@@ -2467,7 +3235,14 @@
      "name": "CTV News",
      "url": "https://www.ctvnews.ca/canada/article/cybersecurity-incident-at-canada-life-reportedly-impacts-thousands/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Up to about 70,000 people, according to media reports",
+    "data": [
+     "unspecified"
+    ],
+    "attack": "login"
+   }
   },
   {
    "date": "2026-04-17",
@@ -2482,7 +3257,13 @@
      "name": "Massachusetts breach report 2026 (entry 2026-598)",
      "url": "https://www.mass.gov/doc/data-breach-report-2026/download"
     }
-   ]
+   ],
+   "facts": {
+    "people": "13 people in Massachusetts; no total given",
+    "data": [
+     "sin"
+    ]
+   }
   },
   {
    "date": "2026-04-01",
@@ -2497,7 +3278,14 @@
      "name": "CanadaBreaches",
      "url": "https://canadabreaches.ca/breach/duc-2026"
     }
-   ]
+   ],
+   "facts": {
+    "people": "About 360,000 ID files",
+    "data": [
+     "id"
+    ],
+    "attack": "exposed"
+   }
   },
   {
    "date": "2026-03-27",
@@ -2516,7 +3304,14 @@
      "name": "iPhone in Canada",
      "url": "https://www.iphoneincanada.ca/2026/03/28/rogers-and-fido-confirm-data-breach-affecting-customer-information/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "account"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-03-25",
@@ -2531,7 +3326,14 @@
      "name": "C-Track notice",
      "url": "https://www.ctracknotification.ca/en"
     }
-   ]
+   ],
+   "facts": {
+    "other": "court records",
+    "data": [
+     "contact"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-03-19",
@@ -2546,7 +3348,15 @@
      "name": "Comparitech",
      "url": "https://www.comparitech.com/news/cybercriminals-say-they-hacked-carepoint-health-stole-data"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob",
+     "health"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-03-17",
@@ -2561,7 +3371,13 @@
      "name": "SEC filing",
      "url": "https://www.sec.gov/Archives/edgar/data/1370416/000117184326001985/exh_991.htm"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "work"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-03-12",
@@ -2580,7 +3396,10 @@
      "name": "The Register",
      "url": "https://www.theregister.com/2026/03/15/telus_breach_starbucks_attack/"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-03-10",
@@ -2599,13 +3418,23 @@
      "name": "OPC",
      "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2026/2026-loblaw-cl/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "About 2 million people",
+    "data": [
+     "contact",
+     "dob",
+     "account",
+     "card"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-03-09",
    "org": "Middlesex-London Health Unit",
    "title": "Middlesex-London Health Unit restoring systems after cyber incident",
-   "summary": "",
+   "summary": "The health unit was restoring its systems a week after the incident; it had not said whether data was involved.",
    "sector": "Health",
    "province": "ON",
    "status": "confirmed",
@@ -2614,7 +3443,8 @@
      "name": "CTV News",
      "url": "https://www.ctvnews.ca/london/article/mlhu-systems-recovering-after-cyber-incident/"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2026-03-01",
@@ -2629,7 +3459,16 @@
      "name": "Halifax Water",
      "url": "https://www.halifaxwater.ca/alert/halifax-water-provides-update-customer-connect-portal-privacy-incident"
     }
-   ]
+   ],
+   "facts": {
+    "people": "16 customer accounts",
+    "data": [
+     "contact",
+     "account",
+     "password"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-02-25",
@@ -2644,7 +3483,15 @@
      "name": "Global News timeline",
      "url": "https://globalnews.ca/news/12191602/canada-cyber-attacks-security-2026/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "A small number of customers",
+    "data": [
+     "contact",
+     "dob"
+    ],
+    "attack": "exposed"
+   }
   },
   {
    "date": "2026-02-20",
@@ -2659,7 +3506,11 @@
      "name": "CanadaBreaches",
      "url": "https://canadabreaches.ca/breach/cargurus-2026"
     }
-   ]
+   ],
+   "facts": {
+    "people": "12.4 million records worldwide",
+    "attack": "login"
+   }
   },
   {
    "date": "2026-02-16",
@@ -2678,7 +3529,8 @@
      "name": "Le Nord-Côtier",
      "url": "https://lenord-cotier.com/2026/05/13/cyberattaque-au-centre-de-services-scolaire-du-fer-le-manque-dinformations-cree-un-climat-dincertitude/"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2026-02-15",
@@ -2693,7 +3545,10 @@
      "name": "TVA Nouvelles",
      "url": "https://www.tvanouvelles.ca/2026/02/15/une-station-radio-de-portneuf-perd-lensemble-de-ses-fichiers-audio-en-raison-dune-cyberattaque"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2026-02-15",
@@ -2708,7 +3563,11 @@
      "name": "CanadaBreaches",
      "url": "https://canadabreaches.ca/breach/canada-goose-2026"
     }
-   ]
+   ],
+   "facts": {
+    "people": "About 582,000 customer records",
+    "attack": "supplier"
+   }
   },
   {
    "date": "2026-02-06",
@@ -2723,7 +3582,14 @@
      "name": "Government of New Brunswick",
      "url": "https://www.gnb.ca/fr/nouvelles/n-b.2026.02.une-erreur-de-courrier-touche-des-renseignements-sur-lassurance-maladie.html"
     }
-   ]
+   ],
+   "facts": {
+    "people": "About 365 households",
+    "data": [
+     "health"
+    ],
+    "attack": "exposed"
+   }
   },
   {
    "date": "2026-02-06",
@@ -2742,7 +3608,8 @@
      "name": "CTV News",
      "url": "https://www.ctvnews.ca/kitchener/article/wrhn-patients-warned-of-security-breach-involving-personal-health-information"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2026-01-29",
@@ -2757,7 +3624,12 @@
      "name": "The Public Record",
      "url": "https://thepublicrecord.ca/2026/05/city-says-latest-privacy-breach-was-limited-measures-taken-to-prevent-a-repeat/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "33 applicants",
+    "other": "committee applications",
+    "attack": "exposed"
+   }
   },
   {
    "date": "2026-01-29",
@@ -2776,7 +3648,16 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/11650844/lakelands-public-health-cyberattack/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "About 60,000 people",
+    "data": [
+     "contact",
+     "dob",
+     "health"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2026-01-26",
@@ -2791,7 +3672,18 @@
      "name": "Sleeman Breweries",
      "url": "https://www.sleemanbreweries.ca/news-and-events/notice-of-january-cybersecurity-incident"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "dob",
+     "sin",
+     "health",
+     "bank",
+     "id",
+     "work"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2026-01-26",
@@ -2810,7 +3702,8 @@
      "name": "Comparitech",
      "url": "https://www.comparitech.com/news/ransomware-gang-claims-recent-cyber-attack-on-canadian-retailer"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2026-01-22",
@@ -2829,7 +3722,15 @@
      "name": "TechRadar",
      "url": "https://www.techradar.com/pro/security/canada-computers-and-electronics-reveals-data-breach-customer-data-exposed-heres-what-we-know"
     }
-   ]
+   ],
+   "facts": {
+    "people": "About 1,300 customers, according to media reports",
+    "data": [
+     "card",
+     "unspecified"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-01-20",
@@ -2844,7 +3745,8 @@
      "name": "CBC",
      "url": "https://www.cbc.ca/news/canada/ottawa/unigym-gatineau-possible-data-breach-9.6950792"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2026-01-14",
@@ -2879,7 +3781,15 @@
      "name": "CanadaBreaches",
      "url": "https://canadabreaches.ca/breach/freedom-mobile-2026"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob",
+     "account"
+    ],
+    "attack": "login"
+   }
   },
   {
    "date": "2025-12-25",

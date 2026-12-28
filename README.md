@@ -13,6 +13,7 @@ Live site: **https://canadiancyberincidents.com**
 - **Map**: a heat map of Canada, with figures for every province and territory.
 - **Stats**: totals and charts by year, sector, province and ransomware group.
 - **Leak groups**: a list of every group at `/groups/`, and a page for each one (such as `/groups/qilin/`) with its claims, dates, sectors and the reported incidents that name it. Groups we have researched also have a written profile: possible state ties, motives, targets, methods, history and open questions, with numbered sources. Group names across the site link to these pages.
+- **If your data was exposed**: steps for each type of information, from official Canadian sources, with the incidents where it was involved (`/exposed/`).
 - **Follow and download**: RSS feeds for everything, confirmed incidents, claims, each province and each sector (`/feeds/`), and spreadsheet files (`/data/`).
 - **Submit a tip**: a form that opens the visitor's email app with a pre-filled tip.
 - **Corrections**: the corrections policy, a form that opens a pre-filled email, and the public responses to claims found so far.
@@ -49,7 +50,7 @@ The site is static files, with no build step on the host and no server code:
 | `tools/template.html` | Layout and icons shared by every page. |
 | `assets/views.js` | Turns the data into the HTML of each page and list. Used by the build script, and by the browser when someone filters or searches. |
 | `assets/app.js` | What runs in the browser: filters, search, the tip form, the map switch and the light/dark button. |
-| `index.html`, `years/`, `year/`, `month/`, `province/`, `sectors/`, `sector/`, `incident/`, `stats/`, `submit/`, `corrections/`, `faq/`, `privacy/`, `data/`, `feeds/` | Generated: the pages. Don't edit by hand. |
+| `index.html`, `years/`, `year/`, `month/`, `province/`, `sectors/`, `sector/`, `incident/`, `stats/`, `submit/`, `corrections/`, `faq/`, `privacy/`, `data/`, `feeds/`, `exposed/` | Generated: the pages. Don't edit by hand. |
 | `feed.xml`, `feeds/*.xml`, `data/*.csv` | Generated: RSS feeds and spreadsheet files. Don't edit by hand. |
 | `tools/exports.mjs` | Writes the feeds, the spreadsheets and the pages about them. |
 | `updated.json` | Generated: the "Last updated" text, so that not every page changes with every entry. |
@@ -120,6 +121,16 @@ Every incident has a page, at an address made from its organization and date. Tw
 - `related`, on a leak-site claim: a claim against the same organization that may be about this incident.
 
 If you correct the date or name of an incident, its address changes. To keep the old one, add `"id"` with the last part of the old address, such as `"id": "pointclickcare-2026-12-25"`, and correct the entries that point to it. Pages with only a headline are marked `noindex` and left out of `sitemap.xml`.
+
+### Facts about an incident
+
+`facts` on a main incident entry (not on updates) fills in the key facts on its page and puts it on the right pages under `/exposed/`:
+
+```json
+"facts": {"people": "About 60,000 people", "data": ["contact", "dob", "health"], "other": "donation history", "attack": "ransomware"}
+```
+
+Every part is optional. Leave out what the sources don't say: the page then shows "Not reported". An entry without `facts` has not been reviewed yet. The codes for `data` and `attack` are listed in `assets/views.js`. Use `["none"]` only when the organization says no personal data was taken, and `unspecified` when it says only "personal information". What a criminal group claims to hold does not count.
 
 ### Responses to claims
 

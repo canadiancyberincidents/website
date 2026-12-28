@@ -1,5 +1,5 @@
 /* Writes every page of the site from incidents.json and tools/template.html: index.html, years/, year/, month/, province/, sectors/, sector/, incident/, stats/,
-   submit/, corrections/, faq/, privacy/, data/, feeds/, groups/ and map/, plus feed.xml, updated.json, sitemap.xml, 404.html and the inline script's hash in _headers.
+   submit/, corrections/, faq/, privacy/, data/, feeds/, exposed/, groups/ and map/, plus feed.xml, updated.json, sitemap.xml, 404.html and the inline script's hash in _headers.
    Run after changing incidents.json, the template, assets/views.js or a profile:   node tools/build-groups.mjs
    Check that everything is up to date without writing:                             node tools/build-groups.mjs --check */
 import {readFileSync,writeFileSync,mkdirSync,readdirSync,existsSync,rmSync} from 'node:fs';
@@ -8,6 +8,7 @@ import {join,dirname} from 'node:path';
 import {createHash} from 'node:crypto';
 import {profileHTML} from './profile.mjs';
 import {mapHTML} from './map.mjs';
+import {exposedPages} from './exposed.mjs';
 import {feeds,feedsPage,csvFiles,dataPage} from './exports.mjs';
 
 const root=join(dirname(fileURLToPath(import.meta.url)),'..'),check=process.argv.includes('--check');
@@ -82,6 +83,8 @@ for(const p of views.pages()){
   files.set(p.path.slice(1)+'index.html',page({...p,attrs:p.page?`data-page="${p.page}"`:''}));
   if(!p.thin)urls.push([p.path,p.fresh?added:p.lastmod]);
 }
+/* What to do if your data was exposed, and the incidents by type of data. */
+for(const p of exposedPages(data,views)){files.set(p.path.slice(1)+'index.html',page(p));urls.push([p.path,p.lastmod])}
 /* RSS feeds and spreadsheets, with the pages that explain them. */
 const rss=feeds(data,views,SITE);
 for(const f of rss){if(files.has(f.file))throw Error(`Two feeds would share ${f.file}`);files.set(f.file,f.text)}
@@ -128,11 +131,13 @@ const bad=views.badLinks();
 if(bad.length)throw Error(`incidents.json: "same_as" and "related" must be the date and organization of exactly one incident that has its own page. Check: ${bad.join('; ')}`);
 const replies=views.badReplies();
 if(replies.length)throw Error(`incidents.json: a "response" needs a status (disputed, false, investigating or confirmed), a note and an https source. Check: ${replies.join('; ')}`);
+const facts=views.badFacts();
+if(facts.length)throw Error(`incidents.json: "facts" has a data or attack code that views.js does not list, or "none" beside other data. Check: ${facts.join('; ')}`);
 const unlisted=views.newSectors();
 if(unlisted.length)console.warn(`Note: no sector page lists ${unlisted.map(l=>`"${l}"`).join(', ')}, so those entries are under "Other sectors". Add the label to SECTORS in assets/views.js.`);
 const changed=[...files].filter(([f,h])=>!existsSync(join(root,f))||readFileSync(join(root,f),'utf8')!==h).map(([f])=>f);
 /* Folders of pages that no longer exist, such as a renamed group. */
-const stale=['groups','year','month','province','sector','incident'].flatMap(d=>existsSync(join(root,d))?readdirSync(join(root,d),{withFileTypes:true}).filter(e=>e.isDirectory()&&!files.has(`${d}/${e.name}/index.html`)).map(e=>`${d}/${e.name}`):[]);
+const stale=['groups','year','month','province','sector','incident','exposed'].flatMap(d=>existsSync(join(root,d))?readdirSync(join(root,d),{withFileTypes:true}).filter(e=>e.isDirectory()&&!files.has(`${d}/${e.name}/index.html`)).map(e=>`${d}/${e.name}`):[]);
 if(check){
   if(changed.length||stale.length){console.error(`Out of date: ${[...changed,...stale].join(', ')}\nRun: node tools/build-groups.mjs`);process.exit(1)}
   console.log(`All ${files.size} generated files are up to date (${groups.size} leak groups, ${urls.length} addresses in sitemap.xml).`);
