@@ -5,7 +5,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 /* Filters and search. The code and the full data are only downloaded when someone goes to use them. */
 const scope=JSON.parse($('view').dataset.scope||'null');
 if(scope){
-  const st={filter:'all',q:'',shown:3};
+  const st={filter:'all',q:'',more:0};
   let views,timer,turn=0;
   const load=()=>views??=Promise.all([import('./views.js'),fetch('/incidents.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()})]).then(([v,d])=>{v.init(d);return v}).catch(e=>{views=null;throw e});
   const warm=()=>load().catch(()=>{});
@@ -17,12 +17,12 @@ if(scope){
     clearTimeout(timer);timer=setTimeout(()=>{$('count').textContent=r.text},400);
   };
   const chips=document.querySelectorAll('[data-f]');
-  chips.forEach(b=>{b.addEventListener('pointerenter',warm,{once:true});b.addEventListener('click',()=>{st.filter=b.dataset.f;st.shown=3;chips.forEach(x=>x.setAttribute('aria-pressed',x===b));draw()})});
+  chips.forEach(b=>{b.addEventListener('pointerenter',warm,{once:true});b.addEventListener('click',()=>{st.filter=b.dataset.f;st.more=0;chips.forEach(x=>x.setAttribute('aria-pressed',x===b));draw()})});
   $('q').addEventListener('focus',warm,{once:true});
-  $('q').addEventListener('input',e=>{st.q=e.target.value.trim().toLowerCase();st.shown=3;draw()});
+  $('q').addEventListener('input',e=>{st.q=e.target.value.trim().toLowerCase();st.more=0;draw()});
   $('list').addEventListener('click',async e=>{
-    if(!e.target.closest('#more'))return;
-    const at=st.shown;st.shown+=3;await draw();$('list').querySelectorAll('h2 a')[at]?.focus();
+    if(!e.target.closest('#more')||e.ctrlKey||e.metaKey||e.shiftKey)return;
+    e.preventDefault();const at=$('list').querySelectorAll('h2').length;st.more++;await draw();$('list').querySelectorAll('h2 a')[at]?.focus();
   });
   /* The browser can put typed text back when someone returns to the page. */
   addEventListener('pageshow',()=>{if($('q').value){st.q=$('q').value.trim().toLowerCase();draw()}});

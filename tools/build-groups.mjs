@@ -1,5 +1,5 @@
 /* Writes every page of the site from incidents.json and tools/template.html: index.html, years/, year/, month/, province/, sectors/, sector/, incident/, stats/,
-   submit/, corrections/, faq/, privacy/, groups/ and map/, plus updated.json, sitemap.xml, 404.html and the inline script's hash in _headers.
+   submit/, corrections/, faq/, privacy/, data/, feeds/, groups/ and map/, plus feed.xml, updated.json, sitemap.xml, 404.html and the inline script's hash in _headers.
    Run after changing incidents.json, the template, assets/views.js or a profile:   node tools/build-groups.mjs
    Check that everything is up to date without writing:                             node tools/build-groups.mjs --check */
 import {readFileSync,writeFileSync,mkdirSync,readdirSync,existsSync,rmSync} from 'node:fs';
@@ -8,6 +8,7 @@ import {join,dirname} from 'node:path';
 import {createHash} from 'node:crypto';
 import {profileHTML} from './profile.mjs';
 import {mapHTML} from './map.mjs';
+import {feeds,feedsPage,csvFiles,dataPage} from './exports.mjs';
 
 const root=join(dirname(fileURLToPath(import.meta.url)),'..'),check=process.argv.includes('--check');
 const SITE='https://canadiancyberincidents.com';
@@ -36,11 +37,11 @@ const homeData=desc=>{
       description:desc+' Leak-site claims are listed separately from confirmed or reported incidents and are not confirmed breaches.',
       temporalCoverage:'2020-01-01/..',spatialCoverage:{'@type':'Place',name:'Canada'},dateModified:data.last_added||data.updated,
       keywords:['cyberattack','data breach','ransomware','Canada'],
-      distribution:{'@type':'DataDownload',encodingFormat:'application/json',contentUrl:SITE+'/incidents.json'}}]});
+      distribution:[['application/json','/incidents.json'],['text/csv','/data/incidents.csv'],['text/csv','/data/claims.csv']].map(([encodingFormat,u])=>({'@type':'DataDownload',encodingFormat,contentUrl:SITE+u}))}]});
 };
 
 /* title and desc are left out for the home page, which keeps the template's own. */
-function page({attrs='',title,desc,path,crumbs,html,nav,scope,thin}){
+function page({attrs='',title,desc,path,crumbs,html,nav,scope,thin,feed}){
   let h=base;
   const set=(re,to)=>{if((h.match(new RegExp(re,'g'))||[]).length!==1)throw Error(`template.html: expected exactly one ${re}`);h=h.replace(re,()=>to)};
   const url=SITE+path,long=title+' | '+HOME,full=title&&esc(long.length>60?title:long);
@@ -49,6 +50,7 @@ function page({attrs='',title,desc,path,crumbs,html,nav,scope,thin}){
   if(scope)set(/id="view"/,`id="view" data-scope="${esc(JSON.stringify(scope))}"`);
   if(html!==undefined)set(PLACEHOLDER,html);
   if(thin)set(/<link rel="canonical"/,'<meta name="robots" content="noindex">\n<link rel="canonical"');
+  if(feed)set(/<link rel="alternate" type="application\/rss\+xml"/,`<link rel="alternate" type="application/rss+xml" title="${esc(crumbs.at(-1)[0])}" href="/feeds/${feed}.xml">\n<link rel="alternate" type="application/rss+xml"`);
   if(path==='/'&&!title){
     set(/ data-live="1">[^<]*</,`>${updatedText}<`);
     set(/<\/head>/,homeData(h.match(/<meta name="description" content="([^"]*)"/)[1])+'</head>');
@@ -80,6 +82,13 @@ for(const p of views.pages()){
   files.set(p.path.slice(1)+'index.html',page({...p,attrs:p.page?`data-page="${p.page}"`:''}));
   if(!p.thin)urls.push([p.path,p.fresh?added:p.lastmod]);
 }
+/* RSS feeds and spreadsheets, with the pages that explain them. */
+const rss=feeds(data,views,SITE);
+for(const f of rss){if(files.has(f.file))throw Error(`Two feeds would share ${f.file}`);files.set(f.file,f.text)}
+for(const [f,t] of Object.entries(csvFiles(data,views,SITE)))files.set(f,t);
+files.set('feeds/index.html',page({title:'RSS feeds of Canadian cyber incidents',path:'/feeds/',desc:'Follow Canadian cyberattacks and data breaches by RSS: everything, confirmed incidents only, or one province or sector.',crumbs:[['RSS feeds','/feeds/']],html:feedsPage(rss)}));
+files.set('data/index.html',page({title:'Download Canadian cyber incident data',path:'/data/',desc:'Canadian cyberattacks, data breaches and ransomware claims since 2020 as spreadsheet and JSON files, with a description of every column.',crumbs:[['Data','/data/']],html:dataPage(data,views,SITE)}));
+urls.push(['/feeds/',''],['/data/',added]);
 files.set('updated.json',JSON.stringify({text:updatedText})+'\n');
 const figures=existsSync(join(root,'profiles','figures.json'))?JSON.parse(readFileSync(join(root,'profiles','figures.json'),'utf8')):{groups:{}};
 const withProfile=(h,s,g)=>{
