@@ -117,6 +117,7 @@ function river(){
   V.innerHTML=`<h1 class="h1">Canadian cyber incidents</h1><p class="sub">Every reported cyberattack, breach and ransomware claim hitting Canadian organizations since 2020, newest first. Each item links to its source.</p>
   ${split(`${figs([fig(nc.toLocaleString(),'confirmed or reported',true),fig(nk.toLocaleString(),'leak-site claims'),fig(`<span class="text-xl sm:text-2xl">${esc(stamp(D).day)}</span>`,'last updated'+(stamp(D).time?' at '+esc(stamp(D).time):''))],true)}
   ${colsHTML(last,cnt,last.map(k=>k.endsWith('-01')?`<span class="sm:max-xl:hidden">J</span><span class="max-sm:hidden xl:hidden">${k.slice(0,4)}</span>`:MON[+k.slice(5)-1][0]),last.map(k=>'month-'+k),{names:last.map(mname),caption:'Items by month',months:true})}
+  <p class="mt-4"><a class="btn w-full" href="/map/">${ic('MapIcon')}See the map by province</a></p>
   <nav class="mt-4 hidden xl:block" aria-label="Jump to a year"><ul role="list" class="flex flex-wrap gap-2">${years().reverse().map(y=>`<li><a class="btn !px-3.5" href="/#year-${y}">${y}</a></li>`).join('')}</ul></nav>`,toolbar())}`;
   const draw=()=>{
     const l=ALL.filter(pass),g=byMonth(l),ks=Object.keys(g).sort().reverse();
@@ -157,6 +158,38 @@ function monthView(k){
   const draw=()=>{const l=list.filter(pass);$('list').innerHTML=l.length?daysHTML(l,2):`<p class="empty">${list.length?'Nothing matches.':'Nothing recorded for this month.'}</p>`;count(l.length,list.length)};
   wireBar(draw);draw();
 }
+/* One province or territory. Claims have no province, so there is no filter for them. */
+function provinceView(p){
+  const list=ALL.filter(i=>i.province===p&&!isCl(i)),ys=years();
+  if(filter==='claim')filter='all';
+  V.innerHTML=`<nav class="mt-5" aria-label="Map"><a class="btn" href="/map/#${p}">${ic('ArrowLeftIcon','!size-4')}Map</a></nav>
+  <h1 class="h1">Cyber incidents in ${p==='NT'?'the ':''}${esc(PROV[p])}</h1><p class="sub">Confirmed and reported incidents since ${ys[0]}, newest first. Leak-site claims are not included, because they have no province.</p>${split(figs([fig(list.length.toLocaleString(),'confirmed or reported',true),fig(list.filter(i=>i.date.startsWith(D.updated.slice(0,4))).length,'in '+D.updated.slice(0,4))],true)+hyears(list,ys),toolbar())}`;
+  V.querySelector('[data-f=claim]').remove();
+  const draw=()=>{const l=list.filter(pass),g=byMonth(l),ks=Object.keys(g).sort().reverse();
+    $('list').innerHTML=ks.length?ks.map(k=>`${mhead(k,mname(k))}${daysHTML(g[k])}`).join(''):'<p class="empty">Nothing matches.</p>';count(l.length,list.length)};
+  wireBar(draw);draw();
+}
+const hyears=(list,ys)=>`<section class="card p-4"><h2 class="mb-3 text-[15px] font-bold">Incidents by year</h2>${yearBars(list,ys)}</section>`;
+function yearBars(list,ys){
+  const n=ys.map(y=>list.filter(i=>i.date.startsWith(y)).length),max=Math.max(1,...n);
+  return '<ul role="list">'+ys.map((y,k)=>`<li class="mb-2 grid grid-cols-[3em_minmax(0,1fr)_2.5em] items-center gap-2.5 text-[15px] leading-tight"><span>${y}</span><span aria-hidden="true" class="flex h-3.5 overflow-hidden rounded-sm bg-slate-100 dark:bg-slate-800"><i class="block h-full ${SOLID}" style="width:${n[k]/max*100}%"></i></span><span class="text-right font-bold">${n[k]}</span></li>`).join('')+'</ul>';
+}
+/* Map page: its content is already in the HTML (tools/map.mjs). This adds the label that follows the pointer. */
+function mapTip(){
+  const map=$('map'),tip=$('tip');if(!map||!tip)return;
+  const box=map.parentElement,hide=()=>{tip.hidden=true};
+  const show=(a,x,y)=>{
+    const [n,c,yr]=a.dataset.tip.split('|');tip.replaceChildren();
+    [[n,'font-bold'],[c,''],[yr,'']].forEach(([t,k])=>{const d=document.createElement('div');d.textContent=t;d.className=k;tip.append(d)});
+    tip.hidden=false;const r=box.getBoundingClientRect();
+    tip.style.left=Math.max(4,Math.min(x-r.left+14,r.width-tip.offsetWidth-4))+'px';
+    tip.style.top=Math.max(4,y-r.top-tip.offsetHeight-12)+'px';
+  };
+  map.addEventListener('pointermove',e=>{const a=e.target.closest('a');a&&e.pointerType!=='touch'?show(a,e.clientX,e.clientY):hide()});
+  map.addEventListener('pointerleave',hide);
+  map.addEventListener('focusin',e=>{const a=e.target.closest('a');if(a?.matches(':focus-visible')){const r=a.getBoundingClientRect();show(a,r.left+r.width/2,r.top+r.height/2)}});
+  map.addEventListener('focusout',hide);
+}
 /* Stats */
 function hbars(t,label,limit=12,link){
   const rows=Object.entries(t).sort((a,b)=>(b[1].c+b[1].k)-(a[1].c+a[1].k)).slice(0,limit);
@@ -179,7 +212,7 @@ function statsView(){
   <p class="sub">Totals across ${ys[0]}–${thisY}. Confirmed incidents and leak-site claims are counted separately; a claim and a confirmed incident about the same organization are both counted.</p>
   ${figs([fig(conf.length.toLocaleString(),'confirmed or reported incidents',true),fig(cl.length.toLocaleString(),'leak-site claims'),fig(ty[thisY]?.c||0,`confirmed in ${thisY}${chg!==null?` (${chg>=0?'+':''}${chg}% vs ${prevY})`:''}`),busy?fig(MON[+busy[0].slice(5)-1]+' '+busy[0].slice(0,4),`busiest month (${busy[1].c+busy[1].k} items)`):'',topG?fig(groupLink(slug(topG[0]),topG[0],'underline decoration-current/40 hover:decoration-current'),`most active group (${topG[1].k} claims)`):''])}
   ${colsHTML(ys,ty,ys,ys.map(y=>'year-'+y),{caption:'Items by year'})}
-  <div class="mt-4 grid gap-4 md:grid-cols-2 3xl:grid-cols-4">${box('Confirmed incidents by sector',hbars(sector,k=>k))}${box('Confirmed incidents by province',hbars(prov,k=>PROV[k]||k,13))}${box('Leak-site claims by group',hbars(grp,k=>k,15,k=>groupLink(slug(k),k))+`<p class="mt-4"><a class="lnk" href="/groups/">All ${Object.keys(GROUPS).length} groups</a></p>`)}${box('Leak-site claims by sector',hbars(csec,k=>k))}</div>
+  <div class="mt-4 grid gap-4 md:grid-cols-2 3xl:grid-cols-4">${box('Confirmed incidents by sector',hbars(sector,k=>k))}${box('Confirmed incidents by province',hbars(prov,k=>PROV[k]||k,13,k=>`<a class="lnk" href="/#province-${k}">${esc(PROV[k]||k)}</a>`)+'<p class="mt-4"><a class="lnk" href="/map/">See the map</a></p>')}${box('Leak-site claims by group',hbars(grp,k=>k,15,k=>groupLink(slug(k),k))+`<p class="mt-4"><a class="lnk" href="/groups/">All ${Object.keys(GROUPS).length} groups</a></p>`)}${box('Leak-site claims by sector',hbars(csec,k=>k))}</div>
   <p class="mt-4 text-sm text-slate-600 dark:text-slate-400">Sector and province are as reported; incidents at national or foreign organizations have no province.</p>`;
 }
 /* FAQ */
@@ -285,11 +318,11 @@ const STATIC={faq:faqView,privacy:privacyView};
 let first=true;
 function route(){
   current='';
-  if(PAGE==='404')return; // its text is already in the page
+  if(PAGE==='404'||PAGE==='map')return; // its text is already in the page
   if(PAGE){if(!D)return;PAGE==='group'?groupView(GROUP):groupsView();return shownView()}
   const h=location.hash.slice(1)||'river';
-  ['river','years','stats','submit'].forEach(n=>$('n-'+n).removeAttribute('aria-current'));
-  const nav=h.startsWith('year')?'years':h.startsWith('month')?'years':h;
+  ['river','years','map','stats','submit'].forEach(n=>$('n-'+n).removeAttribute('aria-current'));
+  const nav=h.startsWith('year')?'years':h.startsWith('month')?'years':h.startsWith('province')?'map':h;
   $('n-'+nav)?.setAttribute('aria-current','page');
   shown=3;
   if(STATIC[h])STATIC[h]();
@@ -297,6 +330,7 @@ function route(){
   else if(h==='years')yearsView();
   else if(/^year-\d{4}$/.test(h))yearView(h.slice(5));
   else if(/^month-\d{4}-\d{2}$/.test(h))monthView(h.slice(6));
+  else if(/^province-[A-Z]{2}$/.test(h)&&PROV[h.slice(9)])provinceView(h.slice(9));
   else if(h==='stats')statsView();
   else if(h==='submit')submitView();
   else river();
@@ -316,6 +350,7 @@ $('top').addEventListener('click',()=>{scrollTo({top:0,behavior:matchMedia('(pre
 $('cyear').textContent=Math.max(2026,new Date().getFullYear());
 addEventListener('hashchange',()=>{if(!(PAGE==='group'&&$('profile')))route()});
 setContact();
+if(PAGE==='map')mapTip();
 const isStatic=()=>!PAGE&&STATIC[location.hash.slice(1)];
 if(isStatic())route();
 Promise.all([
@@ -325,5 +360,5 @@ Promise.all([
   D=d;ALL=[...d.incidents,...d.claims];HAS=new Set(pages);setGroups();mail=d.contact_email||CONTACT_DEFAULT;setContact();$('note').textContent=d.coverage_note||'';const u=stamp(d);$('head-upd').textContent='Last updated: '+u.day+(u.time?' at '+u.time:'');
   if(isStatic()&&!first){STATIC[location.hash.slice(1)]();return}
   route();
-}).catch(()=>{if(!isStatic()&&PAGE!=='404')V.innerHTML='<p class="empty">Could not load the incident list.</p>'});
+}).catch(()=>{if(!isStatic()&&PAGE!=='404'&&PAGE!=='map')V.innerHTML='<p class="empty">Could not load the incident list.</p>'});
 }

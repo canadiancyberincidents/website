@@ -1,5 +1,5 @@
 /* Writes groups/<slug>/index.html for every leak group in incidents.json, plus groups/index.html, groups/pages.json,
-   sitemap.xml, 404.html and the theme script's hash in _headers.
+   map/index.html, sitemap.xml, 404.html and the theme script's hash in _headers.
    Each page is index.html with its own title, description and address; the list itself is drawn from incidents.json in the browser.
    Run after changing index.html or incidents.json:                 node tools/build-groups.mjs
    Check that everything is up to date without writing:             node tools/build-groups.mjs --check */
@@ -8,6 +8,7 @@ import {fileURLToPath} from 'node:url';
 import {join,dirname} from 'node:path';
 import {createHash} from 'node:crypto';
 import {profileHTML} from './profile.mjs';
+import {mapHTML} from './map.mjs';
 
 const root=join(dirname(fileURLToPath(import.meta.url)),'..'),out=join(root,'groups'),check=process.argv.includes('--check');
 const SITE='https://canadiancyberincidents.com';
@@ -52,18 +53,23 @@ const withProfile=(h,s,g)=>{
 for(const [s,g] of groups)files.set(`${s}/index.html`,withProfile(page({attrs:`data-page="group" data-group="${esc(g)}"`,title:g,path:`/groups/${s}/`,desc:`Canadian organizations named on the ${g} leak site since 2020, with dates, sectors and sources. Claims are not confirmed breaches.`}),s,g));
 
 
-/* Files at the site root. */
+/* Files at the site root, and the map. */
+const swap=(h,re,to)=>{if(!re.test(h))throw Error(`index.html: ${re} not found`);return h.replace(re,()=>to)};
 const rootFiles=new Map();
-/* sitemap.xml: the home page and group list carry the date entries were last added; a group page, the date of its latest claim. */
+/* sitemap.xml: the home page, map and group list carry the date entries were last added; a group page, the date of its latest claim. */
 const added=(data.last_added||data.updated).slice(0,10);
-const urls=[['/',added],['/groups/',added],...[...groups.keys()].sort().map(s=>[`/groups/${s}/`,latest.get(s)])];
+const urls=[['/',added],['/map/',added],['/groups/',added],...[...groups.keys()].sort().map(s=>[`/groups/${s}/`,latest.get(s)])];
 rootFiles.set('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(([u,d])=>`<url><loc>${SITE}${u}</loc><lastmod>${d}</lastmod></url>`).join('\n')}
 </urlset>
 `);
+/* map/index.html: the numbers are worked out here, so this has to run after every change to incidents.json. */
+let map=page({attrs:'data-page="map"',title:'Map of cyberattacks and data breaches by province',path:'/map/',desc:'Heat map of confirmed cyberattacks and data breaches in Canada since 2020, with figures for every province and territory.'});
+map=swap(map,/<p class="empty min-h-screen" role="status">[^<]*<\/p>/,mapHTML(data,JSON.parse(readFileSync(join(root,'tools','provinces.json'),'utf8'))));
+map=swap(map,/id="n-map"/,'id="n-map" aria-current="page"');
+rootFiles.set('map/index.html',map);
 /* 404.html: index.html with its own text, no canonical address, and kept out of search results. */
-const swap=(h,re,to)=>{if(!re.test(h))throw Error(`index.html: ${re} not found`);return h.replace(re,()=>to)};
 let missing=page({attrs:'data-page="404"',title:'Page not found',path:'/',desc:'This page does not exist.'});
 missing=swap(missing,/<link rel="canonical"[^>]*>/,'<meta name="robots" content="noindex">');
 missing=swap(missing,/<meta property="og:url"[^>]*>\n/,'');
@@ -80,10 +86,10 @@ const rootChanged=[...rootFiles].filter(([f,h])=>!existsSync(join(root,f))||read
 const stale=existsSync(out)?readdirSync(out,{withFileTypes:true}).filter(d=>d.isDirectory()&&!groups.has(d.name)).map(d=>d.name):[];
 if(check){
   if(changed.length||stale.length||rootChanged.length){console.error(`Out of date: ${[...changed,...stale,...rootChanged].join(', ')}\nRun: node tools/build-groups.mjs`);process.exit(1)}
-  console.log(`${groups.size} group pages, sitemap.xml, 404.html and _headers are up to date.`);
+  console.log(`${groups.size} group pages, map/index.html, sitemap.xml, 404.html and _headers are up to date.`);
 }else{
   for(const f of changed){mkdirSync(dirname(join(out,f)),{recursive:true});writeFileSync(join(out,f),files.get(f))}
-  for(const f of rootChanged)writeFileSync(join(root,f),rootFiles.get(f));
+  for(const f of rootChanged){mkdirSync(dirname(join(root,f)),{recursive:true});writeFileSync(join(root,f),rootFiles.get(f))}
   for(const s of stale)rmSync(join(out,s),{recursive:true});
   console.log(`${groups.size} groups: ${changed.length} files written, ${stale.length} old pages removed. Root files written: ${rootChanged.join(', ')||'none'}.`);
 }

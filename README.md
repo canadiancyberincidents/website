@@ -8,6 +8,7 @@ Live site: **https://canadiancyberincidents.com**
 
 - **River**: every item, newest first, grouped by month and day, with filters (all, confirmed, accidental leaks, leak-site claims) and search by organization, sector, province or threat group.
 - **Years and months**: browse any year or month, with a bar chart of items per month.
+- **Map**: a heat map of Canada, with figures for every province and territory.
 - **Stats**: totals and charts by year, sector, province and ransomware group.
 - **Leak groups**: a list of every group at `/groups/`, and a page for each one (such as `/groups/qilin/`) with its claims, dates, sectors and the reported incidents that name it. Groups we have researched also have a written profile: possible state ties, motives, targets, methods, history and open questions, with numbered sources. Group names across the site link to these pages.
 - **Submit a tip**: a form that opens the visitor's email app with a pre-filled tip.
@@ -41,6 +42,7 @@ The site is static files, with no build step on the host and no server code:
 | `assets/site.css` | Generated: the compiled styles. Don't edit by hand. |
 | `tools/site.css` | The Tailwind CSS source for `assets/site.css`. |
 | `incidents.json` | All the data. |
+| `map/` | Generated: the map page, with its numbers. Don't edit by hand. |
 | `groups/` | Generated: one subdirectory per leak group. Don't edit by hand. |
 | `profiles/` | The written group profiles, one JSON file per group, named after its page, plus `figures.json` (generated: latest victim and listing counts). |
 | `sitemap.xml`, `404.html` | Generated. Don't edit by hand. |
@@ -48,10 +50,12 @@ The site is static files, with no build step on the host and no server code:
 | `robots.txt` | Points search engines to the sitemap. |
 | `favicon.*`, `apple-touch-icon.png`, `assets/share.png` | Site icons, and the picture shown when a link is shared. |
 | `wrangler.jsonc`, `.assetsignore` | Cloudflare settings, and the files it should not publish. |
-| `tools/build-groups.mjs` | Writes `groups/`, `sitemap.xml` and `404.html`. |
+| `tools/build-groups.mjs` | Writes `groups/`, `map/`, `sitemap.xml` and `404.html`. |
+| `tools/map.mjs` | Turns the data into the HTML of the map page. |
+| `tools/provinces.json` | Province and territory outlines, simplified from [Natural Earth](https://www.naturalearthdata.com/) (public domain). |
 | `tools/profile.mjs` | Turns a file in `profiles/` into the HTML of its page. |
 
-`index.html` holds the Heroicons as inline SVG, loads `assets/site.css`, then fetches `incidents.json` and draws the page in the browser. Navigation uses URL fragments (`#river`, `#years`, `#year-2026`, `#month-2026-12`, `#stats`, `#submit`, `#faq`, `#privacy`), so every view has its own link.
+`index.html` holds the Heroicons as inline SVG, loads `assets/site.css`, then fetches `incidents.json` and draws the page in the browser. Navigation uses URL fragments (`#river`, `#years`, `#year-2026`, `#month-2026-12`, `#province-ON`, `#stats`, `#submit`, `#faq`, `#privacy`), so every view has its own link.
 
 ### Styles
 
@@ -66,6 +70,10 @@ npm run css
 ```
 
 To add an icon, add its `<symbol>` to the list at the top of `<body>` in `index.html`.
+
+### Map page
+
+`/map/` shades each province and territory by its number of confirmed and reported incidents, then lists figures for each one. The numbers are written into the page by `node tools/build-groups.mjs`, so run it after every change to `incidents.json`. Incidents without a province, and all leak-site claims, are left off the map.
 
 ### Group pages
 
