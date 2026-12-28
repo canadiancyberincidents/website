@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27",
+ "checked": "2026-12-28",
  "source": "https://www.ransomware.live/groups",
  "groups": {
   "2027-dataleaks": {
@@ -378,9 +378,9 @@
    "recent": 15
   },
   "incransom": {
-   "latest": "2026-12-25",
-   "total": 1114,
-   "recent": 41
+   "latest": "2026-12-28",
+   "total": 1115,
+   "recent": 42
   },
   "interlock": {
    "latest": "2026-12-24",
@@ -528,9 +528,9 @@
    "recent": 0
   },
   "n0n": {
-   "latest": "2026-12-28",
+   "latest": "2026-12-21",
    "total": 780,
-   "recent": 170
+   "recent": 141
   },
   "nefilim": {
    "latest": "2021-09-09",
@@ -665,7 +665,7 @@
   "rhysida": {
    "latest": "2026-12-27",
    "total": 384,
-   "recent": 44
+   "recent": 43
   },
   "royal": {
    "latest": "2023-07-19",
@@ -811,6 +811,11 @@
    "latest": "2025-11-06",
    "total": 78,
    "recent": 0
+  },
+  "wasp": {
+   "latest": "2026-12-27",
+   "total": 16,
+   "recent": 16
   },
   "weyhro": {
    "latest": "2025-08-10",

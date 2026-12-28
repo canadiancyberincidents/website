@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27",
- "last_added": "2026-12-27T21:05:10-05:00",
+ "updated": "2026-12-28",
+ "last_added": "2026-12-28T06:14:53-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "incidents": [
@@ -9806,6 +9806,32 @@
   }
  ],
  "claims": [
+  {
+   "date": "2026-12-27",
+   "org": "City of Waterloo",
+   "group": "Wasp",
+   "sector": "Government & Defense",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/Q2l0eSBvZiBXYXRlcmxvb0BXYXNw"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "org": "Workers Compensation Board of Manitoba",
+   "group": "Wasp",
+   "sector": "Government & Defense",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/V29ya2VycyBDb21wZW5zYXRpb24gQm9hcmQgb2YgTWFuaXRvYmFAV2FzcA"
+    }
+   ]
+  },
   {
    "date": "2026-12-27",
    "org": "CITIM (Clef pour l'intégration au travail des immigrants)",
