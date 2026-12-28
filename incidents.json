@@ -1001,10 +1001,10 @@
    "date": "2026-12-03",
    "org": "Canadian Armed Forces",
    "title": "CAF recruitment portal taken offline after suspicious activity",
-   "summary": "Cyber Centre says no data was lost.",
+   "summary": "The Communications Security Establishment detected the activity and the site was pulled as a precaution; analysis found no data breach. A link to the Global Affairs breach has not been established.",
    "sector": "Government",
    "province": "",
-   "status": "notice",
+   "status": "confirmed",
    "sources": [
     {
      "name": "Cyber Centre",
@@ -1013,6 +1013,10 @@
     {
      "name": "CP24",
      "url": "https://www.cp24.com/news/canada/2026/12/03/cybersecurity-centre-reports-no-new-breaches-from-apparent-attack-on-federal-networks/"
+    },
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/canada-cyberattacks-armed-forces-portal/"
     }
    ]
   },
