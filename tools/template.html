@@ -1,20 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{lang}}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Canadian cyber incidents: data breaches and ransomware</title>
+<title>{{Canadian cyber incidents: data breaches and ransomware}}</title>
 <link rel="canonical" href="https://canadiancyberincidents.com/">
-<meta property="og:site_name" content="Canadian cyber incidents">
-<meta property="og:title" content="Canadian cyber incidents: data breaches and ransomware">
+<meta property="og:site_name" content="{{Canadian cyber incidents}}">
+<meta property="og:title" content="{{Canadian cyber incidents: data breaches and ransomware}}">
 <meta property="og:url" content="https://canadiancyberincidents.com/">
 <meta property="og:type" content="website">
-<meta name="description" content="Cyberattacks, data breaches and ransomware claims affecting Canadian organizations since 2020, newest first, each linked to its source.">
-<meta property="og:description" content="Cyberattacks, data breaches and ransomware claims affecting Canadian organizations since 2020, newest first, each linked to its source.">
+<meta name="description" content="{{Cyberattacks, data breaches and ransomware claims affecting Canadian organizations since 2020, newest first, each linked to its source.}}">
+<meta property="og:description" content="{{Cyberattacks, data breaches and ransomware claims affecting Canadian organizations since 2020, newest first, each linked to its source.}}">
 <meta property="og:image" content="https://canadiancyberincidents.com/assets/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Canadian cyber incidents: cyberattacks, data breaches and ransomware claims since 2020">
+<meta property="og:image:alt" content="{{Canadian cyber incidents: cyberattacks, data breaches and ransomware claims since 2020}}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -37,7 +37,7 @@ if(location.pathname==='/'&&location.hash){
     root.classList.toggle('dark',t==='dark');
     root.style.colorScheme=t;
     const b=document.getElementById('theme');
-    if(b){const l='Switch to '+(t==='dark'?'light':'dark')+' mode';b.setAttribute('aria-label',l);b.title=l}
+    if(b){const l=root.lang.startsWith('fr')?'Passer au mode '+(t==='dark'?'clair':'sombre'):'Switch to '+(t==='dark'?'light':'dark')+' mode';b.setAttribute('aria-label',l);b.title=l}
   };
   apply();
   mq.addEventListener('change',apply);
@@ -52,7 +52,7 @@ if(location.pathname==='/'&&location.hash){
   });
 })();
 </script>
-<link rel="alternate" type="application/rss+xml" title="Canadian cyber incidents" href="/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="{{Canadian cyber incidents}}" href="/feed.xml">
 <link rel="stylesheet" href="/assets/site.css">
 <style>
 /* Unlayered so these win over the host page's default body styles. */
@@ -95,81 +95,82 @@ footer :focus-visible{outline-color:#fcd34d}
 <symbol id="ChevronDownIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5"/></symbol>
 <symbol id="ArrowUpIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5 12 3m0 0 7.5 7.5M12 3v18"/></symbol>
 </svg>
-<a id="skip" href="#view" class="btn btn-pri sr-only focus:not-sr-only focus:!fixed focus:top-2 focus:left-2 focus:z-50 focus:!px-6 focus:!py-2.5">Skip to main content</a>
+<a id="skip" href="#view" class="btn btn-pri sr-only focus:not-sr-only focus:!fixed focus:top-2 focus:left-2 focus:z-50 focus:!px-6 focus:!py-2.5">{{Skip to main content}}</a>
 <div class="flex min-h-screen flex-col">
 <header class="z-20 border-b border-slate-200 bg-white dock:sticky dock:top-0 dark:border-slate-800 dark:bg-slate-900">
-  <div class="wrap flex flex-wrap items-center gap-x-3 gap-y-2 py-2.5 md:h-16 md:flex-nowrap md:py-0">
+  <div class="wrap flex flex-wrap items-center gap-x-3 gap-y-2 py-2.5 max-[24rem]:gap-x-1.5 md:h-16 md:flex-nowrap md:py-0">
     <a class="flex min-h-11 flex-1 items-center gap-2.5 no-underline" href="/">
-      <span class="grid size-10 flex-none place-items-center rounded-xl bg-amber-300 text-slate-900"><span data-icon="ShieldExclamationIcon" class="!size-6"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#ShieldExclamationIcon"/></svg></span></span>
-      <span class="leading-tight"><span class="block text-base font-extrabold tracking-tight sm:text-lg md:max-lg:text-[15px]">Canadian cyber incidents</span><span class="mute hidden text-[13px] lg:block" id="head-upd" data-live="1">Breaches and ransomware since 2020</span></span>
+      <span class="grid size-10 flex-none place-items-center rounded-xl bg-amber-300 text-slate-900 max-[24rem]:hidden md:max-lg:hidden"><span data-icon="ShieldExclamationIcon" class="!size-6"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#ShieldExclamationIcon"/></svg></span></span>
+      <span class="leading-tight"><span class="block text-base font-extrabold tracking-tight sm:text-lg md:max-lg:text-[15px]">{{Canadian cyber incidents}}</span><span class="mute hidden text-[13px] lg:block" id="head-upd" data-live="1">{{Breaches and ransomware since 2020}}</span></span>
     </a>
-    <nav class="order-last w-full md:order-none md:w-auto" aria-label="Main">
+    <nav class="order-last w-full md:order-none md:w-auto" aria-label="{{Main menu}}">
       <ul class="flex justify-between gap-0.5" role="list">
-        <li class="flex-auto md:flex-none"><a href="/" id="n-latest" class="navl"><span data-icon="NewspaperIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#NewspaperIcon"/></svg></span>Latest</a></li>
-        <li class="flex-auto md:flex-none"><a href="/years/" id="n-years" class="navl"><span data-icon="CalendarDaysIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#CalendarDaysIcon"/></svg></span>Years</a></li>
-        <li class="flex-auto md:flex-none"><a href="/map/" id="n-map" class="navl"><span data-icon="MapIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#MapIcon"/></svg></span>Map</a></li>
-        <li class="flex-auto md:flex-none"><a href="/sectors/" id="n-sectors" class="navl"><span data-icon="BuildingOffice2Icon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#BuildingOffice2Icon"/></svg></span>Sectors</a></li>
-        <li class="flex-auto md:flex-none"><a href="/groups/" id="n-groups" class="navl"><span data-icon="UserGroupIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#UserGroupIcon"/></svg></span>Groups</a></li>
-        <li class="flex-auto md:flex-none"><a href="/stats/" id="n-stats" class="navl"><span data-icon="ChartBarIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#ChartBarIcon"/></svg></span>Stats</a></li>
+        <li class="flex-auto md:flex-none"><a href="/" id="n-latest" class="navl"><span data-icon="NewspaperIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#NewspaperIcon"/></svg></span>{{Latest}}</a></li>
+        <li class="flex-auto md:flex-none"><a href="/years/" id="n-years" class="navl"><span data-icon="CalendarDaysIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#CalendarDaysIcon"/></svg></span>{{Years}}</a></li>
+        <li class="flex-auto md:flex-none"><a href="/map/" id="n-map" class="navl"><span data-icon="MapIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#MapIcon"/></svg></span>{{Map}}</a></li>
+        <li class="flex-auto md:flex-none"><a href="/sectors/" id="n-sectors" class="navl"><span data-icon="BuildingOffice2Icon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#BuildingOffice2Icon"/></svg></span>{{Sectors}}</a></li>
+        <li class="flex-auto md:flex-none"><a href="/groups/" id="n-groups" class="navl"><span data-icon="UserGroupIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#UserGroupIcon"/></svg></span>{{Groups}}</a></li>
+        <li class="flex-auto md:flex-none"><a href="/stats/" id="n-stats" class="navl"><span data-icon="ChartBarIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#ChartBarIcon"/></svg></span>{{Stats}}</a></li>
       </ul>
     </nav>
-    <a href="/search/" id="n-search" class="btn size-11 flex-none !px-0 aria-[current=page]:border-slate-900 aria-[current=page]:bg-slate-900 aria-[current=page]:text-white dark:aria-[current=page]:border-amber-300 dark:aria-[current=page]:bg-amber-300 dark:aria-[current=page]:text-slate-900" title="Search"><span data-icon="MagnifyingGlassIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#MagnifyingGlassIcon"/></svg></span><span class="sr-only">Search</span></a>
-    <button type="button" id="theme" class="btn size-11 flex-none !px-0" aria-label="Switch color theme">
+    <a href="/search/" id="n-search" class="btn size-11 flex-none !px-0 aria-[current=page]:border-slate-900 aria-[current=page]:bg-slate-900 aria-[current=page]:text-white dark:aria-[current=page]:border-amber-300 dark:aria-[current=page]:bg-amber-300 dark:aria-[current=page]:text-slate-900" title="{{Search}}"><span data-icon="MagnifyingGlassIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#MagnifyingGlassIcon"/></svg></span><span class="sr-only">{{Search}}</span></a>
+    <button type="button" id="theme" class="btn size-11 flex-none !px-0" aria-label="{{Switch color theme}}">
       <span data-icon="MoonIcon" class="dark:!hidden"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#MoonIcon"/></svg></span><span data-icon="SunIcon" class="!hidden dark:!inline-block"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#SunIcon"/></svg></span>
     </button>
+    <!--lang--><a href="{{otherUrl}}" id="lang" lang="{{otherLang}}" hreflang="{{otherLang}}" translate="no" class="btn flex-none !px-3 max-xl:w-11 max-xl:!px-0"><span class="max-xl:hidden">{{otherName}}</span><abbr class="no-underline xl:hidden" title="{{otherName}}">{{otherShort}}</abbr></a><!--/lang-->
   </div>
 </header>
 
-<main class="wrap flex-1 pb-12 outline-none" id="view" tabindex="-1"><p class="empty min-h-screen" role="status">Loading incidents…</p></main>
+<main class="wrap flex-1 pb-12 outline-none" id="view" tabindex="-1"><p class="empty min-h-screen" role="status">{{Loading incidents…}}</p></main>
 
 <footer class="border-t border-slate-800 bg-slate-900 text-[15px] text-slate-300">
   <div class="wrap pt-10 pb-6 lg:pt-14">
     <div class="grid grid-cols-2 gap-x-6 gap-y-8 md:grid-cols-4 lg:grid-cols-[1.4fr_.7fr_.9fr_2fr] lg:gap-x-12">
       <div class="col-span-2 md:col-span-4 lg:col-span-1">
-        <p class="flex items-center gap-2.5 text-lg font-extrabold text-white"><span class="grid size-9 flex-none place-items-center rounded-xl bg-amber-300 text-slate-900"><span data-icon="ShieldExclamationIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#ShieldExclamationIcon"/></svg></span></span>Canadian cyber incidents</p>
+        <p class="flex items-center gap-2.5 text-lg font-extrabold text-white"><span class="grid size-9 flex-none place-items-center rounded-xl bg-amber-300 text-slate-900"><span data-icon="ShieldExclamationIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#ShieldExclamationIcon"/></svg></span></span>{{Canadian cyber incidents}}</p>
         <p class="mt-3 max-w-[60ch]" id="note"></p>
       </div>
       <nav aria-labelledby="f-browse" class="md:col-span-1">
-        <h2 class="footh" id="f-browse">Browse</h2>
+        <h2 class="footh" id="f-browse">{{Browse}}</h2>
         <ul role="list">
-          <li><a class="footl" href="/">Latest</a></li>
-          <li><a class="footl" href="/search/">Search</a></li>
-          <li><a class="footl" href="/years/">Years</a></li>
-          <li><a class="footl" href="/map/">Map</a></li>
-          <li><a class="footl" href="/stats/">Stats</a></li>
-          <li><a class="footl" href="/sectors/">Sectors</a></li>
-          <li><a class="footl" href="/groups/">Leak groups</a></li>
-          <li><a class="footl" href="/data/">Download data</a></li>
-          <li><a class="footl" href="/feeds/">RSS feeds</a></li>
-          <li><a class="footl" href="/submit/">Submit a tip</a></li>
+          <li><a class="footl" href="/">{{Latest}}</a></li>
+          <li><a class="footl" href="/search/">{{Search}}</a></li>
+          <li><a class="footl" href="/years/">{{Years}}</a></li>
+          <li><a class="footl" href="/map/">{{Map}}</a></li>
+          <li><a class="footl" href="/stats/">{{Stats}}</a></li>
+          <li><a class="footl" href="/sectors/">{{Sectors}}</a></li>
+          <li><a class="footl" href="/groups/">{{Leak groups}}</a></li>
+          <li><a class="footl" href="/data/">{{Download data}}</a></li>
+          <li><a class="footl" href="/feeds/">{{RSS feeds}}</a></li>
+          <li><a class="footl" href="/submit/">{{Submit a tip}}</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-help" class="md:col-span-1">
-        <h2 class="footh" id="f-help">Help</h2>
+        <h2 class="footh" id="f-help">{{Help}}</h2>
         <ul role="list">
-          <li><a class="footl" href="/faq/"><span data-icon="QuestionMarkCircleIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#QuestionMarkCircleIcon"/></svg></span>FAQ</a></li>
-          <li><a class="footl" href="/exposed/"><span data-icon="ShieldExclamationIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#ShieldExclamationIcon"/></svg></span>If your data was exposed</a></li>
-          <li><a class="footl" href="/corrections/"><span data-icon="PencilSquareIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#PencilSquareIcon"/></svg></span>Corrections</a></li>
-          <li><a class="footl" href="/privacy/"><span data-icon="ShieldCheckIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#ShieldCheckIcon"/></svg></span>Privacy</a></li>
-          <li><a class="footl" data-mail href="#"><span data-icon="EnvelopeIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#EnvelopeIcon"/></svg></span>Contact</a><span class="block text-sm break-all select-all" data-mailtext></span></li>
+          <li><a class="footl" href="/faq/"><span data-icon="QuestionMarkCircleIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#QuestionMarkCircleIcon"/></svg></span>{{FAQ}}</a></li>
+          <li><a class="footl" href="/exposed/"><span data-icon="ShieldExclamationIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#ShieldExclamationIcon"/></svg></span>{{If your data was exposed}}</a></li>
+          <li><a class="footl" href="/corrections/"><span data-icon="PencilSquareIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#PencilSquareIcon"/></svg></span>{{Corrections}}</a></li>
+          <li><a class="footl" href="/privacy/"><span data-icon="ShieldCheckIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#ShieldCheckIcon"/></svg></span>{{Privacy}}</a></li>
+          <li><a class="footl" data-mail href="#"><span data-icon="EnvelopeIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#EnvelopeIcon"/></svg></span>{{Contact}}</a><span class="block text-sm break-all select-all" data-mailtext></span></li>
         </ul>
       </nav>
       <div class="col-span-2 lg:col-span-1">
-        <h2 class="footh">How to read the list</h2>
+        <h2 class="footh">{{How to read the list}}</h2>
         <dl class="mt-2 space-y-2">
-          <div><dt class="inline font-bold text-white">Confirmed / reported:</dt> <dd class="inline">from the organization's own notice, a regulator or news reports.</dd></div>
-          <div><dt class="inline font-bold text-white">Leak-site claims:</dt> <dd class="inline">what ransomware and extortion groups post about victims, as logged by public trackers such as ransomware.live. They are claims, not confirmed breaches.</dd></div>
-          <div><dt class="inline font-bold text-white">Affects Canadians:</dt> <dd class="inline">a foreign company's breach that reached Canadians.</dd></div>
+          <div><dt class="inline font-bold text-white">{{Confirmed / reported:}}</dt> <dd class="inline">{{from the organization's own notice, a regulator or news reports.}}</dd></div>
+          <div><dt class="inline font-bold text-white">{{Leak-site claims:}}</dt> <dd class="inline">{{what ransomware and extortion groups post about victims, as logged by public trackers such as ransomware.live. They are claims, not confirmed breaches.}}</dd></div>
+          <div><dt class="inline font-bold text-white">{{Affects Canadians:}}</dt> <dd class="inline">{{a foreign company's breach that reached Canadians.}}</dd></div>
         </dl>
       </div>
     </div>
     <div class="mt-10 border-t border-slate-700 pt-6 text-sm">
-      <h2 class="font-bold text-white">Sources watched</h2>
-      <p class="mt-1 max-w-[120ch]">Canadian Centre for Cyber Security, Office of the Privacy Commissioner, provincial privacy regulators, company and municipal notices, SEC and SEDAR+ filings, ransomware.live, KonBriefing, DataBreaches.net, BleepingComputer, The Record, CBC, CTV, Global News, CityNews and regional outlets. Reddit is watched for early leads only; nothing is added from Reddit unless another source confirms it.</p>
+      <h2 class="font-bold text-white">{{Sources watched}}</h2>
+      <p class="mt-1 max-w-[120ch]">{{Canadian Centre for Cyber Security, Office of the Privacy Commissioner, provincial privacy regulators, company and municipal notices, SEC and SEDAR+ filings, ransomware.live, KonBriefing, DataBreaches.net, BleepingComputer, The Record, CBC, CTV, Global News, CityNews and regional outlets. Reddit is watched for early leads only; nothing is added from Reddit unless another source confirms it.}}</p>
     </div>
     <div class="mt-6 flex flex-wrap items-center justify-between gap-x-6 gap-y-3 border-t border-slate-700 pt-5 text-sm">
-      <p>© <span id="cyear">2026</span> Canadian cyber incidents · canadiancyberincidents.com. Site and data licensed under <a class="underline hover:text-white" href="https://github.com/canadiancyberincidents/website/blob/main/LICENSE">GPL-3.0</a>. Linked articles belong to their publishers.</p>
-      <button type="button" id="top" class="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-slate-500 px-4 font-semibold text-white hover:border-white"><span data-icon="ArrowUpIcon" class="!size-4"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#ArrowUpIcon"/></svg></span>Back to top</button>
+      <p>© <span id="cyear">2026</span> {{Canadian cyber incidents}} · canadiancyberincidents.com. {{Site and data licensed under}} <a class="underline hover:text-white" href="https://github.com/canadiancyberincidents/website/blob/main/LICENSE">GPL-3.0</a>. {{Linked articles belong to their publishers.}}</p>
+      <button type="button" id="top" class="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-slate-500 px-4 font-semibold text-white hover:border-white"><span data-icon="ArrowUpIcon" class="!size-4"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#ArrowUpIcon"/></svg></span>{{Back to top}}</button>
     </div>
   </div>
 </footer>

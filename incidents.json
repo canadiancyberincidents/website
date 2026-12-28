@@ -3,6 +3,7 @@
  "last_added": "2026-12-28T06:14:53-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
+ "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
  "incidents": [
   {
    "date": "2026-12-26",
@@ -435,6 +436,7 @@
    ],
    "facts": {
     "people": "Up to 364 calendar subscribers",
+    "people_fr": "Jusqu’à 364 abonnés au calendrier",
     "data": [
      "contact"
     ],
@@ -480,6 +482,7 @@
    ],
    "facts": {
     "people": "3 customers",
+    "people_fr": "3 clients",
     "data": [
      "contact"
     ],
@@ -753,6 +756,7 @@
    ],
    "facts": {
     "people": "Up to about 350,000 people",
+    "people_fr": "Jusqu’à environ 350 000 personnes",
     "data": [
      "contact",
      "dob",
@@ -975,6 +979,7 @@
    ],
    "facts": {
     "people": "A limited number of account holders",
+    "people_fr": "Un nombre limité de titulaires de compte",
     "data": [
      "contact"
     ],
@@ -1022,6 +1027,7 @@
    ],
    "facts": {
     "people": "More than 1,000 people",
+    "people_fr": "Plus de 1 000 personnes",
     "data": [
      "contact",
      "sin",
@@ -1105,6 +1111,7 @@
    ],
    "facts": {
     "people": "Some hospital staff",
+    "people_fr": "Une partie du personnel de l’hôpital",
     "data": [
      "unspecified"
     ],
@@ -1172,6 +1179,7 @@
    ],
    "facts": {
     "other": "names of executors and beneficiaries",
+    "other_fr": "noms d’exécuteurs testamentaires et de bénéficiaires",
     "data": [
      "contact",
      "dob"
@@ -1315,6 +1323,7 @@
    ],
    "facts": {
     "people": "About 100,000 customer accounts",
+    "people_fr": "Environ 100 000 comptes clients",
     "data": [
      "contact",
      "account"
@@ -1425,6 +1434,7 @@
    ],
    "facts": {
     "people": "About 4,600 people and organizations",
+    "people_fr": "Environ 4 600 personnes et organisations",
     "attack": "unauthorized"
    }
   },
@@ -1530,6 +1540,7 @@
    ],
    "facts": {
     "people": "About 100,000 active users notified",
+    "people_fr": "Environ 100 000 utilisateurs actifs avisés",
     "data": [
      "contact",
      "card",
@@ -1585,6 +1596,7 @@
    ],
    "facts": {
     "people": "Under 1% of customers, by the company’s estimate",
+    "people_fr": "Moins de 1 % des clients, selon l’estimation de l’entreprise",
     "data": [
      "contact",
      "card"
@@ -1612,6 +1624,7 @@
    ],
    "facts": {
     "people": "Fewer than 3,600 customers and 4,300 employees of financial institutions",
+    "people_fr": "Moins de 3 600 clients et 4 300 employés d’institutions financières",
     "data": [
      "contact",
      "card"
@@ -1655,6 +1668,7 @@
    ],
    "facts": {
     "people": "Nearly 5,000 registered users",
+    "people_fr": "Près de 5 000 utilisateurs inscrits",
     "data": [
      "contact"
     ],
@@ -1707,6 +1721,7 @@
    ],
    "facts": {
     "people": "Some clients",
+    "people_fr": "Certains clients",
     "data": [
      "bank"
     ],
@@ -1845,7 +1860,9 @@
    ],
    "facts": {
     "people": "About 18,000 people",
+    "people_fr": "Environ 18 000 personnes",
     "other": "access-card photos and security levels",
+    "other_fr": "photos de cartes d’accès et niveaux de sécurité",
     "data": [
      "contact",
      "dob"
@@ -1868,6 +1885,7 @@
    ],
    "facts": {
     "other": "citizenship and visa status",
+    "other_fr": "citoyenneté et statut de visa",
     "data": [
      "contact",
      "dob",
@@ -1919,6 +1937,7 @@
    ],
    "facts": {
     "other": "client files",
+    "other_fr": "dossiers de clients",
     "attack": "login"
    }
   },
@@ -1942,6 +1961,7 @@
    ],
    "facts": {
     "other": "client revenue reports",
+    "other_fr": "rapports sur les revenus de clients",
     "attack": "login"
    }
   },
@@ -1961,6 +1981,7 @@
    ],
    "facts": {
     "people": "Four accounts were hijacked",
+    "people_fr": "Quatre comptes ont été détournés",
     "data": [
      "contact"
     ],
@@ -2059,6 +2080,7 @@
    ],
    "facts": {
     "other": "donation history",
+    "other_fr": "historique des dons",
     "data": [
      "contact"
     ],
@@ -2130,6 +2152,7 @@
    ],
    "facts": {
     "other": "client files",
+    "other_fr": "dossiers de clients",
     "attack": "login"
    }
   },
@@ -2167,6 +2190,7 @@
    ],
    "facts": {
     "other": "content of tips",
+    "other_fr": "contenu des signalements",
     "data": [
      "contact",
      "dob",
@@ -2454,6 +2478,7 @@
    ],
    "facts": {
     "people": "Tens of millions of ID records, by press estimates",
+    "people_fr": "Des dizaines de millions de pièces d’identité, selon les estimations de la presse",
     "data": [
      "contact",
      "id"
@@ -2562,6 +2587,7 @@
    ],
    "facts": {
     "other": "child and family service records",
+    "other_fr": "dossiers de services à l’enfance et à la famille",
     "data": [
      "id",
      "health",
@@ -2591,6 +2617,7 @@
    ],
    "facts": {
     "people": "About 75,000 customers",
+    "people_fr": "Environ 75 000 clients",
     "data": [
      "contact",
      "account",
@@ -2615,6 +2642,7 @@
    ],
    "facts": {
     "other": "child and family files",
+    "other_fr": "dossiers d’enfants et de familles",
     "data": [
      "contact"
     ],
@@ -2637,6 +2665,7 @@
    ],
    "facts": {
     "people": "About 685,000 people being notified",
+    "people_fr": "Environ 685 000 personnes en voie d’être avisées",
     "data": [
      "sin",
      "unspecified"
@@ -2861,6 +2890,7 @@
    ],
    "facts": {
     "other": "property details",
+    "other_fr": "renseignements sur des propriétés",
     "data": [
      "contact"
     ],
@@ -3024,6 +3054,7 @@
    ],
    "facts": {
     "other": "legal case details",
+    "other_fr": "détails de dossiers juridiques",
     "data": [
      "contact",
      "dob",
@@ -3116,6 +3147,7 @@
    ],
    "facts": {
     "other": "messages",
+    "other_fr": "messages",
     "data": [
      "contact",
      "school"
@@ -3143,6 +3175,7 @@
    ],
    "facts": {
     "other": "voter list details",
+    "other_fr": "renseignements de la liste électorale",
     "attack": "exposed"
    }
   },
@@ -3221,6 +3254,7 @@
    ],
    "facts": {
     "people": "Nearly 6 million people worldwide, according to media reports",
+    "people_fr": "Près de 6 millions de personnes dans le monde, selon les médias",
     "data": [
      "contact",
      "id"
@@ -3248,6 +3282,7 @@
    ],
    "facts": {
     "people": "Up to about 70,000 people, according to media reports",
+    "people_fr": "Jusqu’à environ 70 000 personnes, selon les médias",
     "data": [
      "unspecified"
     ],
@@ -3270,6 +3305,7 @@
    ],
    "facts": {
     "people": "13 people in Massachusetts; no total given",
+    "people_fr": "13 personnes au Massachusetts; aucun total fourni",
     "data": [
      "sin"
     ]
@@ -3291,6 +3327,7 @@
    ],
    "facts": {
     "people": "About 360,000 ID files",
+    "people_fr": "Environ 360 000 fichiers d’identité",
     "data": [
      "id"
     ],
@@ -3339,6 +3376,7 @@
    ],
    "facts": {
     "other": "court records",
+    "other_fr": "dossiers judiciaires",
     "data": [
      "contact"
     ],
@@ -3431,6 +3469,7 @@
    ],
    "facts": {
     "people": "About 2 million people",
+    "people_fr": "Environ 2 millions de personnes",
     "data": [
      "contact",
      "dob",
@@ -3472,6 +3511,7 @@
    ],
    "facts": {
     "people": "16 customer accounts",
+    "people_fr": "16 comptes clients",
     "data": [
      "contact",
      "account",
@@ -3496,6 +3536,7 @@
    ],
    "facts": {
     "people": "A small number of customers",
+    "people_fr": "Un petit nombre de clients",
     "data": [
      "contact",
      "dob"
@@ -3519,6 +3560,7 @@
    ],
    "facts": {
     "people": "12.4 million records worldwide",
+    "people_fr": "12,4 millions d’enregistrements dans le monde",
     "attack": "login"
    }
   },
@@ -3576,6 +3618,7 @@
    ],
    "facts": {
     "people": "About 582,000 customer records",
+    "people_fr": "Environ 582 000 dossiers de clients",
     "attack": "supplier"
    }
   },
@@ -3595,6 +3638,7 @@
    ],
    "facts": {
     "people": "About 365 households",
+    "people_fr": "Environ 365 ménages",
     "data": [
      "health"
     ],
@@ -3637,7 +3681,9 @@
    ],
    "facts": {
     "people": "33 applicants",
+    "people_fr": "33 candidats",
     "other": "committee applications",
+    "other_fr": "candidatures à des comités",
     "attack": "exposed"
    }
   },
@@ -3661,6 +3707,7 @@
    ],
    "facts": {
     "people": "About 60,000 people",
+    "people_fr": "Environ 60 000 personnes",
     "data": [
      "contact",
      "dob",
@@ -3735,6 +3782,7 @@
    ],
    "facts": {
     "people": "About 1,300 customers, according to media reports",
+    "people_fr": "Environ 1 300 clients, selon les médias",
     "data": [
      "card",
      "unspecified"
@@ -17637,6 +17685,7 @@
    "response": {
     "status": "disputed",
     "note": "The hospital and its foundation say they were falsely identified and that a partner organization was the target.",
+    "note_fr": "L’hôpital et sa fondation disent avoir été nommés à tort et précisent que la cible était un organisme partenaire.",
     "source": {
      "name": "Markham Stouffville Hospital Foundation",
      "url": "https://www.mshf.on.ca/news-releases/cyber-security-incident"
@@ -28967,6 +29016,7 @@
    "response": {
     "status": "investigating",
     "note": "The company confirmed an incident in November 2023 and said it was looking into the claims about its data.",
+    "note_fr": "L’entreprise a confirmé un incident en novembre 2023 et a dit examiner les affirmations au sujet de ses données.",
     "source": {
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/trans-northern-pipelines-investigating-alphv-ransomware-attack-claims/amp/"
@@ -29785,6 +29835,7 @@
    "response": {
     "status": "disputed",
     "note": "Moneris says an outside attack was attempted, but critical data was protected and no ransom was requested.",
+    "note_fr": "Moneris affirme qu’une attaque externe a été tentée, mais que les données critiques étaient protégées et qu’aucune rançon n’a été demandée.",
     "source": {
      "name": "Moneris",
      "url": "https://www.moneris.com/en/media-room/news/false-reports-of-ransomware-impacting-moneris/"
@@ -31116,6 +31167,7 @@
    "response": {
     "status": "confirmed",
     "note": "The company confirmed that some systems were compromised and limited personal and business information was taken.",
+    "note_fr": "L’entreprise a confirmé que certains systèmes ont été compromis et qu’une quantité limitée de renseignements personnels et commerciaux a été prise.",
     "source": {
      "name": "SC World",
      "url": "https://scworld.com/brief/constellation-software-confirms-alphv-ransomware-claimed-attack"
@@ -33308,6 +33360,7 @@
    "response": {
     "status": "confirmed",
     "note": "The company confirmed the attack and said some private and confidential data was compromised.",
+    "note_fr": "L’entreprise a confirmé l’attaque et a dit que certaines données privées et confidentielles ont été compromises.",
     "source": {
      "name": "Insurance Business",
      "url": "https://www.insurancebusinessmag.com/ca/news/cyber/canadian-real-estate-company-slammed-by-ransomware-attack-315732.aspx"

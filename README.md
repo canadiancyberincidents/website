@@ -42,6 +42,25 @@ Dates are the day an incident was discovered or first publicly reported, which c
 
 The list is not complete. Many incidents are never made public, and public leak-site trackers recorded few Canadian victims before 2023, so early years are under-counted. Anonymized victims ("Company #123") are left out.
 
+## French
+
+Every page exists in English and, under `/fr/`, in French. The link at the top right of each page ("Français" or "English", "FR" or "EN" on smaller screens) leads to the same page in the other language, as on Canada.ca. `tools/languages.json` turns the French site on or off. While it is off, the build script still puts the French pages together, so a mistake shows up, but doesn't write them.
+
+- **Page text** is written in English in the code, marked with `` T`...` `` or, in the template, `{{...}}`. Its French is in `assets/fr.js`, one line per text. The build stops and lists any text that has no French.
+- **Entries** in `incidents.json` carry their French beside the English:
+
+| English field | French field |
+|---|---|
+| `title`, `summary` | `title_fr`, `summary_fr` |
+| `facts.people`, `facts.other` | `people_fr`, `other_fr` (inside `facts`) |
+| `response.note` | `note_fr` (inside `response`) |
+| `coverage_note` | `coverage_note_fr` |
+
+  An entry with `title_fr` needs French for all of its other fields that have text, or the build stops. An entry without it shows its English on the French site, marked as English for screen readers. Codes, dates, sector labels, statuses, organization names and source names are not translated in the data.
+- **Group profiles** in French are in `profiles/fr/`, under the same file name (`profiles/fr/l-group.json` is the model). Only the text is translated. The fields, the `reviewed` date, the marks and levels, the number of rows, the source addresses and the `[[notes]]` have to match the English file, or the build stops. A group without one shows its English profile with a note.
+
+Terms and style: Canadian French, plain and neutral, with *vous*. Ransomware is *rançongiciel*, a leak-site claim is a *revendication*, a data breach is a *fuite de données*, a leak group is a *groupe d’extorsion*, phishing is *hameçonnage*, personal information is *renseignements personnels*, and email is *courriel*. Put a non-breaking space before a colon and a percent sign and inside « », and none before a question mark, an exclamation mark or a semicolon. Write *16 h 45*, *1er mai 2026* and *12 500*. Use an organization's own French name in a sentence when it has one, and leave quotes and titles of English sources in English.
+
 ## How it's built
 
 The site is static files, with no build step on the host and no server code:
@@ -50,6 +69,9 @@ The site is static files, with no build step on the host and no server code:
 |---|---|
 | `tools/template.html` | Layout and icons shared by every page. |
 | `assets/views.js` | Turns the data into the HTML of each page and list. Used by the build script, and by the browser when someone filters or searches. |
+| `assets/fr.js` | The French text of every page and list. |
+| `fr/` | Generated: the French site, with the same pages, feeds and 404 page as the English one. Don't edit by hand. |
+| `tools/languages.json` | Turns the French site on (`true`) or off (`false`). |
 | `assets/app.js` | What runs in the browser: filters, search, the tip form, the map switch and the light/dark button. |
 | `index.html`, `years/`, `year/`, `month/`, `province/`, `sectors/`, `sector/`, `incident/`, `search/`, `stats/`, `submit/`, `corrections/`, `faq/`, `privacy/`, `data/`, `feeds/`, `exposed/` | Generated: the pages. Don't edit by hand. |
 | `feed.xml`, `feeds/*.xml`, `data/*.csv` | Generated: RSS feeds and spreadsheet files. Don't edit by hand. |

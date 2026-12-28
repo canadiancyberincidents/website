@@ -1,0 +1,142 @@
+{
+ "group": "L Group",
+ "reviewed": "2026-12-27",
+ "level": "Très peu connu",
+ "thin": true,
+ "kind": "Groupe d’extorsion, peut-être un changement de nom ou un imitateur",
+ "lede": "Il n’y a pas assez d’information publique pour dire qui est L Group, où il est basé ou s’il a mené les attaques qu’il revendique. Une entreprise de sécurité a constaté que la plupart de ses premières inscriptions correspondaient à d’anciennes publications d’un autre groupe.[[rp]]",
+ "facts": [
+  [
+   "Première inscription",
+   "6 août 2026[[rnews]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Inconnus"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "part",
+   "Décrit comme un groupe d’extorsion, mais aucune demande de rançon n’a été publiée[[rnews]][[rp]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Est-ce vraiment un nouveau groupe?",
+   "Douteux",
+   "Red Piranha a établi une correspondance entre 18 de ses 26 premières inscriptions et des publications de J Group de mai 2025. Selon l’entreprise, cela peut indiquer un changement de nom délibéré ou un imitateur, et le groupe ressemble plus à un agrégateur qu’à un attaquant.[[rp]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Aucune source consultée ne donne de lieu ni de langue.",
+   0
+  ],
+  [
+   "Que veut-il?",
+   "Non établi",
+   "Red Piranha décrit une extorsion fondée sur la fuite de données, mais n’a trouvé ni montant de rançon ni site de négociation.[[rp]] Nous n’avons trouvé aucune déclaration du groupe.",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Non observé",
+   "Red Piranha n’a trouvé ni rançongiciel ni demande de rançon liés au groupe.[[rp]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Aucune tendance claire",
+   "Les services professionnels et le commerce de détail arrivent en tête, avec six inscriptions chacun sur 28.[[rlive]] Si beaucoup ont été copiées, elles en disent peu sur les choix de L Group.",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Si les revendications canadiennes sont réelles ou recyclées.</b> Le rapport de Red Piranha ne nomme aucune des deux organisations canadiennes; nous ne pouvons donc pas dire si elles faisaient partie des inscriptions correspondantes.[[rp]] Ransomware.live précise que ses inscriptions sont des affirmations qu’il n’a pas vérifiées.[[site]]",
+  "<b>Ses débuts.</b> Un site affirme que le groupe est apparu à la fin de 2024 et qu’il loue un rançongiciel, mais ne donne aucune source.[[galaxy]] Nous ne considérons pas cela comme établi."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "rnews": [
+   "Ransomnews",
+   "L Group: victims, status, activity",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://ransomnews.com/ransomtracker/group/l-group/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "L Group: statistics",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/L%20Group"
+  ],
+  "site": [
+   "Ransomware.live",
+   "Listing for onsite-eng.ca",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/b25zaXRlLWVuZy5jYUBMIEdyb3Vw"
+  ],
+  "galaxy": [
+   "GalaxyWarden",
+   "racheljulien.com Listed by L Group Ransomware Group",
+   "8 août 2026",
+   "Blogue d’un fournisseur de sécurité",
+   "https://www.galaxywarden.com/blog/breach/racheljulien-com-l-group-2026-08"
+  ],
+  "rp": [
+   "Red Piranha",
+   "Threat Intelligence Report, August 4 to 10, 2026",
+   "Août 2026",
+   "Entreprise de recherche",
+   "https://redpiranha.net/news/threat-intelligence-report-aug-4-aug-10-2026"
+  ]
+ }
+}
