@@ -4710,44 +4710,6 @@
   },
   {
    "date": "2025-10-23",
-   "org": "Unigym Gatineau",
-   "title": "Gatineau gymnastics centre warns members of possible data breach",
-   "title_fr": "Un centre de gymnastique de Gatineau avertit ses membres d’une possible fuite de données",
-   "summary": "A server run by the club's web provider was breached on October 6. For most of the 21,000 members only names and contact details were on file; financial information was kept for about 300 competitive members.",
-   "summary_fr": "Un serveur du fournisseur Web du club a été compromis le 6 octobre. Pour la plupart des 21 000 membres, seuls le nom et les coordonnées étaient au dossier; des renseignements financiers étaient conservés pour environ 300 membres de niveau compétitif.",
-   "sector": "Other",
-   "province": "QC",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/canada/ottawa/unigym-gatineau-possible-data-breach-9.6950792"
-    },
-    {
-     "name": "Radio-Canada",
-     "url": "https://ici.radio-canada.ca/nouvelle/2201679/unigym-gatineau-breche-informatique"
-    },
-    {
-     "name": "CBC via Yahoo News Canada",
-     "url": "https://ca.news.yahoo.com/gatineau-gymnastics-centre-warns-members-220520769.html"
-    }
-   ],
-   "facts": {
-    "people": "Some 21,000 members may be affected",
-    "people_fr": "Quelque 21 000 membres sont peut-être touchés",
-    "data": [
-     "contact",
-     "sin",
-     "id",
-     "bank",
-     "card"
-    ],
-    "attack": "supplier"
-   },
-   "id": "unigym-gatineau-2026-01-20"
-  },
-  {
-   "date": "2025-10-23",
    "org": "Toys \"R\" Us Canada",
    "title": "Toys R Us Canada says hackers copied customer records",
    "title_fr": "Toys R Us Canada dit que des pirates ont copié des dossiers de clients",
@@ -4877,6 +4839,44 @@
     }
    ],
    "facts": {
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2025-10-09",
+   "id": "unigym-gatineau-2026-01-20",
+   "org": "Unigym Gatineau",
+   "title": "Gatineau gymnastics centre warns members of possible data breach",
+   "title_fr": "Un centre de gymnastique de Gatineau avertit ses membres d’une possible fuite de données",
+   "summary": "A server run by the club's web provider was breached on October 6. For most of the 21,000 members only names and contact details were on file; financial information was kept for about 300 competitive members.",
+   "summary_fr": "Un serveur du fournisseur Web du club a été compromis le 6 octobre. Pour la plupart des 21 000 membres, seuls le nom et les coordonnées étaient au dossier; des renseignements financiers étaient conservés pour environ 300 membres de niveau compétitif.",
+   "sector": "Other",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/canada/ottawa/unigym-gatineau-possible-data-breach-9.6950792"
+    },
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/nouvelle/2201679/unigym-gatineau-breche-informatique"
+    },
+    {
+     "name": "CBC via Yahoo News Canada",
+     "url": "https://ca.news.yahoo.com/gatineau-gymnastics-centre-warns-members-220520769.html"
+    }
+   ],
+   "facts": {
+    "people": "Some 21,000 members may be affected",
+    "people_fr": "Quelque 21 000 membres sont peut-être touchés",
+    "data": [
+     "contact",
+     "sin",
+     "id",
+     "bank",
+     "card"
+    ],
     "attack": "supplier"
    }
   },
@@ -6748,37 +6748,6 @@
    }
   },
   {
-   "date": "2025-01-09",
-   "org": "Alcool NB Liquor (ANBL)",
-   "title": "Cyberattack disrupts New Brunswick's provincial liquor retailer",
-   "title_fr": "Une cyberattaque perturbe la société des alcools du Nouveau-Brunswick",
-   "summary": "Stores took only cash until January 19. The retailer said an internal business directory of work emails and phone numbers was accessed, but no personal or financial information, and that it was not ransomware.",
-   "summary_fr": "Les magasins n’ont accepté que l’argent comptant jusqu’au 19 janvier. Le détaillant a dit qu’un répertoire interne de courriels et de numéros de téléphone professionnels avait été consulté, mais aucun renseignement personnel ou financier, et qu’il ne s’agissait pas d’un rançongiciel.",
-   "sector": "Retail",
-   "province": "NB",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "CBC News",
-     "url": "https://www.cbc.ca/news/canada/new-brunswick/nb-liquor-cyber-issues-1.7432018"
-    },
-    {
-     "name": "CHCO-TV",
-     "url": "https://chco.tv/nb-liquor-confirms-internal-business-directory-accessed-in-cyber-incident/"
-    },
-    {
-     "name": "NB Liquor",
-     "url": "https://www.anbl.com/network"
-    }
-   ],
-   "facts": {
-    "data": [
-     "none"
-    ],
-    "attack": "unauthorized"
-   }
-  },
-  {
    "date": "2025-01-08",
    "id": "powerschool-newfoundland-and-labrador-schools-2025-01-28",
    "org": "PowerSchool (Newfoundland and Labrador schools)",
@@ -6813,6 +6782,38 @@
     "other": "custodial and discipline alerts",
     "other_fr": "alertes sur la garde et la discipline",
     "attack": "supplier"
+   }
+  },
+  {
+   "date": "2025-01-07",
+   "id": "alcool-nb-liquor-anbl-2025-01-09",
+   "org": "Alcool NB Liquor (ANBL)",
+   "title": "Cyberattack disrupts New Brunswick's provincial liquor retailer",
+   "title_fr": "Une cyberattaque perturbe la société des alcools du Nouveau-Brunswick",
+   "summary": "Stores took only cash until January 19. The retailer said an internal business directory of work emails and phone numbers was accessed, but no personal or financial information, and that it was not ransomware.",
+   "summary_fr": "Les magasins n’ont accepté que l’argent comptant jusqu’au 19 janvier. Le détaillant a dit qu’un répertoire interne de courriels et de numéros de téléphone professionnels avait été consulté, mais aucun renseignement personnel ou financier, et qu’il ne s’agissait pas d’un rançongiciel.",
+   "sector": "Retail",
+   "province": "NB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CBC News",
+     "url": "https://www.cbc.ca/news/canada/new-brunswick/nb-liquor-cyber-issues-1.7432018"
+    },
+    {
+     "name": "CHCO-TV",
+     "url": "https://chco.tv/nb-liquor-confirms-internal-business-directory-accessed-in-cyber-incident/"
+    },
+    {
+     "name": "NB Liquor",
+     "url": "https://www.anbl.com/network"
+    }
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ],
+    "attack": "unauthorized"
    }
   },
   {
@@ -15203,7 +15204,8 @@
    }
   },
   {
-   "date": "2020-10-29",
+   "date": "2020-10-28",
+   "id": "ciusss-du-centre-ouest-de-l-ile-de-montreal-2020-10-29",
    "org": "CIUSSS du Centre-Ouest-de-l'Île-de-Montréal",
    "title": "Montreal west-central health agency unplugs from internet after intrusion",
    "title_fr": "Le CIUSSS du Centre-Ouest-de-l’Île-de-Montréal se débranche d’Internet après une intrusion",
