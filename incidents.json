@@ -4904,14 +4904,25 @@
     {
      "name": "London Free Press via FIPA",
      "url": "https://fipa.bc.ca/nm/up-to-4000-current-past-oxford-county-staff-may-be-affected-by-hackers/"
+    },
+    {
+     "name": "Oxford County (list of information involved, PDF)",
+     "url": "https://cdn.umb-sites.dev/county/media/ky3jpluo/notice-compromised-information-20251212.pdf"
     }
    ],
    "facts": {
     "people": "Up to 4,000 current and former employees, according to media reports; no figure given for residents",
     "people_fr": "Jusqu’à 4 000 employés actuels et anciens, selon les médias; aucun chiffre fourni pour les résidents",
     "data": [
-     "unspecified"
-    ]
+     "dob",
+     "sin",
+     "health",
+     "bank",
+     "id",
+     "work"
+    ],
+    "other": "family and support-payment details",
+    "other_fr": "détails sur la famille et les pensions alimentaires"
    }
   },
   {
