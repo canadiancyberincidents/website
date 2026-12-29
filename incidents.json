@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-29",
- "last_added": "2026-12-29T06:21:40-05:00",
+ "last_added": "2026-12-29T08:11:44-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
@@ -4450,6 +4450,24 @@
    }
   },
   {
+   "date": "2025-12-11",
+   "org": "Ontario Public Service Employees Union (OPSEU/SEFPO)",
+   "title": "OPSEU/SEFPO confirms members' and employees' personal information was compromised",
+   "title_fr": "Le SEFPO confirme que des renseignements personnels de membres et d’employés ont été compromis",
+   "summary": "The review took months because some files were left unreadable; those affected are offered 12 months of credit monitoring.",
+   "summary_fr": "L’examen a pris des mois parce que certains fichiers étaient devenus illisibles; les personnes touchées se voient offrir 12 mois de surveillance du crédit.",
+   "sector": "Non-profit",
+   "province": "ON",
+   "status": "update",
+   "sources": [
+    {
+     "name": "OPSEU/SEFPO",
+     "url": "https://opseu.org/notice-on-opseu-sefpo-cybersecurity-incident/"
+    }
+   ],
+   "same_as": "2025-04-02 Ontario Public Service Employees Union (OPSEU/SEFPO)"
+  },
+  {
    "date": "2025-12-03",
    "org": "Freedom Mobile",
    "title": "Freedom Mobile says subcontractor account used to access customer data",
@@ -5776,35 +5794,6 @@
    "facts": {}
   },
   {
-   "date": "2025-04-15",
-   "org": "Ontario Public Service Employees Union (OPSEU/SEFPO)",
-   "title": "OPSEU/SEFPO union hit by cybersecurity incident",
-   "title_fr": "Le syndicat SEFPO touché par un incident de cybersécurité",
-   "summary": "An outsider got into the union's IT systems in early April 2025; at the time it could not say whether any data was compromised.",
-   "summary_fr": "Un intrus a accédé aux systèmes informatiques du syndicat au début d’avril 2025; à ce moment, le syndicat ne pouvait pas dire si des données avaient été compromises.",
-   "sector": "Non-profit",
-   "province": "ON",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "OPSEU/SEFPO",
-     "url": "https://opseu.org/news/cybersecurity-incident-at-opseu-sefpo/262076/"
-    },
-    {
-     "name": "CBC News",
-     "url": "https://www.cbc.ca/news/canada/toronto/opseu-cybersecurity-incident-1.7502846"
-    },
-    {
-     "name": "Yahoo News Canada (CBC)",
-     "url": "https://ca.news.yahoo.com/opseu-hit-cybersecurity-incident-unclear-004150822.html"
-    }
-   ],
-   "approx": 1,
-   "facts": {
-    "attack": "unauthorized"
-   }
-  },
-  {
    "date": "2025-04-11",
    "org": "Brunswick Medical Centre",
    "title": "Patient data leaked after cyberattack on West Island medical clinic",
@@ -5828,6 +5817,44 @@
     }
    ],
    "same_as": "2025-03-24 Brunswick Health Group"
+  },
+  {
+   "date": "2025-04-02",
+   "id": "ontario-public-service-employees-union-opseu-sefpo-2025-04",
+   "org": "Ontario Public Service Employees Union (OPSEU/SEFPO)",
+   "title": "OPSEU/SEFPO union hit by cybersecurity incident",
+   "title_fr": "Le syndicat SEFPO touché par un incident de cybersécurité",
+   "summary": "An outsider got into the union's IT systems; it later confirmed that personal information was compromised.",
+   "summary_fr": "Un intrus a accédé aux systèmes informatiques du syndicat, qui a plus tard confirmé que des renseignements personnels avaient été compromis.",
+   "sector": "Non-profit",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "OPSEU/SEFPO",
+     "url": "https://opseu.org/cybersecurity-incident-at-opseu-sefpo/"
+    },
+    {
+     "name": "CBC News",
+     "url": "https://www.cbc.ca/news/canada/toronto/opseu-cybersecurity-incident-1.7502846"
+    },
+    {
+     "name": "Yahoo News Canada (CBC)",
+     "url": "https://ca.news.yahoo.com/opseu-hit-cybersecurity-incident-unclear-004150822.html"
+    },
+    {
+     "name": "OPSEU/SEFPO",
+     "url": "https://opseu.org/notice-on-opseu-sefpo-cybersecurity-incident/"
+    }
+   ],
+   "facts": {
+    "people": "Current and former members and employees; number not given",
+    "people_fr": "Membres et employés actuels et anciens; nombre non précisé",
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2025-03-30",
