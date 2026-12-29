@@ -6466,8 +6466,8 @@
   {
    "date": "2025-01-10",
    "org": "PowerSchool (P.E.I. schools)",
-   "title": "P.E.I. school data may have been taken in PowerSchool breach",
-   "title_fr": "Des données d’écoles de l’Î.-P.-É. ont peut-être été prises dans la fuite chez PowerSchool",
+   "title": "Data on about 70,000 P.E.I. students accessed in PowerSchool breach",
+   "title_fr": "Les données d’environ 70 000 élèves de l’Î.-P.-É. consultées lors de la fuite chez PowerSchool",
    "summary": "Student records going back to 2003 and staff records were accessed. The province learned of the breach on January 7, 2025, and said no social insurance, health card or banking numbers were involved.",
    "summary_fr": "Des dossiers d’élèves remontant à 2003 et des dossiers d’employés ont été consultés. La province a appris la fuite le 7 janvier 2025 et a dit qu’aucun numéro d’assurance sociale, d’assurance maladie ni de compte bancaire n’était en cause.",
    "sector": "Education",
@@ -12257,8 +12257,8 @@
   {
    "date": "2022-12-15",
    "org": "Huron-Superior Catholic District School Board",
-   "title": "Huron-Superior Catholic board cancels classes after cyber incident",
-   "title_fr": "Le conseil catholique Huron-Superior annule les cours après un cyberincident",
+   "title": "Cyberattack exposes staff and student data at Huron-Superior Catholic board",
+   "title_fr": "Une cyberattaque expose des données d’employés et d’élèves du conseil catholique Huron-Superior",
    "summary": "Social insurance numbers, birth dates, pay and banking details of people employed there from 2019 to 2022 were likely stolen. In May 2023 the board said records of some current and former students had been accessed too.",
    "summary_fr": "Les numéros d’assurance sociale, dates de naissance, données de paie et coordonnées bancaires de personnes employées de 2019 à 2022 ont probablement été volés. En mai 2023, le conseil a dit que des dossiers de certains élèves actuels et anciens avaient aussi été consultés.",
    "sector": "Education",
