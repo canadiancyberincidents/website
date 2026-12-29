@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-28",
- "last_added": "2026-12-28T20:20:23-05:00",
+ "last_added": "2026-12-28T20:24:49-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
@@ -5809,7 +5809,9 @@
    "date": "2025-01-12",
    "org": "PowerSchool (Prairie Spirit School Division)",
    "title": "Saskatchewan's Prairie Spirit division data hit in PowerSchool breach",
-   "summary": "",
+   "title_fr": "Des données de la division scolaire Prairie Spirit, en Saskatchewan, touchées par la fuite chez PowerSchool",
+   "summary": "Contact details of parents, students and teachers were involved; the division had used PowerSchool from 2009 to 2022.",
+   "summary_fr": "Les coordonnées de parents, d’élèves et d’enseignants sont en cause; la division avait utilisé PowerSchool de 2009 à 2022.",
    "sector": "Education",
    "province": "SK",
    "status": "affects",
@@ -5817,15 +5819,31 @@
     {
      "name": "CBC News",
      "url": "https://www.cbc.ca/lite/story/1.7429078"
+    },
+    {
+     "name": "SaskToday",
+     "url": "https://www.sasktoday.ca/central/local-news/prairie-spirit-division-affected-by-powerschool-data-breach-10072984"
+    },
+    {
+     "name": "Clark's Crossing Gazette",
+     "url": "https://ccgazette.ca/2025/01/10/prairie-spirit-school-division-data-involved-in-breach-targeting-software-provider-powerschool/"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "data": [
+     "contact"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2025-01-11",
    "org": "PowerSchool (London District Catholic School Board)",
    "title": "London Catholic board says student and staff data compromised via PowerSchool",
-   "summary": "",
+   "title_fr": "Le conseil catholique de London dit que des données d’élèves et du personnel ont été compromises par l’entremise de PowerSchool",
+   "summary": "The board said the type of data was not yet known, but that social insurance numbers and banking information are not kept in the system.",
+   "summary_fr": "Le conseil a dit que le type de données n’était pas encore connu, mais que le système ne contient ni numéros d’assurance sociale ni renseignements bancaires.",
    "sector": "Education",
    "province": "ON",
    "status": "affects",
@@ -5835,13 +5853,21 @@
      "url": "https://www.cbc.ca/lite/story/1.7428662"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2025-01-10",
    "org": "PowerSchool (P.E.I. schools)",
    "title": "P.E.I. school data may have been taken in PowerSchool breach",
-   "summary": "",
+   "title_fr": "Des données d’écoles de l’Î.-P.-É. ont peut-être été prises dans la fuite chez PowerSchool",
+   "summary": "Past and present students and staff may be affected; the province learned of the breach on January 7, 2025.",
+   "summary_fr": "Des élèves et des membres du personnel, actuels et anciens, sont peut-être touchés; la province a appris l’existence de la fuite le 7 janvier 2025.",
    "sector": "Education",
    "province": "PE",
    "status": "affects",
@@ -5851,7 +5877,16 @@
      "url": "https://www.cbc.ca/lite/story/1.7427591"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "data": [
+     "contact",
+     "dob"
+    ],
+    "other": "details such as food allergies",
+    "other_fr": "renseignements comme les allergies alimentaires",
+    "attack": "supplier"
+   }
   },
   {
    "date": "2025-01-10",
@@ -5868,6 +5903,44 @@
     }
    ],
    "approx": 1
+  },
+  {
+   "date": "2025-01-09",
+   "org": "PowerSchool (Cape Breton-Victoria Regional Centre for Education)",
+   "title": "Cape Breton students, parents and school staff caught in PowerSchool breach",
+   "title_fr": "Des élèves, des parents et du personnel scolaire du Cap-Breton touchés par la fuite chez PowerSchool",
+   "summary": "The province said social insurance numbers of about 250 employees hired before 2010 were compromised; a later letter to families put the number at about 120.",
+   "summary_fr": "La province a dit que les numéros d’assurance sociale d’environ 250 employés embauchés avant 2010 avaient été compromis; une lettre envoyée plus tard aux familles en mentionnait environ 120.",
+   "sector": "Education",
+   "province": "NS",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "Government of Nova Scotia",
+     "url": "https://novascotia.ca/privacy-breach/"
+    },
+    {
+     "name": "Government of Nova Scotia",
+     "url": "https://news.novascotia.ca/en/2025/01/09/cape-breton-student-staff-information-part-global-powerschool-breach"
+    },
+    {
+     "name": "Lokol (letter to families)",
+     "url": "https://capebreton.lokol.me/powerschool-hackers-stole-data-on--35000-people-in-cape-breton"
+    }
+   ],
+   "facts": {
+    "people": "35,000 students, 3,500 parents and guardians and 3,200 employees, current and former",
+    "people_fr": "35 000 élèves, 3 500 parents et tuteurs et 3 200 employés, actuels et anciens",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "health",
+     "school",
+     "password"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2025-01-09",
