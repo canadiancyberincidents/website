@@ -4720,11 +4720,11 @@
   },
   {
    "date": "2025-10-14",
-   "org": "Vancouver International Airport",
-   "title": "Vancouver airport display systems hacked with political messages",
-   "title_fr": "Les systèmes d’affichage de l’aéroport de Vancouver piratés pour diffuser des messages politiques",
-   "summary": "The cited report names the Kelowna, Victoria and Windsor airports, not Vancouver's.",
-   "summary_fr": "Le reportage cité nomme les aéroports de Kelowna, de Victoria et de Windsor, pas celui de Vancouver.",
+   "org": "Victoria International Airport",
+   "title": "Victoria airport PA system hijacked through cloud provider",
+   "title_fr": "Les haut-parleurs de l’aéroport de Victoria détournés par l’entremise d’un fournisseur infonuagique",
+   "summary": "An unauthorized audio message played in the terminal for a few minutes; the airport reported no delays or cancellations.",
+   "summary_fr": "Un message audio non autorisé a été diffusé dans l’aérogare pendant quelques minutes; l’aéroport n’a signalé aucun retard ni aucune annulation.",
    "sector": "Transportation",
    "province": "BC",
    "status": "confirmed",
@@ -4732,9 +4732,15 @@
     {
      "name": "CTV News",
      "url": "https://www.ctvnews.ca/vancouver/article/flights-delayed-after-bc-airport-hacked-with-pro-hamas-messages/"
+    },
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/11479402/bc-airports-hacked-pro-hamas-messages-flight-delays"
     }
    ],
-   "facts": {}
+   "facts": {
+    "attack": "supplier"
+   }
   },
   {
    "date": "2025-10-14",
