@@ -1,10 +1,25 @@
 {
  "updated": "2026-12-29",
- "last_added": "2026-12-29T17:23:59-05:00",
+ "last_added": "2026-12-29T17:37:30-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
  "incidents": [
+  {
+   "date": "2026-12-29",
+   "org": "Canadian Blood Services",
+   "title": "Canadian Blood Services: no sign health information was taken",
+   "summary": "Its investigation so far has found no evidence that personal health information was compromised or misused; online booking is still down and walk-in donors are needed.",
+   "sector": "Health",
+   "province": "",
+   "status": "update",
+   "sources": [
+    {
+     "name": "Quinte News",
+     "url": "https://www.quintenews.com/2026/12/29/397731/"
+    }
+   ]
+  },
   {
    "date": "2026-12-26",
    "org": "Travel Manitoba",
@@ -3654,6 +3669,21 @@
     ],
     "attack": "unauthorized"
    }
+  },
+  {
+   "date": "2026-05-01",
+   "org": "City of North Battleford",
+   "title": "North Battleford's recreation booking software sends out phishing emails",
+   "summary": "The third-party system sent fake voicemail notices; the city shut online booking down and told the RCMP. The extent was not known.",
+   "sector": "Municipal",
+   "province": "SK",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "battlefordsNOW",
+     "url": "https://battlefordsnow.com/2026/05/01/phishing-emails-prompt-north-battleford-to-shut-down-recreation-booking-system/"
+    }
+   ]
   },
   {
    "date": "2026-04-30",
@@ -11662,6 +11692,29 @@
    "facts": {}
   },
   {
+   "date": "2023-04-04",
+   "org": "Groupe Nordik",
+   "title": "Nordik spa gift certificate system breached",
+   "summary": "Names, contact details and card information of online buyers may have been exposed between November 2022 and February 2023; some customers reported fraudulent charges.",
+   "sector": "Hospitality",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CTV News",
+     "url": "https://ottawa.ctvnews.ca/nordik-spa-warns-customers-of-data-breach-involving-gift-cards-1.6343318"
+    },
+    {
+     "name": "CP24",
+     "url": "https://www.cp24.com/news/luxury-spa-with-gta-location-confirms-data-breach-as-victims-report-fraudulent-charges-1.6347172"
+    },
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/9611002/whitby-spa-data-breach"
+    }
+   ]
+  },
+  {
    "date": "2023-04-03",
    "org": "Canadian Nurses Association",
    "title": "Canadian Nurses Association hit by cyberattack",
@@ -12685,6 +12738,25 @@
    "facts": {
     "attack": "ransomware"
    }
+  },
+  {
+   "date": "2022-08-08",
+   "org": "BRP (Bombardier Recreational Products)",
+   "title": "Ski-Doo maker BRP halts operations after cyberattack",
+   "summary": "Production stopped for about a week; employee and supplier information was later leaked on the dark web.",
+   "sector": "Manufacturing",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "BRP",
+     "url": "https://ir.brp.com/news-releases/news-release-details/brp-reports-cyberattack"
+    },
+    {
+     "name": "BRP (data leak)",
+     "url": "https://news.brp.com/news-releases/news-release-details/brp-provides-information-data-leak"
+    }
+   ]
   },
   {
    "date": "2022-07-20",
@@ -13933,6 +14005,26 @@
    "same_as": "2021-10-18 Conseil des écoles publiques de l'Est de l'Ontario (CEPEO)"
   },
   {
+   "date": "2021-11-15",
+   "org": "McMurray Métis",
+   "title": "Fort McMurray Métis government loses about $857,000 to spear-phishing",
+   "summary": "A fraudster posing as a legitimate source tricked it into sending payments; RCMP charged an Ontario man in 2026.",
+   "sector": "Government",
+   "province": "AB",
+   "status": "confirmed",
+   "approx": 1,
+   "sources": [
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/edmonton/article/canada-wide-warrant-leads-to-arrest-in-defrauding-of-fort-mcmurray-metis-government/"
+    },
+    {
+     "name": "Play 103.7",
+     "url": "https://www.play1037.ca/2026/10/15/wood-buffalo-rcmp-charge-suspect-after-857000-spear-phishing-scam/"
+    }
+   ]
+  },
+  {
    "date": "2021-11-14",
    "org": "Rideau Valley Health Centre",
    "title": "Cyber incident disrupts Rideau Valley Health Centre in Ottawa",
@@ -14901,6 +14993,25 @@
    }
   },
   {
+   "date": "2021-02-10",
+   "org": "RE/MAX Kelowna",
+   "title": "RE/MAX Kelowna says intruders copied files from its servers",
+   "summary": "The agency said it stopped the attack within minutes and no client data was taken; the Conti ransomware group listed it as a victim.",
+   "sector": "Other",
+   "province": "BC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "The Chilliwack Progress",
+     "url": "https://www.theprogress.com/news/kelowna-real-estate-group-hacked-confidential-information-leaked-online-1913113"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2021/02/11/british-columbia-real-estate-agency-sustains-unusual-ransomware-attack/"
+    }
+   ]
+  },
+  {
    "date": "2021-02-05",
    "org": "Simon Fraser University",
    "title": "SFU cyberattack exposes data of about 200,000 people",
@@ -15172,6 +15283,25 @@
     "other_fr": "état civil, genre et renseignements sur le régime de retraite",
     "attack": "ransomware"
    }
+  },
+  {
+   "date": "2020-11-05",
+   "org": "Colliers International Group",
+   "title": "Colliers confirms cyberattack on its North American systems",
+   "summary": "The real estate firm shut systems down and later restored them; it did not confirm ransomware or whether files were copied.",
+   "sector": "Professional services",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Insurance Business",
+     "url": "https://www.insurancebusinessmag.com/ca/news/cyber/colliers-international-group-gets-slammed-by-cyberattack-244294.aspx"
+    },
+    {
+     "name": "Property Week",
+     "url": "https://www.propertyweek.com/news/colliers-north-america-recovering-from-major-cyber-attack"
+    }
+   ]
   },
   {
    "date": "2020-11-02",
@@ -37963,6 +38093,19 @@
     }
    ],
    "related": "2022-09-15 Bell Technical Solutions"
+  },
+  {
+   "date": "2022-09-11",
+   "org": "Canadian Solar",
+   "group": "Lockbit3",
+   "sector": "Energy & Utilities",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/Y2FuYWRpYW5zb2xhci5jb21AbG9ja2JpdDM="
+    }
+   ]
   },
   {
    "date": "2022-09-11",

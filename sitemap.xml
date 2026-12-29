@@ -102,7 +102,7 @@
 <url><loc>https://canadiancyberincidents.com/province/saskatchewan/</loc></url>
 <url><loc>https://canadiancyberincidents.com/province/yukon/</loc></url>
 <url><loc>https://canadiancyberincidents.com/sectors/</loc><lastmod>2026-12-29</lastmod></url>
-<url><loc>https://canadiancyberincidents.com/sector/health/</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://canadiancyberincidents.com/sector/health/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/sector/education/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/sector/government/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/sector/retail/</loc><lastmod>2026-12-24</lastmod></url>
@@ -116,6 +116,7 @@
 <url><loc>https://canadiancyberincidents.com/sector/hospitality/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/sector/community/</loc><lastmod>2026-11-26</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/sector/other/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://canadiancyberincidents.com/incident/canadian-blood-services-2026-12-29/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/travel-manitoba-2026-12-26/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/rogers-2026-12-26/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/pointclickcare-2026-12-25/</loc><lastmod>2026-12-26</lastmod></url>
@@ -241,6 +242,7 @@
 <url><loc>https://canadiancyberincidents.com/incident/central-east-correctional-centre-2026-06-01/</loc><lastmod>2026-06-01</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/kinsmen-foundation-of-saskatchewan-2026-05-20/</loc><lastmod>2026-05-20</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/instructure-canvas-2026-05-07/</loc><lastmod>2026-05-07</lastmod></url>
+<url><loc>https://canadiancyberincidents.com/incident/city-of-north-battleford-2026-05-01/</loc><lastmod>2026-05-01</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/elections-alberta-2026-04-30/</loc><lastmod>2026-04-30</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/somerset-west-chc-2026-04-30/</loc><lastmod>2026-04-30</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/stelia-aerospace-north-america-2026-04-28/</loc><lastmod>2026-04-28</lastmod></url>
@@ -475,6 +477,7 @@
 <url><loc>https://canadiancyberincidents.com/incident/cornwall-community-hospital-2023-04-11/</loc><lastmod>2023-04-11</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/government-of-canada-2023-04-10/</loc><lastmod>2023-04-11</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/national-capital-commission-2023-04-10/</loc><lastmod>2023-04-10</lastmod></url>
+<url><loc>https://canadiancyberincidents.com/incident/groupe-nordik-2023-04-04/</loc><lastmod>2023-04-04</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/canadian-nurses-association-2023-04-03/</loc><lastmod>2023-05-23</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/constellation-software-inc-2023-04-03/</loc><lastmod>2023-05-04</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/alma-mater-society-of-queen-s-university-2023-04/</loc><lastmod>2023-03-24</lastmod></url>
@@ -507,6 +510,7 @@
 <url><loc>https://canadiancyberincidents.com/incident/sobeys-empire-company-2022-11-05/</loc><lastmod>2022-11-05</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/bell-technical-solutions-2022-08-20/</loc><lastmod>2022-09-15</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/sunshine-coast-regional-district-2022-09-08/</loc><lastmod>2022-09-08</lastmod></url>
+<url><loc>https://canadiancyberincidents.com/incident/brp-bombardier-recreational-products-2022-08-08/</loc><lastmod>2022-08-08</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/simcoe-muskoka-district-health-unit-2022-07-20/</loc><lastmod>2022-07-20</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/town-of-st-marys-2022-07-20/</loc><lastmod>2022-07-22</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/waterloo-region-district-school-board-2022-07/</loc><lastmod>2022-07-10</lastmod></url>
@@ -545,6 +549,7 @@
 <url><loc>https://canadiancyberincidents.com/incident/saskatoon-airport-authority-2021-12-07/</loc><lastmod>2021-12-07</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/tourisme-montreal-2021-12-07/</loc><lastmod>2021-12-07</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/office-of-the-secretary-to-the-governor-general-2021-12-02/</loc><lastmod>2021-12-02</lastmod></url>
+<url><loc>https://canadiancyberincidents.com/incident/mcmurray-metis-2021-11/</loc><lastmod>2021-11-15</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/rideau-valley-health-centre-2021-11-14/</loc><lastmod>2021-11-14</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/newfoundland-and-labrador-health-authorities-2021-10-30/</loc><lastmod>2021-10-30</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/toronto-transit-commission-ttc-2021-10-28/</loc><lastmod>2021-10-28</lastmod></url>
@@ -575,6 +580,7 @@
 <url><loc>https://canadiancyberincidents.com/incident/bombardier-2021-02/</loc><lastmod>2021-02-23</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/lakehead-university-2021-02-16/</loc><lastmod>2021-02-16</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/discount-car-and-truck-rentals-2021-02-14/</loc><lastmod>2021-02-14</lastmod></url>
+<url><loc>https://canadiancyberincidents.com/incident/re-max-kelowna-2021-02-10/</loc><lastmod>2021-02-10</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/simon-fraser-university-2021-02-05/</loc><lastmod>2021-02-05</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/powertech-labs-bc-hydro-2021-02-04/</loc><lastmod>2021-02-04</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/city-of-toronto-2021-04/</loc><lastmod>2021-01-22</lastmod></url>
@@ -583,6 +589,7 @@
 <url><loc>https://canadiancyberincidents.com/incident/city-of-saint-john-2020-11-15/</loc><lastmod>2020-11-15</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/parkland-corporation-2020-11/</loc><lastmod>2020-11-14</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/sollio-cooperative-group-formerly-la-coop-federee-2020-11-07/</loc><lastmod>2020-11-07</lastmod></url>
+<url><loc>https://canadiancyberincidents.com/incident/colliers-international-group-2020-11-05/</loc><lastmod>2020-11-05</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/saskatchewan-polytechnic-2020-11-02/</loc><lastmod>2020-11-02</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/ciusss-du-centre-ouest-de-l-ile-de-montreal-2020-10-29/</loc><lastmod>2020-10-28</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/incident/stelco-2020-10-26/</loc><lastmod>2020-10-25</lastmod></url>
@@ -910,7 +917,7 @@
 <url><loc>https://canadiancyberincidents.com/fr/province/saskatchewan/</loc></url>
 <url><loc>https://canadiancyberincidents.com/fr/province/yukon/</loc></url>
 <url><loc>https://canadiancyberincidents.com/fr/sectors/</loc><lastmod>2026-12-29</lastmod></url>
-<url><loc>https://canadiancyberincidents.com/fr/sector/health/</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://canadiancyberincidents.com/fr/sector/health/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/sector/education/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/sector/government/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/sector/retail/</loc><lastmod>2026-12-24</lastmod></url>
@@ -924,6 +931,7 @@
 <url><loc>https://canadiancyberincidents.com/fr/sector/hospitality/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/sector/community/</loc><lastmod>2026-11-26</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/sector/other/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://canadiancyberincidents.com/fr/incident/canadian-blood-services-2026-12-29/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/travel-manitoba-2026-12-26/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/rogers-2026-12-26/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/pointclickcare-2026-12-25/</loc><lastmod>2026-12-26</lastmod></url>
@@ -1049,6 +1057,7 @@
 <url><loc>https://canadiancyberincidents.com/fr/incident/central-east-correctional-centre-2026-06-01/</loc><lastmod>2026-06-01</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/kinsmen-foundation-of-saskatchewan-2026-05-20/</loc><lastmod>2026-05-20</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/instructure-canvas-2026-05-07/</loc><lastmod>2026-05-07</lastmod></url>
+<url><loc>https://canadiancyberincidents.com/fr/incident/city-of-north-battleford-2026-05-01/</loc><lastmod>2026-05-01</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/elections-alberta-2026-04-30/</loc><lastmod>2026-04-30</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/somerset-west-chc-2026-04-30/</loc><lastmod>2026-04-30</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/stelia-aerospace-north-america-2026-04-28/</loc><lastmod>2026-04-28</lastmod></url>
@@ -1283,6 +1292,7 @@
 <url><loc>https://canadiancyberincidents.com/fr/incident/cornwall-community-hospital-2023-04-11/</loc><lastmod>2023-04-11</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/government-of-canada-2023-04-10/</loc><lastmod>2023-04-11</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/national-capital-commission-2023-04-10/</loc><lastmod>2023-04-10</lastmod></url>
+<url><loc>https://canadiancyberincidents.com/fr/incident/groupe-nordik-2023-04-04/</loc><lastmod>2023-04-04</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/canadian-nurses-association-2023-04-03/</loc><lastmod>2023-05-23</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/constellation-software-inc-2023-04-03/</loc><lastmod>2023-05-04</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/alma-mater-society-of-queen-s-university-2023-04/</loc><lastmod>2023-03-24</lastmod></url>
@@ -1315,6 +1325,7 @@
 <url><loc>https://canadiancyberincidents.com/fr/incident/sobeys-empire-company-2022-11-05/</loc><lastmod>2022-11-05</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/bell-technical-solutions-2022-08-20/</loc><lastmod>2022-09-15</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/sunshine-coast-regional-district-2022-09-08/</loc><lastmod>2022-09-08</lastmod></url>
+<url><loc>https://canadiancyberincidents.com/fr/incident/brp-bombardier-recreational-products-2022-08-08/</loc><lastmod>2022-08-08</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/simcoe-muskoka-district-health-unit-2022-07-20/</loc><lastmod>2022-07-20</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/town-of-st-marys-2022-07-20/</loc><lastmod>2022-07-22</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/waterloo-region-district-school-board-2022-07/</loc><lastmod>2022-07-10</lastmod></url>
@@ -1353,6 +1364,7 @@
 <url><loc>https://canadiancyberincidents.com/fr/incident/saskatoon-airport-authority-2021-12-07/</loc><lastmod>2021-12-07</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/tourisme-montreal-2021-12-07/</loc><lastmod>2021-12-07</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/office-of-the-secretary-to-the-governor-general-2021-12-02/</loc><lastmod>2021-12-02</lastmod></url>
+<url><loc>https://canadiancyberincidents.com/fr/incident/mcmurray-metis-2021-11/</loc><lastmod>2021-11-15</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/rideau-valley-health-centre-2021-11-14/</loc><lastmod>2021-11-14</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/newfoundland-and-labrador-health-authorities-2021-10-30/</loc><lastmod>2021-10-30</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/toronto-transit-commission-ttc-2021-10-28/</loc><lastmod>2021-10-28</lastmod></url>
@@ -1383,6 +1395,7 @@
 <url><loc>https://canadiancyberincidents.com/fr/incident/bombardier-2021-02/</loc><lastmod>2021-02-23</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/lakehead-university-2021-02-16/</loc><lastmod>2021-02-16</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/discount-car-and-truck-rentals-2021-02-14/</loc><lastmod>2021-02-14</lastmod></url>
+<url><loc>https://canadiancyberincidents.com/fr/incident/re-max-kelowna-2021-02-10/</loc><lastmod>2021-02-10</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/simon-fraser-university-2021-02-05/</loc><lastmod>2021-02-05</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/powertech-labs-bc-hydro-2021-02-04/</loc><lastmod>2021-02-04</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/city-of-toronto-2021-04/</loc><lastmod>2021-01-22</lastmod></url>
@@ -1391,6 +1404,7 @@
 <url><loc>https://canadiancyberincidents.com/fr/incident/city-of-saint-john-2020-11-15/</loc><lastmod>2020-11-15</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/parkland-corporation-2020-11/</loc><lastmod>2020-11-14</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/sollio-cooperative-group-formerly-la-coop-federee-2020-11-07/</loc><lastmod>2020-11-07</lastmod></url>
+<url><loc>https://canadiancyberincidents.com/fr/incident/colliers-international-group-2020-11-05/</loc><lastmod>2020-11-05</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/saskatchewan-polytechnic-2020-11-02/</loc><lastmod>2020-11-02</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/ciusss-du-centre-ouest-de-l-ile-de-montreal-2020-10-29/</loc><lastmod>2020-10-28</lastmod></url>
 <url><loc>https://canadiancyberincidents.com/fr/incident/stelco-2020-10-26/</loc><lastmod>2020-10-25</lastmod></url>
