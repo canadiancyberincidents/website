@@ -1,10 +1,38 @@
 {
  "updated": "2026-12-28",
- "last_added": "2026-12-28T19:35:19-05:00",
+ "last_added": "2026-12-28T20:20:23-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
  "incidents": [
+  {
+   "date": "2026-12-26",
+   "org": "Travel Manitoba",
+   "title": "Travel Manitoba's Master Angler app taken offline after servers breached",
+   "title_fr": "L’application Master Angler de Voyage Manitoba mise hors ligne après une intrusion dans ses serveurs",
+   "summary": "The Dec. 10 breach exposed account details, including passwords; the fishing program is to return early in the new year and users are urged to change any reused passwords.",
+   "summary_fr": "L’intrusion du 10 décembre a exposé des données de compte, dont des mots de passe; le programme de pêche doit reprendre au début de la nouvelle année et les utilisateurs sont invités à changer tout mot de passe réutilisé.",
+   "sector": "Government",
+   "province": "MB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CBC via Yahoo News Canada",
+     "url": "https://ca.news.yahoo.com/master-angler-app-involved-security-152309073.html"
+    },
+    {
+     "name": "CBC via Yahoo News Canada",
+     "url": "https://ca.news.yahoo.com/manitoba-anglers-concerned-hopeful-provincial-231246500.html"
+    }
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "password"
+    ],
+    "attack": "unauthorized"
+   }
+  },
   {
    "date": "2026-12-26",
    "org": "PointClickCare",
@@ -2534,8 +2562,8 @@
    "org": "Health PEI",
    "title": "Health PEI says intruder accessed a 2011 file of personal information",
    "title_fr": "Santé Î.-P.-É. dit qu’un intrus a consulté un fichier de renseignements personnels de 2011",
-   "summary": "The agency describes the risk as low.",
-   "summary_fr": "L’organisme juge le risque faible.",
+   "summary": "The file, with health card numbers, was obtained in an incident at contractor Maximus Canada; it covers people registered by 2011 and some non-residents. The agency describes the risk as low.",
+   "summary_fr": "Le fichier, qui contient des numéros de carte santé, a été obtenu lors d’un incident chez le fournisseur Maximus Canada; il porte sur des personnes inscrites en 2011 ou avant et sur certains non-résidents. L’organisme juge le risque faible.",
    "sector": "Health",
    "province": "PE",
    "status": "confirmed",
@@ -2543,13 +2571,22 @@
     {
      "name": "CTV News",
      "url": "https://ctvnews.ca/atlantic/prince-edward-island/article/health-pei-says-unauthorized-person-accessed-file-from-2011-in-cybersecurity-incident"
+    },
+    {
+     "name": "CBC via Yahoo News Canada",
+     "url": "https://ca.news.yahoo.com/islanders-personal-information-may-leaked-160144310.html"
     }
    ],
    "facts": {
+    "people": "Up to about 234,000 people",
+    "people_fr": "Jusqu’à environ 234 000 personnes",
     "data": [
-     "unspecified"
+     "dob",
+     "id"
     ],
-    "attack": "unauthorized"
+    "other": "names, gender, date of death and Medicare eligibility",
+    "other_fr": "noms, genre, date de décès et admissibilité à l’assurance maladie",
+    "attack": "supplier"
    }
   },
   {
@@ -4734,7 +4771,9 @@
    "date": "2025-09-15",
    "org": "Exor Games",
    "title": "Charlottetown hobby shop order data used in phishing emails",
-   "summary": "Order data likely taken via its e-commerce platform.",
+   "title_fr": "Des données de commandes d’une boutique de loisirs de Charlottetown utilisées dans des courriels d’hameçonnage",
+   "summary": "The shop believes scammers reached its purchase history through its e-commerce platform; it emailed customers in November 2026 and says no financial information was taken.",
+   "summary_fr": "La boutique croit que des fraudeurs ont accédé à son historique d’achats par l’entremise de sa plateforme de commerce en ligne; elle a écrit à ses clients en novembre 2026 et dit qu’aucun renseignement financier n’a été pris.",
    "sector": "Retail",
    "province": "PE",
    "status": "confirmed",
@@ -4744,7 +4783,14 @@
      "url": "https://www.cbc.ca/news/canada/prince-edward-island/pei-charlottetown-hobby-shop-data-breach-9.7425776"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "data": [
+     "contact",
+     "account"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2025-09-10",
@@ -5877,7 +5923,9 @@
    "date": "2025-01-09",
    "org": "PowerSchool (Manitoba school divisions)",
    "title": "Manitoba student records exposed via U.S. vendor PowerSchool",
+   "title_fr": "Des dossiers d’élèves du Manitoba exposés par l’entremise du fournisseur américain PowerSchool",
    "summary": "A board memo said PowerSchool paid the attackers to delete stolen data.",
+   "summary_fr": "Selon une note d’un conseil scolaire, PowerSchool a payé les attaquants pour qu’ils suppriment les données volées.",
    "sector": "Education",
    "province": "MB",
    "status": "affects",
@@ -5891,7 +5939,17 @@
      "url": "https://www.cbc.ca/lite/story/1.7428152"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "data": [
+     "contact",
+     "dob",
+     "school"
+    ],
+    "other": "gender, and names of parents and siblings",
+    "other_fr": "genre, et noms des parents et des frères et sœurs",
+    "attack": "supplier"
+   }
   },
   {
    "date": "2025-01-09",
@@ -6006,22 +6064,6 @@
    "approx": 1
   },
   {
-   "date": "2024-12-15",
-   "org": "Manitoba Justice",
-   "title": "Manitoba Justice court-fine collection vendor hit by cyberattack",
-   "summary": "KonBriefing lists year only; month approximate.",
-   "sector": "Justice",
-   "province": "MB",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "CBC News",
-     "url": "https://www.cbc.ca/news/canada/manitoba/cyberattack-manitoba-justice-department-1.7403000"
-    }
-   ],
-   "approx": 1
-  },
-  {
    "date": "2024-12-12",
    "org": "Avril",
    "title": "Quebec health food chain Avril hit by cyberattack",
@@ -6035,6 +6077,27 @@
      "url": "https://www.ledroit.com/affaires/2024/12/17/la-chaine-avril-victime-dune-cyberattaque-WZEDWK7YWVDGNCZQ6NZPFJ2LL4/"
     }
    ]
+  },
+  {
+   "date": "2024-12-05",
+   "org": "Manitoba Justice",
+   "title": "Manitoba Justice court-fine collection vendor hit by cyberattack",
+   "title_fr": "Un fournisseur chargé de percevoir les amendes judiciaires pour Justice Manitoba victime d’une cyberattaque",
+   "summary": "The province said it had no evidence at that point that personal information was compromised.",
+   "summary_fr": "La province a dit n’avoir à ce moment-là aucune preuve que des renseignements personnels avaient été compromis.",
+   "sector": "Justice",
+   "province": "MB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CBC News",
+     "url": "https://www.cbc.ca/news/canada/manitoba/cyberattack-manitoba-justice-department-1.7403000"
+    }
+   ],
+   "facts": {
+    "attack": "supplier"
+   },
+   "id": "manitoba-justice-2024-12"
   },
   {
    "date": "2024-12-02",
@@ -9222,7 +9285,9 @@
    "date": "2022-12-15",
    "org": "Huron-Superior Catholic District School Board",
    "title": "Huron-Superior Catholic board cancels classes after cyber incident",
-   "summary": "Employee personal and banking data from 2019-2022 likely stolen.",
+   "title_fr": "Le conseil catholique Huron-Superior annule les cours après un cyberincident",
+   "summary": "Social insurance numbers, birth dates, pay and banking details of people employed there from 2019 to 2022 were likely stolen; the board said students and parents might also be affected.",
+   "summary_fr": "Les numéros d’assurance sociale, dates de naissance, données de paie et coordonnées bancaires de personnes employées de 2019 à 2022 ont probablement été volés; le conseil a dit que des élèves et des parents pourraient aussi être touchés.",
    "sector": "Education",
    "province": "ON",
    "status": "confirmed",
@@ -9235,7 +9300,16 @@
      "name": "CBC News",
      "url": "https://amp.cbc.ca/lite/story/1.6713096"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "sin",
+     "dob",
+     "bank",
+     "work"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2022-12-10",
@@ -9524,7 +9598,9 @@
    "date": "2022-06-08",
    "org": "Celero Solutions",
    "title": "Credit union IT provider Celero targeted in cyber incident",
+   "title_fr": "Celero, fournisseur informatique de coopératives de crédit, visé par un cyberincident",
    "summary": "No evidence of data compromise, per company.",
+   "summary_fr": "Aucune preuve de compromission de données, selon l’entreprise.",
    "sector": "Finance",
    "province": "AB",
    "status": "confirmed",
@@ -9533,7 +9609,10 @@
      "name": "CBC News",
      "url": "https://www.cbc.ca/news/canada/manitoba/credit-unions-cybersecurity-incident-1.6488872"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2022-06-03",
@@ -10900,7 +10979,9 @@
    "date": "2020-10-29",
    "org": "CIUSSS du Centre-Ouest-de-l'Île-de-Montréal",
    "title": "Montreal west-central health agency unplugs from internet after intrusion",
+   "title_fr": "Le CIUSSS du Centre-Ouest-de-l’Île-de-Montréal se débranche d’Internet après une intrusion",
    "summary": "The agency said staff and patient information was not compromised.",
+   "summary_fr": "L’organisme a dit que les renseignements du personnel et des patients n’avaient pas été compromis.",
    "sector": "Health",
    "province": "QC",
    "status": "confirmed",
@@ -10909,7 +10990,13 @@
      "name": "CBC News",
      "url": "https://www.cbc.ca/news/canada/montreal/cyber-security-west-island-health-agency-1.5781734"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2020-10-26",
