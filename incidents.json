@@ -7586,6 +7586,56 @@
   },
   {
    "date": "2024-05-13",
+   "id": "first-nations-health-authority-2024-05",
+   "org": "First Nations Health Authority",
+   "title": "First Nations Health Authority hit by cyberattack; client data stolen",
+   "title_fr": "La First Nations Health Authority touchée par une cyberattaque; des données de clients volées",
+   "summary": "Data including TB test and insurance information later surfaced on the dark web.",
+   "summary_fr": "Des données, dont des renseignements sur des tests de tuberculose et des assurances, ont plus tard fait surface sur le Web caché.",
+   "sector": "Health",
+   "province": "BC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/10518052/first-nations-health-authority-cyber-attack"
+    },
+    {
+     "name": "FNHA",
+     "url": "https://www.fnha.ca/about/news-and-events/news/notice-of-cybersecurity-incident-and-data-breach"
+    },
+    {
+     "name": "CTV News Vancouver",
+     "url": "https://bc.ctvnews.ca/cyber-breach-at-b-c-first-nations-health-authority-exposed-tb-tests-insurance-data-1.7065257"
+    },
+    {
+     "name": "My Cariboo Now",
+     "url": "https://www.mycariboonow.com/102261/news/first-nations-health-authority-says-personal-information-was-accessed-in-may-cyber-attack/"
+    },
+    {
+     "name": "APTN News",
+     "url": "https://www.aptnnews.ca/national-news/its-very-stressful-clients-of-indigenous-health-authority-react-to-ransomware-attack/"
+    },
+    {
+     "name": "Canadian Healthcare Technology",
+     "url": "https://www.canhealth.com/2024/10/09/first-nations-health-data-stolen-put-on-dark-web/"
+    }
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob",
+     "health",
+     "id",
+     "bank"
+    ],
+    "other": "insurance claims and corporate credit card details",
+    "other_fr": "demandes d’assurance et renseignements de cartes de crédit d’entreprise",
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2024-05-13",
    "org": "First Nations Health Authority (FNHA)",
    "title": "B.C.'s First Nations Health Authority reports cyberattack",
    "title_fr": "La First Nations Health Authority de la Colombie-Britannique signale une cyberattaque",
@@ -7603,7 +7653,7 @@
      "url": "https://www.cbc.ca/news/canada/british-columbia/first-nations-health-authority-cyberattack-1.7212020"
     }
    ],
-   "same_as": "2024-05-01 First Nations Health Authority"
+   "same_as": "2024-05-13 First Nations Health Authority"
   },
   {
    "date": "2024-05-08",
@@ -7666,56 +7716,6 @@
     "data": [
      "none"
     ]
-   }
-  },
-  {
-   "date": "2024-05-01",
-   "org": "First Nations Health Authority",
-   "title": "First Nations Health Authority hit by ransomware; client data stolen",
-   "title_fr": "La First Nations Health Authority touchée par un rançongiciel; des données de clients volées",
-   "summary": "Data including TB test and insurance information later surfaced on the dark web.",
-   "summary_fr": "Des données, dont des renseignements sur des tests de tuberculose et des assurances, ont plus tard fait surface sur le Web caché.",
-   "sector": "Health",
-   "province": "BC",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "Global News",
-     "url": "https://globalnews.ca/news/10518052/first-nations-health-authority-cyber-attack"
-    },
-    {
-     "name": "FNHA",
-     "url": "https://www.fnha.ca/about/news-and-events/news/notice-of-cybersecurity-incident-and-data-breach"
-    },
-    {
-     "name": "CTV News Vancouver",
-     "url": "https://bc.ctvnews.ca/cyber-breach-at-b-c-first-nations-health-authority-exposed-tb-tests-insurance-data-1.7065257"
-    },
-    {
-     "name": "My Cariboo Now",
-     "url": "https://www.mycariboonow.com/102261/news/first-nations-health-authority-says-personal-information-was-accessed-in-may-cyber-attack/"
-    },
-    {
-     "name": "APTN News",
-     "url": "https://www.aptnnews.ca/national-news/its-very-stressful-clients-of-indigenous-health-authority-react-to-ransomware-attack/"
-    },
-    {
-     "name": "Canadian Healthcare Technology",
-     "url": "https://www.canhealth.com/2024/10/09/first-nations-health-data-stolen-put-on-dark-web/"
-    }
-   ],
-   "approx": 1,
-   "facts": {
-    "data": [
-     "contact",
-     "dob",
-     "health",
-     "id",
-     "bank"
-    ],
-    "other": "insurance claims and corporate credit card details",
-    "other_fr": "demandes d’assurance et renseignements de cartes de crédit d’entreprise",
-    "attack": "unauthorized"
    }
   },
   {
@@ -7798,10 +7798,47 @@
   },
   {
    "date": "2024-04-19",
+   "id": "bc-libraries-cooperative-2024-04",
+   "org": "BC Libraries Cooperative",
+   "title": "BC Libraries Cooperative reports cyber security incident",
+   "title_fr": "La BC Libraries Cooperative signale un incident de cybersécurité",
+   "summary": "A hacker took library users' email addresses and phone numbers from a logging server and demanded payment.",
+   "summary_fr": "Un pirate a pris des adresses courriel et des numéros de téléphone d’usagers de bibliothèques sur un serveur de journalisation et a exigé un paiement.",
+   "sector": "Non-profit",
+   "province": "BC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "BC Libraries Cooperative",
+     "url": "https://bc.libraries.coop/news/cyber-security-incident-april-19/"
+    },
+    {
+     "name": "CTV News Vancouver",
+     "url": "https://bc.ctvnews.ca/hacker-breaches-b-c-libraries-and-demands-ransom-after-taking-emails-phone-numbers-1.6872873?cache=8"
+    },
+    {
+     "name": "Camosun College",
+     "url": "https://camosun.ca/news/cybersecurity-incident"
+    },
+    {
+     "name": "BC FIPA (news repost)",
+     "url": "https://fipa.bc.ca/b-c-library-co-op-seals-leak-after-hacker-obtained-data-demanded-ransom/"
+    }
+   ],
+   "facts": {
+    "data": [
+     "contact"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2024-04-19",
    "org": "Ordre des infirmières et infirmiers du Québec (OIIQ)",
    "title": "Quebec nurses' order OIIQ detects irregular activity in systems",
    "title_fr": "L’Ordre des infirmières et infirmiers du Québec détecte une activité irrégulière dans ses systèmes",
-   "summary": "",
+   "summary": "The order found that data on employees and a very small number of members, candidates, students and others was affected.",
+   "summary_fr": "L’Ordre a constaté que des données d’employés et d’un nombre très restreint de membres, de candidats, d’étudiants et d’autres personnes avaient été touchées.",
    "sector": "Professional services",
    "province": "QC",
    "status": "confirmed",
@@ -7813,10 +7850,19 @@
     {
      "name": "Journal de Montréal",
      "url": "https://www.journaldemontreal.com/2024/04/26/cyberattaque-a-loiiq-une-infirmiere-est-inquiete-pour-ses-donnees"
+    },
+    {
+     "name": "OIIQ (update)",
+     "url": "https://www.oiiq.org/en-CA/incident-de-cybersecurite-etat-de-la-situation"
     }
    ],
    "facts": {
-    "unread": true
+    "people": "Some employees, and a very small number of members, candidates, students and others",
+    "people_fr": "Certains employés, et un nombre très restreint de membres, de candidats, d’étudiants et d’autres personnes",
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
    }
   },
   {
@@ -7851,43 +7897,8 @@
    }
   },
   {
-   "date": "2024-04-15",
-   "org": "BC Libraries Cooperative",
-   "title": "BC Libraries Cooperative reports cyber security incident",
-   "title_fr": "La BC Libraries Cooperative signale un incident de cybersécurité",
-   "summary": "A hacker took library users' email addresses and phone numbers from a logging server and demanded payment.",
-   "summary_fr": "Un pirate a pris des adresses courriel et des numéros de téléphone d’usagers de bibliothèques sur un serveur de journalisation et a exigé un paiement.",
-   "sector": "Non-profit",
-   "province": "BC",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "BC Libraries Cooperative",
-     "url": "https://bc.libraries.coop/news/cyber-security-incident-april-19/"
-    },
-    {
-     "name": "CTV News Vancouver",
-     "url": "https://bc.ctvnews.ca/hacker-breaches-b-c-libraries-and-demands-ransom-after-taking-emails-phone-numbers-1.6872873?cache=8"
-    },
-    {
-     "name": "Camosun College",
-     "url": "https://camosun.ca/news/cybersecurity-incident"
-    },
-    {
-     "name": "BC FIPA (news repost)",
-     "url": "https://fipa.bc.ca/b-c-library-co-op-seals-leak-after-hacker-obtained-data-demanded-ransom/"
-    }
-   ],
-   "approx": 1,
-   "facts": {
-    "data": [
-     "contact"
-    ],
-    "attack": "unauthorized"
-   }
-  },
-  {
    "date": "2024-03-24",
+   "id": "university-of-winnipeg-2024-03",
    "org": "University of Winnipeg",
    "title": "University of Winnipeg cyberattack exposes SINs and banking details",
    "title_fr": "Une cyberattaque contre l’Université de Winnipeg expose des NAS et des données bancaires",
@@ -7914,7 +7925,6 @@
      "url": "https://www.uwinnipeg.ca/updates/index.html"
     }
    ],
-   "approx": 1,
    "facts": {
     "data": [
      "contact",
@@ -7951,77 +7961,6 @@
     "data": [
      "none"
     ],
-    "attack": "unauthorized"
-   }
-  },
-  {
-   "date": "2024-03-15",
-   "org": "Barrie and Community Family Health Team",
-   "title": "Cyber incident partially cripples Barrie-area medical clinics",
-   "title_fr": "Un cyberincident paralyse en partie des cliniques médicales de la région de Barrie",
-   "summary": "The team later told a small group of patients that their information may have been stolen.",
-   "summary_fr": "L’équipe a plus tard dit à un petit groupe de patients que leurs renseignements avaient peut-être été volés.",
-   "sector": "Health",
-   "province": "ON",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "OrilliaMatters",
-     "url": "https://www.orilliamatters.com/police-beat/area-medical-clinics-partially-crippled-by-cyber-security-incident-8438750"
-    },
-    {
-     "name": "BarrieToday",
-     "url": "https://barrietoday.com/police-beat/barrie-health-clinic-alerts-patients-of-cyber-security-incident-9458211"
-    },
-    {
-     "name": "CTV News Barrie",
-     "url": "https://barrie.ctvnews.ca/barrie-health-team-patient-information-compromised-in-data-breach-email-states-1.7020304"
-    }
-   ],
-   "approx": 1,
-   "facts": {
-    "people": "A small group of patients",
-    "people_fr": "Un petit groupe de patients",
-    "data": [
-     "contact",
-     "dob",
-     "id",
-     "health"
-    ],
-    "attack": "unauthorized"
-   }
-  },
-  {
-   "date": "2024-03-15",
-   "org": "Town of Ponoka",
-   "title": "Town of Ponoka works with RCMP after cyberattack on its network",
-   "title_fr": "La Ville de Ponoka travaille avec la GRC après une cyberattaque contre son réseau",
-   "summary": "Files with property owner and customer banking information may have been accessed; the town says no personal data was compromised.",
-   "summary_fr": "Des fichiers contenant des renseignements sur des propriétaires et des données bancaires de clients ont peut-être été consultés; la ville dit qu’aucune donnée personnelle n’a été compromise.",
-   "sector": "Municipal",
-   "province": "AB",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "Town of Ponoka",
-     "url": "https://ponoka.ca/p/local-notices/d4004da8-b375-4814-8df8-fdd55eeac33b.html"
-    },
-    {
-     "name": "One FM Ponoka (Feb. 2025)",
-     "url": "https://www.onefm.ca/ponoka/news/ponoka-news/ponoka-provides-update-regarding-2024-cyber-attack"
-    },
-    {
-     "name": "rdnewsnow (March 2024)",
-     "url": "https://rdnewsnow.com/?p=629177"
-    }
-   ],
-   "approx": 1,
-   "facts": {
-    "data": [
-     "bank"
-    ],
-    "other": "property owner information",
-    "other_fr": "renseignements sur des propriétaires",
     "attack": "unauthorized"
    }
   },
@@ -8159,6 +8098,43 @@
    }
   },
   {
+   "date": "2024-03-06",
+   "id": "barrie-and-community-family-health-team-2024-03",
+   "org": "Barrie and Community Family Health Team",
+   "title": "Cyber incident partially cripples Barrie-area medical clinics",
+   "title_fr": "Un cyberincident paralyse en partie des cliniques médicales de la région de Barrie",
+   "summary": "The team later told a small group of patients that their information may have been stolen.",
+   "summary_fr": "L’équipe a plus tard dit à un petit groupe de patients que leurs renseignements avaient peut-être été volés.",
+   "sector": "Health",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "OrilliaMatters",
+     "url": "https://www.orilliamatters.com/police-beat/area-medical-clinics-partially-crippled-by-cyber-security-incident-8438750"
+    },
+    {
+     "name": "BarrieToday",
+     "url": "https://barrietoday.com/police-beat/barrie-health-clinic-alerts-patients-of-cyber-security-incident-9458211"
+    },
+    {
+     "name": "CTV News Barrie",
+     "url": "https://barrie.ctvnews.ca/barrie-health-team-patient-information-compromised-in-data-breach-email-states-1.7020304"
+    }
+   ],
+   "facts": {
+    "people": "A small group of patients",
+    "people_fr": "Un petit groupe de patients",
+    "data": [
+     "contact",
+     "dob",
+     "id",
+     "health"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
    "date": "2024-03-04",
    "org": "Giant Tiger",
    "title": "Giant Tiger customer contact data copied from third-party vendor",
@@ -8281,6 +8257,33 @@
    }
   },
   {
+   "date": "2024-02-23",
+   "id": "royal-canadian-mounted-police-2024-02",
+   "org": "Royal Canadian Mounted Police",
+   "title": "RCMP says it was targeted by a cyberattack",
+   "title_fr": "La GRC dit avoir été la cible d’une cyberattaque",
+   "summary": "Force called the breach alarming; said operations and Canadians' safety were not affected.",
+   "summary_fr": "La GRC a qualifié l’intrusion d’alarmante; elle a dit que ses opérations et la sécurité des Canadiens n’étaient pas touchées.",
+   "sector": "Justice",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/technology/cybersecurity/canadian-federal-police-says-they-were-targeted-by-cyberattack-2024-02-24/"
+    },
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/10313289/rcmp-cyber-event"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/rcmp-investigating-cyber-attack-as-its-website-remains-down/?web_view=true"
+    }
+   ],
+   "facts": {}
+  },
+  {
    "date": "2024-02-21",
    "org": "Innomar Strategies (Cencora)",
    "title": "Innomar breach exposes health data of 7,293 patients at Saskatchewan clinics",
@@ -8308,6 +8311,40 @@
     "other": "signatures",
     "other_fr": "signatures",
     "attack": "login"
+   }
+  },
+  {
+   "date": "2024-02-20",
+   "id": "town-of-ponoka-2024-03",
+   "org": "Town of Ponoka",
+   "title": "Town of Ponoka works with RCMP after cyberattack on its network",
+   "title_fr": "La Ville de Ponoka travaille avec la GRC après une cyberattaque contre son réseau",
+   "summary": "Files with property owner and customer banking information may have been accessed; the town says no personal data was compromised.",
+   "summary_fr": "Des fichiers contenant des renseignements sur des propriétaires et des données bancaires de clients ont peut-être été consultés; la ville dit qu’aucune donnée personnelle n’a été compromise.",
+   "sector": "Municipal",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Town of Ponoka",
+     "url": "https://ponoka.ca/p/local-notices/d4004da8-b375-4814-8df8-fdd55eeac33b.html"
+    },
+    {
+     "name": "One FM Ponoka (Feb. 2025)",
+     "url": "https://www.onefm.ca/ponoka/news/ponoka-news/ponoka-provides-update-regarding-2024-cyber-attack"
+    },
+    {
+     "name": "rdnewsnow (March 2024)",
+     "url": "https://rdnewsnow.com/?p=629177"
+    }
+   ],
+   "facts": {
+    "data": [
+     "bank"
+    ],
+    "other": "property owner information",
+    "other_fr": "renseignements sur des propriétaires",
+    "attack": "unauthorized"
    }
   },
   {
@@ -8354,34 +8391,8 @@
    }
   },
   {
-   "date": "2024-02-15",
-   "org": "Royal Canadian Mounted Police",
-   "title": "RCMP says it was targeted by a cyberattack",
-   "title_fr": "La GRC dit avoir été la cible d’une cyberattaque",
-   "summary": "Force called the breach alarming; said operations and Canadians' safety were not affected.",
-   "summary_fr": "La GRC a qualifié l’intrusion d’alarmante; elle a dit que ses opérations et la sécurité des Canadiens n’étaient pas touchées.",
-   "sector": "Justice",
-   "province": "ON",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/technology/cybersecurity/canadian-federal-police-says-they-were-targeted-by-cyberattack-2024-02-24/"
-    },
-    {
-     "name": "Global News",
-     "url": "https://globalnews.ca/news/10313289/rcmp-cyber-event"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/rcmp-investigating-cyber-attack-as-its-website-remains-down/?web_view=true"
-    }
-   ],
-   "approx": 1,
-   "facts": {}
-  },
-  {
-   "date": "2024-02-15",
+   "date": "2024-02-13",
+   "id": "school-district-no-67-okanagan-skaha-2024-02",
    "org": "School District No. 67 (Okanagan Skaha)",
    "title": "Cyberattack causes network outage at Okanagan Skaha school district",
    "title_fr": "Une cyberattaque provoque une panne de réseau au district scolaire Okanagan Skaha",
@@ -8412,7 +8423,6 @@
      "url": "https://www.castanetkamloops.net/news/Penticton/472432/School-District-67-in-Penticton-Summerland-victim-of-cyberattack"
     }
    ],
-   "approx": 1,
    "facts": {
     "data": [
      "school",
@@ -8424,7 +8434,8 @@
    }
   },
   {
-   "date": "2024-02-08",
+   "date": "2024-02-06",
+   "id": "hamilton-paramedic-service-2024-02-08",
    "org": "Hamilton Paramedic Service",
    "title": "Hamilton paramedics accidentally send patient records to wrong hospitals",
    "title_fr": "Les ambulanciers paramédicaux de Hamilton envoient par erreur des dossiers de patients aux mauvais hôpitaux",
@@ -8493,27 +8504,8 @@
    "same_as": "2024-02-05 Edge Imaging"
   },
   {
-   "date": "2024-01-24",
-   "org": "Centre de Communication Santé des Capitales (CCSC)",
-   "title": "Hackers target Quebec City ambulance dispatch centre",
-   "title_fr": "Des pirates visent la centrale de répartition des ambulances de Québec",
-   "summary": "A contingency plan kept call-taking and ambulance coverage running.",
-   "summary_fr": "Un plan d’urgence a permis de maintenir la prise d’appels et la couverture ambulancière.",
-   "sector": "Health",
-   "province": "QC",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "Le Soleil",
-     "url": "https://www.lesoleil.com/actualites/justice-et-faits-divers/2024/01/25/des-pirates-sen-prennent-aux-services-ambulanciers-JTIY6MSQNVDFJKCF2YOWJ5QDUE/"
-    }
-   ],
-   "facts": {
-    "attack": "ransomware"
-   }
-  },
-  {
-   "date": "2024-01-15",
+   "date": "2024-01-31",
+   "id": "alamos-gold-2024-01",
    "org": "Alamos Gold",
    "title": "Mining firm Alamos Gold reportedly hit by cyberattack",
    "title_fr": "La société minière Alamos Gold aurait été victime d’une cyberattaque",
@@ -8528,7 +8520,6 @@
      "url": "https://www.mining.com/alamos-gold-falls-victim-to-cyberattack-report/"
     }
    ],
-   "approx": 1,
    "facts": {
     "data": [
      "contact",
@@ -8540,7 +8531,8 @@
    }
   },
   {
-   "date": "2024-01-15",
+   "date": "2024-01-24",
+   "id": "global-affairs-canada-2024-01",
    "org": "Global Affairs Canada",
    "title": "Major security breach under investigation at Global Affairs Canada",
    "title_fr": "Importante atteinte à la sécurité sous enquête à Affaires mondiales Canada",
@@ -8567,12 +8559,31 @@
      "url": "https://globalnews.ca/news/10260753/global-affairs-canada-compromised"
     }
    ],
-   "approx": 1,
    "facts": {
     "data": [
      "unspecified"
     ],
     "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2024-01-24",
+   "org": "Centre de Communication Santé des Capitales (CCSC)",
+   "title": "Hackers target Quebec City ambulance dispatch centre",
+   "title_fr": "Des pirates visent la centrale de répartition des ambulances de Québec",
+   "summary": "A contingency plan kept call-taking and ambulance coverage running.",
+   "summary_fr": "Un plan d’urgence a permis de maintenir la prise d’appels et la couverture ambulancière.",
+   "sector": "Health",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Le Soleil",
+     "url": "https://www.lesoleil.com/actualites/justice-et-faits-divers/2024/01/25/des-pirates-sen-prennent-aux-services-ambulanciers-JTIY6MSQNVDFJKCF2YOWJ5QDUE/"
+    }
+   ],
+   "facts": {
+    "attack": "ransomware"
    }
   },
   {
@@ -8725,25 +8736,8 @@
    "facts": {}
   },
   {
-   "date": "2023-12-17",
-   "org": "Socadis",
-   "title": "Cyberattack paralyzes Quebec book distributor Socadis",
-   "title_fr": "Une cyberattaque paralyse le distributeur de livres québécois Socadis",
-   "summary": "Its website, phones and ordering were down just before the holidays; industry sources pointed to a phishing attempt.",
-   "summary_fr": "Le site Web, les téléphones et les commandes étaient hors service juste avant les Fêtes; des sources du milieu ont parlé d’une tentative d’hameçonnage.",
-   "sector": "Retail",
-   "province": "QC",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "Le Devoir",
-     "url": "https://www.ledevoir.com/economie/804162/informatique-cyberattaque-paralyse-maillon-important-livre-quebecois"
-    }
-   ],
-   "facts": {}
-  },
-  {
-   "date": "2023-12-15",
+   "date": "2023-12-19",
+   "id": "kitco-com-2023-12",
    "org": "Kitco.com",
    "title": "Montreal precious-metals platform Kitco hit by cyberattack",
    "title_fr": "La plateforme montréalaise de métaux précieux Kitco victime d’une cyberattaque",
@@ -8762,42 +8756,25 @@
      "url": "https://www.bnnbloomberg.ca/gold-retailer-kitco-s-website-disrupted-in-cybersecurity-incident-1.2013834"
     }
    ],
-   "approx": 1,
    "facts": {}
   },
   {
-   "date": "2023-12-15",
-   "org": "Université de Sherbrooke",
-   "title": "Université de Sherbrooke hit by cyberattack",
-   "title_fr": "L’Université de Sherbrooke victime d’une cyberattaque",
-   "summary": "Ransomware hit two laboratories; stolen data included personal information about a limited number of people.",
-   "summary_fr": "Un rançongiciel a touché deux laboratoires; des données volées comprenaient des renseignements personnels d’un nombre limité de personnes.",
-   "sector": "Education",
+   "date": "2023-12-17",
+   "org": "Socadis",
+   "title": "Cyberattack paralyzes Quebec book distributor Socadis",
+   "title_fr": "Une cyberattaque paralyse le distributeur de livres québécois Socadis",
+   "summary": "Its website, phones and ordering were down just before the holidays; industry sources pointed to a phishing attempt.",
+   "summary_fr": "Le site Web, les téléphones et les commandes étaient hors service juste avant les Fêtes; des sources du milieu ont parlé d’une tentative d’hameçonnage.",
+   "sector": "Retail",
    "province": "QC",
    "status": "confirmed",
    "sources": [
     {
-     "name": "Radio-Canada",
-     "url": "https://ici.radio-canada.ca/nouvelle/2033246/cyber-attaque-udes-universite-sherbrooke"
-    },
-    {
-     "name": "Pieuvre.ca",
-     "url": "https://pieuvre.ca/?p=61191"
-    },
-    {
-     "name": "Tech Newsday",
-     "url": "https://technewsday.com/?p=43454"
+     "name": "Le Devoir",
+     "url": "https://www.ledevoir.com/economie/804162/informatique-cyberattaque-paralyse-maillon-important-livre-quebecois"
     }
    ],
-   "approx": 1,
-   "facts": {
-    "people": "A limited number of people",
-    "people_fr": "Un nombre limité de personnes",
-    "data": [
-     "unspecified"
-    ],
-    "attack": "ransomware"
-   }
+   "facts": {}
   },
   {
    "date": "2023-12-13",
@@ -8824,6 +8801,40 @@
      "unspecified"
     ],
     "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2023-12-07",
+   "id": "universite-de-sherbrooke-2023-12",
+   "org": "Université de Sherbrooke",
+   "title": "Université de Sherbrooke hit by cyberattack",
+   "title_fr": "L’Université de Sherbrooke victime d’une cyberattaque",
+   "summary": "Ransomware hit two laboratories; stolen data included personal information about a limited number of people.",
+   "summary_fr": "Un rançongiciel a touché deux laboratoires; des données volées comprenaient des renseignements personnels d’un nombre limité de personnes.",
+   "sector": "Education",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/nouvelle/2033246/cyber-attaque-udes-universite-sherbrooke"
+    },
+    {
+     "name": "Pieuvre.ca",
+     "url": "https://pieuvre.ca/?p=61191"
+    },
+    {
+     "name": "Tech Newsday",
+     "url": "https://technewsday.com/?p=43454"
+    }
+   ],
+   "facts": {
+    "people": "A limited number of people",
+    "people_fr": "Un nombre limité de personnes",
+    "data": [
+     "unspecified"
+    ],
+    "attack": "ransomware"
    }
   },
   {
@@ -8872,52 +8883,6 @@
    "facts": {}
   },
   {
-   "date": "2023-11-17",
-   "org": "BGRS and SIRVA Canada (federal relocation contractors)",
-   "title": "Relocation contractor breach exposes federal, CAF and RCMP staff data",
-   "title_fr": "Une fuite chez un sous-traitant en réinstallation expose des données d’employés fédéraux, des FAC et de la GRC",
-   "summary": "Up to 24 years of relocation records; LockBit claimed; OPC investigating.",
-   "summary_fr": "Jusqu’à 24 ans de dossiers de réinstallation; LockBit a revendiqué l’attaque; le Commissariat à la protection de la vie privée enquête.",
-   "sector": "Government",
-   "province": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "Government of Canada",
-     "url": "https://www.canada.ca/en/government/system/digital-government/online-security-privacy/bgrs-sirva-canada-systems-privacy-breach-affecting-current-former-federal-employees.html"
-    },
-    {
-     "name": "Treasury Board Secretariat",
-     "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2023/11/message-to-current-and-former-public-service-employees-and-members-of-the-canadian-armed-forces-and-royal-canadian-mounted-police.html"
-    },
-    {
-     "name": "OPC",
-     "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2023/an_231123/"
-    },
-    {
-     "name": "CTV News",
-     "url": "https://ctvnews.ca/canada/current-and-former-public-service-rcmp-military-members-affected-by-data-breach-federal-government-warns-1.6651343"
-    },
-    {
-     "name": "RCMP",
-     "url": "https://rcmp.ca/en/family-corner/privacy-breach-affecting-current-and-former-employees"
-    },
-    {
-     "name": "National Defence (Oct. 20, 2023)",
-     "url": "https://www.canada.ca/en/department-national-defence/maple-leaf/defence/2023/10/update-incident-affecting-brookfield-global-relocation-services-systems.html"
-    }
-   ],
-   "facts": {
-    "data": [
-     "contact",
-     "id"
-    ],
-    "other": "financial information",
-    "other_fr": "renseignements financiers",
-    "attack": "ransomware"
-   }
-  },
-  {
    "date": "2023-11-15",
    "org": "Trans-Northern Pipelines Inc.",
    "title": "Trans-Northern Pipelines probes ALPHV ransomware claims",
@@ -8943,7 +8908,8 @@
    }
   },
   {
-   "date": "2023-11-15",
+   "date": "2023-11-13",
+   "id": "moneris-2023-11",
    "org": "Moneris",
    "title": "Payment processor Moneris reports cyber security incident",
    "title_fr": "L’entreprise de traitement des paiements Moneris signale un incident de cybersécurité",
@@ -8966,7 +8932,6 @@
      "url": "https://therecord.media/moneris-canada-ransomware-attack-prevented"
     }
    ],
-   "approx": 1,
    "facts": {
     "data": [
      "contact"
@@ -8981,7 +8946,8 @@
    "org": "IRM Saguenay-Lac-Saint-Jean",
    "title": "Cyberattack on Saguenay MRI clinic",
    "title_fr": "Cyberattaque contre une clinique d’IRM du Saguenay",
-   "summary": "",
+   "summary": "The attack happened overnight on Nov. 8 to 9; client information may have been compromised, but not credit card details.",
+   "summary_fr": "L’attaque a eu lieu dans la nuit du 8 au 9 novembre; des renseignements de clients ont peut-être été compromis, mais pas les données de carte de crédit.",
    "sector": "Health",
    "province": "QC",
    "status": "confirmed",
@@ -8992,7 +8958,13 @@
     }
    ],
    "facts": {
-    "unread": true
+    "data": [
+     "contact",
+     "id",
+     "health"
+    ],
+    "other": "insurance policy details",
+    "other_fr": "renseignements sur la police d’assurance"
    }
   },
   {
@@ -9107,6 +9079,77 @@
   },
   {
    "date": "2023-10-23",
+   "id": "agilebits-1password-2023-10",
+   "org": "AgileBits / 1Password",
+   "title": "1Password detects suspicious activity tied to Okta support breach",
+   "title_fr": "1Password détecte une activité suspecte liée à la fuite du service d’assistance d’Okta",
+   "summary": "An intruder reached the Okta system 1Password uses for employee apps; the company found no user data was accessed.",
+   "summary_fr": "Un intrus a atteint le système Okta que 1Password utilise pour les applications de ses employés; aucune donnée d’utilisateur n’a été consultée, selon l’entreprise.",
+   "sector": "Technology",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "1Password",
+     "url": "https://blog.1password.com/okta-incident/"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/1password-discloses-security-incident-linked-to-okta-breach/"
+    },
+    {
+     "name": "1Password",
+     "url": "https://1password.com/blog/okta-incident"
+    }
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ],
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2023-10-23",
+   "id": "michael-garron-hospital-2023-10",
+   "org": "Michael Garron Hospital",
+   "title": "Michael Garron Hospital confirms patient and staff data stolen",
+   "title_fr": "L’hôpital Michael Garron confirme le vol de données de patients et d’employés",
+   "summary": "Data on patients, donors, staff and clinicians was stolen; the hospital said it did not pay a ransom.",
+   "summary_fr": "Des données sur des patients, des donateurs, des employés et des cliniciens ont été volées; l’hôpital a dit ne pas avoir payé de rançon.",
+   "sector": "Health",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Toronto East Health Network",
+     "url": "https://www.tehn.ca/about-us/newsroom/michael-garron-hospital-investigating-data-security-incident"
+    },
+    {
+     "name": "Insurance Business",
+     "url": "https://www.insurancebusinessmag.com/ca/news/cyber/toronto-hospital-confirms-data-security-incident-464826.aspx"
+    },
+    {
+     "name": "Michael Garron Hospital FAQ",
+     "url": "https://www.tehn.ca/frequently-asked-questions-about-data-security-incident-michael-garron-hospital-mgh"
+    }
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "health",
+     "bank",
+     "id"
+    ],
+    "other": "donation history, payment card expiry dates",
+    "other_fr": "historique de dons, dates d’expiration de cartes de paiement",
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2023-10-23",
    "org": "TransForm Shared Service Organization (five SW Ontario hospitals)",
    "title": "Ransomware on TransForm cripples five southwestern Ontario hospitals",
    "title_fr": "Un rançongiciel chez TransForm paralyse cinq hôpitaux du sud-ouest de l’Ontario",
@@ -9172,42 +9215,50 @@
    "same_as": "2023-10-23 TransForm Shared Service Organization (five SW Ontario hospitals)"
   },
   {
-   "date": "2023-10-15",
-   "org": "Michael Garron Hospital",
-   "title": "Michael Garron Hospital investigates data security incident",
-   "title_fr": "L’hôpital Michael Garron enquête sur un incident de sécurité des données",
-   "summary": "Data on patients, donors, staff and clinicians was stolen; the hospital said it did not pay a ransom.",
-   "summary_fr": "Des données sur des patients, des donateurs, des employés et des cliniciens ont été volées; l’hôpital a dit ne pas avoir payé de rançon.",
-   "sector": "Health",
-   "province": "ON",
+   "date": "2023-10-20",
+   "id": "bgrs-and-sirva-canada-federal-relocation-contractors-2023-11-17",
+   "org": "BGRS and SIRVA Canada (federal relocation contractors)",
+   "title": "Relocation contractor breach exposes federal, CAF and RCMP staff data",
+   "title_fr": "Une fuite chez un sous-traitant en réinstallation expose des données d’employés fédéraux, des FAC et de la GRC",
+   "summary": "Up to 24 years of relocation records; LockBit claimed; OPC investigating.",
+   "summary_fr": "Jusqu’à 24 ans de dossiers de réinstallation; LockBit a revendiqué l’attaque; le Commissariat à la protection de la vie privée enquête.",
+   "sector": "Government",
+   "province": "",
    "status": "confirmed",
    "sources": [
     {
-     "name": "Toronto East Health Network",
-     "url": "https://www.tehn.ca/about-us/newsroom/michael-garron-hospital-investigating-data-security-incident"
+     "name": "Government of Canada",
+     "url": "https://www.canada.ca/en/government/system/digital-government/online-security-privacy/bgrs-sirva-canada-systems-privacy-breach-affecting-current-former-federal-employees.html"
     },
     {
-     "name": "Insurance Business",
-     "url": "https://www.insurancebusinessmag.com/ca/news/cyber/toronto-hospital-confirms-data-security-incident-464826.aspx"
+     "name": "Treasury Board Secretariat",
+     "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2023/11/message-to-current-and-former-public-service-employees-and-members-of-the-canadian-armed-forces-and-royal-canadian-mounted-police.html"
     },
     {
-     "name": "Michael Garron Hospital FAQ",
-     "url": "https://www.tehn.ca/frequently-asked-questions-about-data-security-incident-michael-garron-hospital-mgh"
+     "name": "OPC",
+     "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2023/an_231123/"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://ctvnews.ca/canada/current-and-former-public-service-rcmp-military-members-affected-by-data-breach-federal-government-warns-1.6651343"
+    },
+    {
+     "name": "RCMP",
+     "url": "https://rcmp.ca/en/family-corner/privacy-breach-affecting-current-and-former-employees"
+    },
+    {
+     "name": "National Defence (Oct. 20, 2023)",
+     "url": "https://www.canada.ca/en/department-national-defence/maple-leaf/defence/2023/10/update-incident-affecting-brookfield-global-relocation-services-systems.html"
     }
    ],
-   "approx": 1,
    "facts": {
     "data": [
      "contact",
-     "dob",
-     "sin",
-     "health",
-     "bank",
      "id"
     ],
-    "other": "donation history, payment card expiry dates",
-    "other_fr": "historique de dons, dates d’expiration de cartes de paiement",
-    "attack": "unauthorized"
+    "other": "financial information",
+    "other_fr": "renseignements financiers",
+    "attack": "ransomware"
    }
   },
   {
@@ -9227,39 +9278,7 @@
     }
    ],
    "approx": 1,
-   "same_as": "2023-11-17 BGRS and SIRVA Canada (federal relocation contractors)"
-  },
-  {
-   "date": "2023-10-15",
-   "org": "AgileBits / 1Password",
-   "title": "1Password detects suspicious activity tied to Okta support breach",
-   "title_fr": "1Password détecte une activité suspecte liée à la fuite du service d’assistance d’Okta",
-   "summary": "An intruder reached the Okta system 1Password uses for employee apps; the company found no user data was accessed.",
-   "summary_fr": "Un intrus a atteint le système Okta que 1Password utilise pour les applications de ses employés; aucune donnée d’utilisateur n’a été consultée, selon l’entreprise.",
-   "sector": "Technology",
-   "province": "ON",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "1Password",
-     "url": "https://blog.1password.com/okta-incident/"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/1password-discloses-security-incident-linked-to-okta-breach/"
-    },
-    {
-     "name": "1Password",
-     "url": "https://1password.com/blog/okta-incident"
-    }
-   ],
-   "approx": 1,
-   "facts": {
-    "data": [
-     "none"
-    ],
-    "attack": "supplier"
-   }
+   "same_as": "2023-10-20 BGRS and SIRVA Canada (federal relocation contractors)"
   },
   {
    "date": "2023-10-06",
@@ -9365,8 +9384,8 @@
   {
    "date": "2023-09-26",
    "org": "The Ottawa Hospital",
-   "title": "DDoS attack targets The Ottawa Hospital",
-   "title_fr": "Une attaque DDoS vise L’Hôpital d’Ottawa",
+   "title": "The Ottawa Hospital's websites briefly go down amid wave of cyberattacks",
+   "title_fr": "Les sites Web de L’Hôpital d’Ottawa brièvement hors service pendant une vague de cyberattaques",
    "summary": "The hospital reported a brief interruption of its public websites and said no systems were breached.",
    "summary_fr": "L’hôpital a signalé une brève interruption de ses sites Web publics et a dit qu’aucun système n’avait été infiltré.",
    "sector": "Health",
@@ -30141,7 +30160,7 @@
      "url": "https://www.ransomware.live/group/incransom"
     }
    ],
-   "related": "2024-05-01 First Nations Health Authority"
+   "related": "2024-05-13 First Nations Health Authority"
   },
   {
    "date": "2024-05-22",
@@ -31000,7 +31019,7 @@
      "url": "https://www.ransomware.live/group/incransom"
     }
    ],
-   "related": "2024-03-15 Barrie and Community Family Health Team"
+   "related": "2024-03-06 Barrie and Community Family Health Team"
   },
   {
    "date": "2024-03-26",
@@ -31325,7 +31344,7 @@
      "url": "https://www.ransomware.live/group/cloak"
     }
    ],
-   "related": "2024-03-15 Town of Ponoka"
+   "related": "2024-02-20 Town of Ponoka"
   },
   {
    "date": "2024-03-03",
@@ -32431,7 +32450,7 @@
      "url": "https://www.ransomware.live/id/TW9uZXJpcyBTb2x1dGlvbnNAbWVkdXNh"
     }
    ],
-   "related": "2023-11-15 Moneris",
+   "related": "2023-11-13 Moneris",
    "response": {
     "status": "disputed",
     "note": "Moneris says an outside attack was attempted, but critical data was protected and no ransom was requested.",
@@ -32488,7 +32507,7 @@
      "url": "https://www.ransomware.live/id/TWljaGFlbCBHYXJyb24gSG9zcGl0YWxAYWtpcmE"
     }
    ],
-   "related": "2023-10-15 Michael Garron Hospital"
+   "related": "2023-10-23 Michael Garron Hospital"
   },
   {
    "date": "2023-11-08",
