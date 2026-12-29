@@ -4712,6 +4712,10 @@
     {
      "name": "Kelowna International Airport",
      "url": "https://ylw.kelowna.ca/news-events/news/ylw-provides-update-cyber-security-incident"
+    },
+    {
+     "name": "The Globe and Mail",
+     "url": "https://www.theglobeandmail.com/canada/article-airport-hacks-bc-ontario-pro-hamas-messages-security-summit-vancouver/"
     }
    ],
    "facts": {
@@ -4736,6 +4740,10 @@
     {
      "name": "Global News",
      "url": "https://globalnews.ca/news/11479402/bc-airports-hacked-pro-hamas-messages-flight-delays"
+    },
+    {
+     "name": "The Globe and Mail",
+     "url": "https://www.theglobeandmail.com/canada/article-airport-hacks-bc-ontario-pro-hamas-messages-security-summit-vancouver/"
     }
    ],
    "facts": {
@@ -4760,9 +4768,15 @@
     {
      "name": "The Times of Israel",
      "url": "https://www.timesofisrael.com/hackers-breach-four-north-american-airports-broadcast-anti-israel-messages/"
+    },
+    {
+     "name": "The Globe and Mail",
+     "url": "https://www.theglobeandmail.com/canada/article-airport-hacks-bc-ontario-pro-hamas-messages-security-summit-vancouver/"
     }
    ],
-   "facts": {}
+   "facts": {
+    "attack": "supplier"
+   }
   },
   {
    "date": "2025-10-02",
