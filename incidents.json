@@ -11297,7 +11297,9 @@
    "date": "2023-04-12",
    "org": "Laurentian Bank",
    "title": "Pro-Russian DDoS targets Laurentian Bank website",
-   "summary": "",
+   "title_fr": "Une attaque DDoS prorusse vise le site Web de la Banque Laurentienne",
+   "summary": "The website went down at times; a pro-Russian group claimed the attack, and the bank said it was investigating the cause.",
+   "summary_fr": "Le site a été interrompu par moments; un groupe prorusse a revendiqué l’attaque, et la banque a dit enquêter sur la cause.",
    "sector": "Finance",
    "province": "QC",
    "status": "confirmed",
@@ -11306,12 +11308,14 @@
      "name": "Le Devoir",
      "url": "https://www.ledevoir.com/societe/788820/des-pirates-prorusses-visent-le-port-de-quebec-et-la-banque-laurentienne"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2023-04-12",
    "org": "Ville d'Alma",
    "title": "DDoS paralyzes City of Alma websites",
+   "title_fr": "Une attaque DDoS paralyse les sites Web de la Ville d’Alma",
    "summary": "",
    "sector": "Municipal",
    "province": "QC",
@@ -11321,7 +11325,10 @@
      "name": "Le Quotidien",
      "url": "https://www.lequotidien.com/2023/04/13/les-sites-de-ville-dalma-paralyses-par-une-cyberattaque-contre-le-serveur-068dc08b65f3afe802f0cf8d3ca5e0fb"
     }
-   ]
+   ],
+   "facts": {
+    "unread": true
+   }
   },
   {
    "date": "2023-04-12",
@@ -11393,7 +11400,9 @@
    "date": "2023-04-11",
    "org": "Cornwall Community Hospital",
    "title": "Cyber incident at Cornwall Community Hospital",
-   "summary": "",
+   "title_fr": "Cyberincident à l’Hôpital communautaire de Cornwall",
+   "summary": "Many files, including some patient records, were corrupted, and scheduled care was delayed.",
+   "summary_fr": "De nombreux fichiers, dont certains dossiers de patients, ont été corrompus, et des soins prévus ont été retardés.",
    "sector": "Health",
    "province": "ON",
    "status": "confirmed",
@@ -11401,14 +11410,28 @@
     {
      "name": "Cornwall Community Hospital",
      "url": "https://www.cornwallhospital.ca/en/newsroom?newsid=18557"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/ottawa/article/several-cornwall-ont-hospital-patient-files-corrupted-in-cyberattack/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob",
+     "id",
+     "health"
+    ]
+   }
   },
   {
    "date": "2023-04-10",
    "org": "Government of Canada",
    "title": "DDoS attacks hit federal government websites",
-   "summary": "",
+   "title_fr": "Des attaques DDoS touchent des sites Web du gouvernement fédéral",
+   "summary": "The Senate's site was down much of Monday, and the prime minister's briefly on Tuesday; a pro-Russian group claimed responsibility.",
+   "summary_fr": "Le site du Sénat a été hors service pendant une bonne partie du lundi, et celui du premier ministre brièvement le mardi; un groupe prorusse a revendiqué l’attaque.",
    "sector": "Government",
    "province": "ON",
    "status": "confirmed",
@@ -11416,14 +11439,25 @@
     {
      "name": "TVA Nouvelles",
      "url": "https://www.tvanouvelles.ca/2023/04/11/les-sites-web-du-gouvernement-federal-victimes-dune-cyberattaque-1"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/politics/article/russia-being-able-to-bring-down-canadian-govt-websites-wont-dissuade-support-for-ukraine-trudeau/"
+    },
+    {
+     "name": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/15707"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2023-04-10",
    "org": "National Capital Commission",
    "title": "DDoS knocks out National Capital Commission website",
-   "summary": "",
+   "title_fr": "Une attaque DDoS met hors service le site Web de la Commission de la capitale nationale",
+   "summary": "The commission reported a high volume of traffic; the site was working again the next day.",
+   "summary_fr": "La Commission a signalé un volume de trafic élevé; le site fonctionnait de nouveau le lendemain.",
    "sector": "Government",
    "province": "ON",
    "status": "confirmed",
@@ -11431,14 +11465,21 @@
     {
      "name": "Ottawa Citizen",
      "url": "https://ottawacitizen.com/news/local-news/cyber-attack-knocks-out-service-on-nccs-website"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/politics/article/russia-being-able-to-bring-down-canadian-govt-websites-wont-dissuade-support-for-ukraine-trudeau/"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2023-04-03",
    "org": "Canadian Nurses Association",
    "title": "Canadian Nurses Association hit by cyberattack",
-   "summary": "",
+   "title_fr": "L’Association des infirmières et infirmiers du Canada victime d’une cyberattaque",
+   "summary": "Some systems were affected; the association later said it was notifying affected members.",
+   "summary_fr": "Certains systèmes ont été touchés; l’association a plus tard dit aviser les membres concernés.",
    "sector": "Health",
    "province": "ON",
    "status": "confirmed",
@@ -11446,14 +11487,21 @@
     {
      "name": "IT World Canada",
      "url": "https://www.itworldcanada.com/article/canadian-nurses-association-hit-by-cyber-attack/539330"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/cna-confirms-data-incident"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2023-04-03",
    "org": "Constellation Software Inc.",
    "title": "Ransomware group claims attack on Constellation Software",
-   "summary": "",
+   "title_fr": "Un groupe de rançongiciel revendique une attaque contre Constellation Software",
+   "summary": "The company said the incident hit internal financial reporting systems and a limited amount of personal information.",
+   "summary_fr": "L’entreprise a dit que l’incident touchait des systèmes d’information financière interne et une quantité limitée de renseignements personnels.",
    "sector": "Technology",
    "province": "ON",
    "status": "confirmed",
@@ -11465,14 +11513,27 @@
     {
      "name": "SecurityWeek",
      "url": "https://www.securityweek.com/ransomware-group-claims-attack-on-constellation-software/"
+    },
+    {
+     "name": "Maine Attorney General",
+     "url": "https://www.maine.gov/agviewer/content/ag/985235c7-cb95-4be2-8792-a1252b4f8318/1ed405ac-f0bd-4749-8968-537f12fd7a76.shtml"
     }
-   ]
+   ],
+   "facts": {
+    "people": "1,105 people",
+    "people_fr": "1 105 personnes",
+    "other": "financial account or payment card numbers",
+    "other_fr": "numéros de compte financier ou de carte de paiement",
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2023-04-01",
    "org": "Prime Minister's Office / National Capital Commission",
    "title": "DDoS attacks crash PMO, NCC and other federal websites",
-   "summary": "Hacktivist DDoS during Zelensky-related period; sites temporarily down.",
+   "title_fr": "Des attaques DDoS font tomber les sites du CPM, de la CCN et d’autres sites fédéraux",
+   "summary": "Hacktivist DDoS during the Ukrainian prime minister's visit; sites temporarily down.",
+   "summary_fr": "Attaques DDoS d’hacktivistes pendant la visite du premier ministre ukrainien; sites temporairement hors service.",
    "sector": "Government",
    "province": "",
    "status": "confirmed",
@@ -11519,7 +11580,9 @@
    "date": "2023-03-15",
    "org": "City of Toronto",
    "title": "City of Toronto confirms data theft claimed by Clop",
+   "title_fr": "La Ville de Toronto confirme un vol de données revendiqué par Clop",
    "summary": "Third-party file transfer tool exploited; Clop listed the city on its leak site.",
+   "summary_fr": "Un outil tiers de transfert de fichiers a été exploité; Clop a inscrit la ville sur son site de fuite.",
    "sector": "Municipal",
    "province": "ON",
    "status": "confirmed",
@@ -11541,13 +11604,18 @@
      "url": "https://techcrunch.com/2023/03/22/fortra-goanywhere-ransomware-attack"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "attack": "supplier"
+   }
   },
   {
    "date": "2023-03-15",
    "org": "Black & McDonald",
    "title": "Ransomware hits engineering firm Black & McDonald",
-   "summary": "",
+   "title_fr": "Un rançongiciel touche la firme d’ingénierie Black & McDonald",
+   "summary": "Clients including Ontario Power Generation said they were told; they reported no impact on their operations.",
+   "summary_fr": "Des clients, dont Ontario Power Generation, ont dit avoir été avisés; ils n’ont signalé aucun effet sur leurs activités.",
    "sector": "Construction",
    "province": "ON",
    "status": "confirmed",
@@ -11557,13 +11625,18 @@
      "url": "https://www.ctvnews.ca/business/cyber-attack-hits-engineering-giant-with-contracts-for-military-bases-power-plants-1.6304657"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2023-03-15",
    "org": "Onex",
    "title": "Onex says company data was exposed through file-transfer provider",
+   "title_fr": "Onex dit que des données de l’entreprise ont été exposées par un fournisseur de transfert de fichiers",
    "summary": "Part of the GoAnywhere compromise; Onex said its own systems were not directly breached.",
+   "summary_fr": "Fait partie de la compromission de GoAnywhere; Onex a dit que ses propres systèmes n’avaient pas été directement infiltrés.",
    "sector": "Finance",
    "province": "ON",
    "status": "confirmed",
@@ -11572,13 +11645,18 @@
      "name": "Tech Newsday",
      "url": "https://technewsday.com/breaking-news-canadas-onex-acknowledges-being-caught-by-goanywhere-mft-compromise/"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "supplier"
+   }
   },
   {
    "date": "2023-03-03",
    "org": "Uniboard",
    "title": "Wood products maker Uniboard reportedly hit by cyberattack",
-   "summary": "",
+   "title_fr": "Le fabricant de produits du bois Uniboard aurait été victime d’une cyberattaque",
+   "summary": "The company wrote to current and former employees that their personal information may have been taken.",
+   "summary_fr": "L’entreprise a écrit à des employés actuels et anciens que leurs renseignements personnels avaient peut-être été pris.",
    "sector": "Manufacturing",
    "province": "QC",
    "status": "confirmed",
@@ -11587,13 +11665,26 @@
      "name": "Radio-Canada",
      "url": "https://ici.radio-canada.ca/nouvelle/1976514/usine-val-dor-donnees-personnelles-employes"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Some current and former employees",
+    "people_fr": "Certains employés actuels et anciens",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "work"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2023-03-01",
    "org": "Cineplex",
    "title": "Cineplex among victims of GoAnywhere file transfer hack",
-   "summary": "Movie chain confirmed exposure via Fortra GoAnywhere zero-day.",
+   "title_fr": "Cineplex parmi les victimes du piratage du logiciel de transfert de fichiers GoAnywhere",
+   "summary": "Employees' personal information may have been exposed; Cineplex said no customer data was accessed.",
+   "summary_fr": "Des renseignements personnels d’employés ont peut-être été exposés; Cineplex a dit qu’aucune donnée de clients n’avait été consultée.",
    "sector": "Media",
    "province": "ON",
    "status": "confirmed",
@@ -11605,14 +11696,27 @@
     {
      "name": "IT World Canada",
      "url": "https://itworldcanada.com/?p=534325"
+    },
+    {
+     "name": "Cineplex notice (Massachusetts)",
+     "url": "https://www.mass.gov/doc/assigned-data-breach-number-29140-cineplex-entertainment-lp/download"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "people": "Some current and former employees",
+    "people_fr": "Certains employés actuels et anciens",
+    "data": [
+     "unspecified"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2023-02-26",
    "org": "TD Bank",
    "title": "Russian hackers reportedly DDoS TD Bank website",
+   "title_fr": "Des pirates russes auraient mené une attaque DDoS contre le site Web de la Banque TD",
    "summary": "",
    "sector": "Finance",
    "province": "ON",
@@ -11622,13 +11726,18 @@
      "name": "Journal de Montréal",
      "url": "https://www.journaldemontreal.com/2023/03/06/cyberattaque-des-pirates-russes-auraient-attaque-la-banque-td"
     }
-   ]
+   ],
+   "facts": {
+    "unread": true
+   }
   },
   {
    "date": "2023-02-24",
    "org": "Telus",
    "title": "Telus probes claims its source code and staff data are for sale",
-   "summary": "Hacker advertised alleged employee records and private GitHub repositories.",
+   "title_fr": "Telus vérifie des affirmations selon lesquelles son code source et des données de son personnel seraient à vendre",
+   "summary": "Telus later concluded that a small amount of customer data may have been accessed.",
+   "summary_fr": "Telus a plus tard conclu qu’une petite quantité de données de clients avait peut-être été consultée.",
    "sector": "Telecom",
    "province": "BC",
    "status": "confirmed",
@@ -11640,13 +11749,24 @@
     {
      "name": "Global News",
      "url": "https://globalnews.ca/news/9509601/telus-employee-data-breach-claims"
+    },
+    {
+     "name": "iPhone in Canada",
+     "url": "https://www.iphoneincanada.ca/2023/05/25/telus-data-breach-customer/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2023-02-15",
    "org": "Groupe Cloutier",
    "title": "Trois-Rivières financial services firm Groupe Cloutier reports cyber incident",
+   "title_fr": "La firme de services financiers Groupe Cloutier, de Trois-Rivières, signale un cyberincident",
    "summary": "",
    "sector": "Finance",
    "province": "QC",
@@ -11657,13 +11777,18 @@
      "url": "https://www.journaldemontreal.com/2023/04/24/le-groupe-cloutier-victime-dun-incident-de-cybersecurite"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "unread": true
+   }
   },
   {
    "date": "2023-02-08",
    "org": "Indigo Books & Music",
    "title": "Indigo hit by LockBit ransomware; employee data stolen",
-   "summary": "Online sales and card payments disrupted for weeks; Indigo refused to pay.",
+   "title_fr": "Indigo touchée par le rançongiciel LockBit; des données d’employés volées",
+   "summary": "The website and payments were disrupted; Indigo refused to pay.",
+   "summary_fr": "Le site Web et les paiements ont été perturbés; Indigo a refusé de payer.",
    "sector": "Retail",
    "province": "ON",
    "status": "confirmed",
@@ -11683,14 +11808,38 @@
     {
      "name": "KonBriefing",
      "url": "https://konbriefing.com/en-topics/cyber-attacks-canada.html"
+    },
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/9545059/indigo-cyberattack-staff-union-demands/"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/business/article/indigo-employees-data-breached-in-ransomware-attack/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Current and former employees; number not given",
+    "people_fr": "Employés actuels et anciens; nombre non précisé",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "health",
+     "bank"
+    ],
+    "other": "immigration information",
+    "other_fr": "renseignements sur l’immigration",
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2023-02-05",
    "org": "Ross Memorial Hospital",
    "title": "Ross Memorial Hospital in Lindsay issues Code Grey after cyberattack",
-   "summary": "",
+   "title_fr": "L’hôpital Ross Memorial de Lindsay déclare un code gris après une cyberattaque",
+   "summary": "Patient records were accessed, and older databases were encrypted or corrupted.",
+   "summary_fr": "Des dossiers de patients ont été consultés, et des bases de données plus anciennes ont été chiffrées ou corrompues.",
    "sector": "Health",
    "province": "ON",
    "status": "confirmed",
@@ -11698,14 +11847,32 @@
     {
      "name": "Ross Memorial Hospital",
      "url": "https://rmh.org/news-releases/ross-memorial-hospital-issues-code-grey"
+    },
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/10186695/cybersecurity-incident-lindsay-ontario-hospital"
+    },
+    {
+     "name": "Kawartha 411",
+     "url": "https://www.kawartha411.ca/2023/12/21/ross-memorial-hospital-says-a-number-of-its-systems-were-severely-damaged-in-february-cyber-attack-leaving-them-unusable/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "847 patients",
+    "people_fr": "847 patients",
+    "data": [
+     "health"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2023-01-30",
    "org": "InvestorCOM Inc.",
    "title": "Unauthorized access at fintech software vendor InvestorCOM",
-   "summary": "",
+   "title_fr": "Accès non autorisé chez le fournisseur de logiciels financiers InvestorCOM",
+   "summary": "Intruders got in through GoAnywhere software; data on customers of investment firms, including Mackenzie Investments, was exposed.",
+   "summary_fr": "Des intrus sont passés par le logiciel GoAnywhere; des données de clients de firmes de placement, dont Placements Mackenzie, ont été exposées.",
    "sector": "Technology",
    "province": "ON",
    "status": "confirmed",
@@ -11713,14 +11880,32 @@
     {
      "name": "InvestorCOM",
      "url": "https://investorcom.com/investorcom-statement/"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/toronto/article/data-breach-exposes-clients-personal-information-at-one-of-canadas-largest-investment-firms/"
+    },
+    {
+     "name": "Advisor.ca",
+     "url": "https://advisor.ca/industry-news/industry/data-breach-exposed-mackenzie-clients-personal-data-but-not-holdings-firm-says/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "sin",
+     "account"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2023-01-18",
    "org": "Running Room",
    "title": "Running Room online store customer data accessed",
-   "summary": "",
+   "title_fr": "Des données de clients de la boutique en ligne de Running Room consultées",
+   "summary": "Card and contact details entered at the online checkout were taken.",
+   "summary_fr": "Des données de carte et des coordonnées saisies au paiement en ligne ont été prises.",
    "sector": "Retail",
    "province": "AB",
    "status": "confirmed",
@@ -11728,14 +11913,33 @@
     {
      "name": "Running Room",
      "url": "https://www.runningroom.com/ca/inside.php?lang=1&id=5105"
+    },
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2023/03/P2023-ND-004.pdf"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/business/running-room-canada-website-hit-with-data-breach-some-passwords-credit-card-info-accessed-1.6249748"
     }
-   ]
+   ],
+   "facts": {
+    "people": "14,589 people",
+    "people_fr": "14 589 personnes",
+    "data": [
+     "contact",
+     "card"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2023-01-15",
    "org": "Exco Technologies",
    "title": "Tooling manufacturer Exco Technologies reports cyber incident",
+   "title_fr": "Le fabricant d’outillage Exco Technologies signale un cyberincident",
    "summary": "Toronto-area manufacturer disclosed disruption at three factories.",
+   "summary_fr": "Le fabricant de la région de Toronto a révélé des perturbations dans trois usines.",
    "sector": "Manufacturing",
    "province": "ON",
    "status": "confirmed",
@@ -11755,15 +11959,22 @@
     {
      "name": "IT World Canada",
      "url": "https://itworldcanada.com/?p=523620"
+    },
+    {
+     "name": "Exco second-quarter results",
+     "url": "https://www.financialcontent.com/article/gnwcq-2023-4-27-exco-results-for-second-quarter-ended-march-31-2023"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {}
   },
   {
    "date": "2023-01-15",
    "org": "Qulliq Energy Corporation",
    "title": "Cyber incident hits Nunavut power utility Qulliq Energy",
-   "summary": "",
+   "title_fr": "Un cyberincident touche la Société d’énergie Qulliq, au Nunavut",
+   "summary": "Office systems went down but power plants kept running; no evidence customer data was compromised.",
+   "summary_fr": "Des systèmes de bureau sont tombés en panne, mais les centrales ont continué de fonctionner; aucun indice que des données de clients aient été compromises.",
    "sector": "Energy",
    "province": "NU",
    "status": "confirmed",
@@ -11771,13 +11982,28 @@
     {
      "name": "Qulliq Energy Corporation",
      "url": "https://www.qec.nu.ca/qulliq-energy-corporation-impacted-cybersecurity-incident"
+    },
+    {
+     "name": "Nunatsiaq News",
+     "url": "https://nunatsiaq.com/stories/article/no-evidence-qec-customer-data-was-compromised-in-cyberattack-vp-says/"
+    },
+    {
+     "name": "Yahoo News",
+     "url": "https://ca.news.yahoo.com/qulliq-energy-stops-short-labelling-090000817.html"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2023-01-15",
    "org": "Liquor Control Board of Ontario (LCBO)",
    "title": "LCBO website and app down during cybersecurity incident",
+   "title_fr": "Le site Web et l’application de la LCBO hors service pendant un incident de cybersécurité",
    "summary": "",
    "sector": "Retail",
    "province": "ON",
@@ -11795,7 +12021,9 @@
    "date": "2023-01-12",
    "org": "LCBO",
    "title": "LCBO finds card-skimming code on its online store",
+   "title_fr": "La LCBO découvre un code de vol de données de carte dans sa boutique en ligne",
    "summary": "Customers who checked out online over several days were told payment data may have been exposed.",
+   "summary_fr": "Les clients ayant payé en ligne pendant plusieurs jours ont appris que leurs données de paiement avaient peut-être été exposées.",
    "sector": "Retail",
    "province": "ON",
    "status": "confirmed",
@@ -11811,14 +12039,30 @@
     {
      "name": "CBC",
      "url": "https://amp.cbc.ca/lite/story/1.6711953"
+    },
+    {
+     "name": "LCBO",
+     "url": "https://www.lcbo.com/content/lcbo/en/corporate-pages/about/media-centre/news/2023-01-12.html"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "card",
+     "password"
+    ],
+    "other": "Aeroplan numbers",
+    "other_fr": "numéros Aéroplan",
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2023-01-01",
    "org": "Okanagan College",
    "title": "Okanagan College warns of privacy breach after cyberattack",
+   "title_fr": "L’Okanagan College met en garde contre une atteinte à la vie privée après une cyberattaque",
    "summary": "Ransomware group later claimed the attack and posted stolen data online.",
+   "summary_fr": "Un groupe de rançongiciel a plus tard revendiqué l’attaque et publié des données volées en ligne.",
    "sector": "Education",
    "province": "BC",
    "status": "confirmed",
@@ -11838,15 +12082,35 @@
     {
      "name": "Okanagan College",
      "url": "https://www.okanagan.bc.ca/news/update-okanagan-college-cyber-security-incident"
+    },
+    {
+     "name": "Okanagan College",
+     "url": "https://www.okanagancollege.ca/node/10147"
+    },
+    {
+     "name": "Okanagan College",
+     "url": "https://www.okanagancollege.ca/node/10163"
+    },
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/9453573/okanagan-college-data-leaked-cyberattack"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2022-12-27",
    "org": "Copper Mountain Mining",
    "title": "Copper Mountain Mining shuts mill after ransomware attack",
+   "title_fr": "Copper Mountain Mining arrête son usine de traitement après une attaque par rançongiciel",
    "summary": "B.C. copper miner isolated systems and halted milling.",
+   "summary_fr": "Le producteur de cuivre de la C.-B. a isolé ses systèmes et interrompu le traitement du minerai.",
    "sector": "Mining",
    "province": "BC",
    "status": "confirmed",
@@ -11863,13 +12127,18 @@
      "name": "The Record",
      "url": "https://therecord.media/canadian-copper-mine-suffers-ransomware-attack-shuts-down-mills"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2022-12-18",
    "org": "Hospital for Sick Children (SickKids)",
    "title": "SickKids hit by LockBit ransomware; gang later apologizes",
+   "title_fr": "SickKids touché par le rançongiciel LockBit; le gang s’excuse par la suite",
    "summary": "Toronto children's hospital declared code grey; LockBit offered a free decryptor.",
+   "summary_fr": "L’hôpital pour enfants de Toronto a déclaré un code gris; LockBit a offert un outil de déchiffrement gratuit.",
    "sector": "Health",
    "province": "ON",
    "status": "confirmed",
@@ -11881,8 +12150,18 @@
     {
      "name": "CTV News",
      "url": "https://toronto.ctvnews.ca/ransomware-group-lockbit-apologizes-saying-partner-was-behind-sickkids-attack-1.6214906"
+    },
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/9361299/sickkids-reports-cybersecurity-incident/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2022-12-15",
@@ -11918,7 +12197,9 @@
    "date": "2022-12-10",
    "org": "SSENSE",
    "title": "Montreal fashion retailer SSENSE finds intruder in its systems",
-   "summary": "Former employees' records, including ID and hiring documents, were accessed.",
+   "title_fr": "Le détaillant de mode montréalais SSENSE découvre un intrus dans ses systèmes",
+   "summary": "Former employees' records were accessed, possibly including ID and hiring documents.",
+   "summary_fr": "Des dossiers d’anciens employés ont été consultés, dont peut-être des pièces d’identité et des documents d’embauche.",
    "sector": "Retail",
    "province": "QC",
    "status": "confirmed",
@@ -11931,13 +12212,29 @@
      "name": "The Logic",
      "url": "https://thelogic.co/briefing/ssense-didnt-report-cyberattack-to-government-agency-ex-employees/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Former employees; number not given",
+    "people_fr": "Anciens employés; nombre non précisé",
+    "data": [
+     "contact",
+     "bank",
+     "id",
+     "health",
+     "work"
+    ],
+    "other": "U.S. Social Security numbers",
+    "other_fr": "numéros de sécurité sociale américains",
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2022-12-05",
    "org": "Amnesty International Canada",
    "title": "Amnesty Canada says likely China-backed hackers breached its systems",
+   "title_fr": "Amnistie Canada dit que des pirates probablement soutenus par la Chine ont infiltré ses systèmes",
    "summary": "Found in October 2022; no evidence donor or member data was taken.",
+   "summary_fr": "Découvert en octobre 2022; aucune preuve que des données de donateurs ou de membres aient été prises.",
    "sector": "Non-profit",
    "province": "ON",
    "status": "confirmed",
@@ -11945,14 +12242,30 @@
     {
      "name": "TechCrunch",
      "url": "https://techcrunch.com/2022/12/06/amnesty-canada-targeted-chinese-hackers/"
+    },
+    {
+     "name": "Amnesty International Canada",
+     "url": "https://amnesty.ca/?p=29018"
+    },
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/9328262/amnesty-international-canada-cyberattack"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2022-12-02",
    "org": "Livingston International",
    "title": "Customs broker Livingston International reports breach affecting 5,199 people",
-   "summary": "Toronto-based firm's breach notice filed with Maine AG; Royal gang linked by trackers.",
+   "title_fr": "Le courtier en douane Livingston International signale une fuite touchant 5 199 personnes",
+   "summary": "Names and U.S. Social Security numbers were exposed, according to a notice filed in Maine.",
+   "summary_fr": "Des noms et des numéros de sécurité sociale américains ont été exposés, selon un avis déposé au Maine.",
    "sector": "Transportation",
    "province": "ON",
    "status": "confirmed",
@@ -11960,14 +12273,27 @@
     {
      "name": "Maine Attorney General",
      "url": "https://apps.web.maine.gov/online/aeviewer/ME/40/32664882-0910-4fb4-93cb-fe0040e90528.shtml"
+    },
+    {
+     "name": "Truck News",
+     "url": "https://www.trucknews.com/transportation/customs-broker-outage-sparks-border-delays-again/1003171170"
     }
-   ]
+   ],
+   "facts": {
+    "people": "5,199 people",
+    "people_fr": "5 199 personnes",
+    "other": "U.S. Social Security numbers",
+    "other_fr": "numéros de sécurité sociale américains",
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2022-11-25",
    "org": "Durham District School Board",
    "title": "Malware attack disrupts Durham District School Board",
+   "title_fr": "Une attaque par logiciel malveillant perturbe le Durham District School Board",
    "summary": "Files were encrypted; the board found no evidence personal data was stolen.",
+   "summary_fr": "Des fichiers ont été chiffrés; le conseil n’a trouvé aucune preuve que des données personnelles aient été volées.",
    "sector": "Education",
    "province": "ON",
    "status": "confirmed",
@@ -11975,14 +12301,26 @@
     {
      "name": "Durham District School Board",
      "url": "https://www.ddsb.ca/news/posts/cyber-incident-final-update/"
+    },
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/9308341/durham-school-board-systems-down-after-cyber-incident/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2022-11-19",
    "org": "Coinsquare",
    "title": "Coinsquare customer database accessed by intruder",
+   "title_fr": "Un intrus accède à la base de données de clients de Coinsquare",
    "summary": "Names, addresses, birth dates and account balances were exposed; funds were not affected.",
+   "summary_fr": "Des noms, adresses, dates de naissance et soldes de compte ont été exposés; les fonds n’ont pas été touchés.",
    "sector": "Finance",
    "province": "ON",
    "status": "confirmed",
@@ -11990,14 +12328,30 @@
     {
      "name": "The Block",
      "url": "https://www.theblock.co/post/190097/coinsquare-confirms-data-breach-says-customer-assets-not-at-risk-coindesk"
+    },
+    {
+     "name": "CoinDesk (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/news/major-canadian-crypto-exchange-coinsquare-205343550.html"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob",
+     "account"
+    ],
+    "other": "device IDs and wallet addresses",
+    "other_fr": "identifiants d’appareil et adresses de portefeuille",
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2022-11-14",
    "org": "City of Westmount",
    "title": "City of Westmount hit by LockBit ransomware attack",
+   "title_fr": "La Ville de Westmount touchée par une attaque du rançongiciel LockBit",
    "summary": "Outage took down email servers; gang claimed 14 TB of data.",
+   "summary_fr": "La panne a mis hors service les serveurs de courriel; le gang a affirmé détenir 14 To de données.",
    "sector": "Municipal",
    "province": "QC",
    "status": "confirmed",
@@ -12009,14 +12363,23 @@
     {
      "name": "GovInfoSecurity",
      "url": "https://www.govinfosecurity.com/lockbit-30-says-its-holding-canadian-city-for-ransom-a-20529"
+    },
+    {
+     "name": "Tech News Day",
+     "url": "https://technewsday.com/?p=31579"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2022-11-06",
    "org": "Maple Leaf Foods",
    "title": "Maple Leaf Foods suffers Black Basta cyberattack, refuses ransom",
+   "title_fr": "Les Aliments Maple Leaf victimes d’une cyberattaque de Black Basta; l’entreprise refuse la rançon",
    "summary": "System outage at the food processor; gang threatened to leak stolen data.",
+   "summary_fr": "Panne de systèmes chez le transformateur alimentaire; le gang a menacé de divulguer des données volées.",
    "sector": "Manufacturing",
    "province": "ON",
    "status": "confirmed",
@@ -12028,14 +12391,23 @@
     {
      "name": "Just Food",
      "url": "https://www.just-food.com/news/canadas-maple-leaf-foods-hit-by-cyber-attack/"
+    },
+    {
+     "name": "Maple Leaf Foods letter to staff (Massachusetts filing)",
+     "url": "https://www.mass.gov/doc/assigned-data-breach-number-28820-maple-leaf-foods-inc/download"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2022-11-05",
    "org": "Sobeys (Empire Company)",
    "title": "Sobeys hit by Black Basta ransomware, disrupting pharmacies",
+   "title_fr": "Sobeys touchée par le rançongiciel Black Basta, qui perturbe ses pharmacies",
    "summary": "Store systems and prescriptions disrupted; Empire later put cost at about $25M.",
+   "summary_fr": "Les systèmes des magasins et les ordonnances ont été perturbés; Empire a plus tard évalué le coût à environ 25 M$.",
    "sector": "Retail",
    "province": "NS",
    "status": "confirmed",
@@ -12051,14 +12423,27 @@
     {
      "name": "Global News",
      "url": "https://globalnews.ca/news/9271365/privacy-sobeys-data-breach-perscriptions"
+    },
+    {
+     "name": "CTV News Atlantic",
+     "url": "https://www.ctvnews.ca/atlantic/article/sobeys-admits-to-data-breach-in-fall-2022-alerts-customers/"
+    },
+    {
+     "name": "Yahoo Finance Canada",
+     "url": "https://ca.finance.yahoo.com/news/sobeys-cybersecurity-breach-brings-25-m-net-earnings-hit-201458989.html"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2022-09-08",
    "org": "Sunshine Coast Regional District",
    "title": "Sunshine Coast Regional District confirms cyberattack after LockBit listing",
+   "title_fr": "Le Sunshine Coast Regional District confirme une cyberattaque après son inscription par LockBit",
    "summary": "Email and website down; district acknowledged attack two weeks later.",
+   "summary_fr": "Le courriel et le site Web ont été hors service; le district a reconnu l’attaque deux semaines plus tard.",
    "sector": "Municipal",
    "province": "BC",
    "status": "confirmed",
@@ -12066,14 +12451,27 @@
     {
      "name": "Technewsday",
      "url": "https://technewsday.com/b-c-regional-government-acknowledges-cyber-attack"
+    },
+    {
+     "name": "Coast Reporter (September 2022)",
+     "url": "https://coastreporter.net/local-news/scrd-targeted-by-ransomware-attack-5863654"
+    },
+    {
+     "name": "Coast Reporter (follow-up)",
+     "url": "https://coastreporter.net/local-news/no-further-action-needed-after-ransomware-attack-on-scrd-report-6153455"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2022-08-20",
    "org": "Bell Technical Solutions",
    "title": "Bell subsidiary Bell Technical Solutions hit by Hive ransomware",
-   "summary": "Employee and some customer data stolen; police investigating.",
+   "title_fr": "Bell Solutions techniques, une filiale de Bell, touchée par le rançongiciel Hive",
+   "summary": "Employee information was accessed, and customer contact details may have been too; police investigating.",
+   "summary_fr": "Des renseignements d’employés ont été consultés, et peut-être aussi des coordonnées de clients; la police enquête.",
    "sector": "Telecom",
    "province": "",
    "status": "confirmed",
@@ -12085,14 +12483,29 @@
     {
      "name": "The Record",
      "url": "https://therecord.media/canadian-police-investigating-ransomware-attack-on-bell-subsidiary-after-employee-data-stolen/"
+    },
+    {
+     "name": "Bell notice",
+     "url": "https://www.bell.ca/Mobility/Bell-Technical-Solutions-cybersecurity-alert"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Employees, and some customers in Ontario and Quebec",
+    "people_fr": "Des employés, et certains clients en Ontario et au Québec",
+    "data": [
+     "contact",
+     "unspecified"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2022-07-20",
    "org": "Simcoe Muskoka District Health Unit",
    "title": "Phishing opens Simcoe Muskoka health unit mailbox to intruder",
+   "title_fr": "Un hameçonnage ouvre une boîte de courriel du bureau de santé de Simcoe Muskoka à un intrus",
    "summary": "About 1,000 emails in the account held health information, Ontario's privacy commissioner found.",
+   "summary_fr": "Environ 1 000 courriels du compte contenaient des renseignements sur la santé, a conclu le commissaire à la protection de la vie privée de l’Ontario.",
    "sector": "Health",
    "province": "ON",
    "status": "confirmed",
@@ -12101,13 +12514,21 @@
      "name": "IPC Ontario",
      "url": "https://decisions.ipc.on.ca/ipc-cipvp/phipa/en/521701/1/document.do"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "health"
+    ],
+    "attack": "login"
+   }
   },
   {
    "date": "2022-07-20",
    "org": "Town of St. Marys",
    "title": "Town of St. Marys hit by LockBit ransomware; later paid about $290K",
+   "title_fr": "La Ville de St. Marys touchée par le rançongiciel LockBit; elle paie plus tard environ 290 000 $",
    "summary": "Ontario town's systems encrypted; total cost later put at $1.3M.",
+   "summary_fr": "Les systèmes de la ville ontarienne ont été chiffrés; le coût total a plus tard été évalué à 1,3 M$.",
    "sector": "Municipal",
    "province": "ON",
    "status": "confirmed",
@@ -12123,14 +12544,23 @@
     {
      "name": "CTV Kitchener",
      "url": "https://kitchener.ctvnews.ca/town-of-st-marys-cyberattack-cost-1-3m-including-290k-in-bitcoin-ransom-1.6354515"
+    },
+    {
+     "name": "Global News (cost report)",
+     "url": "https://globalnews.ca/news/9624346/ransomware-attack-cost-st-marys-ont-1-3m-report"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2022-07-15",
    "org": "Waterloo Region District School Board",
    "title": "Waterloo Region District School Board hit by cyberattack",
-   "summary": "IT systems disrupted and staff payroll delayed; board later issued media statement.",
+   "title_fr": "Le Waterloo Region District School Board victime d’une cyberattaque",
+   "summary": "Student and staff data was taken, including staff social insurance numbers and banking details.",
+   "summary_fr": "Des données d’élèves et d’employés ont été prises, dont des numéros d’assurance sociale et des données bancaires d’employés.",
    "sector": "Education",
    "province": "ON",
    "status": "confirmed",
@@ -12146,15 +12576,46 @@
     {
      "name": "CBC News",
      "url": "https://www.cbc.ca/news/canada/kitchener-waterloo/wrdsb-payday-late-cyberattack-1.6534231"
+    },
+    {
+     "name": "WRDSB notification (August 2022)",
+     "url": "https://www.wrdsb.ca/blog/2022/08/12/waterloo-region-district-school-board-notification-of-impact-of-cyber-incident"
+    },
+    {
+     "name": "WRDSB student notification (September 2022)",
+     "url": "https://mcg.wrdsb.ca/?p=37961"
+    },
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/9005735/waterloo-school-board-cyberattack"
+    },
+    {
+     "name": "CTV News Kitchener",
+     "url": "https://www.ctvnews.ca/kitchener/article/internal-memos-reveal-wide-ranging-impacts-of-wrdsb-cyberattack/"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "people": "About 70,000 students, and all current and former employees since 1970",
+    "people_fr": "Environ 70 000 élèves, et tous les employés actuels et anciens depuis 1970",
+    "data": [
+     "dob",
+     "sin",
+     "bank",
+     "school"
+    ],
+    "other": "names, gender",
+    "other_fr": "noms, genre",
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2022-07-10",
    "org": "Toronto Symphony Orchestra",
    "title": "TSO patron data exposed in ransomware attack on email vendor WordFly",
+   "title_fr": "Des données de clients du TSO exposées dans une attaque par rançongiciel contre le fournisseur de courriel WordFly",
    "summary": "Names, emails and patron IDs taken; payment data not affected.",
+   "summary_fr": "Des noms, des courriels et des numéros de client ont été pris; les données de paiement n’ont pas été touchées.",
    "sector": "Non-profit",
    "province": "ON",
    "status": "confirmed",
@@ -12162,14 +12623,28 @@
     {
      "name": "CP24",
      "url": "https://www.cp24.com/news/tso-warns-customers-after-names-email-addresses-compromised-in-ransomware-attack-1.6001735"
+    },
+    {
+     "name": "CTV News Toronto",
+     "url": "https://toronto.ctvnews.ca/toronto-symphony-orchestra-warns-customer-details-compromised-in-ransomware-attack-1.6001819"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact"
+    ],
+    "other": "patron IDs, donor level and survey answers",
+    "other_fr": "numéros de client, niveau de don et réponses à des sondages",
+    "attack": "supplier"
+   }
   },
   {
    "date": "2022-06-20",
    "org": "University of Windsor",
    "title": "Cyberattack blamed for University of Windsor computer outage",
-   "summary": "",
+   "title_fr": "Une cyberattaque à l’origine de la panne informatique de l’Université de Windsor",
+   "summary": "The website, email and student portal were down for days.",
+   "summary_fr": "Le site Web, le courriel et le portail étudiant ont été hors service pendant des jours.",
    "sector": "Education",
    "province": "ON",
    "status": "confirmed",
@@ -12177,14 +12652,21 @@
     {
      "name": "Blackburn News",
      "url": "https://blackburnnews.com/windsor/windsor-news/2022/06/22/computer-systems-outage-continues-plague-u-w/"
+    },
+    {
+     "name": "The Lance",
+     "url": "https://www.thelance.ca/thearchive/2022/06/27/students-express-concerns-for-their-online-security-after-uwindsor-system-outages-continue"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2022-06-15",
    "org": "Regina Public Schools",
    "title": "Regina Public Schools hit by ransomware near end of school year",
+   "title_fr": "Les écoles publiques de Regina touchées par un rançongiciel près de la fin de l’année scolaire",
    "summary": "BlackCat/ALPHV-linked attack on the Saskatchewan school division.",
+   "summary_fr": "Attaque liée à BlackCat/ALPHV contre la division scolaire de la Saskatchewan.",
    "sector": "Education",
    "province": "SK",
    "status": "confirmed",
@@ -12221,6 +12703,7 @@
    "date": "2022-06-03",
    "org": "Bibliothèque et Archives nationales du Québec (BAnQ)",
    "title": "Cyberattack knocks out Quebec national library online services",
+   "title_fr": "Une cyberattaque met hors service les services en ligne de la bibliothèque nationale du Québec",
    "summary": "",
    "sector": "Government",
    "province": "QC",
@@ -12230,7 +12713,10 @@
      "name": "BAnQ (Facebook)",
      "url": "https://www.facebook.com/banqweb20/"
     }
-   ]
+   ],
+   "facts": {
+    "unread": true
+   }
   },
   {
    "date": "2022-06-01",
@@ -12256,7 +12742,9 @@
    "date": "2022-05-31",
    "org": "CMC Electronics",
    "title": "Avionics maker CMC Electronics reportedly hit by ransomware",
-   "summary": "",
+   "title_fr": "Le fabricant d’avionique CMC Électronique aurait été touché par un rançongiciel",
+   "summary": "An intrusion disrupted operations and a ransom was demanded, its parent company confirmed.",
+   "summary_fr": "Une intrusion a perturbé les activités et une rançon a été exigée, a confirmé sa société mère.",
    "sector": "Manufacturing",
    "province": "QC",
    "status": "confirmed",
@@ -12264,14 +12752,23 @@
     {
      "name": "IT World Canada",
      "url": "https://www.itworldcanada.com/article/canadian-military-provider-suffered-ransom-attack-says-news-report/487654"
+    },
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/8906423/national-defence-potential-impacts-cyberattack-military-contractor/"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2022-05-30",
    "org": "Ontario Secondary School Teachers' Federation (OSSTF/FEESO)",
    "title": "Ransomware hits Ontario secondary teachers' union OSSTF",
-   "summary": "",
+   "title_fr": "Un rançongiciel touche la FEESO, le syndicat des enseignants du secondaire de l’Ontario",
+   "summary": "In November the union told current and former members that their personal data was compromised.",
+   "summary_fr": "En novembre, le syndicat a avisé des membres actuels et anciens que leurs données personnelles avaient été compromises.",
    "sector": "Non-profit",
    "province": "ON",
    "status": "confirmed",
@@ -12279,14 +12776,38 @@
     {
      "name": "OSSTF/FEESO",
      "url": "https://www.osstf.on.ca/en-CA/news/osstf-feeso-statement-on-cyber-security-incident.aspx"
+    },
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/9300232/osstf-current-past-members-information-comprised-cyberattack/"
+    },
+    {
+     "name": "Global News (former members)",
+     "url": "https://globalnews.ca/news/9305255/ontario-teachers-union-members-cyberattack-reaction/"
+    },
+    {
+     "name": "CP24",
+     "url": "https://www.cp24.com/news/osstf-victim-of-ransomware-attack-notifies-members-of-personal-data-compromised-1.6165830"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Current and former members; number not given",
+    "people_fr": "Membres actuels et anciens; nombre non précisé",
+    "data": [
+     "contact",
+     "dob",
+     "sin"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2022-05-22",
    "org": "Regina Public School Division",
    "title": "Cyberattack on Regina Public Schools",
-   "summary": "",
+   "title_fr": "Cyberattaque contre les écoles publiques de Regina",
+   "summary": "The school division shut down its systems after the attack.",
+   "summary_fr": "La division scolaire a arrêté ses systèmes après l’attaque.",
    "sector": "Education",
    "province": "SK",
    "status": "confirmed",
@@ -12294,14 +12815,21 @@
     {
      "name": "Regina Public Schools (X)",
      "url": "https://twitter.com/RegPublicSchool/status/1529928886842179584"
+    },
+    {
+     "name": "Play 92",
+     "url": "https://www.play92.ca/2022/05/26/regina-public-schools-victim-of-cyber-security-attack/"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2022-05-15",
    "org": "Top Aces Inc.",
    "title": "Ransomware hits fighter-jet training firm Top Aces",
-   "summary": "",
+   "title_fr": "Un rançongiciel touche la firme d’entraînement de pilotes de chasse Top Aces",
+   "summary": "The company said it was investigating after appearing on LockBit's leak site.",
+   "summary_fr": "L’entreprise a dit enquêter après être apparue sur le site de fuite de LockBit.",
    "sector": "Technology",
    "province": "QC",
    "status": "confirmed",
@@ -12311,13 +12839,18 @@
      "url": "https://therecord.media/top-aces-ransomware-attack-lockbit/"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2022-05-11",
    "org": "Collège Montmorency",
    "title": "Cyberattack on Collège Montmorency in Laval",
-   "summary": "",
+   "title_fr": "Cyberattaque contre le Collège Montmorency, à Laval",
+   "summary": "The college cancelled a day of classes after an intrusion into its network.",
+   "summary_fr": "Le collège a annulé une journée de cours après une intrusion dans son réseau.",
    "sector": "Education",
    "province": "QC",
    "status": "confirmed",
@@ -12325,14 +12858,23 @@
     {
      "name": "La Presse",
      "url": "https://www.lapresse.ca/actualites/2022-05-12/le-college-montmorency-victime-d-une-cyberattaque.php"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2022/07/17/the-canadian-college-montmorency-under-the-blows-of-a-data-leak/"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2022-05-06",
    "org": "IKEA Canada",
    "title": "IKEA Canada says employee search exposed data of about 95,000 customers",
+   "title_fr": "IKEA Canada dit que des recherches d’un employé ont exposé les données d’environ 95 000 clients",
    "summary": "Internal breach: a staff member's searches of the customer database accessed personal information.",
+   "summary_fr": "Fuite interne : les recherches d’un membre du personnel dans la base de données de clients ont donné accès à des renseignements personnels.",
    "sector": "Retail",
    "province": "",
    "status": "confirmed",
@@ -12344,14 +12886,30 @@
     {
      "name": "Global News",
      "url": "https://globalnews.ca/news/8812708/ikea-canada-internal-data-breach-95000-records"
+    },
+    {
+     "name": "CTV News (current address)",
+     "url": "https://www.ctvnews.ca/toronto/article/ikea-canada-confirms-data-breach-involving-personal-information-of-approximately-95000-customers/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "About 95,000 customers",
+    "people_fr": "Environ 95 000 clients",
+    "data": [
+     "contact"
+    ],
+    "other": "IKEA Family loyalty program numbers",
+    "other_fr": "numéros du programme de fidélité IKEA Family",
+    "attack": "exposed"
+   }
   },
   {
    "date": "2022-04-19",
    "org": "Arnprior and District Family Health Team",
    "title": "Arnprior family health team learns its data was caught in hospital IT breach",
+   "title_fr": "L’équipe de santé familiale d’Arnprior apprend que ses données ont été touchées par la fuite informatique de l’hôpital",
    "summary": "Data hosted by Arnprior Regional Health was compromised in an intrusion first detected in Dec 2021.",
+   "summary_fr": "Des données hébergées par Arnprior Regional Health ont été compromises lors d’une intrusion détectée d’abord en décembre 2021.",
    "sector": "Health",
    "province": "ON",
    "status": "confirmed",
@@ -12359,14 +12917,29 @@
     {
      "name": "DataBreaches.net",
      "url": "https://databreaches.net/2022/04/20/ca-arnprior-regional-health-determines-arnprior-and-district-family-health-team-data-caught-up-in-it-system-breach/"
+    },
+    {
+     "name": "Arnprior and District Family Health Team",
+     "url": "https://arnpriorfht.ca/update-regional-health-determines-arnprior-and-district-family-health-team-data-impacted-by-it-system-breach"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob",
+     "id",
+     "health"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2022-04-15",
    "org": "Sunwing Airlines",
    "title": "Sunwing flights delayed after cyberattack on third-party check-in vendor",
+   "title_fr": "Des vols de Sunwing retardés après une cyberattaque contre un fournisseur externe d’enregistrement",
    "summary": "Attack on Airline Choice systems disrupted check-in and boarding for days.",
+   "summary_fr": "L’attaque contre les systèmes d’Airline Choice a perturbé l’enregistrement et l’embarquement pendant des jours.",
    "sector": "Transportation",
    "province": "ON",
    "status": "confirmed",
@@ -12378,15 +12951,28 @@
     {
      "name": "CBC News",
      "url": "https://www.cbc.ca/news/business/sunwing-delays-continued-1.6423567"
+    },
+    {
+     "name": "CP24",
+     "url": "https://www.cp24.com/news/sunwing-president-apologizes-to-stranded-passengers-says-outage-result-of-cyberattack-1.5867037"
+    },
+    {
+     "name": "PAX News",
+     "url": "https://www.paxnews.com/news/tour-operator/cyber-attack-behind-sunwing-outage-carrier-working-other-airlines-delays-continue"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "attack": "supplier"
+   }
   },
   {
    "date": "2022-04-13",
    "org": "Secrétariat du Conseil du trésor (Quebec)",
    "title": "Files on about 31,450 Quebec job candidates found at employee's home",
+   "title_fr": "Des fichiers sur environ 31 450 candidats à un emploi au Québec trouvés au domicile d’un employé",
    "summary": "Mishandled data, not a hack: names and SINs were on external storage kept against the rules.",
+   "summary_fr": "Données mal gérées, et non un piratage : des noms et des NAS se trouvaient sur un support externe conservé contre les règles.",
    "sector": "Government",
    "province": "QC",
    "status": "accidental",
@@ -12395,7 +12981,17 @@
      "name": "Government of Quebec",
      "url": "https://www.quebec.ca/nouvelles/actualites/details/declaration-dun-bris-de-confidentialite-a-legard-de-donnees-personnelles-39424"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Nearly 31,450 people",
+    "people_fr": "Près de 31 450 personnes",
+    "data": [
+     "sin"
+    ],
+    "other": "names",
+    "other_fr": "noms",
+    "attack": "exposed"
+   }
   },
   {
    "date": "2022-03-31",
@@ -35422,7 +36018,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/avoslocker"
     }
-   ]
+   ],
+   "related": "2022-05-11 Collège Montmorency"
   },
   {
    "date": "2022-12-26",
