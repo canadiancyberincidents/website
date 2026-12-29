@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-28",
- "last_added": "2026-12-28T18:47:19-05:00",
+ "last_added": "2026-12-28T19:08:24-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
@@ -1103,6 +1103,24 @@
     ],
     "attack": "unauthorized"
    }
+  },
+  {
+   "date": "2026-12-10",
+   "org": "PowerSchool",
+   "title": "Privacy Commissioner says PowerSchool has met its security commitments",
+   "title_fr": "Le commissaire à la protection de la vie privée dit que PowerSchool a respecté ses engagements en matière de sécurité",
+   "summary": "The federal office has ended its follow-up on the December 2024 breach, after the company reported completing the measures it agreed to in July 2025.",
+   "summary_fr": "Le Commissariat fédéral met fin à son suivi de la fuite de décembre 2024, après que l’entreprise a déclaré avoir réalisé les mesures convenues en juillet 2025.",
+   "sector": "Education",
+   "province": "",
+   "status": "notice",
+   "sources": [
+    {
+     "name": "Office of the Privacy Commissioner of Canada",
+     "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261210/"
+    }
+   ],
+   "same_as": "2024-12-28 PowerSchool"
   },
   {
    "date": "2026-12-10",
@@ -5465,7 +5483,9 @@
    "date": "2025-01-20",
    "org": "PowerSchool",
    "title": "Federal privacy commissioner comments on PowerSchool breach",
+   "title_fr": "Le commissaire fédéral à la protection de la vie privée commente la fuite chez PowerSchool",
    "summary": "OPC statement on the breach affecting Canadian students and staff.",
+   "summary_fr": "Déclaration du Commissariat sur la fuite touchant des élèves et du personnel au Canada.",
    "sector": "Education",
    "province": "",
    "status": "notice",
@@ -5695,7 +5715,9 @@
    "date": "2024-12-28",
    "org": "PowerSchool",
    "title": "PowerSchool breach exposes student data at boards across Canada",
+   "title_fr": "La fuite chez PowerSchool expose des données d’élèves de conseils scolaires partout au Canada",
    "summary": "Discovered Dec. 28, 2024 and disclosed in January 2025; boards in several provinces affected.",
+   "summary_fr": "Découverte le 28 décembre 2024 et divulguée en janvier 2025; des conseils scolaires de plusieurs provinces sont touchés.",
    "sector": "Education",
    "province": "",
    "status": "affects",
@@ -5712,7 +5734,18 @@
      "name": "Toronto District School Board",
      "url": "https://www.tdsb.on.ca/About-Us/PowerSchool-Cyber-Incident"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Millions of Canadian students, parents and educators",
+    "people_fr": "Des millions d’élèves, de parents et de membres du personnel enseignant au Canada",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "health"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2024-12-23",
