@@ -12774,6 +12774,10 @@
     {
      "name": "BRP (data leak)",
      "url": "https://news.brp.com/news-releases/news-release-details/brp-provides-information-data-leak"
+    },
+    {
+     "name": "BRP (data leak update)",
+     "url": "https://news.brp.com/news-releases/news-release-details/brp-provides-update-data-leak"
     }
    ],
    "facts": {
