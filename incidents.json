@@ -4270,34 +4270,6 @@
    }
   },
   {
-   "date": "2026-01-20",
-   "org": "Unigym Gatineau",
-   "title": "Gatineau gymnastics centre warns members of possible data breach",
-   "title_fr": "Un centre de gymnastique de Gatineau avertit ses membres d’une possible fuite de données",
-   "summary": "Contact details of some 21,000 members may have been stolen; the club says it kept financial information on file for only about 300 competitive members.",
-   "summary_fr": "Les coordonnées de quelque 21 000 membres ont peut-être été volées; le club dit n’avoir conservé des renseignements financiers que pour environ 300 membres en compétition.",
-   "sector": "Other",
-   "province": "QC",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "CBC",
-     "url": "https://www.cbc.ca/news/canada/ottawa/unigym-gatineau-possible-data-breach-9.6950792"
-    }
-   ],
-   "facts": {
-    "people": "Some 21,000 members may be affected",
-    "people_fr": "Quelque 21 000 membres sont peut-être touchés",
-    "data": [
-     "contact",
-     "sin",
-     "id",
-     "bank",
-     "card"
-    ]
-   }
-  },
-  {
    "date": "2026-01-14",
    "org": "Canadian Investment Regulatory Organization (CIRO)",
    "title": "CIRO says August 2025 breach affected about 750,000 investors",
@@ -4603,6 +4575,35 @@
    ],
    "approx": 1,
    "facts": {}
+  },
+  {
+   "date": "2025-10-23",
+   "org": "Unigym Gatineau",
+   "title": "Gatineau gymnastics centre warns members of possible data breach",
+   "title_fr": "Un centre de gymnastique de Gatineau avertit ses membres d’une possible fuite de données",
+   "summary": "Contact details of some 21,000 members may have been stolen; the club says it kept financial information on file for only about 300 competitive members.",
+   "summary_fr": "Les coordonnées de quelque 21 000 membres ont peut-être été volées; le club dit n’avoir conservé des renseignements financiers que pour environ 300 membres en compétition.",
+   "sector": "Other",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CBC",
+     "url": "https://www.cbc.ca/news/canada/ottawa/unigym-gatineau-possible-data-breach-9.6950792"
+    }
+   ],
+   "facts": {
+    "people": "Some 21,000 members may be affected",
+    "people_fr": "Quelque 21 000 membres sont peut-être touchés",
+    "data": [
+     "contact",
+     "sin",
+     "id",
+     "bank",
+     "card"
+    ]
+   },
+   "id": "unigym-gatineau-2026-01-20"
   },
   {
    "date": "2025-10-23",
