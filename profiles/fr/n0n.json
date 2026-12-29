@@ -1,0 +1,325 @@
+{
+ "group": "N0n",
+ "reviewed": "2026-12-27",
+ "level": "Nouveau, en partie documenté",
+ "kind": "Groupe d’extorsion de données, parfois avec rançongiciel",
+ "lede": "Un groupe d’extorsion apparu en septembre 2026 qui utilise des mots de passe volés ou faibles pour prendre des données.[[socr]] Des chercheurs ont constaté que le Canada était le deuxième pays le plus visé par ses revendications,[[cybel]] mais nous n’avons trouvé aucune organisation canadienne qui ait confirmé publiquement une attaque de sa part.",
+ "facts": [
+  [
+   "Première apparition",
+   "Septembre 2026[[ncc]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue[[socr]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Mots de passe volés ou faibles, clés infonuagiques exposées[[socr]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Commerce de détail et ventes en ligne, selon ses propres inscriptions[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien trouvé, et son origine est inconnue",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "NCC Group le décrit comme un groupe d’extorsion motivé par l’argent[[ncc]]"
+  ]
+ ],
+ "statep": [
+  "Le groupe n’a que quelques mois et on sait peu de choses sur ceux qui le dirigent. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "SOCRadar a étudié un des serveurs exposés du groupe et n’a trouvé aucun signe définitif d’un pays.[[socr]] Gurucul dit que certains rapports pointent vers la Russie ou ses voisins, mais que cela n’est pas confirmé de façon indépendante.[[gurucul]]",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Les demandes affichées allaient de 0,5 bitcoin à 28 millions de dollars américains.[[socrblog]] Le groupe dit que certaines victimes ont payé. SOCRadar a vérifié 55 de ses adresses bitcoin le 16 octobre et n’a vu aucun paiement.[[socrblog]]",
+   3
+  ],
+  [
+   "Comment gagne-t-il de l’argent?",
+   "Il menace de publier les données volées",
+   "Dans certains cas, il verrouille aussi des fichiers ou détruit des données et des sauvegardes, selon SOCRadar.[[socr]] CybelAngel rapporte qu’il a commencé à recruter des partenaires en octobre 2026.[[cybel]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "De nombreux secteurs, souvent par des fournisseurs",
+   "En octobre, 38 organisations maritimes et portuaires ont été inscrites d’un coup. Une analyse a retracé ces données jusqu’à un seul dépôt de fichiers lié à un fournisseur de logiciels, qui n’a pas confirmé de fuite.[[splash]] En novembre, des revendications se sont concentrées sur des planificateurs financiers canadiens.[[cybel]]",
+   3
+  ],
+  [
+   "Ses revendications sont-elles réelles?",
+   "Certaines correspondent à de vrais incidents, beaucoup sont invérifiables",
+   "Comparitech a compté sept attaques confirmées parmi 124 victimes nommées en novembre 2026.[[compari]] Celles dont nous avons lu le récit ont été confirmées comme des incidents chez des fournisseurs externes, sans que N0n soit nommé.[[secaff]][[skift]] CYFIRMA a constaté qu’environ 172 des 296 inscriptions de ce mois ne nommaient aucune organisation.[[cyfirma]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Chaque connexion par VPN, par bureau à distance et d’administrateur exige-t-elle un deuxième facteur?",
+   "SOCRadar a constaté que le groupe essayait des mots de passe volés sur 305 appareils VPN FortiGate, et recommande une authentification multifacteur robuste.[[socr]]"
+  ],
+  [
+   "Avons-nous d’anciennes clés d’accès infonuagiques qui fonctionnent encore?",
+   "Dans un cas, une clé infonuagique d’Amazon exposée a mené au vol de données dans 40 espaces de stockage.[[socr]]"
+  ],
+  [
+   "Quels fournisseurs détiennent les données de nos clients, et en ont-ils encore besoin?",
+   "JPMorgan, Visa et Mastercard ont chacune signalé un incident chez un fournisseur externe après avoir été inscrites par N0n.[[secaff]]"
+  ],
+  [
+   "Avons-nous une sauvegarde qu’un intrus ne peut pas atteindre?",
+   "SOCRadar dit que le groupe détruit des données et des sauvegardes lorsqu’il ne verrouille pas de fichiers, et recommande des copies hors ligne.[[socr]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Accès initial",
+   "T1110.004",
+   "Credential Stuffing",
+   "Mots de passe volés essayés sur 305 appareils VPN FortiGate.[[socr]]"
+  ],
+  [
+   "Accès initial",
+   "T1078.004",
+   "Valid Accounts: Cloud Accounts",
+   "Clés d’accès Amazon Web Services exposées.[[socr]]"
+  ],
+  [
+   "Accès initial",
+   "T1133",
+   "External Remote Services",
+   "Accès par VPN et bureau à distance avec des mots de passe faibles ou volés.[[socr]]"
+  ],
+  [
+   "Déplacement",
+   "T1021.001, T1021.006",
+   "Remote Desktop Protocol, Windows Remote Management",
+   "Mots de passe faibles essayés sur les deux services.[[socrblog]]"
+  ],
+  [
+   "Vol de données",
+   "T1530",
+   "Data from Cloud Storage",
+   "Fichiers copiés depuis 40 espaces de stockage dans un cas.[[socr]]"
+  ],
+  [
+   "Vol de données",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "Téléversements vers un service public d’hébergement de fichiers.[[socr]]"
+  ],
+  [
+   "Dommages",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Un outil simple de verrouillage qui ajoute .n0n au nom des fichiers.[[socr]]"
+  ],
+  [
+   "Dommages",
+   "T1485, T1490",
+   "Data Destruction, Inhibit System Recovery",
+   "Données et sauvegardes détruites après le vol dans des cas sans verrouillage.[[socr]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK cités par SOCRadar. Ils proviennent surtout d’un seul serveur exposé, observé à la fin de septembre 2026. SOCRadar estime, avec une confiance moyenne, qu’il appartenait à un seul opérateur ou à une petite équipe; les codes ne décrivent donc peut-être pas tout le groupe.[[socr]]",
+ "events": [
+  [
+   "Septembre 2026",
+   "Les premières victimes apparaissent sur son site de fuite le 18 septembre.[[cyfirma]] SOCRadar trouve un de ses serveurs laissé ouvert sur Internet.[[socr]]"
+  ],
+  [
+   "Octobre 2026",
+   "Il inscrit 38 organisations maritimes, portuaires et logistiques de 18 pays.[[splash]] L’agence sud-coréenne de sécurité d’Internet commence à aviser des entreprises portuaires d’une intrusion.[[proven]]"
+  ],
+  [
+   "Octobre 2026",
+   "Une offre de recrutement de partenaires paraît sur un forum criminel le 26 octobre, rapporte CybelAngel.[[cybel]]"
+  ],
+  [
+   "Novembre 2026",
+   "Il revendique une intrusion chez Qubole, une entreprise de données infonuagiques.[[bleep]] L’entreprise de sécurité Wiz documente une attaque passée par l’accès de Qubole aux comptes infonuagiques de ses clients, mais ne confirme pas que N0n en est l’auteur.[[wiz]]"
+  ],
+  [
+   "Novembre 2026",
+   "JPMorgan, Visa et Mastercard signalent des incidents chez des fournisseurs externes, après avoir été inscrites par N0n.[[secaff]]"
+  ],
+  [
+   "Décembre 2026",
+   "NCC Group le classe comme le groupe le plus actif de novembre, avec 319 attaques revendiquées, soit 24 % du total.[[ncc]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "JPMorgan Chase, États-Unis",
+   "Novembre 2026",
+   "Confirmé chez des fournisseurs externes. La banque croit que des attaquants ont consulté des données de marketing, qui peuvent comprendre des noms et des adresses courriel.[[secaff]]",
+   "Le groupe a inscrit son nom et publié des données. Aucun des articles que nous avons lus ne dit que la banque a nommé le groupe.[[secaff]]"
+  ],
+  [
+   "Visa, États-Unis",
+   "Novembre 2026",
+   "Confirmé chez un fournisseur de la région Asie-Pacifique. Visa dit que ses propres systèmes n’ont pas été touchés.[[secaff]]",
+   "Le groupe a inscrit son nom et publié des données. Aucun des articles que nous avons lus ne dit que Visa a nommé le groupe.[[secaff]]"
+  ],
+  [
+   "Mastercard, États-Unis",
+   "Novembre 2026",
+   "Confirmé chez un fournisseur. Un nombre limité d’adresses courriel de titulaires de carte dans un programme d’avantages.[[secaff]]",
+   "Le groupe a inscrit son nom et publié des données. Aucun des articles que nous avons lus ne dit que Mastercard a nommé le groupe.[[secaff]]"
+  ],
+  [
+   "Expedia Group, États-Unis",
+   "Novembre 2026",
+   "Confirmé. Des attaquants sont entrés par un fournisseur de données externe. Expedia n’a pas dit quelles données ont été exposées.[[skift]]",
+   "Le groupe a affirmé détenir des données d’Expedia. Aucun des articles que nous avons lus ne dit qu’Expedia a nommé le groupe.[[skift]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Si les revendications canadiennes sont réelles.</b> CybelAngel dit que les inscriptions de planificateurs financiers canadiens restent non vérifiées.[[cybel]] Une inscription est une affirmation du groupe, pas la preuve d’une fuite.",
+  "<b>Ce que les trois sociétés financières ont confirmé.</b> Selon des articles de presse, JPMorgan, Visa et Mastercard ont toutes reconnu des incidents chez des fournisseurs externes.[[secaff]] CYFIRMA dit que seulement deux de trois grandes sociétés financières l’ont fait, et que la troisième n’a signalé aucune preuve de cyberattaque. Elle ne les nomme pas.[[cyfirma]]",
+  "<b>S’il utilise vraiment un rançongiciel.</b> SOCRadar dit avoir trouvé l’outil de verrouillage du groupe et que certaines victimes en ont été la cible.[[socr]] CYFIRMA, dont l’analyse principale s’arrête au 13 octobre, dit qu’aucun échantillon n’est disponible et a une faible confiance dans le fait que des fichiers aient été verrouillés.[[cyfirma]]",
+  "<b>S’il a des partenaires.</b> CybelAngel fait état d’une offre de recrutement qui interdit les cibles dans les pays de l’ex-Union soviétique.[[cybel]] SOCRadar et CYFIRMA n’ont vu aucun signe d’un programme de partenaires.[[socrblog]][[cyfirma]]"
+ ],
+ "sources": {
+  "socr": [
+   "SOCRadar",
+   "n0n Ransomware: Inside an AI-Assisted Extortion Operation",
+   "28 octobre 2026",
+   "Entreprise de recherche",
+   "https://socradar.io/research/n0n-ransomware-ai-assisted-extortion/"
+  ],
+  "socrblog": [
+   "SOCRadar",
+   "Dark Web Profile: n0n Ransomware",
+   "Mis à jour le 17 novembre 2026",
+   "Entreprise de recherche",
+   "https://socradar.io/blog/dark-web-profile-n0n-ransomware/"
+  ],
+  "cyfirma": [
+   "CYFIRMA",
+   "N0n Ransomware and Extortion Group: What Is Known",
+   "Mis à jour le 17 décembre 2026",
+   "Entreprise de recherche",
+   "https://www.cyfirma.com/cyberpedia/n0n-ransomware-extortion-group/"
+  ],
+  "cybel": [
+   "CybelAngel",
+   "n0n: A New Extortion Group Targeting 36 Countries",
+   "3 décembre 2026",
+   "Entreprise de recherche",
+   "https://cybelangel.com/blog/n0n-threat-actor-profile/"
+  ],
+  "ncc": [
+   "NCC Group et Fox-IT",
+   "Global ransomware attacks hit all-time high in November 2026",
+   "17 décembre 2026",
+   "Entreprise de recherche",
+   "https://fox-it.com/nl-en/newsroom/global-ransomware-attacks-hit-all-time-high-in-november-2026-according-to-ncc-group/"
+  ],
+  "wiz": [
+   "Wiz",
+   "Trusted by Default: Qubole Cross-Account Access Abused in the Wild",
+   "Mis à jour le 11 novembre 2026",
+   "Entreprise de recherche",
+   "https://www.wiz.io/blog/qubole-cross-account-access-abused-in-the-wild"
+  ],
+  "compari": [
+   "Comparitech",
+   "Ransomware roundup: November 2026",
+   "2 décembre 2026",
+   "Site de suivi des revendications",
+   "https://comparitech.com/news/ransomware-roundup-november-2026"
+  ],
+  "proven": [
+   "Proven Data",
+   "N0n Ransomware: Data Extortion and Incident Response",
+   "23 octobre 2026",
+   "Blogue d’un fournisseur de sécurité",
+   "https://www.provendata.com/blog/n0n-ransomware"
+  ],
+  "gurucul": [
+   "Gurucul",
+   "n0n Threat Actor Profile: Ransomware and Data Extortion",
+   "24 décembre 2026",
+   "Blogue d’un fournisseur de sécurité",
+   "https://gurucul.com/blog/threat-actor-profile-n0n/"
+  ],
+  "splash": [
+   "Splash247, au sujet d’une étude de ClassNK et de Cydome",
+   "Decade of IT support files exposes shipping’s cyber blind spot",
+   "15 décembre 2026",
+   "Article de presse",
+   "https://splash247.com/decade-of-it-support-files-exposes-shippings-cyber-blind-spot/"
+  ],
+  "bleep": [
+   "BleepingComputer",
+   "Vendor data breach exposes Chase, Visa, Mastercard customer info",
+   "20 novembre 2026",
+   "Article de presse",
+   "https://bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info"
+  ],
+  "secaff": [
+   "Security Affairs",
+   "JPMorgan, Visa and Mastercard Report Third-Party Data Breaches After N0n Claims",
+   "20 novembre 2026",
+   "Article de presse",
+   "https://securityaffairs.com/203614/data-breach/jpmorgan-visa-and-mastercard-report-third-party-data-breaches-after-n0n-claims.html"
+  ],
+  "skift": [
+   "Skift",
+   "Expedia Confirms Cyberattack Through Third-Party Vendor",
+   "12 novembre 2026",
+   "Article de presse",
+   "https://skift.com/2026/11/12/expedia-confirms-cyberattack-through-third-party-vendor/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "N0n leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/n0n"
+  ]
+ }
+}

@@ -1,0 +1,367 @@
+{
+ "group": "Blackbasta",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de location de rançongiciel, inactif depuis 2025",
+ "lede": "Black Basta louait un rançongiciel à d’autres criminels[[cisa]] jusqu’à ce qu’il se taise au début de 2025.[[reliaquest]] Parmi les victimes canadiennes confirmées qui lui sont liées figure la Bibliothèque publique de Toronto, où des données sur environ 8 000 employés actuels et anciens ont été touchées.[[ipc]][[tpl]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Avril 2022[[cisa]]"
+  ],
+  [
+   "État actuel",
+   "Inactif. Site de fuite disparu depuis février 2025[[reliaquest]]"
+  ],
+  [
+   "Graphies",
+   "Black Basta ou BlackBasta"
+  ],
+  [
+   "Base probable",
+   "Non confirmée. La police allemande croit que le chef présumé est en Russie[[record]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Hameçonnage, faux appels du centre d’assistance, logiciels non corrigés, identifiants détournés[[cisa]][[microsoft]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Fabrication, environ 30 % des inscriptions[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : des clavardages divulgués évoquent une protection, non prouvée",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "part",
+   "Dans des clavardages divulgués, le chef a affirmé que des responsables russes lui avaient ménagé une porte de sortie après une arrestation à l’étranger. Non confirmé[[trellix]]"
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Les victimes avaient payé au moins 107 millions de dollars américains à la fin de 2023, selon Elliptic[[elliptic]]"
+  ]
+ ],
+ "statep": [
+  "L’affirmation d’une protection vient des clavardages du groupe lui-même, divulgués en février 2025 et étudiés par Trellix. Le chef y dit avoir demandé aux autorités russes un « green corridor » (couloir vert) après une arrestation. Trellix fait le lien avec un article de presse arménien sur une détention en juin 2024.[[trellix]] Nous n’avons trouvé aucun gouvernement qui ait confirmé cette affirmation.",
+  "Les clavardages pointent aussi dans l’autre sens. Un membre a dit au chef que le FSB, le service de sécurité russe, le recherchait au sujet d’une attaque. Les clavardages mentionnent un possible protecteur, mais Trellix dit qu’on ne sait pas clairement de qui il s’agit.[[trellix]] La protection de criminels ne prouverait pas qu’un État dirigeait le groupe."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Non confirmé, mais des indices pointent vers la Russie",
+   "La police allemande dit que le chef présumé est un citoyen russe, qui serait en Russie, à un endroit précis inconnu.[[record]] Deux autres suspects travaillaient depuis l’ouest de l’Ukraine.[[record]] Des clavardages divulgués donnent à penser que le groupe avait deux bureaux à Moscou, selon Trellix.[[trellix]]",
+   4
+  ],
+  [
+   "Que voulait-il?",
+   "De l’argent",
+   "Elliptic a retracé au moins 107 millions de dollars américains en bitcoins provenant de plus de 90 victimes. Le paiement le plus élevé était de 9 millions de dollars américains.[[elliptic]]",
+   3
+  ],
+  [
+   "Comment gagnait-il de l’argent?",
+   "Des partenaires attaquaient, le groupe prenait une part",
+   "Le FBI et la CISA parlent d’un rançongiciel-service.[[cisa]] Elliptic estime que l’exploitant gardait environ 14 % en moyenne.[[elliptic]]",
+   4
+  ],
+  [
+   "Qui visait-il?",
+   "Un large éventail de secteurs, dont la santé",
+   "En mai 2024, ses partenaires avaient frappé plus de 500 organisations, dans au moins 12 des 16 secteurs essentiels, selon des organismes américains.[[cisa]]",
+   4
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Suspects perquisitionnés, chef présumé recherché",
+   "L’Allemagne a un mandat d’arrêt contre le chef présumé,[[cash]] un citoyen russe inscrit sur une liste internationale de personnes recherchées.[[record]] L’Ukraine a perquisitionné les domiciles de deux suspects, tous deux citoyens ukrainiens.[[gp]] Nous n’avons trouvé aucun signalement de condamnation.",
+   4
+  ],
+  [
+   "Est-il encore une menace?",
+   "Le nom a disparu, pas les méthodes",
+   "ReliaQuest pense que d’anciens membres se sont très probablement joints au groupe Cactus, qui s’est ensuite tu lui aussi.[[reliaquest]] Barracuda dit que d’autres groupes ont utilisé ses tactiques et ses outils.[[barracuda]]",
+   3
+  ]
+ ],
+ "checks": [
+  [
+   "Le personnel refuserait-il un appel inattendu du « soutien informatique »?",
+   "Les attaquants inondaient les boîtes de réception, puis se faisaient passer pour le personnel du centre d’assistance par téléphone ou sur Microsoft Teams.[[microsoft]]"
+  ],
+  [
+   "Avons-nous besoin d’Assistance rapide (Quick Assist), et sinon, est-elle bloquée?",
+   "Les attaquants utilisaient cet outil d’aide à distance de Windows pour prendre le contrôle. Microsoft recommande de le bloquer ou de le supprimer s’il ne sert pas.[[microsoft]]"
+  ],
+  [
+   "Nos serveurs accessibles par Internet sont-ils corrigés et toujours pris en charge?",
+   "La Bibliothèque publique de Toronto pense qu’une faille non corrigée était la voie d’accès probable chez elle. La cause première n’a jamais été confirmée, et certains systèmes n’étaient plus pris en charge.[[ipc]]"
+  ],
+  [
+   "Remarquerions-nous que Rclone ou WinSCP déplace de grandes quantités de données?",
+   "Des organismes américains citent les deux parmi les outils utilisés pour copier des données vers l’extérieur.[[cisa]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Accès initial",
+   "T1566",
+   "Phishing",
+   "Courriels d’hameçonnage ciblés.[[cisa]]"
+  ],
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Une faille de ConnectWise ScreenConnect, CVE-2024-1709, à partir de février 2024.[[cisa]]"
+  ],
+  [
+   "Accès initial",
+   "T1078",
+   "Valid Accounts",
+   "Identifiants valides détournés dans certains cas.[[cisa]]"
+  ],
+  [
+   "Accès initial",
+   "T1219",
+   "Remote Access Software",
+   "Victimes convaincues d’ouvrir Quick Assist et de céder le contrôle.[[microsoft]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1068",
+   "Exploitation for Privilege Escalation",
+   "Failles connues de Windows comme ZeroLogon et PrintNightmare.[[cisa]]"
+  ],
+  [
+   "Contournement de la détection",
+   "T1036",
+   "Masquerading",
+   "Outils portant des noms inoffensifs comme Intel ou Dell.[[cisa]]"
+  ],
+  [
+   "Contournement de la détection",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Un outil appelé Backstab, utilisé pour désactiver des logiciels de sécurité.[[cisa]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Fichiers renommés avec l’extension .basta ou une extension aléatoire.[[cisa]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Copies de restauration de Windows supprimées.[[cisa]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK cités dans l’avis du gouvernement américain, sauf T1219, que nous avons associé à la description de Microsoft. Les partenaires ne travaillaient pas tous de la même façon; aucune attaque ne comporte donc toutes ces lignes.",
+ "events": [
+  [
+   "Avril 2022",
+   "Première identification.[[cisa]]"
+  ],
+  [
+   "Novembre 2022",
+   "Sobeys et Les Aliments Maple Leaf sont touchées à quelques jours d’intervalle.[[sobeys]][[maple]]"
+  ],
+  [
+   "Octobre 2023",
+   "La Bibliothèque publique de Toronto découvre une attaque. Les services sont entièrement rétablis cinq mois plus tard.[[ipc]]"
+  ],
+  [
+   "Mai 2024",
+   "Des organismes américains avertissent que plus de 500 organisations ont été touchées.[[cisa]]"
+  ],
+  [
+   "Juin 2024",
+   "Le chef présumé est détenu en Arménie et s’évade deux jours plus tard, selon un article de presse arménien cité par Trellix.[[trellix]]"
+  ],
+  [
+   "Février 2025",
+   "Plus de 200 000 messages internes sont divulgués.[[trellix]] Le site de fuite a disparu à la fin du mois.[[reliaquest]]"
+  ],
+  [
+   "Janvier 2026",
+   "L’Allemagne nomme le chef présumé et lance un avis de recherche public, avec le soutien d’Europol et d’Interpol.[[cash]] L’Ukraine annonce des perquisitions aux domiciles de deux suspects.[[gp]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Bibliothèque publique de Toronto, Ontario",
+   "Octobre 2023",
+   "Confirmé. Environ 8 018 employés actuels et anciens et jusqu’à 4 100 clients, donateurs et autres personnes touchés.[[ipc]]",
+   "BleepingComputer a vu la photo d’une demande de rançon de Black Basta sur un ordinateur de la bibliothèque. La bibliothèque n’avait nommé aucun groupe.[[tpl]]"
+  ],
+  [
+   "Sobeys (Empire Company), Nouvelle-Écosse",
+   "Novembre 2022",
+   "Confirmé comme incident de cybersécurité. Pharmacies en panne pendant quatre jours, pour un coût prévu de 25 millions de dollars.[[sobeyscost]]",
+   "BleepingComputer a vu des demandes de rançon et des clavardages de négociation de Black Basta.[[sobeys]]"
+  ],
+  [
+   "Les Aliments Maple Leaf, Ontario",
+   "Novembre 2022",
+   "Confirmé. Certaines données ont été consultées. L’entreprise a refusé de payer.[[maple]]",
+   "Le groupe a publié son nom sur son site de fuite.[[maple]]"
+  ],
+  [
+   "Pages Jaunes, Québec",
+   "Mars 2023",
+   "Confirmé. Données d’employés et certaines données de clients d’affaires volées. La date est une estimation d’après les fichiers divulgués.[[yp]]",
+   "Le groupe a revendiqué l’attaque et publié des fichiers volés sur son site de fuite.[[yp]]"
+  ],
+  [
+   "Ascension, États-Unis",
+   "Mai 2024",
+   "Confirmé. Environ 5,6 millions de personnes touchées.[[ascension]]",
+   "Des sources anonymes de CNN ont pointé vers le groupe, qui n’a jamais revendiqué l’attaque.[[ascension]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Où sont allés ses membres.</b> ReliaQuest juge que Cactus est le plus probable.[[reliaquest]] Barracuda qualifie de spéculation les passages à Cactus ou à SafePay, sans preuve directe au sujet des membres, bien que des clavardages divulgués relient le chef présumé à quelqu’un chez Cactus.[[barracuda]]",
+  "<b>S’il s’agissait de Conti sous un nouveau nom.</b> Trellix dit que c’était un changement de nom.[[trellix]] Elliptic dit que les données de paiement renforcent cette théorie.[[elliptic]] Les autorités allemandes disent seulement que le chef présumé était un partenaire d’affaires de Conti.[[cash]]",
+  "<b>À quel point il était ouvert aux partenaires.</b> Des organismes américains parlent d’un rançongiciel-service.[[cisa]] Microsoft parlait d’une offre fermée, sans publicité ouverte.[[microsoft]]",
+  "<b>Le nombre de victimes.</b> Les autorités allemandes comptent environ 600 organisations dans le monde.[[cash]] Les procureurs ukrainiens parlent d’environ 700.[[gp]]"
+ ],
+ "sources": {
+  "cisa": [
+   "CISA, FBI, HHS et MS-ISAC",
+   "#StopRansomware: Black Basta, AA24-131A (PDF)",
+   "Mis à jour le 8 novembre 2024",
+   "Gouvernement",
+   "https://www.ic3.gov/CSA/2024/240511.pdf"
+  ],
+  "ipc": [
+   "Commissaire à l’information et à la protection de la vie privée de l’Ontario",
+   "Closing letter, file MR23-00112, Toronto Public Library",
+   "3 décembre 2024",
+   "Gouvernement",
+   "https://ipc.on.ca/media/5071/download"
+  ],
+  "gp": [
+   "Bureau du procureur général d’Ukraine",
+   "International operation of Ukraine and Germany: members of the Black Basta group were exposed",
+   "Janvier 2026",
+   "Gouvernement",
+   "https://gp.gov.ua/en/posts/miznarodna-operaciya-ukrayini-ta-nimeccini-vikrito-ucasnikiv-ugrupovannya-black-basta"
+  ],
+  "cash": [
+   "Cash.Online, au sujet d’une déclaration de la police fédérale et du parquet allemands",
+   "BKA publicly seeks alleged head of ransomware group Black Basta (in German)",
+   "15 janvier 2026",
+   "Article de presse",
+   "https://www.cash-online.de/a/cyberkriminalitaet-bka-fahndet-oeffentlich-nach-mutmasslichem-kopf-der-ransomware-gruppe-black-basta-710019/"
+  ],
+  "record": [
+   "The Record",
+   "Police raid homes of alleged Black Basta hackers, hunt suspected Russian ringleader",
+   "16 janvier 2026",
+   "Article de presse",
+   "https://therecord.media/police-raid-homes-of-alleged-black-basta-hackers"
+  ],
+  "trellix": [
+   "Trellix",
+   "Analysis of Black Basta Ransomware Chat Leaks",
+   "18 mars 2025",
+   "Entreprise de recherche",
+   "https://trellix.com/blogs/research/analysis-of-black-basta-ransomware-chat-leaks"
+  ],
+  "elliptic": [
+   "Elliptic et Corvus Insurance",
+   "Black Basta ransomware victims have paid over $100 million",
+   "20 novembre 2023",
+   "Entreprise de recherche",
+   "https://www.elliptic.co/blog/black-basta-ransomware-victims-have-paid-over-100-million"
+  ],
+  "microsoft": [
+   "Microsoft Threat Intelligence",
+   "Threat actors misusing Quick Assist in social engineering attacks leading to ransomware",
+   "15 mai 2024",
+   "Entreprise de recherche",
+   "https://microsoft.com/en-us/security/blog/2024/05/15/threat-actors-misusing-quick-assist-in-social-engineering-attacks-leading-to-ransomware"
+  ],
+  "reliaquest": [
+   "ReliaQuest",
+   "Gone But Not Forgotten: Black Basta’s Enduring Legacy",
+   "11 juin 2025",
+   "Entreprise de recherche",
+   "https://reliaquest.com/blog/decline-and-legacy-of-black-basta-whats-next-ransomware-phishing/"
+  ],
+  "barracuda": [
+   "Barracuda",
+   "Lessons from Black Basta’s collapse",
+   "2 février 2026",
+   "Blogue d’un fournisseur de sécurité",
+   "https://blog.barracuda.com/2026/02/02/lessons-from-black-basta-s-collapse"
+  ],
+  "tpl": [
+   "BleepingComputer",
+   "Toronto Public Library confirms data stolen in ransomware attack",
+   "15 novembre 2023",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/toronto-public-library-confirms-data-stolen-in-ransomware-attack/"
+  ],
+  "sobeys": [
+   "BleepingComputer",
+   "Canadian food retail giant Sobeys hit by Black Basta ransomware",
+   "11 novembre 2022",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/canadian-food-retail-giant-sobeys-hit-by-black-basta-ransomware/"
+  ],
+  "sobeyscost": [
+   "Yahoo Finance Canada",
+   "Sobeys cybersecurity breach brings $25M net earnings hit",
+   "15 décembre 2022",
+   "Article de presse",
+   "https://ca.finance.yahoo.com/news/sobeys-cybersecurity-breach-brings-25-m-net-earnings-hit-201458989.html"
+  ],
+  "maple": [
+   "The Record",
+   "Canadian food giant refuses to pay ransom after gang threatens data leak",
+   "28 novembre 2022",
+   "Article de presse",
+   "https://therecord.media/canadian-food-giant-refuses-to-pay-ransom-after-gang-threatens-data-leak/"
+  ],
+  "yp": [
+   "BleepingComputer",
+   "Yellow Pages Canada confirms cyber attack as Black Basta leaks data",
+   "24 avril 2023",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/yellow-pages-canada-confirms-cyber-attack-as-black-basta-leaks-data/"
+  ],
+  "ascension": [
+   "SecurityWeek",
+   "5.6 Million Impacted by Ransomware Attack on Healthcare Giant Ascension",
+   "23 décembre 2024",
+   "Article de presse",
+   "https://www.securityweek.com/5-6-million-impacted-by-ransomware-attack-on-healthcare-giant-ascension/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Blackbasta leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/blackbasta"
+  ]
+ }
+}

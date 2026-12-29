@@ -1,0 +1,360 @@
+{
+ "group": "Rhysida",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de location de rançongiciel",
+ "lede": "Un service de rançongiciel qui vole des données, verrouille des systèmes et menace de publier ce qu’il a pris. Selon des organismes américains, il a frappé l’éducation, la santé, la fabrication, les TI et le gouvernement.[[cisa]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Mai 2023[[cisa]][[hc3]]"
+  ],
+  [
+   "Lié à",
+   "Vice Society, un groupe de rançongiciel plus ancien[[cisa]][[expel]]"
+  ],
+  [
+   "Base probable",
+   "La Russie ou un pays voisin de l’ex-Union soviétique, croient des chercheurs[[barracuda]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Mots de passe VPN volés, hameçonnage, faux téléchargements de logiciels[[cisa]][[expel]]"
+  ],
+  [
+   "Secteurs souvent touchés",
+   "Éducation, santé, fabrication, TI, gouvernement[[cisa]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun trouvé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   "Probablement basé en Russie ou à proximité, mais aucune source que nous avons lue ne montre une protection[[barracuda]]"
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Microsoft décrit un groupe qui l’utilise comme motivé par l’argent[[thnms]]"
+  ]
+ ],
+ "statep": [
+  "L’avis conjoint américain sur Rhysida décrit des attaques opportunistes contre rançon et ne nomme aucun gouvernement derrière elles.[[cisa]]"
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Probablement en Russie ou à proximité",
+   "Des chercheurs indiquent que le russe est la langue de ses messages internes.[[barracuda]] En 2023, les autorités sanitaires américaines disaient qu’on savait peu de choses sur son origine.[[hc3]]",
+   3
+  ],
+  [
+   "Est-ce Vice Society sous un nouveau nom?",
+   "Étroitement lié",
+   "Des organismes américains notent une activité semblable.[[cisa]] L’entreprise de sécurité Expel parle d’un changement de nom.[[expel]]",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il exige une rançon en bitcoins et menace de publier les données volées.[[cisa]]",
+   4
+  ],
+  [
+   "Comment fonctionne-t-il?",
+   "Il loue un rançongiciel",
+   "Des affiliés utilisent les outils du groupe et partagent les rançons.[[cisa]]",
+   4
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Chaque accès VPN et chaque connexion à distance exigent-ils un deuxième facteur?",
+   "Selon des organismes américains, des acteurs de Rhysida ont utilisé des mots de passe volés sur des VPN, souvent là où aucun deuxième facteur n’était exigé.[[cisa]]"
+  ],
+  [
+   "Le personnel obtient-il ses logiciels seulement d’endroits approuvés, et non d’annonces dans les moteurs de recherche?",
+   "Expel rapporte que de fausses annonces de téléchargement de Teams, de PuTTY et de Zoom ont servi à diffuser le logiciel malveillant du groupe.[[expel]]"
+  ],
+  [
+   "Avons-nous corrigé l’ancienne faille Zerologon sur nos contrôleurs de domaine?",
+   "Selon des organismes américains, le groupe l’a exploitée. Microsoft l’a corrigée en 2020.[[cisa]]"
+  ],
+  [
+   "Nos sauvegardes sont-elles hors ligne et testées?",
+   "Des organismes américains recommandent des sauvegardes hors ligne, chiffrées et impossibles à modifier.[[cisa]] Si des fichiers sont déjà verrouillés, un outil gratuit de 2024 peut aider dans certains cas sous Windows.[[decryptor]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Accès initial",
+   "T1078",
+   "Valid Accounts",
+   "Mots de passe volés utilisés sur des VPN.[[cisa]]"
+  ],
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "La faille Zerologon, CVE-2020-1472.[[cisa]]"
+  ],
+  [
+   "Accès initial",
+   "T1566",
+   "Phishing",
+   "Courriels d’hameçonnage.[[cisa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1059.001",
+   "PowerShell",
+   "Utilisé pour explorer les réseaux et exécuter des scripts.[[cisa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1003.003",
+   "OS Credential Dumping: NTDS",
+   "Copies de la base de données des mots de passe prises sur des contrôleurs de domaine.[[cisa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1021.001",
+   "Remote Desktop Protocol",
+   "Utilisé pour passer d’un ordinateur à l’autre.[[cisa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1219",
+   "Remote Access Software",
+   "AnyDesk.[[cisa]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1070.001",
+   "Clear Windows Event Logs",
+   "Journaux effacés pour cacher l’activité.[[cisa]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Les fichiers verrouillés reçoivent l’extension .rhysida.[[cisa]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK tirés de l’avis conjoint du FBI, de la CISA et du MS-ISAC de novembre 2023. Les méthodes ont peut-être changé depuis.",
+ "events": [
+  [
+   "Mai 2023",
+   "Première apparition de Rhysida.[[hc3]]"
+  ],
+  [
+   "Octobre 2023",
+   "Attaque contre la British Library.[[bl]]"
+  ],
+  [
+   "Novembre 2023",
+   "Le FBI, la CISA et le MS-ISAC publient un avis conjoint.[[cisa]]"
+  ],
+  [
+   "Février 2024",
+   "Des chercheurs sud-coréens publient une faille et un outil gratuit pour déverrouiller les fichiers de la version Windows. Un expert s’attendait à ce que le groupe corrige rapidement la faille.[[decryptor]]"
+  ],
+  [
+   "Octobre 2025",
+   "Microsoft révoque plus de 200 certificats utilisés pour signer de faux programmes d’installation de Teams qui menaient au rançongiciel Rhysida.[[thnms]]"
+  ],
+  [
+   "Août 2026",
+   "Attaque contre les réseaux du gouvernement du Land de Berlin. La ville dit qu’elle ne paiera pas; Rhysida revendique le vol.[[berlin]]"
+  ],
+  [
+   "Novembre 2026",
+   "CloudSEK rapporte avoir trouvé un affilié russophone de Rhysida qui utilise un agent de programmation fondé sur l’IA dans ses attaques.[[cloudsek]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "British Library, Royaume-Uni",
+   "Octobre 2023",
+   "Confirmé. Environ 600 Go de fichiers copiés, y compris des données personnelles. La bibliothèque n’a pas payé.[[bl]]",
+   "Le groupe a revendiqué l’attaque, selon le bilan de la bibliothèque.[[bl]]"
+  ],
+  [
+   "Port de Seattle, États-Unis",
+   "Août 2024",
+   "Confirmé. Systèmes de l’aéroport perturbés et environ 90 000 personnes avisées.[[port]]",
+   "Le Port a dit que Rhysida était responsable.[[port]]"
+  ],
+  [
+   "Division scolaire Pembina Trails, Manitoba",
+   "Décembre 2024",
+   "Confirmé. Base de données des élèves consultée.[[pembina]]",
+   "Des articles de presse nomment Rhysida, qui a publié des données en ligne.[[pembinanews]] L’avis de la division ne nomme aucun groupe.[[pembina]]"
+  ],
+  [
+   "Delmar International, Canada",
+   "Novembre 2024",
+   "Confirmé. Renseignements personnels pris. L’entreprise a refusé de payer.[[delmar]]",
+   "Le chef de la direction a confirmé qu’il s’agissait de Rhysida.[[delmar]]"
+  ],
+  [
+   "JASCO Applied Sciences, Nouvelle-Écosse",
+   "Juillet 2025",
+   "Confirmé. Renseignements personnels d’employés pris.[[jasco]]",
+   "Le groupe a revendiqué l’attaque. L’entreprise n’a pas commenté cette revendication.[[jasco]]"
+  ],
+  [
+   "STELIA Aerospace North America, Nouvelle-Écosse",
+   "Avril 2026",
+   "Confirmé. L’entreprise a signalé un incident et isolé des systèmes.[[stelia]]",
+   "Le groupe a publié son nom et affirme détenir 10 To de données. L’entreprise ne l’a pas confirmé.[[stelia]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Son lieu exact et ses dirigeants.</b> L’idée qu’il est en Russie ou à proximité repose en partie sur la langue, et nous n’avons trouvé aucune accusation contre qui que ce soit.[[barracuda]]",
+  "<b>Si l’outil de déverrouillage fonctionne encore.</b> Il a été publié en 2024 pour la version Windows seulement. Nous n’avons trouvé aucun rapport indiquant si les versions ultérieures sont encore touchées.[[decryptor]]",
+  "<b>Sa relation avec le groupe Interlock.</b> IBM note que Cisco Talos avait une faible confiance dans le fait qu’Interlock provienne des exploitants ou des développeurs de Rhysida, et dit que le lien exact est inconnu.[[ibm]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Avis des victimes"
+ ],
+ "sources": {
+  "cisa": [
+   "CISA, FBI et MS-ISAC",
+   "#StopRansomware: Rhysida Ransomware (AA23-319A)",
+   "15 novembre 2023",
+   "Gouvernement",
+   "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-319a"
+  ],
+  "hc3": [
+   "Département de la Santé et des Services sociaux des États-Unis (HC3)",
+   "Rhysida Ransomware sector alert (PDF, hosted by the American Hospital Association)",
+   "4 août 2023",
+   "Gouvernement",
+   "https://www.aha.org/system/files/media/file/2023/08/hc3-tlp-clear-sector-alert-rhysida-ransomware-8-4-23.pdf"
+  ],
+  "expel": [
+   "Expel",
+   "Certified OysterLoader: tracking Rhysida ransomware gang activity via code-signing certificates",
+   "31 octobre 2025",
+   "Entreprise de recherche",
+   "https://expel.com/blog/certified-oysterloader-tracking-rhysida-ransomware-gang-activity-via-code-signing-certificates/"
+  ],
+  "barracuda": [
+   "Barracuda",
+   "Rhysida ransomware: The creepy crawling criminal hiding in the dark",
+   "9 mai 2024",
+   "Entreprise de recherche",
+   "https://blog.barracuda.com/2024/05/09/rhysida-ransomware--the-creepy-crawling-criminal-hiding-in-the-d"
+  ],
+  "ibm": [
+   "IBM X-Force",
+   "Interlock and Rhysida within the ransomware ecosystem",
+   "12 juin 2026",
+   "Entreprise de recherche",
+   "https://www.ibm.com/think/x-force/interlock-and-rhysida-within-the-ransonware-ecosystem"
+  ],
+  "cloudsek": [
+   "CloudSEK",
+   "Caught in 4K: The Rhysida Files",
+   "29 novembre 2026",
+   "Entreprise de recherche",
+   "https://www.cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks"
+  ],
+  "thnms": [
+   "The Hacker News, citant Microsoft",
+   "Microsoft Revokes 200 Fraudulent Certificates Used in Rhysida Ransomware Campaign",
+   "Octobre 2025",
+   "Article de presse",
+   "https://thehackernews.com/2025/10/microsoft-revokes-200-fraudulent.html"
+  ],
+  "decryptor": [
+   "BleepingComputer",
+   "Free Rhysida ransomware decryptor for Windows exploits RNG flaw",
+   "12 février 2024",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/free-rhysida-ransomware-decryptor-for-windows-exploits-rng-flaw/"
+  ],
+  "bl": [
+   "British Library",
+   "Learning lessons from the cyber-attack (PDF)",
+   "8 mars 2024",
+   "Rapport de la victime",
+   "https://www.bl.uk/home/british-library-cyber-incident-review-8-march-2024.pdf"
+  ],
+  "port": [
+   "BleepingComputer",
+   "Port of Seattle says ransomware breach impacts 90,000 people",
+   "4 avril 2025",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/port-of-seattle-says-ransomware-breach-impacts-90-000-people/"
+  ],
+  "berlin": [
+   "SecurityWeek",
+   "Berlin Won’t Pay Extortion Group Claiming Data Theft",
+   "31 août 2026",
+   "Article de presse",
+   "https://www.securityweek.com/berlin-wont-pay-extortion-group-claiming-data-theft/"
+  ],
+  "pembina": [
+   "Pembina Trails School Division",
+   "Notice about the cyber security incident",
+   "Décembre 2024",
+   "Avis de la victime",
+   "https://www.pembinatrails.ca/_ci/p/42692"
+  ],
+  "pembinanews": [
+   "CBC News, sur Yahoo News Canada",
+   "Pembina Trails School Division accounting spreadsheets leaked online after cyberattack",
+   "2 mai 2025",
+   "Article de presse",
+   "https://ca.news.yahoo.com/pembina-trails-school-division-accounting-180942824.html"
+  ],
+  "delmar": [
+   "Comparitech",
+   "Freight company Delmar refused to pay ransom when hackers breached SSNs and other data",
+   "Consulté le 27 décembre 2026",
+   "Article de presse",
+   "https://comparitech.com/news/freight-company-delmar-refused-to-pay-ransom-when-hackers-breached-ssns-and-other-data"
+  ],
+  "jasco": [
+   "Comparitech",
+   "Canadian scientific consulting service confirms data breach following $1.2 million ransom demand",
+   "Mis à jour le 1er décembre 2025",
+   "Article de presse",
+   "https://www.comparitech.com/news/canadian-scientific-consulting-service-confirms-data-breach-following-1-2-million-ransom-demand/"
+  ],
+  "stelia": [
+   "Comparitech",
+   "STELIA Aerospace confirms cyber attack on North American systems",
+   "28 avril 2026",
+   "Article de presse",
+   "https://www.comparitech.com/news/stelia-aerospace-confirms-cyber-attack-on-north-american-systems-2-07-million-ransom-issued/"
+  ]
+ }
+}
