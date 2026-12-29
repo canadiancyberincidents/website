@@ -2074,8 +2074,8 @@
    "org": "EducationPlannerBC",
    "title": "B.C. post-secondary application portal breached",
    "title_fr": "Intrusion dans le portail d’admission postsecondaire de la Colombie-Britannique",
-   "summary": "Some applicants' names, contacts and gender data accessed.",
-   "summary_fr": "Les noms, les coordonnées et le genre de certains candidats ont été consultés.",
+   "summary": "An intruder reached applicants' data. What was accessed varies by person, and no social insurance numbers, banking or financial information was involved. Application services have since been restored.",
+   "summary_fr": "Un intrus a eu accès à des données de candidats. Les renseignements consultés varient d’une personne à l’autre; aucun numéro d’assurance sociale ni renseignement bancaire ou financier n’est en cause. Les services de demande d’admission ont depuis été rétablis.",
    "sector": "Education",
    "province": "BC",
    "status": "confirmed",
@@ -2083,16 +2083,24 @@
     {
      "name": "CBC",
      "url": "https://www.cbc.ca/news/canada/british-columbia/educationplanner-bc-cybersecurity-incident-9.7419937"
+    },
+    {
+     "name": "EducationPlannerBC",
+     "url": "https://www.educationplannerbc.ca/go/cybersecurity-incident-update"
+    },
+    {
+     "name": "CBC via Yahoo News Canada",
+     "url": "https://ca.news.yahoo.com/no-financial-information-accessed-b-035322911.html"
     }
    ],
    "facts": {
-    "other": "citizenship and visa status",
-    "other_fr": "citoyenneté et statut de visa",
     "data": [
      "contact",
      "dob",
      "school"
     ],
+    "other": "gender, primary language, birth country, citizenship and visa status, emergency contacts",
+    "other_fr": "genre, langue principale, pays de naissance, citoyenneté et statut de visa, personnes à joindre en cas d’urgence",
     "attack": "unauthorized"
    }
   },
@@ -6289,7 +6297,11 @@
      "url": "https://www.cbc.ca/news/canada/hamilton/hwdsb-cyber-incident-1.7446970"
     }
    ],
-   "facts": {}
+   "facts": {
+    "data": [
+     "none"
+    ]
+   }
   },
   {
    "date": "2025-01-20",
@@ -6354,8 +6366,8 @@
    "org": "PowerSchool (Brant Haldimand Norfolk Catholic DSB)",
    "title": "Brant Catholic school board among Canadian boards hit by PowerSchool breach",
    "title_fr": "Le conseil catholique de Brant parmi les conseils canadiens touchés par la fuite chez PowerSchool",
-   "summary": "Student and staff information was potentially accessed; the board was still working out exactly what was involved.",
-   "summary_fr": "Des renseignements d’élèves et du personnel ont peut-être été consultés; le conseil cherchait encore à établir lesquels.",
+   "summary": "Records of current and former students and of some staff were involved, going back at least to 2009. Social insurance numbers may have been accessed for fewer than 135 people; banking and credit card information was not.",
+   "summary_fr": "Des dossiers d’élèves actuels et anciens et de certains employés sont en cause, remontant au moins à 2009. Des numéros d’assurance sociale ont peut-être été consultés pour moins de 135 personnes, mais pas de renseignements bancaires ni de carte de crédit.",
    "sector": "Education",
    "province": "ON",
    "status": "affects",
@@ -6363,12 +6375,26 @@
     {
      "name": "CBC News",
      "url": "https://www.cbc.ca/lite/story/1.7429903"
+    },
+    {
+     "name": "Brant Haldimand Norfolk Catholic DSB",
+     "url": "https://www1.bhncdsb.ca/powerschool-cyber-incident/"
+    },
+    {
+     "name": "Canadian Underwriter",
+     "url": "https://www.canadianunderwriter.ca/news/industry/powerschool-update-15-years-of-data-accessed-in-hack/"
     }
    ],
    "facts": {
     "data": [
-     "unspecified"
+     "contact",
+     "dob",
+     "sin",
+     "health",
+     "school"
     ],
+    "other": "guardian and emergency contacts, employee numbers",
+    "other_fr": "tuteurs et personnes à joindre en cas d’urgence, numéros d’employé",
     "attack": "supplier"
    }
   },
@@ -6409,8 +6435,8 @@
    "org": "PowerSchool (London District Catholic School Board)",
    "title": "London Catholic board says student and staff data compromised via PowerSchool",
    "title_fr": "Le conseil catholique de London dit que des données d’élèves et du personnel ont été compromises par l’entremise de PowerSchool",
-   "summary": "The board said the type of data was not yet known, but that social insurance numbers and banking information are not kept in the system.",
-   "summary_fr": "Le conseil a dit que le type de données n’était pas encore connu, mais que le système ne contient ni numéros d’assurance sociale ni renseignements bancaires.",
+   "summary": "Records of K-12 students enrolled since 2008-09, adult students since 1993-94 and staff with PowerSchool access since 2013-14 were involved. The board said no social insurance numbers or financial information were compromised.",
+   "summary_fr": "Des dossiers d’élèves de la maternelle à la 12e année inscrits depuis 2008-2009, d’élèves adultes depuis 1993-1994 et d’employés ayant accès à PowerSchool depuis 2013-2014 sont en cause. Le conseil a dit qu’aucun numéro d’assurance sociale ni renseignement financier n’avait été compromis.",
    "sector": "Education",
    "province": "ON",
    "status": "affects",
@@ -6418,13 +6444,22 @@
     {
      "name": "CBC News",
      "url": "https://www.cbc.ca/lite/story/1.7428662"
+    },
+    {
+     "name": "London District Catholic School Board",
+     "url": "https://www.ldcsb.ca/apps/pages/index.jsp?uREC_ID=1076300&type=d&pREC_ID=1396476"
     }
    ],
    "approx": 1,
    "facts": {
     "data": [
-     "unspecified"
+     "contact",
+     "dob",
+     "health",
+     "school"
     ],
+    "other": "gender, parent and emergency contacts, employee ID and teacher numbers",
+    "other_fr": "genre, parents et personnes à joindre en cas d’urgence, numéros d’employé et d’enseignant",
     "attack": "supplier"
    }
   },
@@ -6433,8 +6468,8 @@
    "org": "PowerSchool (P.E.I. schools)",
    "title": "P.E.I. school data may have been taken in PowerSchool breach",
    "title_fr": "Des données d’écoles de l’Î.-P.-É. ont peut-être été prises dans la fuite chez PowerSchool",
-   "summary": "Past and present students and staff may be affected; the province learned of the breach on January 7, 2025.",
-   "summary_fr": "Des élèves et des membres du personnel, actuels et anciens, sont peut-être touchés; la province a appris l’existence de la fuite le 7 janvier 2025.",
+   "summary": "Student records going back to 2003 and staff records were accessed. The province learned of the breach on January 7, 2025, and said no social insurance, health card or banking numbers were involved.",
+   "summary_fr": "Des dossiers d’élèves remontant à 2003 et des dossiers d’employés ont été consultés. La province a appris la fuite le 7 janvier 2025 et a dit qu’aucun numéro d’assurance sociale, d’assurance maladie ni de compte bancaire n’était en cause.",
    "sector": "Education",
    "province": "PE",
    "status": "affects",
@@ -6442,16 +6477,29 @@
     {
      "name": "CBC News",
      "url": "https://www.cbc.ca/lite/story/1.7427591"
+    },
+    {
+     "name": "Government of Prince Edward Island",
+     "url": "https://www.princeedwardisland.ca/en/information/education-and-early-years/powerschool-cybersecurity-event"
+    },
+    {
+     "name": "CBC via Yahoo News Canada",
+     "url": "https://ca.news.yahoo.com/personal-data-70-000-island-185728857.html"
     }
    ],
    "approx": 1,
    "facts": {
+    "people": "About 70,000 students, plus staff",
+    "people_fr": "Environ 70 000 élèves, ainsi que des employés",
     "data": [
      "contact",
-     "dob"
+     "dob",
+     "health",
+     "school",
+     "work"
     ],
-    "other": "details such as food allergies",
-    "other_fr": "renseignements comme les allergies alimentaires",
+    "other": "gender, custody arrangements, discipline notes",
+    "other_fr": "genre, modalités de garde, notes disciplinaires",
     "attack": "supplier"
    }
   },
@@ -6619,8 +6667,8 @@
    "org": "PowerSchool (Manitoba school divisions)",
    "title": "Manitoba student records exposed via U.S. vendor PowerSchool",
    "title_fr": "Des dossiers d’élèves du Manitoba exposés par l’entremise du fournisseur américain PowerSchool",
-   "summary": "A board memo said PowerSchool paid the attackers to delete stolen data.",
-   "summary_fr": "Selon une note d’un conseil scolaire, PowerSchool a payé les attaquants pour qu’ils suppriment les données volées.",
+   "summary": "A provincial spokesperson said 80 per cent of the province's school divisions were affected. One division's letter said PowerSchool paid a fee to have the stolen data deleted.",
+   "summary_fr": "Un porte-parole de la province a dit que 80 % des divisions scolaires étaient touchées. Selon la lettre d’une division, PowerSchool a payé pour faire supprimer les données volées.",
    "sector": "Education",
    "province": "MB",
    "status": "affects",
@@ -6632,6 +6680,10 @@
     {
      "name": "CBC News",
      "url": "https://www.cbc.ca/lite/story/1.7428152"
+    },
+    {
+     "name": "Western Standard",
+     "url": "https://www.westernstandard.news/manitoba/data-breach-hits-dozens-of-manitoba-school-divisions-exposes-student-information/61071"
     }
    ],
    "approx": 1,
@@ -6662,7 +6714,11 @@
      "url": "https://www.cbc.ca/news/canada/new-brunswick/nb-liquor-cyber-issues-1.7432018"
     }
    ],
-   "facts": {}
+   "facts": {
+    "data": [
+     "none"
+    ]
+   }
   },
   {
    "date": "2025-01-08",
@@ -6893,8 +6949,8 @@
    "org": "Manitoba Justice",
    "title": "Manitoba Justice court-fine collection vendor hit by cyberattack",
    "title_fr": "Un fournisseur chargé de percevoir les amendes judiciaires pour Justice Manitoba victime d’une cyberattaque",
-   "summary": "The province said it had no evidence at that point that personal information was compromised.",
-   "summary_fr": "La province a dit n’avoir à ce moment-là aucune preuve que des renseignements personnels avaient été compromis.",
+   "summary": "The company that collects overdue court fines was attacked. The province said it had no evidence at that point that personal information was compromised, and was still working out how many people might be affected.",
+   "summary_fr": "L’entreprise qui perçoit les amendes judiciaires en souffrance a été attaquée. La province a dit n’avoir à ce moment-là aucune preuve que des renseignements personnels aient été compromis, et cherchait encore à établir combien de personnes pourraient être touchées.",
    "sector": "Justice",
    "province": "MB",
    "status": "confirmed",
@@ -6902,9 +6958,20 @@
     {
      "name": "CBC News",
      "url": "https://www.cbc.ca/news/canada/manitoba/cyberattack-manitoba-justice-department-1.7403000"
+    },
+    {
+     "name": "mySteinbach",
+     "url": "https://www.mysteinbach.ca/news/14810/province-advises-of-cyber-incident-to-third-party-fine-collection-service/"
+    },
+    {
+     "name": "CHVN Radio",
+     "url": "https://www.chvnradio.com/articles/third-party-service-that-collects-court-fines-hit-by-cyberattack"
     }
    ],
    "facts": {
+    "data": [
+     "none"
+    ],
     "attack": "supplier"
    },
    "id": "manitoba-justice-2024-12"
@@ -12192,8 +12259,8 @@
    "org": "Huron-Superior Catholic District School Board",
    "title": "Huron-Superior Catholic board cancels classes after cyber incident",
    "title_fr": "Le conseil catholique Huron-Superior annule les cours après un cyberincident",
-   "summary": "Social insurance numbers, birth dates, pay and banking details of people employed there from 2019 to 2022 were likely stolen; the board said students and parents might also be affected.",
-   "summary_fr": "Les numéros d’assurance sociale, dates de naissance, données de paie et coordonnées bancaires de personnes employées de 2019 à 2022 ont probablement été volés; le conseil a dit que des élèves et des parents pourraient aussi être touchés.",
+   "summary": "Social insurance numbers, birth dates, pay and banking details of people employed there from 2019 to 2022 were likely stolen. In May 2023 the board said records of some current and former students had been accessed too.",
+   "summary_fr": "Les numéros d’assurance sociale, dates de naissance, données de paie et coordonnées bancaires de personnes employées de 2019 à 2022 ont probablement été volés. En mai 2023, le conseil a dit que des dossiers de certains élèves actuels et anciens avaient aussi été consultés.",
    "sector": "Education",
    "province": "ON",
    "status": "confirmed",
@@ -12205,6 +12272,14 @@
     {
      "name": "CBC News",
      "url": "https://amp.cbc.ca/lite/story/1.6713096"
+    },
+    {
+     "name": "IT Business",
+     "url": "https://www.itbusiness.ca/news/ontario-school-district-hit-by-cyber-attack-discovers-additional-info-stolen/125003"
+    },
+    {
+     "name": "JJAM FM (May 2023)",
+     "url": "https://jjamfm.live/jjam-news/2023/5/10/hscdsb-warns-some-student-info-compromised-by-december-cyberattack"
     }
    ],
    "facts": {
@@ -12212,9 +12287,12 @@
      "sin",
      "dob",
      "bank",
-     "work"
+     "work",
+     "school"
     ],
-    "attack": "unauthorized"
+    "other": "citizenship and immigration information",
+    "other_fr": "renseignements sur la citoyenneté et l’immigration",
+    "attack": "ransomware"
    }
   },
   {
@@ -12691,8 +12769,8 @@
    "org": "Celero Solutions",
    "title": "Credit union IT provider Celero targeted in cyber incident",
    "title_fr": "Celero, fournisseur informatique de coopératives de crédit, visé par un cyberincident",
-   "summary": "No evidence of data compromise, per company.",
-   "summary_fr": "Aucune preuve de compromission de données, selon l’entreprise.",
+   "summary": "Celero, which serves more than 115 credit unions and financial institutions, found unauthorized access to its systems. It said it had no evidence member data was compromised. Manitoba's Sunrise Credit Union was among those affected.",
+   "summary_fr": "Celero, qui sert plus de 115 coopératives de crédit et institutions financières, a découvert un accès non autorisé à ses systèmes. Elle a dit n’avoir aucune preuve que des données de membres aient été compromises. La Sunrise Credit Union, au Manitoba, figure parmi les établissements touchés.",
    "sector": "Finance",
    "province": "AB",
    "status": "confirmed",
@@ -12700,9 +12778,20 @@
     {
      "name": "CBC News",
      "url": "https://www.cbc.ca/news/canada/manitoba/credit-unions-cybersecurity-incident-1.6488872"
+    },
+    {
+     "name": "Insurance Business Canada",
+     "url": "https://www.insurancebusinessmag.com/ca/news/cyber/canadian-credit-unions-potentially-impacted-by-cyber-incident-409765.aspx"
+    },
+    {
+     "name": "NivervilleOnline",
+     "url": "https://nivervilleonline.com/articles/cyber-security-threat-closes-manitoba-credit-unions"
     }
    ],
    "facts": {
+    "data": [
+     "none"
+    ],
     "attack": "unauthorized"
    }
   },
