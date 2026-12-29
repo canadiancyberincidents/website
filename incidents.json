@@ -14617,6 +14617,46 @@
    }
   },
   {
+   "date": "2021-02-23",
+   "id": "bombardier-2021-02",
+   "org": "Bombardier",
+   "title": "Bombardier data breach via file transfer software flaw",
+   "title_fr": "Fuite de données chez Bombardier par une faille d’un logiciel de transfert de fichiers",
+   "summary": "Attackers exploited a vulnerability in third-party file transfer software.",
+   "summary_fr": "Les attaquants ont exploité une vulnérabilité d’un logiciel tiers de transfert de fichiers.",
+   "sector": "Manufacturing",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Bombardier",
+     "url": "https://bombardier.com/en/media/news/bombardier-statement-cybersecurity-breach"
+    },
+    {
+     "name": "CyberScoop",
+     "url": "https://www.cyberscoop.com/plane-maker-bombardier-discloses-breach-after-stolen-data-surfaces/"
+    },
+    {
+     "name": "IT World Canada",
+     "url": "https://itworldcanada.com/?p=442828"
+    },
+    {
+     "name": "Bombardier statement (Yahoo Finance)",
+     "url": "https://ca.finance.yahoo.com/news/bombardier-statement-cybersecurity-breach-184300230.html"
+    }
+   ],
+   "facts": {
+    "people": "About 130 employees in Costa Rica",
+    "people_fr": "Environ 130 employés au Costa Rica",
+    "data": [
+     "unspecified"
+    ],
+    "other": "confidential customer and supplier information",
+    "other_fr": "renseignements confidentiels de clients et de fournisseurs",
+    "attack": "unauthorized"
+   }
+  },
+  {
    "date": "2021-02-16",
    "org": "Lakehead University",
    "title": "Cyberattack takes Lakehead University servers offline",
@@ -14648,50 +14688,10 @@
    }
   },
   {
-   "date": "2021-02-15",
-   "org": "Bombardier",
-   "title": "Bombardier data breach via file transfer software flaw",
-   "title_fr": "Fuite de données chez Bombardier par une faille d’un logiciel de transfert de fichiers",
-   "summary": "Attackers exploited a vulnerability in third-party file transfer software.",
-   "summary_fr": "Les attaquants ont exploité une vulnérabilité d’un logiciel tiers de transfert de fichiers.",
-   "sector": "Manufacturing",
-   "province": "QC",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "Bombardier",
-     "url": "https://bombardier.com/en/media/news/bombardier-statement-cybersecurity-breach"
-    },
-    {
-     "name": "CyberScoop",
-     "url": "https://www.cyberscoop.com/plane-maker-bombardier-discloses-breach-after-stolen-data-surfaces/"
-    },
-    {
-     "name": "IT World Canada",
-     "url": "https://itworldcanada.com/?p=442828"
-    },
-    {
-     "name": "Bombardier statement (Yahoo Finance)",
-     "url": "https://ca.finance.yahoo.com/news/bombardier-statement-cybersecurity-breach-184300230.html"
-    }
-   ],
-   "approx": 1,
-   "facts": {
-    "people": "About 130 employees in Costa Rica",
-    "people_fr": "Environ 130 employés au Costa Rica",
-    "data": [
-     "unspecified"
-    ],
-    "other": "confidential customer and supplier information",
-    "other_fr": "renseignements confidentiels de clients et de fournisseurs",
-    "attack": "unauthorized"
-   }
-  },
-  {
    "date": "2021-02-14",
    "org": "Discount Car and Truck Rentals",
-   "title": "DarkSide ransomware hits Discount Car and Truck Rentals",
-   "title_fr": "Le rançongiciel DarkSide frappe Location d’autos et camions Discount",
+   "title": "Ransomware hits Discount Car and Truck Rentals; DarkSide claims attack",
+   "title_fr": "Un rançongiciel frappe Location d’autos et camions Discount; DarkSide revendique l’attaque",
    "summary": "The group claimed 120 GB of stolen data; the parent company confirmed the attack.",
    "summary_fr": "Le groupe a affirmé avoir volé 120 Go de données; la société mère a confirmé l’attaque.",
    "sector": "Transportation",
@@ -14883,31 +14883,6 @@
   },
   {
    "date": "2020-11-15",
-   "org": "Parkland Corporation",
-   "title": "Fuel distributor Parkland targeted in cyberattack; data published",
-   "title_fr": "Le distributeur de carburant Parkland visé par une cyberattaque; des données publiées",
-   "summary": "Intruders accessed part of the company's Canadian network, and files said to be stolen were later posted online; Parkland reported no significant disruption.",
-   "summary_fr": "Des intrus ont eu accès à une partie du réseau canadien de l’entreprise, et des fichiers présentés comme volés ont ensuite été mis en ligne; Parkland n’a signalé aucune perturbation importante.",
-   "sector": "Energy",
-   "province": "AB",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "FreightWaves",
-     "url": "https://www.freightwaves.com/news/canadian-fuel-distributor-parkland-targeted-in-cyberattack"
-    },
-    {
-     "name": "Insurance Business Canada",
-     "url": "https://insurancebusinessmag.com/ca/news/cyber/malicious-actors-publish-data-stolen-from-fuel-company-241242.aspx"
-    }
-   ],
-   "approx": 1,
-   "facts": {
-    "attack": "unauthorized"
-   }
-  },
-  {
-   "date": "2020-11-15",
    "org": "City of Saint John",
    "title": "Ransomware cripples City of Saint John's network",
    "title_fr": "Un rançongiciel paralyse le réseau de la Ville de Saint John",
@@ -14939,6 +14914,31 @@
      "none"
     ],
     "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2020-11-14",
+   "id": "parkland-corporation-2020-11",
+   "org": "Parkland Corporation",
+   "title": "Fuel distributor Parkland targeted in cyberattack; data published",
+   "title_fr": "Le distributeur de carburant Parkland visé par une cyberattaque; des données publiées",
+   "summary": "Intruders accessed part of the company's Canadian network, and files said to be stolen were later posted online; Parkland reported no significant disruption.",
+   "summary_fr": "Des intrus ont eu accès à une partie du réseau canadien de l’entreprise, et des fichiers présentés comme volés ont ensuite été mis en ligne; Parkland n’a signalé aucune perturbation importante.",
+   "sector": "Energy",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "FreightWaves",
+     "url": "https://www.freightwaves.com/news/canadian-fuel-distributor-parkland-targeted-in-cyberattack"
+    },
+    {
+     "name": "Insurance Business Canada",
+     "url": "https://insurancebusinessmag.com/ca/news/cyber/malicious-actors-publish-data-stolen-from-fuel-company-241242.aspx"
+    }
+   ],
+   "facts": {
+    "attack": "unauthorized"
    }
   },
   {
@@ -15038,7 +15038,8 @@
    }
   },
   {
-   "date": "2020-10-26",
+   "date": "2020-10-25",
+   "id": "stelco-2020-10-26",
    "org": "Stelco",
    "title": "Stelco temporarily halts some operations after cyberattack",
    "title_fr": "Stelco interrompt temporairement certaines activités après une cyberattaque",
@@ -15099,7 +15100,8 @@
    }
   },
   {
-   "date": "2020-10-15",
+   "date": "2020-10-05",
+   "id": "olymel-2020-10",
    "org": "Olymel",
    "title": "Quebec meat processor Olymel hit by cyberattack",
    "title_fr": "Le transformateur de viande québécois Olymel touché par une cyberattaque",
@@ -15118,7 +15120,6 @@
      "url": "https://ici.radio-canada.ca/nouvelle/1769537/cyberattaque-olymel-loi-renseignements-personnels"
     }
    ],
-   "approx": 1,
    "facts": {
     "people": "80,047 people",
     "people_fr": "80 047 personnes",
@@ -15197,70 +15198,6 @@
    }
   },
   {
-   "date": "2020-09-16",
-   "org": "Ministère de la Justice du Québec",
-   "title": "Quebec Justice Ministry infected by Emotet malware",
-   "title_fr": "Le ministère de la Justice du Québec infecté par le maliciel Emotet",
-   "summary": "Hackers targeted 14 ministry inboxes in August. People who had emailed the ministry then received fake replies carrying malicious attachments.",
-   "summary_fr": "Des pirates ont visé 14 boîtes de courriel du ministère en août. Des personnes qui lui avaient écrit ont ensuite reçu de fausses réponses avec des pièces jointes malveillantes.",
-   "sector": "Government",
-   "province": "QC",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "ESET",
-     "url": "https://www.eset.com/blog/fr/conseil-grand-public/protection-cybersecurite/emotet-ministere-justice-eset/"
-    },
-    {
-     "name": "Ministère de la Justice (Newswire)",
-     "url": "https://newswire.ca/fr/news-releases/le-ministere-de-la-justice-du-quebec-fait-le-point-sur-les-tentatives-d-hameconnage-par-courriel-827745507.html"
-    },
-    {
-     "name": "CTV News",
-     "url": "https://montreal.ctvnews.ca/data-expert-is-caught-up-in-quebec-government-hack-and-gives-response-a-failing-grade-1.5090513"
-    },
-    {
-     "name": "DataBreaches.net",
-     "url": "https://databreaches.net/2020/09/03/ca-ministry-of-justice-victim-of-cyberattack-that-resulted-in-members-of-the-public-receiving-emails-with-emotet/"
-    }
-   ],
-   "facts": {
-    "people": "About 300 current and former employees, according to media reports",
-    "people_fr": "Environ 300 employés actuels et anciens, selon les médias",
-    "data": [
-     "contact",
-     "unspecified"
-    ],
-    "other": "emails sent to 14 ministry inboxes",
-    "other_fr": "courriels envoyés à 14 boîtes du ministère",
-    "attack": "unauthorized"
-   }
-  },
-  {
-   "date": "2020-09-15",
-   "org": "Canadian Tire (Kelowna store)",
-   "title": "NetWalker leaks internal data from a Kelowna Canadian Tire store",
-   "title_fr": "NetWalker divulgue des données internes d’un magasin Canadian Tire de Kelowna",
-   "summary": "Store employees were told their personal information was compromised. Canadian Tire said networks that handle customer information were not affected.",
-   "summary_fr": "Des employés du magasin ont été avisés que leurs renseignements personnels avaient été compromis. Canadian Tire a dit que les réseaux traitant les données des clients n’étaient pas touchés.",
-   "sector": "Retail",
-   "province": "BC",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "Global News",
-     "url": "https://globalnews.ca/news/7362769/netwalker-ransomware-attacks-canada/"
-    }
-   ],
-   "approx": 1,
-   "facts": {
-    "data": [
-     "unspecified"
-    ],
-    "attack": "ransomware"
-   }
-  },
-  {
    "date": "2020-09-15",
    "org": "Xpertdoc",
    "title": "Montreal software firm Xpertdoc hit by NetWalker",
@@ -15311,8 +15248,8 @@
   {
    "date": "2020-09-08",
    "org": "College of Nurses of Ontario",
-   "title": "College of Nurses of Ontario discovers NetWalker ransomware attack",
-   "title_fr": "L’Ordre des infirmières et infirmiers de l’Ontario découvre une attaque du rançongiciel NetWalker",
+   "title": "College of Nurses of Ontario hit by ransomware claimed by NetWalker",
+   "title_fr": "L’Ordre des infirmières et infirmiers de l’Ontario touché par un rançongiciel; NetWalker revendique l’attaque",
    "summary": "The regulator's member portal and nurse search went offline. It said it paid no ransom and was still checking whether personal data was compromised.",
    "summary_fr": "Le portail des membres et la recherche d’infirmières ont été mis hors ligne. L’organisme a dit ne pas avoir payé de rançon et vérifiait encore si des données personnelles avaient été compromises.",
    "sector": "Health",
@@ -15441,6 +15378,71 @@
    }
   },
   {
+   "date": "2020-08-13",
+   "id": "canadian-tire-kelowna-store-2020-09",
+   "org": "Canadian Tire (Kelowna store)",
+   "title": "NetWalker leaks internal data from a Kelowna Canadian Tire store",
+   "title_fr": "NetWalker divulgue des données internes d’un magasin Canadian Tire de Kelowna",
+   "summary": "Store employees were told their personal information was compromised. Canadian Tire said networks that handle customer information were not affected.",
+   "summary_fr": "Des employés du magasin ont été avisés que leurs renseignements personnels avaient été compromis. Canadian Tire a dit que les réseaux traitant les données des clients n’étaient pas touchés.",
+   "sector": "Retail",
+   "province": "BC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/7362769/netwalker-ransomware-attacks-canada/"
+    }
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2020-08-11",
+   "id": "ministere-de-la-justice-du-quebec-2020-09-16",
+   "org": "Ministère de la Justice du Québec",
+   "title": "Quebec Justice Ministry infected by Emotet malware",
+   "title_fr": "Le ministère de la Justice du Québec infecté par le maliciel Emotet",
+   "summary": "Hackers targeted 14 ministry inboxes in August. People who had emailed the ministry then received fake replies carrying malicious attachments.",
+   "summary_fr": "Des pirates ont visé 14 boîtes de courriel du ministère en août. Des personnes qui lui avaient écrit ont ensuite reçu de fausses réponses avec des pièces jointes malveillantes.",
+   "sector": "Government",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "ESET",
+     "url": "https://www.eset.com/blog/fr/conseil-grand-public/protection-cybersecurite/emotet-ministere-justice-eset/"
+    },
+    {
+     "name": "Ministère de la Justice (Newswire)",
+     "url": "https://newswire.ca/fr/news-releases/le-ministere-de-la-justice-du-quebec-fait-le-point-sur-les-tentatives-d-hameconnage-par-courriel-827745507.html"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://montreal.ctvnews.ca/data-expert-is-caught-up-in-quebec-government-hack-and-gives-response-a-failing-grade-1.5090513"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2020/09/03/ca-ministry-of-justice-victim-of-cyberattack-that-resulted-in-members-of-the-public-receiving-emails-with-emotet/"
+    }
+   ],
+   "facts": {
+    "people": "About 300 current and former employees, according to media reports",
+    "people_fr": "Environ 300 employés actuels et anciens, selon les médias",
+    "data": [
+     "contact",
+     "unspecified"
+    ],
+    "other": "emails sent to 14 ministry inboxes",
+    "other_fr": "courriels envoyés à 14 boîtes du ministère",
+    "attack": "unauthorized"
+   }
+  },
+  {
    "date": "2020-08-05",
    "org": "Trent University",
    "title": "Trent University notifies community of Blackbaud data incident",
@@ -15464,36 +15466,6 @@
     "other": "donation and event attendance history",
     "other_fr": "historique des dons et de la participation à des événements",
     "attack": "supplier"
-   }
-  },
-  {
-   "date": "2020-07-31",
-   "org": "Blackbaud (CAMH, Western University and other Canadian charities)",
-   "title": "Blackbaud ransomware exposes donor data of Canadian charities",
-   "title_fr": "Le rançongiciel chez Blackbaud expose des données de donateurs d’organismes canadiens",
-   "summary": "CAMH and Western University among Canadian organizations notified.",
-   "summary_fr": "CAMH et l’Université Western figurent parmi les organisations canadiennes avisées.",
-   "sector": "Non-profit",
-   "province": "",
-   "status": "affects",
-   "sources": [
-    {
-     "name": "Global News",
-     "url": "https://globalnews.ca/news/7239306/camh-western-among-canadian-orgs-affected-by-ransomware-attack-on-blackbaud"
-    },
-    {
-     "name": "Western University",
-     "url": "https://news.westernu.ca/2020/07/blackbaud/"
-    }
-   ],
-   "facts": {
-    "data": [
-     "contact",
-     "dob"
-    ],
-    "other": "donation and engagement history",
-    "other_fr": "historique des dons et des relations avec l’organisme",
-    "attack": "ransomware"
    }
   },
   {
@@ -15541,10 +15513,42 @@
    }
   },
   {
-   "date": "2020-07-15",
+   "date": "2020-07-16",
+   "id": "blackbaud-camh-western-university-and-other-canadian-2020-07-31",
+   "org": "Blackbaud (CAMH, Western University and other Canadian charities)",
+   "title": "Blackbaud ransomware exposes donor data of Canadian charities",
+   "title_fr": "Le rançongiciel chez Blackbaud expose des données de donateurs d’organismes canadiens",
+   "summary": "CAMH and Western University among Canadian organizations notified.",
+   "summary_fr": "CAMH et l’Université Western figurent parmi les organisations canadiennes avisées.",
+   "sector": "Non-profit",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/7239306/camh-western-among-canadian-orgs-affected-by-ransomware-attack-on-blackbaud"
+    },
+    {
+     "name": "Western University",
+     "url": "https://news.westernu.ca/2020/07/blackbaud/"
+    }
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob"
+    ],
+    "other": "donation and engagement history",
+    "other_fr": "historique des dons et des relations avec l’organisme",
+    "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2020-07-14",
+   "id": "wattpad-2020-07",
    "org": "Wattpad",
-   "title": "Wattpad investigates breach of up to 270M user records",
-   "title_fr": "Wattpad enquête sur une fuite touchant jusqu’à 270 millions de dossiers d’utilisateurs",
+   "title": "Wattpad breach exposes almost 270 million user records",
+   "title_fr": "Une fuite chez Wattpad expose près de 270 millions de dossiers d’utilisateurs",
    "summary": "Wattpad said emails, birth dates and hashed passwords may have been accessed. It did not say how many users were affected.",
    "summary_fr": "Wattpad a dit que des courriels, des dates de naissance et des mots de passe hachés avaient peut-être été consultés. L’entreprise n’a pas précisé le nombre d’utilisateurs touchés.",
    "sector": "Technology",
@@ -15568,7 +15572,6 @@
      "url": "https://www.ctvnews.ca/sci-tech/article/wattpad-storytelling-platform-says-hackers-had-access-to-user-email-addresses/"
     }
    ],
-   "approx": 1,
    "facts": {
     "people": "About 270 million accounts, according to media reports",
     "people_fr": "Environ 270 millions de comptes, selon les médias",
@@ -15767,8 +15770,8 @@
   {
    "date": "2020-05-15",
    "org": "North Okanagan Pediatric Clinic",
-   "title": "Vernon pediatric clinic targeted by file-encrypting attack",
-   "title_fr": "Une clinique pédiatrique de Vernon visée par une attaque de chiffrement de fichiers",
+   "title": "Vernon pediatric clinic hit by remote hacking attempt",
+   "title_fr": "Une clinique pédiatrique de Vernon visée par une tentative de piratage à distance",
    "summary": "The clinic found no evidence patient information was accessed.",
    "summary_fr": "La clinique n’a trouvé aucune preuve que des renseignements de patients aient été consultés.",
    "sector": "Health",
@@ -15789,7 +15792,8 @@
    }
   },
   {
-   "date": "2020-05-15",
+   "date": "2020-05-12",
+   "id": "nova-scotia-workers-compensation-appeals-tribunal-2020-05",
    "org": "Nova Scotia Workers' Compensation Appeals Tribunal",
    "title": "N.S. WCAT breach exposed over 10,000 unredacted decisions",
    "title_fr": "Une fuite au tribunal d’appel des accidents du travail de la N.-É. a exposé plus de 10 000 décisions non caviardées",
@@ -15812,7 +15816,6 @@
      "url": "https://databreaches.net/2020/05/13/latest-nova-scotia-privacy-breach-reveals-names-medical-conditions-sexual-abuse-details"
     }
    ],
-   "approx": 1,
    "facts": {
     "data": [
      "health"
@@ -15854,42 +15857,6 @@
    }
   },
   {
-   "date": "2020-04-15",
-   "org": "MNP LLP",
-   "title": "Accounting firm MNP shuts systems after ransomware attack",
-   "title_fr": "Le cabinet comptable MNP arrête ses systèmes après une attaque par rançongiciel",
-   "summary": "Tax information and Social Insurance Numbers may have been accessed. The firm saw no evidence of theft, but Alberta's privacy commissioner said it could not be ruled out.",
-   "summary_fr": "Des renseignements fiscaux et des NAS ont peut-être été consultés. Le cabinet n’a vu aucune preuve de vol, mais le commissariat à la protection de la vie privée de l’Alberta a dit ne pas pouvoir l’exclure.",
-   "sector": "Professional services",
-   "province": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "DataBreaches.net",
-     "url": "https://databreaches.net/2020/04/18/ca-leading-accounting-firm-mnp-hit-with-cyberattack/"
-    },
-    {
-     "name": "Alberta privacy commissioner",
-     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-099.pdf"
-    },
-    {
-     "name": "Empire-Advance",
-     "url": "https://www.empireadvance.ca/local-news/accounting-firm-mnp-cyber-hacked-in-early-april-4295224"
-    }
-   ],
-   "approx": 1,
-   "facts": {
-    "people": "1,813 people in Canada",
-    "people_fr": "1 813 personnes au Canada",
-    "data": [
-     "contact",
-     "sin",
-     "bank"
-    ],
-    "attack": "ransomware"
-   }
-  },
-  {
    "date": "2020-04-08",
    "org": "Maropost",
    "title": "Maropost database found open online with 95 million email records",
@@ -15920,6 +15887,42 @@
     "other": "Email sending logs",
     "other_fr": "journaux d’envoi de courriels",
     "attack": "exposed"
+   }
+  },
+  {
+   "date": "2020-04-05",
+   "id": "mnp-llp-2020-04",
+   "org": "MNP LLP",
+   "title": "Accounting firm MNP shuts systems after ransomware attack",
+   "title_fr": "Le cabinet comptable MNP arrête ses systèmes après une attaque par rançongiciel",
+   "summary": "Tax information and Social Insurance Numbers may have been accessed. The firm saw no evidence of theft, but Alberta's privacy commissioner said it could not be ruled out.",
+   "summary_fr": "Des renseignements fiscaux et des NAS ont peut-être été consultés. Le cabinet n’a vu aucune preuve de vol, mais le commissariat à la protection de la vie privée de l’Alberta a dit ne pas pouvoir l’exclure.",
+   "sector": "Professional services",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2020/04/18/ca-leading-accounting-firm-mnp-hit-with-cyberattack/"
+    },
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-099.pdf"
+    },
+    {
+     "name": "Empire-Advance",
+     "url": "https://www.empireadvance.ca/local-news/accounting-firm-mnp-cyber-hacked-in-early-april-4295224"
+    }
+   ],
+   "facts": {
+    "people": "1,813 people in Canada",
+    "people_fr": "1 813 personnes au Canada",
+    "data": [
+     "contact",
+     "sin",
+     "bank"
+    ],
+    "attack": "ransomware"
    }
   },
   {
@@ -15974,38 +15977,6 @@
      "account"
     ],
     "attack": "exposed"
-   }
-  },
-  {
-   "date": "2020-03-15",
-   "org": "District of Squamish",
-   "title": "District of Squamish IT systems hit by ransomware",
-   "title_fr": "Les systèmes informatiques du District de Squamish touchés par un rançongiciel",
-   "summary": "A February 27 attack encrypted files, took email and recreation booking offline, and delayed spring program registration.",
-   "summary_fr": "Une attaque survenue le 27 février a chiffré des fichiers, mis hors ligne les courriels et les réservations de loisirs, et retardé l’inscription aux programmes du printemps.",
-   "sector": "Municipal",
-   "province": "BC",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "District of Squamish",
-     "url": "https://squamish.ca/yourgovernment/news/district-of-squamish-experiences-virus-attack-on-it-systems/"
-    },
-    {
-     "name": "IT World Canada",
-     "url": "https://itworldcanada.com/?p=428026"
-    },
-    {
-     "name": "Squamish Chief",
-     "url": "https://squamishchief.com/local-news/updated-muni-recreation-bookings-delayed-due-to-ransomware-attack-3351025"
-    }
-   ],
-   "approx": 1,
-   "facts": {
-    "data": [
-     "none"
-    ],
-    "attack": "ransomware"
    }
   },
   {
@@ -16074,10 +16045,86 @@
    }
   },
   {
+   "date": "2020-02-27",
+   "id": "district-of-squamish-2020-03",
+   "org": "District of Squamish",
+   "title": "District of Squamish IT systems hit by ransomware",
+   "title_fr": "Les systèmes informatiques du District de Squamish touchés par un rançongiciel",
+   "summary": "A February 27 attack encrypted files, took email and recreation booking offline, and delayed spring program registration.",
+   "summary_fr": "Une attaque survenue le 27 février a chiffré des fichiers, mis hors ligne les courriels et les réservations de loisirs, et retardé l’inscription aux programmes du printemps.",
+   "sector": "Municipal",
+   "province": "BC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "District of Squamish",
+     "url": "https://squamish.ca/yourgovernment/news/district-of-squamish-experiences-virus-attack-on-it-systems/"
+    },
+    {
+     "name": "IT World Canada",
+     "url": "https://itworldcanada.com/?p=428026"
+    },
+    {
+     "name": "Squamish Chief",
+     "url": "https://squamishchief.com/local-news/updated-muni-recreation-bookings-delayed-due-to-ransomware-attack-3351025"
+    }
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ],
+    "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2020-02-23",
+   "id": "government-of-prince-edward-island-2020-02",
+   "org": "Government of Prince Edward Island",
+   "title": "P.E.I. government network hit by ransomware",
+   "title_fr": "Le réseau du gouvernement de l’Î.-P.-É. touché par un rançongiciel",
+   "summary": "Files with personal information were accessed and some of it was posted online, the province's privacy commissioner reported.",
+   "summary_fr": "Des fichiers contenant des renseignements personnels ont été consultés et certains ont été publiés en ligne, selon le commissariat à la protection de la vie privée de la province.",
+   "sector": "Government",
+   "province": "PE",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CBC News",
+     "url": "https://amp.cbc.ca/lite/story/1.5475867"
+    },
+    {
+     "name": "CBC News",
+     "url": "https://www.cbc.ca/lite/story/1.5483171"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2020/03/01/hit-with-ransomware-prince-edward-island-notifies-residents-and-continues-recovery-efforts/"
+    },
+    {
+     "name": "P.E.I. Information and Privacy Commissioner",
+     "url": "https://www.assembly.pe.ca/sites/www.assembly.pe.ca/files/2020%20Annual%20Report%20for%20website.pdf"
+    },
+    {
+     "name": "IT World Canada",
+     "url": "https://itworldcanada.com/?p=427931"
+    },
+    {
+     "name": "Yahoo News Canada",
+     "url": "https://ca.news.yahoo.com/p-e-government-followed-best-002035740.html"
+    }
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "ransomware"
+   }
+  },
+  {
    "date": "2020-02-21",
    "org": "Quebec Ministry of Education",
-   "title": "Stolen login exposes data on about 360,000 Quebec teachers",
-   "title_fr": "Un identifiant volé expose les données d’environ 360 000 enseignants du Québec",
+   "title": "Stolen login may have exposed data on up to 360,000 Quebec teachers",
+   "title_fr": "Un identifiant volé a peut-être exposé les données de jusqu’à 360 000 enseignants du Québec",
    "summary": "The database was entered with a stolen user code and password.",
    "summary_fr": "La base de données a été consultée à l’aide d’un code d’utilisateur et d’un mot de passe volés.",
    "sector": "Education",
@@ -16136,50 +16183,6 @@
    }
   },
   {
-   "date": "2020-02-15",
-   "org": "Government of Prince Edward Island",
-   "title": "P.E.I. government network hit by ransomware",
-   "title_fr": "Le réseau du gouvernement de l’Î.-P.-É. touché par un rançongiciel",
-   "summary": "Files with personal information were accessed and some of it was posted online, the province's privacy commissioner reported.",
-   "summary_fr": "Des fichiers contenant des renseignements personnels ont été consultés et certains ont été publiés en ligne, selon le commissariat à la protection de la vie privée de la province.",
-   "sector": "Government",
-   "province": "PE",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "CBC News",
-     "url": "https://amp.cbc.ca/lite/story/1.5475867"
-    },
-    {
-     "name": "CBC News",
-     "url": "https://www.cbc.ca/lite/story/1.5483171"
-    },
-    {
-     "name": "DataBreaches.net",
-     "url": "https://databreaches.net/2020/03/01/hit-with-ransomware-prince-edward-island-notifies-residents-and-continues-recovery-efforts/"
-    },
-    {
-     "name": "P.E.I. Information and Privacy Commissioner",
-     "url": "https://www.assembly.pe.ca/sites/www.assembly.pe.ca/files/2020%20Annual%20Report%20for%20website.pdf"
-    },
-    {
-     "name": "IT World Canada",
-     "url": "https://itworldcanada.com/?p=427931"
-    },
-    {
-     "name": "Yahoo News Canada",
-     "url": "https://ca.news.yahoo.com/p-e-government-followed-best-002035740.html"
-    }
-   ],
-   "approx": 1,
-   "facts": {
-    "data": [
-     "unspecified"
-    ],
-    "attack": "ransomware"
-   }
-  },
-  {
    "date": "2020-01-15",
    "org": "Bird Construction",
    "title": "Bird Construction, a defence contractor, reports ransomware attack",
@@ -16225,8 +16228,8 @@
   {
    "date": "2020-01-06",
    "org": "eHealth Saskatchewan",
-   "title": "eHealth Saskatchewan hit by ransomware; patient files taken",
-   "title_fr": "eHealth Saskatchewan touchée par un rançongiciel; des fichiers de patients volés",
+   "title": "eHealth Saskatchewan hit by ransomware; files stolen",
+   "title_fr": "eHealth Saskatchewan touchée par un rançongiciel; des fichiers volés",
    "summary": "Attack detected in early January 2020; privacy commissioner later called it one of the province's largest breaches.",
    "summary_fr": "L’attaque a été détectée au début de janvier 2020; le commissaire à la protection de la vie privée l’a ensuite qualifiée d’une des plus importantes atteintes de la province.",
    "sector": "Health",
@@ -39311,7 +39314,7 @@
     }
    ],
    "approx": 1,
-   "related": "2021-02-15 Bombardier"
+   "related": "2021-02-23 Bombardier"
   },
   {
    "date": "2021-02-01",
@@ -39461,7 +39464,7 @@
      "url": "https://www.ransomware.live/id/Q2FuYWRpYW4gVGlyZUBuZXR3YWxrZXI"
     }
    ],
-   "related": "2020-09-15 Canadian Tire (Kelowna store)"
+   "related": "2020-08-13 Canadian Tire (Kelowna store)"
   },
   {
    "date": "2020-07-31",
