@@ -12724,7 +12724,9 @@
    "date": "2022-06-01",
    "org": "Scarborough Health Network",
    "title": "Scarborough Health Network discloses breach of patient data servers",
+   "title_fr": "Le Scarborough Health Network révèle une intrusion dans des serveurs de données de patients",
    "summary": "Unauthorized access to servers holding patient information, including health card numbers.",
+   "summary_fr": "Accès non autorisé à des serveurs contenant des renseignements de patients, dont des numéros de carte Santé.",
    "sector": "Health",
    "province": "ON",
    "status": "confirmed",
@@ -13017,7 +13019,9 @@
    "date": "2022-03-31",
    "org": "Elgin County",
    "title": "Elgin County, Ontario struggles to recover from cyber incident",
-   "summary": "Ontario county's systems disrupted from early April; data allegedly listed on Conti leak site.",
+   "title_fr": "Le comté d’Elgin, en Ontario, peine à se remettre d’un cyberincident",
+   "summary": "Data on about 300 people was stolen and posted on the dark web; county systems were down through April.",
+   "summary_fr": "Des données sur environ 300 personnes ont été volées et publiées sur le Web caché; les systèmes du comté ont été en panne tout le mois d’avril.",
    "sector": "Municipal",
    "province": "ON",
    "status": "confirmed",
@@ -13029,14 +13033,35 @@
     {
      "name": "Global News",
      "url": "https://globalnews.ca/news/8788980/elgin-county-data-ransomeware-crime/"
+    },
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/8838788/personal-data-files-elgin-cybersecurity-exposure"
+    },
+    {
+     "name": "Elgin County",
+     "url": "https://elgincounty.ca/?p=34637"
     }
-   ]
+   ],
+   "facts": {
+    "people": "About 300 people",
+    "people_fr": "Environ 300 personnes",
+    "data": [
+     "sin",
+     "id",
+     "bank",
+     "work"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2022-03-19",
    "org": "Town of Banff",
    "title": "Town of Banff investigates cyberattack",
-   "summary": "",
+   "title_fr": "La Ville de Banff enquête sur une cyberattaque",
+   "summary": "An intruder accessed town servers; about 130 GB of data may have been accessed.",
+   "summary_fr": "Un intrus a accédé à des serveurs de la ville; environ 130 Go de données ont peut-être été consultés.",
    "sector": "Municipal",
    "province": "AB",
    "status": "confirmed",
@@ -13044,14 +13069,34 @@
     {
      "name": "Rocky Mountain Outlook",
      "url": "https://www.rmotoday.com/banff/town-of-banff-investigates-cybersecurity-attack-5210866"
+    },
+    {
+     "name": "Rocky Mountain Outlook",
+     "url": "https://www.rmotoday.com/banff/town-of-banff-details-information-likely-accessed-in-cybersecurity-breach-5323664"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "bank",
+     "card",
+     "id",
+     "work"
+    ],
+    "other": "immigration and marital status, signatures",
+    "other_fr": "statut d’immigration, état matrimonial, signatures",
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2022-03-18",
    "org": "National Research Council of Canada",
    "title": "National Research Council detects cyber incident",
-   "summary": "",
+   "title_fr": "Le Conseil national de recherches du Canada détecte un cyberincident",
+   "summary": "Several applications were taken offline.",
+   "summary_fr": "Plusieurs applications ont été mises hors ligne.",
    "sector": "Government",
    "province": "ON",
    "status": "confirmed",
@@ -13059,14 +13104,21 @@
     {
      "name": "CTV News",
      "url": "https://www.ctvnews.ca/mobile/politics/canada-s-national-research-council-detects-cyber-incident-investigation-underway-1.5828132"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/politics/article/canadas-national-research-council-detects-cyber-incident-investigation-underway"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2022-03-03",
    "org": "PressReader",
    "title": "Cyberattack disrupts digital newspaper platform PressReader",
-   "summary": "",
+   "title_fr": "Une cyberattaque perturbe la plateforme de journaux numériques PressReader",
+   "summary": "The company called it ransomware and said it saw no sign customer data was compromised.",
+   "summary_fr": "L’entreprise a parlé d’un rançongiciel et a dit n’avoir vu aucun signe que des données de clients avaient été compromises.",
    "sector": "Media",
    "province": "BC",
    "status": "confirmed",
@@ -13074,14 +13126,30 @@
     {
      "name": "KonBriefing",
      "url": "https://konbriefing.com/en-topics/cyber-attacks-canada.html"
+    },
+    {
+     "name": "Arkansas Democrat-Gazette",
+     "url": "https://www.arkansasonline.com/news/2022/mar/19/attack-behind-news-app-outage/?business"
+    },
+    {
+     "name": "CyberScoop",
+     "url": "https://cyberscoop.com/pressreader-cyberattack-online-russia-ukraine/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2022-02-25",
    "org": "Aluminerie Alouette",
    "title": "Major IT outage from cyberattack at Sept-Îles aluminum smelter",
-   "summary": "",
+   "title_fr": "Une cyberattaque provoque une importante panne informatique à l’aluminerie de Sept-Îles",
+   "summary": "Email and landline phones went down, but production continued.",
+   "summary_fr": "Le courriel et les lignes téléphoniques sont tombés en panne, mais la production s’est poursuivie.",
    "sector": "Manufacturing",
    "province": "QC",
    "status": "confirmed",
@@ -13089,14 +13157,25 @@
     {
      "name": "Aluminerie Alouette",
      "url": "https://www.alouette.com/medias/nouvelles?id=2689"
+    },
+    {
+     "name": "Mining Magazine",
+     "url": "https://www.miningmagazine.com/management/news/1427682/quebec-aluminium-plant-hit-cyberattack"
+    },
+    {
+     "name": "Insurance Business",
+     "url": "https://insurancebusinessmag.com/ca/news/cyber/two-canadian-factories-suffer-separate-cyber-incidents-397347.aspx"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2022-02-21",
    "org": "Winpak",
    "title": "Hackers cripple Winnipeg packaging maker Winpak",
-   "summary": "",
+   "title_fr": "Des pirates paralysent le fabricant d’emballages winnipégois Winpak",
+   "summary": "Ransomware disrupted operations for about two weeks; the company would not say whether it paid.",
+   "summary_fr": "Un rançongiciel a perturbé les activités pendant environ deux semaines; l’entreprise n’a pas voulu dire si elle avait payé.",
    "sector": "Manufacturing",
    "province": "MB",
    "status": "confirmed",
@@ -13104,14 +13183,23 @@
     {
      "name": "Winnipeg Free Press",
      "url": "https://www.winnipegfreepress.com/local/manufacturing-firm-winpak-brought-to-its-knees-by-hackers-576300482.html"
+    },
+    {
+     "name": "Winnipeg Free Press, republished by Avenir IT",
+     "url": "https://avenirit.com/winpak-brought-to-its-knees-by-hackers/"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2022-02-15",
    "org": "Halton Children's Aid Society",
    "title": "Ransomware encrypts Halton Children's Aid Society servers",
+   "title_fr": "Un rançongiciel chiffre des serveurs de la société d’aide à l’enfance de Halton",
    "summary": "The society found no sign data was taken; Ontario's privacy commissioner ordered public notice.",
+   "summary_fr": "La société n’a trouvé aucun signe que des données avaient été prises; le commissaire à la protection de la vie privée de l’Ontario a ordonné un avis public.",
    "sector": "Social services",
    "province": "ON",
    "status": "confirmed",
@@ -13119,15 +13207,27 @@
     {
      "name": "IPC Ontario",
      "url": "https://www.ipc.on.ca/en/node/4664"
+    },
+    {
+     "name": "IPC Ontario, CYFSA Decision 19",
+     "url": "https://decisions.ipc.on.ca/ipc-cipvp/cyfip/en/521698/1/document.do"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "data": [
+     "none"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2022-02-15",
    "org": "Panasonic Canada",
    "title": "Panasonic Canada confirms February ransomware attack claimed by Conti",
+   "title_fr": "Panasonic Canada confirme une attaque par rançongiciel survenue en février et revendiquée par Conti",
    "summary": "Parent company said the targeted attack only affected its Canadian operations.",
+   "summary_fr": "La société mère a dit que l’attaque ciblée n’avait touché que ses activités canadiennes.",
    "sector": "Manufacturing",
    "province": "ON",
    "status": "confirmed",
@@ -13145,12 +13245,16 @@
      "url": "https://techcrunch.com/2022/04/11/panasonic-canada-ransomware/"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2022-02-15",
    "org": "IMP Group",
    "title": "Cyberattack on Halifax aerospace firm IMP Group",
+   "title_fr": "Cyberattaque contre l’entreprise aérospatiale IMP Group, de Halifax",
    "summary": "",
    "sector": "Manufacturing",
    "province": "NS",
@@ -13161,13 +13265,18 @@
      "url": "https://www.saltwire.com/atlantic-canada/news/halifax-company-that-wants-to-assemble-fighter-jets-comes-under-cyber-attack-100699645/"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "unread": true
+   }
   },
   {
    "date": "2022-02-14",
    "org": "GiveSendGo",
    "title": "GiveSendGo hack leaks personal details of Freedom Convoy donors",
+   "title_fr": "Le piratage de GiveSendGo divulgue des renseignements personnels de donateurs du « convoi de la liberté »",
    "summary": "US crowdfunding site breached; names and emails of tens of thousands of convoy donors, many Canadian, leaked.",
+   "summary_fr": "Le site américain de sociofinancement a été piraté; les noms et courriels de dizaines de milliers de donateurs du convoi, dont beaucoup de Canadiens, ont été divulgués.",
    "sector": "Technology",
    "province": "",
    "status": "affects",
@@ -13179,14 +13288,35 @@
     {
      "name": "Global News",
      "url": "https://globalnews.ca/news/8618116/givesendgo-suffers-hack-related-to-freedom-convoy-data-leaked"
+    },
+    {
+     "name": "Religion News Service",
+     "url": "https://religionnews.com/2022/02/15/givesendgo-back-online-after-hack-targeting-supporters-of-canadian-freedom-convoy-protests/"
+    },
+    {
+     "name": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/GiveSendGo"
     }
-   ]
+   ],
+   "facts": {
+    "people": "About 92,000 donors, according to media reports",
+    "people_fr": "Environ 92 000 donateurs, selon les médias",
+    "data": [
+     "contact",
+     "account"
+    ],
+    "other": "IP addresses",
+    "other_fr": "adresses IP",
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2022-02-08",
    "org": "GiveSendGo",
    "title": "GiveSendGo storage left Freedom Convoy donors' ID scans exposed",
+   "title_fr": "Un espace de stockage de GiveSendGo laisse exposées des pièces d’identité numérisées de donateurs du « convoi de la liberté »",
    "summary": "A misconfigured cloud bucket held over 50 GB of files, including passport and licence images; a separate hack followed days later.",
+   "summary_fr": "Un espace infonuagique mal configuré contenait plus de 50 Go de fichiers, dont des images de passeports et de permis; un piratage distinct a suivi quelques jours plus tard.",
    "sector": "Technology",
    "province": "",
    "status": "affects",
@@ -13195,13 +13325,21 @@
      "name": "TechCrunch",
      "url": "https://techcrunch.com/2022/02/08/ottawa-trucker-freedom-convoy-exposed-donation/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "id"
+    ],
+    "attack": "exposed"
+   }
   },
   {
    "date": "2022-01-25",
    "org": "Scarborough Health Network",
    "title": "Unauthorized access to personal information at Scarborough Health Network",
-   "summary": "",
+   "title_fr": "Accès non autorisé à des renseignements personnels au Scarborough Health Network",
+   "summary": "An intruder reached several servers holding patient records; the number of people affected was not given.",
+   "summary_fr": "Un intrus a atteint plusieurs serveurs contenant des dossiers de patients; le nombre de personnes touchées n’a pas été précisé.",
    "sector": "Health",
    "province": "ON",
    "status": "confirmed",
@@ -13209,14 +13347,39 @@
     {
      "name": "Scarborough Health Network",
      "url": "https://www.shn.ca/publicnotice/"
+    },
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/8868481/scarborough-health-network-cybersecurity-incident"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://ctvnews.ca/toronto/article/significant-data-breach-involving-patient-data-reported-at-three-toronto-hospitals"
+    },
+    {
+     "name": "Canadian Healthcare Technology",
+     "url": "https://www.canhealth.com/2022/06/01/data-breach-reported-by-ontario-hospital-network/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob",
+     "id",
+     "health"
+    ],
+    "other": "insurance policy numbers, staff names",
+    "other_fr": "numéros de police d’assurance, noms d’employés",
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2022-01-19",
    "org": "Global Affairs Canada",
    "title": "Cyber incident hits Global Affairs Canada",
+   "title_fr": "Un cyberincident touche Affaires mondiales Canada",
    "summary": "Federal foreign ministry saw multi-day IT disruption; some online services taken offline.",
+   "summary_fr": "Le ministère fédéral a subi une perturbation informatique de plusieurs jours; certains services en ligne ont été mis hors ligne.",
    "sector": "Government",
    "province": "ON",
    "status": "confirmed",
@@ -13237,13 +13400,16 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/8533835/global-affairs-hit-with-significant-multi-day-disruption-to-it-networks-sources"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2022-01-15",
    "org": "Confederation Centre of the Arts",
    "title": "Ransomware at P.E.I. arts centre exposes thousands of people's data",
-   "summary": "",
+   "title_fr": "Un rançongiciel dans un centre des arts de l’Î.-P.-É. expose les données de milliers de personnes",
+   "summary": "An investigation found that personal information on its servers had been exposed.",
+   "summary_fr": "Une enquête a conclu que des renseignements personnels se trouvant sur ses serveurs avaient été exposés.",
    "sector": "Non-profit",
    "province": "PE",
    "status": "confirmed",
@@ -13251,15 +13417,33 @@
     {
      "name": "CTV News",
      "url": "https://atlantic.ctvnews.ca/investigation-shows-thousands-exposed-in-p-e-i-arts-centre-data-breach-1.6014801"
+    },
+    {
+     "name": "Confederation Centre of the Arts",
+     "url": "https://confederationcentre.com/cyber-security-incident"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2022/08/06/update-investigation-reveals-thousands-had-info-exposed-in-prince-edward-island-arts-centre-ransomware-incident/"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "people": "Thousands of people, according to media reports",
+    "people_fr": "Des milliers de personnes, selon les médias",
+    "data": [
+     "unspecified"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2021-12-24",
    "org": "Saskatchewan Liquor and Gaming Authority (SLGA)",
    "title": "Cyberattack hits Saskatchewan Liquor and Gaming Authority",
+   "title_fr": "Une cyberattaque touche la régie des alcools et des jeux de la Saskatchewan",
    "summary": "Province refused to pay ransom.",
+   "summary_fr": "La province a refusé de payer une rançon.",
    "sector": "Government",
    "province": "SK",
    "status": "confirmed",
@@ -13275,14 +13459,52 @@
     {
      "name": "Global News",
      "url": "https://globalnews.ca/news/8477174/slga-investigating-christmas-day-cybersecurity-incident/amp"
+    },
+    {
+     "name": "Global News (commissioner's report)",
+     "url": "https://globalnews.ca/news/9302790/slga-cyberattack-investigation-report-recommendations"
+    },
+    {
+     "name": "Global News (client data)",
+     "url": "https://globalnews.ca/news/8954374/slga-data-hack-investigation"
+    },
+    {
+     "name": "SLGA notices",
+     "url": "https://www.slga.com/about-slga/publications/previous-notices"
+    },
+    {
+     "name": "CKOM",
+     "url": "https://ckom.com/?p=861239"
+    },
+    {
+     "name": "Global News (employee data)",
+     "url": "https://globalnews.ca/news/8517949/personal-employee-information-accessed-slga-cyber-attack/amp/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "About 40,000 people",
+    "people_fr": "Environ 40 000 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "bank",
+     "id",
+     "work",
+     "health"
+    ],
+    "other": "criminal record history, physical characteristics",
+    "other_fr": "casier judiciaire, caractéristiques physiques",
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2021-12-21",
    "org": "Arnprior Regional Health",
    "title": "Cyber incident at Arnprior Regional Health",
-   "summary": "",
+   "title_fr": "Cyberincident à Arnprior Regional Health",
+   "summary": "Patient information was accessed; the electronic health record system was not affected.",
+   "summary_fr": "Des renseignements de patients ont été consultés; le système de dossiers de santé électroniques n’a pas été touché.",
    "sector": "Health",
    "province": "ON",
    "status": "confirmed",
@@ -13290,8 +13512,29 @@
     {
      "name": "Arnprior Regional Health",
      "url": "https://www.arnpriorregionalhealth.ca/unauthorized-access-to-our-it-system/"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://ctvnews.ca/ottawa/article/massive-data-breach-at-arnprior-regional-health"
+    },
+    {
+     "name": "Arnprior Regional Health (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/en/news-release/2022/05/19/2447138/0/en/UPDATE-Regional-Health-determines-Arnprior-and-District-Family-Health-Team-data-impacted-by-IT-system-breach.html"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2022/01/18/ca-cyberattack-at-arnprior-regional-health-data-stolen"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob",
+     "id",
+     "health"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2021-12-15",
@@ -13313,6 +13556,7 @@
    "date": "2021-12-15",
    "org": "Office of the Governor General of Canada",
    "title": "Unauthorized access to Governor General's office network",
+   "title_fr": "Accès non autorisé au réseau du bureau de la gouverneure générale",
    "summary": "",
    "sector": "Government",
    "province": "ON",
@@ -13330,7 +13574,9 @@
    "date": "2021-12-15",
    "org": "Weldco-Beales Mfg.",
    "title": "Edmonton heavy-equipment maker Weldco-Beales hit by Karakurt",
-   "summary": "Date marked uncertain by KonBriefing.",
+   "title_fr": "Le fabricant d’équipement lourd d’Edmonton Weldco-Beales touché par Karakurt",
+   "summary": "The company called it a virus; it doubted data was taken but could not rule it out.",
+   "summary_fr": "L’entreprise a parlé d’un virus; elle doutait que des données aient été prises, mais ne pouvait pas l’exclure.",
    "sector": "Manufacturing",
    "province": "AB",
    "status": "confirmed",
@@ -13338,15 +13584,22 @@
     {
      "name": "IT World Canada",
      "url": "https://www.itworldcanada.com/article/canadian-heavy-equipment-maker-confirms-cyber-attack-by-karakurt/469984"
+    },
+    {
+     "name": "Insurance Business Canada",
+     "url": "https://insurancebusinessmag.com/ca/news/cyber/new-hacking-group-karakurt-attacks-six-canadian-organizations-321491.aspx"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {}
   },
   {
    "date": "2021-12-12",
    "org": "Superior Plus",
    "title": "Propane distributor Superior Plus hit by ransomware",
+   "title_fr": "Le distributeur de propane Superior Plus touché par un rançongiciel",
    "summary": "Some systems were taken offline; the company said it had no evidence at the time that personal data was compromised.",
+   "summary_fr": "Certains systèmes ont été mis hors ligne; l’entreprise a dit n’avoir alors aucune preuve que des données personnelles avaient été compromises.",
    "sector": "Energy",
    "province": "ON",
    "status": "confirmed",
@@ -13359,7 +13612,13 @@
      "name": "SecurityWeek",
      "url": "https://www.securityweek.com/north-american-propane-distributor-superior-plus-discloses-ransomware-attack/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2021-12-12",
@@ -13384,7 +13643,9 @@
    "date": "2021-12-07",
    "org": "Saskatoon Airport Authority",
    "title": "Saskatoon Airport Authority systems breached in cyberattack",
-   "summary": "",
+   "title_fr": "Les systèmes de l’administration aéroportuaire de Saskatoon infiltrés lors d’une cyberattaque",
+   "summary": "Files may have been accessed; those potentially affected were notified.",
+   "summary_fr": "Des fichiers ont peut-être été consultés; les personnes potentiellement touchées ont été avisées.",
    "sector": "Transportation",
    "province": "SK",
    "status": "confirmed",
@@ -13392,14 +13653,23 @@
     {
      "name": "CTV News",
      "url": "https://saskatoon.ctvnews.ca/saskatoon-airport-authority-computer-system-breached-in-sophisticated-cyber-attack-1.5714295"
+    },
+    {
+     "name": "CKOM",
+     "url": "https://ckom.com/?p=838613"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2021-12-07",
    "org": "Tourisme Montréal",
    "title": "Montreal tourism agency confirms cyberattack",
-   "summary": "",
+   "title_fr": "Tourisme Montréal confirme une cyberattaque",
+   "summary": "The agency notified employees and partners and was still working out what data may have been affected.",
+   "summary_fr": "L’agence a avisé ses employés et ses partenaires et cherchait encore à savoir quelles données avaient pu être touchées.",
    "sector": "Hospitality",
    "province": "QC",
    "status": "confirmed",
@@ -13407,14 +13677,21 @@
     {
      "name": "IT World Canada",
      "url": "https://www.itworldcanada.com/article/montreal-tourism-agency-confirms-cyber-attack/469873"
+    },
+    {
+     "name": "Insurance Business Canada",
+     "url": "https://insurancebusinessmag.com/ca/news/cyber/new-hacking-group-karakurt-attacks-six-canadian-organizations-321491.aspx"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2021-12-02",
    "org": "Office of the Secretary to the Governor General",
    "title": "Rideau Hall discloses breach of its internal network",
-   "summary": "",
+   "title_fr": "Rideau Hall révèle une intrusion dans son réseau interne",
+   "summary": "Officials could not confirm the full extent of the information accessed.",
+   "summary_fr": "Des responsables n’ont pas pu confirmer toute l’étendue des renseignements consultés.",
    "sector": "Government",
    "province": "ON",
    "status": "confirmed",
@@ -13430,14 +13707,23 @@
     {
      "name": "Global News",
      "url": "https://globalnews.ca/news/8419717/rideau-hall-cyber-incident-2021"
+    },
+    {
+     "name": "Global News / The Canadian Press",
+     "url": "https://globalnews.ca/news/8765558/rideau-hall-cyberbreach-2021-incident"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2021-11-15",
    "org": "Conseil des écoles publiques de l'Est de l'Ontario (CEPEO)",
    "title": "Ottawa French public school board paid ransom after cyberattack",
+   "title_fr": "Le conseil scolaire public francophone d’Ottawa a payé une rançon après une cyberattaque",
    "summary": "Student and employee data were stolen.",
+   "summary_fr": "Des données d’élèves et d’employés ont été volées.",
    "sector": "Education",
    "province": "ON",
    "status": "confirmed",
@@ -13458,7 +13744,9 @@
    "date": "2021-11-14",
    "org": "Rideau Valley Health Centre",
    "title": "Cyber incident disrupts Rideau Valley Health Centre in Ottawa",
-   "summary": "",
+   "title_fr": "Un cyberincident perturbe le Rideau Valley Health Centre, à Ottawa",
+   "summary": "Phones and appointment booking went down; the clinic saw no sign personal information was accessed.",
+   "summary_fr": "Les téléphones et la prise de rendez-vous ont été hors service; la clinique n’a vu aucun signe que des renseignements personnels avaient été consultés.",
    "sector": "Health",
    "province": "ON",
    "status": "confirmed",
@@ -13466,14 +13754,29 @@
     {
      "name": "Ottawa Citizen",
      "url": "https://ottawacitizen.com/news/local-news/rideau-valley-health-centre-service-disrupted-due-to-cyber-security-incident"
+    },
+    {
+     "name": "Insurance Business",
+     "url": "https://insurancebusinessmag.com/ca/news/cyber/ottawa-clinic-paralyzed-by-cybersecurity-incident-316505.aspx"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2021/11/14/rideau-valley-health-centre-service-disrupted-due-to-cyber-security-incident"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ]
+   }
   },
   {
    "date": "2021-10-30",
    "org": "Newfoundland and Labrador health authorities",
    "title": "Cyberattack cripples Newfoundland and Labrador health system",
+   "title_fr": "Une cyberattaque paralyse le système de santé de Terre-Neuve-et-Labrador",
    "summary": "Patient and employee data, including SINs, were taken.",
+   "summary_fr": "Des données de patients et d’employés, dont des NAS, ont été prises.",
    "sector": "Health",
    "province": "NL",
    "status": "confirmed",
@@ -13489,13 +13792,39 @@
     {
      "name": "CTV News",
      "url": "https://www.ctvnews.ca/mobile/health/scope-of-n-l-cyberattack-grows-as-officials-confirm-breach-of-social-insurance-data-1.5707500"
+    },
+    {
+     "name": "CTV News / The Canadian Press (commissioner's report)",
+     "url": "https://www.ctvnews.ca/atlantic/article/foreseeable-cyberattack-on-nl-health-network-hit-majority-of-province-report/"
+    },
+    {
+     "name": "CTV News Atlantic",
+     "url": "https://atlantic.ctvnews.ca/privacy-of-nearly-58-500-people-breached-in-2021-cyberattack-on-n-l-health-care-1.6186875"
+    },
+    {
+     "name": "Government of Newfoundland and Labrador",
+     "url": "https://www.gov.nl.ca/releases/2021/exec/1109n07/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Likely hundreds of thousands of people, according to a review of the attack",
+    "people_fr": "Probablement des centaines de milliers de personnes, selon un examen de l’attaque",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "health",
+     "id",
+     "work"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2021-10-30",
    "org": "Eastern Health (Newfoundland and Labrador)",
    "title": "Cyberattack cripples N.L. health-care IT, delaying thousands of appointments",
+   "title_fr": "Une cyberattaque paralyse les systèmes informatiques de la santé à T.-N.-L. et retarde des milliers de rendez-vous",
    "summary": "",
    "sector": "Health",
    "province": "NL",
@@ -13512,7 +13841,9 @@
    "date": "2021-10-28",
    "org": "Toronto Transit Commission (TTC)",
    "title": "Ransomware attack hits Toronto Transit Commission",
-   "summary": "",
+   "title_fr": "Une attaque par rançongiciel touche la Commission de transport de Toronto",
+   "summary": "Rider services and email went down; employee information may have been stolen.",
+   "summary_fr": "Des services aux voyageurs et le courriel ont été hors service; des renseignements d’employés ont peut-être été volés.",
    "sector": "Transportation",
    "province": "ON",
    "status": "confirmed",
@@ -13532,14 +13863,29 @@
     {
      "name": "Global News",
      "url": "https://globalnews.ca/news/8358094/ttc-cyber-attack-investigation-employee-information"
+    },
+    {
+     "name": "Toronto Transit Commission",
+     "url": "https://ttc.ca/news/2021/November/TTC-provides-update-on-cyber-security-incident"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Up to 25,000 current and former employees and pensioners",
+    "people_fr": "Jusqu’à 25 000 employés actuels et anciens et retraités",
+    "data": [
+     "contact",
+     "sin"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2021-10-25",
    "org": "City of Clarence-Rockland",
    "title": "Cyberattack on City of Clarence-Rockland, Ontario",
-   "summary": "",
+   "title_fr": "Cyberattaque contre la Cité de Clarence-Rockland, en Ontario",
+   "summary": "The city disabled its email; it found no evidence personal data was accessed or stolen.",
+   "summary_fr": "La Cité a désactivé son courriel; elle n’a trouvé aucune preuve que des données personnelles avaient été consultées ou volées.",
    "sector": "Municipal",
    "province": "ON",
    "status": "confirmed",
@@ -13555,14 +13901,29 @@
     {
      "name": "CBC News",
      "url": "https://amp.cbc.ca/news/canada/ottawa/cyber-attack-clarence-rockland-expert-1.6231021"
+    },
+    {
+     "name": "The Review",
+     "url": "https://thereview.ca/2021/12/09/city-computer-system-in-clarence-rockland-slowly-returning-to-normal/"
+    },
+    {
+     "name": "editionap.ca",
+     "url": "https://editionap.ca/?p=17896"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ]
+   }
   },
   {
    "date": "2021-10-18",
    "org": "Conseil des écoles publiques de l'Est de l'Ontario (CEPEO)",
    "title": "Cyberattack on Ottawa French public school board CEPEO",
+   "title_fr": "Cyberattaque contre le conseil scolaire public francophone d’Ottawa, le CEPEO",
    "summary": "Thousands of people potentially affected.",
+   "summary_fr": "Des milliers de personnes potentiellement touchées.",
    "sector": "Education",
    "province": "ON",
    "status": "confirmed",
@@ -13570,14 +13931,31 @@
     {
      "name": "Le Droit",
      "url": "https://www.ledroit.com/2021/11/30/cyberattaque-au-cepeo-des-milliers-de-personnes-pourraient-etre-touchees-d80648cf93d575c1a967d9da32b07d53"
+    },
+    {
+     "name": "Cornwall Seaway News",
+     "url": "https://cornwallseawaynews.com/?p=41962"
     }
-   ]
+   ],
+   "facts": {
+    "people": "A few thousand people, mostly employees",
+    "people_fr": "Quelques milliers de personnes, surtout des employés",
+    "data": [
+     "sin",
+     "dob",
+     "bank",
+     "card"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2021-10-15",
    "org": "Kemptville District Hospital",
    "title": "Kemptville hospital closes ER after cybersecurity incident",
-   "summary": "",
+   "title_fr": "L’hôpital de Kemptville ferme son urgence après un incident de cybersécurité",
+   "summary": "The ER reopened the next day; outpatient X-rays and ultrasounds were paused.",
+   "summary_fr": "L’urgence a rouvert le lendemain; les radiographies et les échographies en consultation externe ont été suspendues.",
    "sector": "Health",
    "province": "ON",
    "status": "confirmed",
@@ -13595,12 +13973,14 @@
      "url": "https://www.kdh.on.ca/news-releases/kdh-working-to-restore-systems-following-cybersecurity-incident/"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {}
   },
   {
    "date": "2021-10-03",
    "org": "Institut Secondaire Keranna",
    "title": "Cyberattack on Trois-Rivières high school Keranna",
+   "title_fr": "Cyberattaque contre l’école secondaire Keranna, à Trois-Rivières",
    "summary": "",
    "sector": "Education",
    "province": "QC",
@@ -13610,13 +13990,18 @@
      "name": "Le Nouvelliste",
      "url": "https://www.lenouvelliste.ca/actualites/cyberattaque-a-keranna-retour-a-la-normale-des-jeudi-cbad46dd79f49ea29aa7ed11b9bb7952"
     }
-   ]
+   ],
+   "facts": {
+    "unread": true
+   }
   },
   {
    "date": "2021-09-16",
    "org": "VoIP.ms",
    "title": "Ransom DDoS attack cripples Canadian VoIP provider VoIP.ms",
+   "title_fr": "Une attaque DDoS avec demande de rançon paralyse le fournisseur de VoIP canadien VoIP.ms",
    "summary": "Attackers demanded a ransom to stop the attack.",
+   "summary_fr": "Les attaquants ont exigé une rançon pour cesser l’attaque.",
    "sector": "Telecom",
    "province": "QC",
    "status": "confirmed",
@@ -13624,14 +14009,21 @@
     {
      "name": "IT World Canada",
      "url": "https://www.itworldcanada.com/article/canadian-voip-provider-held-for-ransom-by-ddos-attack/458648"
+    },
+    {
+     "name": "CTV News Montreal",
+     "url": "https://montreal.ctvnews.ca/quebec-communications-company-voip-ms-hit-by-cyber-attack-1.5594791"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2021-09-15",
    "org": "Ronmor Holdings",
    "title": "Calgary real estate developer Ronmor confirms ransomware attack",
+   "title_fr": "Le promoteur immobilier de Calgary Ronmor confirme une attaque par rançongiciel",
    "summary": "Learned of the attack in late September; some confidential company data was compromised. REvil claimed 755 GB.",
+   "summary_fr": "A appris l’attaque à la fin de septembre; certaines données confidentielles de l’entreprise ont été compromises. REvil a affirmé détenir 755 Go.",
    "sector": "Other",
    "province": "AB",
    "status": "confirmed",
@@ -13645,13 +14037,18 @@
      "url": "https://www.insurancebusinessmag.com/ca/news/cyber/canadian-real-estate-company-slammed-by-ransomware-attack-315732.aspx"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2021-09-15",
    "org": "Calgary Urban Project Society (CUPS)",
    "title": "Data breach at Calgary charity CUPS",
-   "summary": "",
+   "title_fr": "Fuite de données à l’organisme de bienfaisance CUPS, de Calgary",
+   "summary": "A staff member's hacked email account may have exposed clients' information.",
+   "summary_fr": "Le compte de courriel piraté d’un employé a peut-être exposé des renseignements de clients.",
    "sector": "Non-profit",
    "province": "AB",
    "status": "confirmed",
@@ -13661,13 +14058,24 @@
      "url": "https://globalnews.ca/news/8872996/calgary-charity-data-breach/"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "people": "Some clients",
+    "people_fr": "Certains clients",
+    "data": [
+     "id",
+     "bank"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2021-09-15",
    "org": "Book Depot",
    "title": "Niagara book wholesaler Book Depot hit; staff data accessed",
-   "summary": "",
+   "title_fr": "Le grossiste de livres Book Depot, du Niagara, touché; des données d’employés consultées",
+   "summary": "The website was taken offline and the store closed; employees were told months later.",
+   "summary_fr": "Le site Web a été mis hors ligne et le magasin a fermé; des employés ont été avisés des mois plus tard.",
    "sector": "Retail",
    "province": "ON",
    "status": "confirmed",
@@ -13675,15 +14083,29 @@
     {
      "name": "CHCH",
      "url": "https://www.chch.com/niagara-based-book-wholesaler-the-victim-of-a-cyber-attack-where-current-and-former-employees-information-was-accessed/"
+    },
+    {
+     "name": "Thorold Today",
+     "url": "https://www.thoroldtoday.ca/local-news/thorolds-book-depot-takes-website-offline-closes-store-after-cybersecurity-incident-4465060"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "people": "Hundreds of current and former employees, according to media reports",
+    "people_fr": "Des centaines d’employés actuels et anciens, selon les médias",
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2021-09-03",
    "org": "Société de transport de l'Outaouais (STO)",
    "title": "Cyberattack on Gatineau transit agency STO",
-   "summary": "",
+   "title_fr": "Cyberattaque contre la Société de transport de l’Outaouais",
+   "summary": "Ransomware disrupted online services; the agency refused to pay, and stolen data, including personal data, was published.",
+   "summary_fr": "Un rançongiciel a perturbé des services en ligne; la STO a refusé de payer, et des données volées, dont des données personnelles, ont été publiées.",
    "sector": "Transportation",
    "province": "QC",
    "status": "confirmed",
@@ -13699,14 +14121,26 @@
     {
      "name": "CBC News",
      "url": "https://amp.cbc.ca/lite/story/1.6165498"
+    },
+    {
+     "name": "STO annual report 2021 (French)",
+     "url": "https://m.sto.ca/site/assets/files/4519/rapport_annuel_2021.pdf"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2021-08-06",
    "org": "City of Oshawa",
    "title": "Oshawa accidentally circulates sick-leave file on 160 staff",
+   "title_fr": "Oshawa transmet par erreur un fichier de congés de maladie de 160 employés",
    "summary": "Internal email mistake, not a hack.",
+   "summary_fr": "Erreur de courriel interne, et non un piratage.",
    "sector": "Municipal",
    "province": "ON",
    "status": "accidental",
@@ -13715,13 +14149,24 @@
      "name": "INdurham",
      "url": "https://durham.insauga.com/city-of-oshawa-dealing-with-internal-privacy-breach"
     }
-   ]
+   ],
+   "facts": {
+    "people": "160 city staff",
+    "people_fr": "160 employés de la ville",
+    "data": [
+     "health",
+     "work"
+    ],
+    "attack": "exposed"
+   }
   },
   {
    "date": "2021-07-15",
    "org": "D-BOX Technologies",
    "title": "Ransomware disrupts D-BOX Technologies near Montreal",
+   "title_fr": "Un rançongiciel perturbe D-BOX Technologies, près de Montréal",
    "summary": "Numerous systems hit; operations disrupted for days.",
+   "summary_fr": "De nombreux systèmes ont été touchés; les activités ont été perturbées pendant des jours.",
    "sector": "Technology",
    "province": "QC",
    "status": "confirmed",
@@ -13729,15 +14174,29 @@
     {
      "name": "D-BOX Technologies",
      "url": "https://www.d-box.com/en/blog/2021/07/14/d-box-technologies-announces-ransomware-cyber-attack/"
+    },
+    {
+     "name": "D-BOX recovery update",
+     "url": "https://www.d-box.com/en/news/gradually-recovers"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "people": "Some employees",
+    "people_fr": "Certains employés",
+    "data": [
+     "unspecified"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2021-06-15",
    "org": "KFL&A Public Health",
    "title": "Cyberattack takes down KFL&A Public Health servers in Kingston",
-   "summary": "",
+   "title_fr": "Une cyberattaque met hors service les serveurs de Santé publique KFL&A, à Kingston",
+   "summary": "Ransomware encrypted servers and over 8,000 patient records; the investigation found no evidence data was taken.",
+   "summary_fr": "Un rançongiciel a chiffré des serveurs et plus de 8 000 dossiers de patients; l’enquête n’a trouvé aucune preuve de vol de données.",
    "sector": "Health",
    "province": "ON",
    "status": "confirmed",
@@ -13745,15 +14204,31 @@
     {
      "name": "Kingstonist",
      "url": "https://www.kingstonist.com/news/kfla-public-health-servers-down-due-to-cyber-attack/"
+    },
+    {
+     "name": "Ontario privacy commissioner, PHIPA Decision 254",
+     "url": "https://decisions.ipc.on.ca/ipc-cipvp/phipa/en/521700/1/document.do"
+    },
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/7986627/kfla-public-health-cyber-security-attack"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "data": [
+     "none"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2021-06-14",
    "org": "Humber River Hospital",
    "title": "Humber River Hospital declares code grey after ransomware",
+   "title_fr": "L’hôpital Humber River déclare un code gris après une attaque par rançongiciel",
    "summary": "Hospital said quick response prevented encryption and data theft.",
+   "summary_fr": "L’hôpital a dit que sa réaction rapide avait empêché le chiffrement et le vol de données.",
    "sector": "Health",
    "province": "ON",
    "status": "confirmed",
@@ -13766,13 +14241,21 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/7963652/humber-river-hospital-ransomware-attack-toronto"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2021-05-26",
    "org": "Canada Post (supplier Commport)",
    "title": "Supplier ransomware exposes shipping data of ~950K Canada Post recipients",
-   "summary": "",
+   "title_fr": "Un rançongiciel chez un fournisseur expose les données d’expédition d’environ 950 000 destinataires de Postes Canada",
+   "summary": "The data was mostly names and addresses of recipients of 44 business customers.",
+   "summary_fr": "Il s’agissait surtout de noms et d’adresses de destinataires de 44 clients commerciaux.",
    "sector": "Transportation",
    "province": "",
    "status": "confirmed",
@@ -13785,13 +14268,23 @@
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/canada-post-suffers-data-breach-after-supplier-ransomware-attack/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Just over 950,000 people",
+    "people_fr": "Un peu plus de 950 000 personnes",
+    "data": [
+     "contact"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2021-04-27",
    "org": "Resort Municipality of Whistler",
    "title": "Ransomware attack cripples Resort Municipality of Whistler operations",
-   "summary": "",
+   "title_fr": "Une attaque par rançongiciel paralyse les activités de la municipalité de Whistler",
+   "summary": "Employees' personal files were taken; the municipality said its servers were not encrypted.",
+   "summary_fr": "Des fichiers personnels d’employés ont été pris; la municipalité a dit que ses serveurs n’avaient pas été chiffrés.",
    "sector": "Municipal",
    "province": "BC",
    "status": "confirmed",
@@ -13811,14 +14304,36 @@
     {
      "name": "IT World Canada",
      "url": "https://itworldcanada.com/?p=446752"
+    },
+    {
+     "name": "Whistler update, June 14, 2021",
+     "url": "https://www.whistler.ca/news/resort-municipality-whistler-updates-cybersecurity-investigation/"
+    },
+    {
+     "name": "Whistler update, July 8, 2021",
+     "url": "https://www.whistler.ca/news/rmow-reports-there-no-evidence-publics-personal-information-was-obtained-criminals/"
+    },
+    {
+     "name": "Pique Newsmagazine, municipal presentation",
+     "url": "https://piquenewsmagazine.com/local-news/presentation-offers-inside-look-at-whistler-ransomware-attack-4907632"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Municipal employees; number not given",
+    "people_fr": "Employés municipaux; nombre non précisé",
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2021-04-16",
    "org": "Professional Excavators and Construction",
    "title": "Calgary excavation firm hit by ransomware",
-   "summary": "",
+   "title_fr": "Une entreprise d’excavation de Calgary touchée par un rançongiciel",
+   "summary": "The company was locked out of its accounting, estimating and payroll systems and refused to pay.",
+   "summary_fr": "L’entreprise a perdu l’accès à ses systèmes de comptabilité, d’estimation et de paie et a refusé de payer.",
    "sector": "Construction",
    "province": "AB",
    "status": "confirmed",
@@ -13827,13 +14342,18 @@
      "name": "Global News",
      "url": "https://globalnews.ca/news/7810197/calgary-didsbury-ransomware-attacks"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2021-04-15",
    "org": "City of Toronto",
    "title": "City of Toronto data exposed via Accellion file transfer breach",
-   "summary": "",
+   "title_fr": "Des données de la Ville de Toronto exposées par la fuite du logiciel de transfert de fichiers Accellion",
+   "summary": "The city said health information may have been involved.",
+   "summary_fr": "La ville a dit que des renseignements sur la santé avaient peut-être été touchés.",
    "sector": "Municipal",
    "province": "ON",
    "status": "confirmed",
@@ -13851,13 +14371,25 @@
      "url": "https://toronto.ctvnews.ca/toronto-feared-35-000-citizens-data-would-be-made-public-after-cyberattack-documents-1.5723820"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "people": "Up to 35,000 people, according to media reports",
+    "people_fr": "Jusqu’à 35 000 personnes, selon les médias",
+    "data": [
+     "health"
+    ],
+    "other": "metadata on property taxpayers",
+    "other_fr": "métadonnées sur des contribuables fonciers",
+    "attack": "supplier"
+   }
   },
   {
    "date": "2021-04-03",
    "org": "Facebook (Meta)",
    "title": "Leaked Facebook dataset includes millions of Canadian users",
+   "title_fr": "Un ensemble de données Facebook divulgué comprend des millions d’utilisateurs canadiens",
    "summary": "Scraped phone numbers and profile data for 533M users posted online.",
+   "summary_fr": "Des numéros de téléphone et des données de profil de 533 M d’utilisateurs, obtenus par extraction automatisée, ont été publiés en ligne.",
    "sector": "Technology",
    "province": "",
    "status": "affects",
@@ -13869,14 +14401,31 @@
     {
      "name": "Global News",
      "url": "https://globalnews.ca/news/7737055/facebook-user-data-leaked"
+    },
+    {
+     "name": "MobileSyrup",
+     "url": "https://mobilesyrup.com/2021/04/08/facebook-blames-users-hack-500-million-phone-numbers/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "About 3.5 million Canadian users, according to media reports",
+    "people_fr": "Environ 3,5 millions d’utilisateurs canadiens, selon les médias",
+    "data": [
+     "contact",
+     "dob"
+    ],
+    "other": "locations, relationship status",
+    "other_fr": "lieux, situation amoureuse",
+    "attack": "exposed"
+   }
   },
   {
    "date": "2021-04-02",
    "org": "Home Hardware Stores",
    "title": "DarkSide ransomware gang leaks Home Hardware data",
-   "summary": "",
+   "title_fr": "Le groupe de rançongiciel DarkSide divulgue des données de Home Hardware",
+   "summary": "The company said a third party accessed parts of its corporate data, but customer payment data appeared unaffected.",
+   "summary_fr": "L’entreprise a dit qu’un tiers avait accédé à une partie de ses données d’entreprise, mais que les données de paiement des clients ne semblaient pas touchées.",
    "sector": "Retail",
    "province": "ON",
    "status": "confirmed",
@@ -13884,14 +14433,23 @@
     {
      "name": "Insurance Business Canada",
      "url": "https://insurancebusinessmag.com/ca/news/cyber/canadian-hardware-store-chain-gets-slammed-by-ransomware-attack-251259.aspx"
+    },
+    {
+     "name": "IT World Canada",
+     "url": "https://itworldcanada.com/?p=445416"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2021-03-25",
    "org": "Region of Durham",
    "title": "Durham Region data stolen in Accellion file-transfer attack",
+   "title_fr": "Des données de la région de Durham volées dans l’attaque contre le logiciel de transfert de fichiers Accellion",
    "summary": "The region learned of the January attack through a ransom note.",
+   "summary_fr": "La région a appris l’attaque de janvier par une demande de rançon.",
    "sector": "Municipal",
    "province": "ON",
    "status": "confirmed",
@@ -13899,14 +14457,39 @@
     {
      "name": "IPC Ontario",
      "url": "https://ipc.on.ca/en/node/3228"
+    },
+    {
+     "name": "IPC Ontario resolution summary",
+     "url": "https://ipc.on.ca/en/media/3508/download"
+    },
+    {
+     "name": "Durham Region",
+     "url": "https://www.durham.ca/en/regional-government/cybersecurity.aspx"
     }
-   ]
+   ],
+   "facts": {
+    "people": "About 105,945 people",
+    "people_fr": "Environ 105 945 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "health",
+     "id",
+     "school",
+     "work"
+    ],
+    "other": "financial information, court orders",
+    "other_fr": "renseignements financiers, ordonnances judiciaires",
+    "attack": "supplier"
+   }
   },
   {
    "date": "2021-03-20",
    "org": "Sierra Wireless",
    "title": "Ransomware halts production at Sierra Wireless",
-   "summary": "",
+   "title_fr": "Un rançongiciel interrompt la production chez Sierra Wireless",
+   "summary": "The attack hit internal systems; the company said its customer products were not breached.",
+   "summary_fr": "L’attaque a touché des systèmes internes; l’entreprise a dit que ses produits destinés aux clients n’avaient pas été infiltrés.",
    "sector": "Technology",
    "province": "BC",
    "status": "confirmed",
@@ -13918,14 +14501,23 @@
     {
      "name": "The Record",
      "url": "https://therecord.media/production-halted-at-sierra-wireless-factories-following-ransomware-attack"
+    },
+    {
+     "name": "Sierra Wireless (SEC filing)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1111863/000111186321000018/q1mcr-mar26nr.htm"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2021-03-17",
    "org": "Canadian Firearms Program (RCMP)",
    "title": "Hack of RCMP firearms program supplier may affect 2.2 million licence holders",
+   "title_fr": "Le piratage d’un fournisseur du programme des armes à feu de la GRC touche peut-être 2,2 millions de titulaires de permis",
    "summary": "The full scale was reported in 2026 from government documents.",
+   "summary_fr": "L’ampleur réelle a été rapportée en 2026 à partir de documents gouvernementaux.",
    "sector": "Government",
    "province": "",
    "status": "confirmed",
@@ -13934,13 +14526,20 @@
      "name": "Investigative Journalism Foundation",
      "url": "https://theijf.org/article/rcmp-firearms-program-hack"
     }
-   ]
+   ],
+   "facts": {
+    "people": "More than 2.2 million people, according to media reports",
+    "people_fr": "Plus de 2,2 millions de personnes, selon les médias",
+    "attack": "supplier"
+   }
   },
   {
    "date": "2021-03-15",
    "org": "Town of Didsbury",
    "title": "Town of Didsbury hit by ransomware, ransom demanded",
-   "summary": "",
+   "title_fr": "La Ville de Didsbury touchée par un rançongiciel; une rançon exigée",
+   "summary": "The town later said contact details of a small number of residents may have been accessed.",
+   "summary_fr": "La ville a plus tard dit que les coordonnées d’un petit nombre de résidents avaient peut-être été consultées.",
    "sector": "Municipal",
    "province": "AB",
    "status": "confirmed",
@@ -13952,15 +14551,33 @@
     {
      "name": "Airdrie Today",
      "url": "https://www.airdrietoday.com/beyond-local/hackers-demand-ransom-from-town-of-didsbury-in-cyber-attack-3582099"
+    },
+    {
+     "name": "Mountain View Today",
+     "url": "https://www.mountainviewtoday.ca/didsbury-news/town-of-didsbury-cyberattack-may-have-accessed-resident-information-3639617"
+    },
+    {
+     "name": "DiscoverAirdrie",
+     "url": "https://discoverairdrie.com/local/town-of-didsbury-victim-of-ransomware-attack"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "people": "A small number of residents",
+    "people_fr": "Un petit nombre de résidents",
+    "data": [
+     "contact"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2021-03-15",
    "org": "Homewood Health",
    "title": "Unauthorized access to Homewood Health assistance program data",
-   "summary": "",
+   "title_fr": "Accès non autorisé à des données du programme d’aide de Homewood Health",
+   "summary": "The records concerned employees of client organizations and their family members.",
+   "summary_fr": "Les dossiers concernaient des employés d’organisations clientes et des membres de leur famille.",
    "sector": "Health",
    "province": "ON",
    "status": "confirmed",
@@ -13968,15 +14585,36 @@
     {
      "name": "Homewood Health",
      "url": "https://homewoodhealth.com/sante/incident-donnes"
+    },
+    {
+     "name": "Homewood Health notice (Law Society of N.L.)",
+     "url": "https://lsnl.ca/?p=17872"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://www.databreaches.net/ca-unknown-number-of-peoples-personal-information-for-sale-online-after-homewood-health-hacked"
     }
    ],
-   "approx": 1
+   "approx": 1,
+   "facts": {
+    "people": "Some employees of client organizations and their families",
+    "people_fr": "Certains employés d’organisations clientes et leur famille",
+    "data": [
+     "contact",
+     "dob"
+    ],
+    "other": "type of assistance service used, in some cases",
+    "other_fr": "type de service d’aide utilisé, dans certains cas",
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2021-03-12",
    "org": "Canada Revenue Agency",
    "title": "CRA locks 800,000 accounts after credentials found online",
-   "summary": "",
+   "title_fr": "L’ARC verrouille 800 000 comptes après la découverte d’identifiants en ligne",
+   "summary": "The CRA said the credentials may have come from phishing or third-party breaches, not its own systems.",
+   "summary_fr": "L’ARC a dit que les identifiants avaient peut-être été obtenus par hameçonnage ou lors de fuites chez des tiers, et non dans ses propres systèmes.",
    "sector": "Government",
    "province": "",
    "status": "confirmed",
@@ -13988,14 +14626,32 @@
     {
      "name": "CBC News",
      "url": "https://www.cbc.ca/news/technology/cra-accounts-locked-1.5916607"
+    },
+    {
+     "name": "Taxpayers' Ombudsperson",
+     "url": "https://www.canada.ca/en/taxpayers-ombudsperson/programs/reports-publications/special-reports/the-lockout.html"
+    },
+    {
+     "name": "MobileSyrup",
+     "url": "https://mobilesyrup.com/2021/02/17/cra-locked-accounts-security-precaution/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "About 800,000 accounts",
+    "people_fr": "Environ 800 000 comptes",
+    "data": [
+     "password"
+    ],
+    "attack": "login"
+   }
   },
   {
    "date": "2021-02-16",
    "org": "Lakehead University",
    "title": "Cyberattack takes Lakehead University servers offline",
+   "title_fr": "Une cyberattaque met hors ligne les serveurs de l’Université Lakehead",
    "summary": "Both campuses were affected and the reading break was extended.",
+   "summary_fr": "Les deux campus ont été touchés et la semaine de lecture a été prolongée.",
    "sector": "Education",
    "province": "ON",
    "status": "confirmed",
@@ -14003,8 +14659,22 @@
     {
      "name": "Global News",
      "url": "https://globalnews.ca/news/7654808/lakehead-university-extends-reading-break-cybersecurity/"
+    },
+    {
+     "name": "The Argus",
+     "url": "https://theargus.ca/2021-articles/lakehead-student-and-employee-information-targeted-by-malware"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Some employees, including student employees",
+    "people_fr": "Certains employés, dont des étudiants employés",
+    "data": [
+     "contact",
+     "sin",
+     "bank"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2021-02-15",
