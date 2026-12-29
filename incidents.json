@@ -13981,18 +13981,21 @@
    "org": "Institut Secondaire Keranna",
    "title": "Cyberattack on Trois-Rivières high school Keranna",
    "title_fr": "Cyberattaque contre l’école secondaire Keranna, à Trois-Rivières",
-   "summary": "",
+   "summary": "Students and staff were told not to use their computers; the school said backups restored its systems in just over 48 hours and it found no trace of downloads from its personal information database.",
+   "summary_fr": "Les élèves et le personnel ont dû cesser d’utiliser leurs ordinateurs; l’école dit avoir rétabli ses systèmes en un peu plus de 48 heures grâce à ses sauvegardes et n’avoir trouvé aucune trace de téléchargement dans sa base de données personnelles.",
    "sector": "Education",
    "province": "QC",
    "status": "confirmed",
    "sources": [
     {
      "name": "Le Nouvelliste",
-     "url": "https://www.lenouvelliste.ca/actualites/cyberattaque-a-keranna-retour-a-la-normale-des-jeudi-cbad46dd79f49ea29aa7ed11b9bb7952"
+     "url": "https://www.lenouvelliste.ca/2021/10/07/cyberattaque-a-keranna-retour-a-la-normale-des-jeudi-cbad46dd79f49ea29aa7ed11b9bb7952/"
     }
    ],
    "facts": {
-    "unread": true
+    "data": [
+     "none"
+    ]
    }
   },
   {
@@ -14516,8 +14519,8 @@
    "org": "Canadian Firearms Program (RCMP)",
    "title": "Hack of RCMP firearms program supplier may affect 2.2 million licence holders",
    "title_fr": "Le piratage d’un fournisseur du programme des armes à feu de la GRC touche peut-être 2,2 millions de titulaires de permis",
-   "summary": "The full scale was reported in 2026 from government documents.",
-   "summary_fr": "L’ampleur réelle a été rapportée en 2026 à partir de documents gouvernementaux.",
+   "summary": "A mailing services supplier told the RCMP it had been hit by ransomware. The RCMP saw no indication that personal information was viewed or taken, but could not rule out access. The number affected was made public in 2026.",
+   "summary_fr": "Un fournisseur de services postaux a avisé la GRC qu’il avait été victime d’un rançongiciel. La GRC n’a vu aucun signe que des renseignements personnels aient été consultés ou volés, mais ne peut exclure un accès. Le nombre de personnes touchées a été rendu public en 2026.",
    "sector": "Government",
    "province": "",
    "status": "confirmed",
@@ -14528,8 +14531,8 @@
     }
    ],
    "facts": {
-    "people": "More than 2.2 million people, according to media reports",
-    "people_fr": "Plus de 2,2 millions de personnes, selon les médias",
+    "people": "About 2.2 million people (preliminary estimate)",
+    "people_fr": "Environ 2,2 millions de personnes (estimation préliminaire)",
     "attack": "supplier"
    }
   },
