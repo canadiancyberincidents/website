@@ -1,0 +1,454 @@
+{
+ "group": "Alphv",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de location de rançongiciel disparu",
+ "lede": "Un service criminel, aussi appelé BlackCat, qui a loué un rançongiciel à d’autres pirates jusqu’à sa fermeture en mars 2024.[[bexit]] Le Centre canadien pour la cybersécurité lui a attribué une part considérable des incidents de rançongiciel au Canada qu’il pouvait relier à un groupe précis de janvier 2022 à juin 2023.[[al23]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Novembre 2021[[ccprofile]]"
+  ],
+  [
+   "Autres noms",
+   "BlackCat, Noberus, AlphaVM[[hhsroyal]]"
+  ],
+  [
+   "Base probable",
+   "Un ancien pays soviétique (CEI), très probablement[[ccprofile]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Mots de passe volés, faux appels du service d’assistance[[doj23]][[cisa]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Services professionnels, 23 % des inscriptions[[rlive]]"
+  ],
+  [
+   "État actuel",
+   "Fermé en mars 2024, dans ce qui ressemblait à une escroquerie de sortie[[bexit]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : des pirates liés à l’Iran ont travaillé avec ses affiliés, aucun État n’est connu pour le diriger",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   "Une offre de récompense américaine de 2024 demandait des informations sur des liens avec un gouvernement étranger. TechCrunch a dit que des chercheurs n’avaient pas trouvé de tel lien[[tcrunch]]"
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "part",
+   "Indirectement. Le FBI dit que des pirates associés au gouvernement iranien ont aidé des affiliés d’ALPHV contre une part des rançons, probablement sans l’approbation de ce gouvernement[[iran]]"
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Le Centre pour la cybersécurité le juge motivé par l’argent[[ccprofile]]"
+  ]
+ ],
+ "statep": [
+  "Le cas iranien est indirect. Le FBI a dit que les activités de rançongiciel de ces pirates n’étaient probablement pas approuvées par le gouvernement iranien, et qu’ils n’avaient pas dit à leurs contacts du milieu des rançongiciels qu’ils étaient en Iran.[[iran]]",
+  "Le Centre pour la cybersécurité décrit le groupe comme russophone et très probablement basé dans la Communauté des États indépendants, un groupe d’anciens pays soviétiques.[[ccprofile]] Cela porte sur la langue et le lieu, pas sur un contrôle gouvernemental."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Très probablement dans un ancien pays soviétique",
+   "Le Centre pour la cybersécurité dit que le groupe est russophone et très probablement basé dans un pays de la Communauté des États indépendants. Il ne précise pas lequel.[[ccprofile]]",
+   4
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Le Centre pour la cybersécurité le dit motivé par l’argent.[[ccprofile]] Le FBI a dit qu’il avait reçu près de 300 millions de dollars américains en rançons en date de septembre 2023.[[tnpl]]",
+   4
+  ],
+  [
+   "Comment gagnait-il de l’argent?",
+   "Il louait un rançongiciel",
+   "Des partenaires, appelés affiliés, s’introduisaient dans les systèmes et partageaient la rançon avec les développeurs.[[doj23]] Trois affiliés américains ont accepté de remettre 20 % en échange de l’accès au rançongiciel et au site d’extorsion.[[dojplea]]",
+   4
+  ],
+  [
+   "Qui visait-il?",
+   "Quiconque il pouvait atteindre",
+   "Le Centre pour la cybersécurité n’a vu aucune tendance de ciblage délibéré.[[ccprofile]] Citant un rapport de BlackBerry, il a nommé la finance, la fabrication, le droit et les services professionnels comme cibles les plus fréquentes.[[al23]] Des organismes américains ont dit que la santé était le secteur le plus souvent inscrit à partir de la mi-décembre 2023.[[cisa]]",
+   4
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Trois affiliés américains, aucun dirigeant connu",
+   "Trois personnes qui avaient travaillé en cybersécurité aux États-Unis ont été condamnées en 2026. Deux ont reçu quatre ans et une a reçu 70 mois.[[doj26a]][[doj26b]] Nous n’avons trouvé aucun signalement d’arrestation des personnes qui dirigeaient le service.",
+   4
+  ],
+  [
+   "Est-il revenu sous un nouveau nom?",
+   "Peut-être, sous le nom d’Embargo",
+   "TRM Labs dit qu’Embargo « may be » (pourrait être) une nouvelle marque ou un successeur, citant des choix de code semblables, un site de fuite semblable et des mouvements d’argent communs.[[trm]]",
+   3
+  ]
+ ],
+ "checks": [
+  [
+   "Chaque connexion à distance exige-t-elle un deuxième facteur, sans exception?",
+   "Les attaquants de Change Healthcare sont entrés par un serveur sans authentification multifacteur, a dit le PDG de sa société mère au Sénat américain.[[cnbc]]"
+  ],
+  [
+   "Notre service d’assistance réinitialiserait-il un mot de passe pour un appelant convaincant?",
+   "Des affiliés se sont fait passer pour du personnel informatique ou d’assistance, par téléphone et par texto, pour obtenir les mots de passe d’employés.[[cisa]]"
+  ],
+  [
+   "Notre deuxième facteur peut-il être hameçonné?",
+   "Des affiliés ont utilisé un outil qui intercepte les codes de connexion et les témoins de session. Des organismes américains conseillent une connexion FIDO ou par certificat.[[cisa]]"
+  ],
+  [
+   "Notre logiciel de sauvegarde est-il corrigé et inaccessible depuis Internet?",
+   "Un affilié est entré par des serveurs Veritas Backup Exec exposés qui avaient des failles connues.[[mandiant]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Accès initial",
+   "T1598",
+   "Phishing for Information",
+   "Appels et textos de personnes se faisant passer pour du personnel informatique ou d’assistance.[[cisa]]"
+  ],
+  [
+   "Accès initial",
+   "T1078",
+   "Valid Accounts",
+   "Mots de passe d’utilisateurs volés.[[doj23]][[hhsnote]]"
+  ],
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Un affilié a utilisé trois failles de 2021 dans Veritas Backup Exec : CVE-2021-27876, 27877 et 27878.[[mandiant]][[hhsnote]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1557",
+   "Adversary-in-the-Middle",
+   "Evilginx2 utilisé pour intercepter des codes de connexion, des mots de passe et des témoins de session.[[cisa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1003.001",
+   "LSASS Memory",
+   "Mimikatz et Nanodump utilisés par un affilié pour extraire des mots de passe de la mémoire.[[mandiant]][[hhsnote]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1219",
+   "Remote Access Software",
+   "AnyDesk et Splashtop installés avant la prise des données.[[cisa]]"
+  ],
+  [
+   "Dissimulation",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "POORTRY et STONESTOP utilisés pour arrêter les logiciels de sécurité.[[cisa]]"
+  ],
+  [
+   "Vol de données",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "Données transférées vers Mega.nz ou Dropbox.[[cisa]] Certains affiliés ont volé des données sans rien verrouiller.[[cisa]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Pouvait verrouiller des systèmes Windows, Linux et VMware.[[cisa]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Mentionné par les autorités sanitaires américaines et Mandiant.[[hhsnote]][[mandiant]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK. Ils sont cités dans l’avis de la CISA, la note d’analyste du département américain de la Santé ou le rapport de Mandiant. Nous avons associé certaines descriptions de la CISA à des codes de la liste du département de la Santé. Les affiliés ne travaillaient pas tous de la même façon; aucune attaque ne comportera donc toutes ces lignes.",
+ "events": [
+  [
+   "Novembre 2021",
+   "Les premières attaques sont signalées.[[ccprofile]] On croit qu’il s’agit d’une nouvelle marque de DarkSide, le groupe derrière l’attaque contre Colonial Pipeline, et de BlackMatter.[[tnpl]]"
+  ],
+  [
+   "Juillet 2023",
+   "Le Centre canadien pour la cybersécurité prévient que le groupe vise des industries canadiennes.[[al23]]"
+  ],
+  [
+   "Décembre 2023",
+   "Le FBI saisit plusieurs de ses sites Web et offre à plus de 500 victimes un outil pour déverrouiller leurs fichiers.[[doj23]] Le groupe dit que ses affiliés peuvent maintenant s’en prendre aux hôpitaux et aux centrales nucléaires.[[bfbi]]"
+  ],
+  [
+   "Février 2024",
+   "L’attaque contre Change Healthcare perturbe les pharmacies et la facturation médicale aux États-Unis.[[rchange]]"
+  ],
+  [
+   "Mars 2024",
+   "Un affilié dit que les exploitants ont gardé toute la rançon de Change Healthcare.[[krebs]] Le groupe affiche un faux avis de saisie policière et ferme.[[bexit]]"
+  ],
+  [
+   "Août 2025",
+   "TRM Labs dit que le groupe Embargo est peut-être son successeur.[[trm]]"
+  ],
+  [
+   "Avril 2026",
+   "Deux travailleurs américains de la cybersécurité sont condamnés à quatre ans chacun pour des attaques menées comme affiliés en 2023.[[doj26a]]"
+  ],
+  [
+   "Juillet 2026",
+   "Un ancien négociateur de rançons est condamné à 70 mois. Il avait été payé pour transmettre au groupe les positions de négociation confidentielles de ses clients.[[doj26b]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Regina Public Schools, Saskatchewan",
+   "Mai 2022",
+   "Confirmé. Systèmes mis hors ligne.[[regina]] La division scolaire a dit ne pas savoir quels renseignements avaient pu être consultés.[[regina2]]",
+   "Une note sur des ordinateurs d’école nommait BlackCat/ALPHV, selon CBC News, qui en a examiné une copie.[[dbreach]]"
+  ],
+  [
+   "Constellation Software, Ontario",
+   "Mai 2023 (révélé)",
+   "Confirmé. Certaines données personnelles et commerciales volées.[[bconst]]",
+   "Le groupe l’a inscrite sur son site de fuite et a affirmé détenir plus de 1 To de fichiers. L’entreprise n’a pas dit qui était derrière l’attaque.[[bconst]]"
+  ],
+  [
+   "Pipelines Trans-Nord, Canada",
+   "Novembre 2023",
+   "Confirmé. Un nombre limité de systèmes internes touchés. Les pipelines ont continué de fonctionner.[[tnpl]]",
+   "Le groupe l’a inscrite sur son site de fuite et a affirmé détenir 183 Go de documents. L’entreprise a dit enquêter sur ces affirmations.[[tnpl]]"
+  ],
+  [
+   "MGM Resorts, États-Unis",
+   "Septembre 2023",
+   "Confirmé. L’entreprise a estimé l’effet sur ses résultats à 100 millions de dollars américains, et des données de clients ont été volées.[[mgm]]",
+   "Le groupe a publié sa propre version de l’attaque.[[uhwo]]"
+  ],
+  [
+   "Change Healthcare, États-Unis",
+   "Février 2024",
+   "Confirmé. Environ 192,7 millions de personnes touchées.[[ttarget]] Sa société mère a payé une rançon de 22 millions de dollars américains.[[cnbc]]",
+   "Le groupe a dit avoir volé 6 To de données.[[rchange]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Qui le dirigeait.</b> Les États-Unis ont offert jusqu’à 10 millions de dollars pour des informations sur ses exploitants et ses affiliés.[[secweek]] Nous n’avons trouvé aucune accusation publique contre les personnes qui le dirigeaient.",
+  "<b>Ses liens avec des groupes plus anciens.</b> Le groupe dit que ses membres étaient des affiliés de DarkSide et de BlackMatter. Certains analystes soupçonnent qu’ils en étaient des membres centraux.[[ccprofile]]",
+  "<b>Ce qu’est devenu son code.</b> Le groupe a mis son code source en vente pour 5 millions de dollars américains.[[bexit]] Son représentant a dit qu’un acheteur avait été trouvé.[[krebs]] Nous n’avons trouvé aucune confirmation d’une vente.",
+  "<b>S’il est devenu Embargo.</b> TRM Labs écrit « may be » (pourrait être).[[trm]] Nous n’avons trouvé aucune déclaration gouvernementale qui le confirme."
+ ],
+ "sources": {
+  "ccprofile": [
+   "Centre canadien pour la cybersécurité",
+   "Profile: ALPHV/BlackCat ransomware",
+   "30 juin 2023",
+   "Gouvernement",
+   "https://www.cyber.gc.ca/en/guidance/profile-alphvblackcat-ransomware"
+  ],
+  "al23": [
+   "Centre canadien pour la cybersécurité",
+   "Alert AL23-010: ALPHV/BlackCat ransomware targeting Canadian industries (en français)",
+   "25 juillet 2023",
+   "Gouvernement",
+   "https://www.cyber.gc.ca/fr/alertes-avis/rancongiciel-alphvblackcat-ciblant-industries-canadiennes"
+  ],
+  "cisa": [
+   "CISA, FBI et département américain de la Santé",
+   "#StopRansomware: ALPHV Blackcat (AA23-353A)",
+   "Mis à jour le 27 février 2024",
+   "Gouvernement",
+   "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-353a"
+  ],
+  "iran": [
+   "CISA, FBI et Defense Cyber Crime Center des États-Unis",
+   "Iran-based Cyber Actors Enabling Ransomware Attacks on US Organizations (AA24-241A)",
+   "Août 2024",
+   "Gouvernement",
+   "https://cisa.gov/news-events/cybersecurity-advisories/aa24-241a"
+  ],
+  "doj23": [
+   "Département de la Justice des États-Unis",
+   "Justice Department Disrupts Prolific ALPHV/Blackcat Ransomware Variant",
+   "19 décembre 2023",
+   "Gouvernement",
+   "https://www.justice.gov/archives/opa/pr/justice-department-disrupts-prolific-alphvblackcat-ransomware-variant"
+  ],
+  "dojplea": [
+   "Département de la Justice des États-Unis",
+   "Two Americans Plead Guilty to Targeting Multiple US Victims Using ALPHV BlackCat Ransomware",
+   "30 décembre 2025",
+   "Gouvernement",
+   "https://www.justice.gov/opa/pr/two-americans-plead-guilty-targeting-multiple-us-victims-using-alphv-blackcat-ransomware"
+  ],
+  "doj26a": [
+   "Département de la Justice des États-Unis",
+   "Two Americans Who Attacked Multiple US Victims Using ALPHV BlackCat Ransomware Sentenced",
+   "30 avril 2026",
+   "Gouvernement",
+   "https://www.justice.gov/opa/pr/two-americans-who-attacked-multiple-us-victims-using-alphv-blackcat-ransomware-sentenced"
+  ],
+  "doj26b": [
+   "Département de la Justice des États-Unis",
+   "Florida Ransomware Negotiator Who Extorted and Attacked Multiple US Victims Sentenced to Prison",
+   "9 juillet 2026",
+   "Gouvernement",
+   "https://www.justice.gov/opa/pr/florida-ransomware-negotiator-who-extorted-and-attacked-multiple-us-victims-sentenced-prison"
+  ],
+  "hhsroyal": [
+   "Département de la Santé et des Services sociaux des États-Unis",
+   "Royal & BlackCat Ransomware: The Threat to the Health Sector (PDF)",
+   "12 janvier 2023",
+   "Gouvernement",
+   "https://www.hhs.gov/sites/default/files/royal-blackcat-ransomware-tlpclear.pdf"
+  ],
+  "hhsnote": [
+   "Département de la Santé et des Services sociaux des États-Unis",
+   "Analyst note: BlackCat (PDF)",
+   "12 décembre 2022",
+   "Gouvernement",
+   "https://www.hhs.gov/sites/default/files/blackcat-analyst-note.pdf"
+  ],
+  "mandiant": [
+   "Mandiant (Google)",
+   "ALPHV Ransomware Affiliate Targets Vulnerable Backup Installations to Gain Initial Access",
+   "3 avril 2023",
+   "Entreprise de recherche",
+   "https://cloud.google.com/blog/topics/threat-intelligence/alphv-ransomware-backup/"
+  ],
+  "trm": [
+   "TRM Labs",
+   "Unmasking Embargo Ransomware: A Deep Dive Into the Group’s TTPs and BlackCat Links",
+   "8 août 2025",
+   "Entreprise de recherche",
+   "https://www.trmlabs.com/resources/blog/unmasking-embargo-ransomware-a-deep-dive-into-the-groups-ttps-and-blackcat-links"
+  ],
+  "bexit": [
+   "BleepingComputer",
+   "BlackCat ransomware shuts down in exit scam, blames the “feds”",
+   "5 mars 2024",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/blackcat-ransomware-shuts-down-in-exit-scam-blames-the-feds/"
+  ],
+  "bfbi": [
+   "BleepingComputer",
+   "FBI disrupts Blackcat ransomware operation, creates decryption tool",
+   "19 décembre 2023",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/fbi-disrupts-blackcat-ransomware-operation-creates-decryption-tool/"
+  ],
+  "krebs": [
+   "Krebs on Security",
+   "BlackCat Ransomware Group Implodes After Apparent $22M Payment by Change Healthcare",
+   "5 mars 2024",
+   "Article de presse",
+   "https://krebsonsecurity.com/2024/03/blackcat-ransomware-group-implodes-after-apparent-22m-ransom-payment-by-change-healthcare/"
+  ],
+  "rchange": [
+   "BleepingComputer",
+   "Ransomware gang starts leaking alleged stolen Change Healthcare data",
+   "15 avril 2024",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/ransomware-gang-starts-leaking-alleged-stolen-change-healthcare-data/"
+  ],
+  "cnbc": [
+   "CNBC",
+   "UnitedHealth CEO says company paid hackers $22 million ransom",
+   "1er mai 2024",
+   "Article de presse",
+   "https://www.cnbc.com/2024/05/01/unitedhealth-ceo-says-company-paid-hackers-22-million-ransom.html"
+  ],
+  "ttarget": [
+   "TechTarget",
+   "Change Healthcare data breach victim count rises to 193 million",
+   "7 août 2025",
+   "Article de presse",
+   "https://www.techtarget.com/healthtechsecurity/news/366628716/Change-Healthcare-data-breach-victim-count-rises-to-193-million"
+  ],
+  "secweek": [
+   "SecurityWeek",
+   "US Offering $10 Million Reward for Information on Change Healthcare Hackers",
+   "28 mars 2024",
+   "Article de presse",
+   "https://www.securityweek.com/us-offering-10-million-reward-for-information-on-change-healthcare-hackers/"
+  ],
+  "tcrunch": [
+   "TechCrunch",
+   "US offers $10M to help catch Change Healthcare hackers",
+   "28 mars 2024",
+   "Article de presse",
+   "https://techcrunch.com/2024/03/28/state-department-10-million-change-healthcare-hackers"
+  ],
+  "tnpl": [
+   "BleepingComputer, citant le FBI et l’entreprise",
+   "Trans-Northern Pipelines investigating ALPHV ransomware attack claims",
+   "14 février 2024",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/trans-northern-pipelines-investigating-alphv-ransomware-attack-claims/"
+  ],
+  "bconst": [
+   "BleepingComputer",
+   "ALPHV gang claims ransomware attack on Constellation Software",
+   "5 mai 2023",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/alphv-gang-claims-ransomware-attack-on-constellation-software/"
+  ],
+  "regina": [
+   "CTV News",
+   "Regina Public Schools remain offline, cyber attack confirmed",
+   "Mai 2022",
+   "Article de presse",
+   "https://regina.ctvnews.ca/regina-public-schools-remain-offline-cyber-attack-confirmed-1.5922276"
+  ],
+  "regina2": [
+   "CTV News",
+   "Regina Public Schools offering staff credit monitoring following cyber attack",
+   "Juin 2022",
+   "Article de presse",
+   "https://regina.ctvnews.ca/regina-public-schools-offering-staff-credit-monitoring-following-cyber-attack-1.5958469"
+  ],
+  "dbreach": [
+   "DataBreaches.net, citant CBC News",
+   "Cyberattack against Regina Public Schools likely ransomware",
+   "28 mai 2022",
+   "Article de presse",
+   "https://databreaches.net/?p=96563"
+  ],
+  "mgm": [
+   "BleepingComputer",
+   "MGM Resorts ransomware attack led to $100 million loss, data theft",
+   "6 octobre 2023",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/mgm-resorts-ransomware-attack-led-to-100-million-loss-data-theft/"
+  ],
+  "uhwo": [
+   "Université d’Hawaï à West Oahu",
+   "ALPHV: Hackers Reveal Details of MGM Cyber Attack",
+   "Septembre 2023",
+   "Article de presse",
+   "https://westoahu.hawaii.edu/cyber/global-weekly-exec-summary/alphv-hackers-reveal-details-of-mgm-cyber-attack/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Alphv leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/alphv"
+  ]
+ }
+}

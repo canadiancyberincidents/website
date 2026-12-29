@@ -1,0 +1,453 @@
+{
+ "group": "Lockbit3",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Version de LockBit lancée en 2022",
+ "lede": "LockBit 3.0 n’est pas un groupe distinct. C’est la version 2022 de LockBit, l’opération de rançongiciel que la police a perturbée en février 2024.[[cisa]][[ncaf]] En 2022, les versions de LockBit ont causé ensemble 22 % des incidents de rançongiciel attribués au Canada.[[cisa]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Mars 2022, avec un lancement complet en juin de la même année[[cisa]][[bc3]]"
+  ],
+  [
+   "Autres noms",
+   "LockBit Black[[cisa]]"
+  ],
+  [
+   "Base probable",
+   "Russie, selon le Trésor américain[[tre]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Bureau à distance, hameçonnage, mots de passe volés, systèmes non corrigés[[lb3adv]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Services professionnels, sur son site de fuite[[rl3]]"
+  ],
+  [
+   "État actuel",
+   "Saisi par la police en février 2024, puis reconstruit. LockBit 5.0 a suivi en 2025[[ncam]][[trend]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : les États-Unis disent qu’il agit librement depuis la Russie",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "yes",
+   "Le Trésor américain dit que la Russie offre un « safe harbor » (refuge) aux cybercriminels, et que des groupes comme LockBit sont libres d’attaquer depuis ce pays[[tre]]"
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   "Un membre d’Evil Corp, un gang qui aurait des liens avec l’État russe, était un affilié[[tc]]"
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Les partenaires gardaient habituellement 80 % de chaque rançon et le développeur 20 %, allèguent des procureurs américains[[doj]]"
+  ]
+ ],
+ "statep": [
+  "En 2024, la National Crime Agency du Royaume-Uni a dit qu’un membre d’Evil Corp, un gang criminel russe, était devenu un affilié de LockBit en 2022. Elle a dit qu’Evil Corp était souvent chargé de mener des cyberattaques pour le gouvernement russe.[[tc]] Sophos a noté que ce travail datait d’avant 2019. L’entreprise a dit que ces révélations ne montrent pas de façon définitive que l’État dirige des groupes criminels.[[sophos]] Nous n’avons trouvé aucune source disant qu’une attaque de LockBit a été ordonnée par un État.",
+  "Le Trésor américain a aussi dit, à propos de la Russie et de la cybercriminalité en général, que la Russie a cultivé et coopté des pirates criminels. Il n’a pas dit que LockBit en faisait partie.[[tre2]]"
+ ],
+ "findings": [
+  [
+   "Est-ce un groupe distinct?",
+   "Non, une version de LockBit",
+   "Elle a succédé à LockBit 2.0.[[cisa]] Les sites de suivi listent le site de fuite de chaque version comme un groupe à part. Cette fiche couvre aussi le site que LockBit a reconstruit après la saisie policière, jusqu’en 2025.[[rl3]]",
+   4
+  ],
+  [
+   "Où est-il basé?",
+   "En Russie, selon des autorités américaines",
+   "Le Trésor américain dit que LockBit est « Russia-based » (basé en Russie).[[tre]] L’homme accusé de le diriger est de Voronej, en Russie.[[doj]]",
+   4
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Des procureurs américains allèguent que LockBit a touché au moins 500 millions de dollars américains en rançons, toutes versions confondues.[[doj]]",
+   4
+  ],
+  [
+   "Comment gagne-t-il de l’argent?",
+   "Il loue un rançongiciel",
+   "Des partenaires, appelés affiliés, mènent les attaques et gardent habituellement 80 %.[[doj]] La police a trouvé des données de victimes qui avaient payé; payer ne garantissait donc pas leur suppression.[[ncaf]]",
+   4
+  ],
+  [
+   "Qui vise-t-il?",
+   "Presque tout le monde, y compris les hôpitaux",
+   "La police britannique dit que plus de 7 000 attaques ont été préparées avec les services de LockBit entre juin 2022 et février 2024. Plus de 100 hôpitaux et entreprises de santé ont été visés.[[ncam]]",
+   4
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Oui, mais pas le chef présumé",
+   "Dmitry Khoroshev a été accusé et sanctionné en 2024.[[doj]][[ncam]] Nous n’avons trouvé aucun signalement de son arrestation. Mikhail Vasiliev, de Bradford, en Ontario, a été condamné au Canada à près de quatre ans de prison.[[recv]] Lui et un autre affilié ont plus tard plaidé coupable aux États-Unis.[[plea]] Un développeur présumé a été extradé d’Israël en 2025.[[panev]]",
+   4
+  ]
+ ],
+ "checks": [
+  [
+   "Après avoir corrigé un appareil d’accès à distance, fermons-nous aussi toutes les sessions actives?",
+   "En 2023, des affiliés de LockBit 3.0 ont utilisé la faille Citrix Bleed pour prendre le contrôle de sessions déjà ouvertes. Ils contournaient ainsi les mots de passe et les deuxièmes facteurs.[[bleed]]"
+  ],
+  [
+   "Le bureau à distance est-il inaccessible depuis Internet?",
+   "Des organismes américains citent le bureau à distance parmi les moyens d’accès des affiliés de LockBit 3.0.[[lb3adv]]"
+  ],
+  [
+   "Nos sous-traitants détiennent-ils d’anciens renseignements personnels que nous aurions pu supprimer?",
+   "La fuite chez deux sous-traitants fédéraux en réinstallation touche peut-être des personnes ayant utilisé le service dès 1999.[[tbs]] LockBit a revendiqué l’attaque.[[sirva]]"
+  ],
+  [
+   "Notre plan suppose-t-il que payer ne fera pas supprimer les données?",
+   "La police britannique a trouvé, encore présentes dans les systèmes de LockBit, des données de victimes qui avaient payé.[[ncaf]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Accès initial",
+   "T1133",
+   "External Remote Services",
+   "Bureau à distance utilisé pour entrer dans des réseaux.[[lb3adv]]"
+  ],
+  [
+   "Accès initial",
+   "T1566",
+   "Phishing",
+   "Courriels d’hameçonnage et d’hameçonnage ciblé.[[cisa]]"
+  ],
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Failles de systèmes exposés à Internet, comme Log4Shell.[[cisa]]"
+  ],
+  [
+   "Accès initial",
+   "T1539",
+   "Steal Web Session Cookie",
+   "Citrix Bleed, CVE-2023-4966, utilisée pour voler des sessions valides.[[bleed]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1003.001",
+   "LSASS Memory",
+   "Mots de passe extraits de la mémoire de Windows avec ProcDump ou Mimikatz.[[cisa]]"
+  ],
+  [
+   "Dissimulation",
+   "T1480.001",
+   "Environmental Keying",
+   "Certaines versions ne s’exécutent qu’avec le bon mot de passe, ce qui les rend plus difficiles à étudier.[[lb3adv]]"
+  ],
+  [
+   "Dissimulation",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Antivirus et autres outils de sécurité désactivés.[[cisa]]"
+  ],
+  [
+   "Vol de données",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "Fichiers copiés vers l’extérieur avec Rclone ou MEGA.[[cisa]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Fichiers verrouillés sur des systèmes Windows, Linux et VMware.[[cisa]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Clichés instantanés de Windows, utilisés pour la récupération, supprimés.[[cisa]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK cités dans trois avis publiés en 2023 par les États-Unis et leurs partenaires. Celui de juin 2023 porte sur les affiliés de LockBit en général. Les affiliés ne travaillent pas tous de la même façon; aucune attaque ne comportera donc toutes ces lignes.",
+ "events": [
+  [
+   "Juin 2022",
+   "LockBit 3.0 est lancé après environ deux mois d’essais. Il offre des récompenses à quiconque y trouve des failles.[[bc3]]"
+  ],
+  [
+   "Septembre 2022",
+   "L’outil qui sert à créer le rançongiciel est divulgué en ligne. Le porte-parole de LockBit blâme un développeur mécontent.[[bcbuild]]"
+  ],
+  [
+   "Décembre 2022",
+   "L’hôpital SickKids de Toronto est touché. LockBit s’excuse, dit avoir expulsé le partenaire et offre un outil de déverrouillage gratuit.[[sick]]"
+  ],
+  [
+   "Automne 2023",
+   "Des affiliés exploitent la faille Citrix Bleed. Boeing la voit utilisée pour entrer dans sa division de pièces.[[bleed]]"
+  ],
+  [
+   "Février 2024",
+   "Opération Cronos : des policiers de 11 pays saisissent son site de fuite, son code source et plus de 1 000 clés de déverrouillage.[[ncaf]] LockBit met plus tard en ligne un nouveau site de fuite.[[ncam]]"
+  ],
+  [
+   "Mai 2024",
+   "Le chef présumé est nommé, accusé et sanctionné. La police britannique dit que le gang tourne à capacité réduite et gonfle son site avec d’anciennes victimes.[[ncam]]"
+  ],
+  [
+   "Février 2025",
+   "LockBit 4.0 est lancé.[[deep]]"
+  ],
+  [
+   "Mai 2025",
+   "On apprend que quelqu’un a piraté le panneau de contrôle de LockBit et divulgué 4 442 messages de négociation. Le porte-parole de LockBit confirme l’intrusion.[[bchack]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Ville de St. Marys, Ontario",
+   "Juillet 2022",
+   "Confirmé. La ville a payé environ 290 000 $ en bitcoins, et les coûts totaux ont atteint au moins 1,3 million de dollars.[[marys]]",
+   "Le groupe a affirmé sur son site de fuite détenir au moins 67 Go de données de la ville. Un rapport au conseil municipal nommait LockBit 3.0.[[marys]]"
+  ],
+  [
+   "Hôpital SickKids, Toronto",
+   "Décembre 2022",
+   "Confirmé comme rançongiciel. Des résultats de laboratoire et d’imagerie ont été retardés. L’hôpital a dit ne pas avoir payé.[[sick]]",
+   "Le groupe s’est excusé sur son site de fuite et a blâmé un partenaire.[[sick]]"
+  ],
+  [
+   "Indigo, Toronto",
+   "Février 2023",
+   "Confirmé. Des données d’employés ont été prises, et le site Web et les paiements ont été perturbés.[[indigo]]",
+   "Le groupe a revendiqué l’attaque environ trois semaines plus tard.[[indigo]]"
+  ],
+  [
+   "BGRS et SIRVA Canada",
+   "Signalé en octobre 2023",
+   "Confirmé par le gouvernement fédéral. Des données sur des fonctionnaires, des militaires et des membres de la GRC ayant utilisé des services de réinstallation dès 1999 sont peut-être touchées.[[tbs]]",
+   "Le groupe a revendiqué l’attaque contre SIRVA. L’avis fédéral ne nomme aucun attaquant.[[sirva]][[tbs]]"
+  ],
+  [
+   "London Drugs, Ouest canadien",
+   "Avril 2024",
+   "A confirmé une cyberattaque qui a fermé tous ses magasins. L’entreprise a refusé de payer.[[london]]",
+   "Le groupe l’a inscrite sur son site de fuite et a dit que les pourparlers sur une rançon de 25 millions de dollars avaient échoué.[[london]]"
+  ],
+  [
+   "Boeing, États-Unis",
+   "Signalé en novembre 2023",
+   "A confirmé un incident dans sa division de pièces et de distribution.[[boeing]]",
+   "Le groupe l’a inscrite sur son site de fuite.[[boeing]] Boeing a dit à des organismes américains que des affiliés de LockBit 3.0 étaient entrés par Citrix Bleed.[[bleed]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Si chaque attaque de « LockBit 3.0 » venait de LockBit.</b> L’outil de création divulgué permet à n’importe qui de fabriquer le rançongiciel.[[bcbuild]] Dans une intrusion de 2024, The DFIR Report a jugé qu’un attaquant indépendant l’avait utilisé.[[dfir]]",
+  "<b>Le nombre de victimes.</b> La police britannique dit que plus de 7 000 attaques ont été préparées avec ses services de juin 2022 à février 2024.[[ncam]] Des procureurs américains parlent de plus de 2 500 victimes à partir de 2019.[[doj]] Les deux chiffres ne comptent peut-être pas la même chose.",
+  "<b>Qui a piraté LockBit en 2025.</b> Le message laissé correspondait à celui trouvé sur le site piraté d’un autre gang, mais personne n’a été identifié.[[bchack]]",
+  "<b>Quelle peine Vasiliev a reçue aux États-Unis.</b> En mars 2025, des procureurs américains ont dit qu’il était détenu en attendant le prononcé de sa peine.[[panev]] Nous n’avons trouvé aucun document public indiquant le résultat."
+ ],
+ "sources": {
+  "cisa": [
+   "CISA, FBI, Centre canadien pour la cybersécurité et partenaires",
+   "Understanding Ransomware Threat Actors: LockBit (PDF)",
+   "14 juin 2023",
+   "Gouvernement",
+   "https://www.ic3.gov/CSA/2023/230614.pdf"
+  ],
+  "ncaf": [
+   "National Crime Agency du Royaume-Uni",
+   "International investigation disrupts the world’s most harmful cyber crime group",
+   "20 février 2024",
+   "Police",
+   "https://www.nationalcrimeagency.gov.uk/news/nca-leads-international-investigation-targeting-worlds-most-harmful-ransomware-group"
+  ],
+  "bc3": [
+   "BleepingComputer",
+   "LockBit 3.0 introduces the first ransomware bug bounty program",
+   "27 juin 2022",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/lockbit-30-introduces-the-first-ransomware-bug-bounty-program/"
+  ],
+  "tre": [
+   "Département du Trésor des États-Unis",
+   "United States Sanctions Senior Leader of the LockBit Ransomware Group",
+   "7 mai 2024",
+   "Gouvernement",
+   "https://home.treasury.gov/news/press-releases/jy2326"
+  ],
+  "lb3adv": [
+   "FBI, CISA et MS-ISAC",
+   "#StopRansomware: LockBit 3.0 (PDF)",
+   "16 mars 2023",
+   "Gouvernement",
+   "https://www.ic3.gov/CSA/2023/230316.pdf"
+  ],
+  "rl3": [
+   "Ransomware.live",
+   "Lockbit3: statistics",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/lockbit3"
+  ],
+  "ncam": [
+   "National Crime Agency du Royaume-Uni",
+   "LockBit leader unmasked and sanctioned",
+   "7 mai 2024",
+   "Police",
+   "https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanctioned"
+  ],
+  "trend": [
+   "Trend Micro",
+   "New LockBit 5.0 Targets Windows, Linux, ESXi",
+   "25 septembre 2025",
+   "Entreprise de recherche",
+   "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/lockbit-5-targets-windows-linux-esxi"
+  ],
+  "tc": [
+   "TechCrunch, citant la National Crime Agency du Royaume-Uni",
+   "UK unmasks LockBit ransomware affiliate as high-ranking hacker in Russia state-backed cybercrime gang",
+   "1er octobre 2024",
+   "Article de presse",
+   "https://techcrunch.com/2024/10/01/uk-unmasks-lockbit-ransomware-affiliate-evil-corp-cybercrime-gang/"
+  ],
+  "doj": [
+   "Département de la Justice des États-Unis",
+   "U.S. Charges Russian National with Developing and Operating LockBit Ransomware",
+   "7 mai 2024",
+   "Gouvernement",
+   "https://www.justice.gov/opa/pr/us-charges-russian-national-developing-and-operating-lockbit-ransomware"
+  ],
+  "sophos": [
+   "Sophos",
+   "LockBit links to Evil Corp: Operation Cronos continues",
+   "Sans date, porte sur des événements du 1er octobre 2024",
+   "Entreprise de recherche",
+   "https://www.sophos.com/en-us/blog/lockbit-links-to-evil-corp"
+  ],
+  "tre2": [
+   "Département du Trésor des États-Unis",
+   "United States Sanctions Affiliates of Russia-Based LockBit Ransomware Group",
+   "20 février 2024",
+   "Gouvernement",
+   "https://home.treasury.gov/news/press-releases/jy2114"
+  ],
+  "recv": [
+   "The Record",
+   "LockBit administrator sentenced to almost four years in prison after guilty plea",
+   "13 mars 2024",
+   "Article de presse",
+   "https://therecord.media/lockbit-administrator-mikhail-vasiliev-sentenced-canada"
+  ],
+  "plea": [
+   "Bureau du procureur des États-Unis, New Jersey",
+   "Two Foreign Nationals Plead Guilty to Participation in LockBit Ransomware Group",
+   "18 juillet 2024",
+   "Gouvernement",
+   "https://www.justice.gov/usao-nj/pr/two-foreign-nationals-plead-guilty-participation-lockbit-ransomware-group"
+  ],
+  "panev": [
+   "Bureau du procureur des États-Unis, New Jersey",
+   "Dual Russian and Israeli National Extradited to the United States for His Role in the LockBit Ransomware Conspiracy",
+   "13 mars 2025",
+   "Gouvernement",
+   "https://www.justice.gov/usao-nj/pr/dual-russian-and-israeli-national-extradited-united-states-his-role-lockbit-ransomware"
+  ],
+  "bleed": [
+   "CISA, FBI et partenaires",
+   "LockBit 3.0 Ransomware Affiliates Exploit CVE 2023-4966 Citrix Bleed Vulnerability (PDF)",
+   "21 novembre 2023",
+   "Gouvernement",
+   "https://ic3.gov/CSA/2023/231121.pdf"
+  ],
+  "tbs": [
+   "Secrétariat du Conseil du Trésor du Canada",
+   "Message to current and former public service employees, Canadian Armed Forces and RCMP members",
+   "17 novembre 2023",
+   "Gouvernement",
+   "https://www.canada.ca/en/treasury-board-secretariat/news/2023/11/message-to-current-and-former-public-service-employees-and-members-of-the-canadian-armed-forces-and-royal-canadian-mounted-police.html"
+  ],
+  "sirva": [
+   "The Record",
+   "Personal info of Canadian Armed Forces, RCMP stolen in cyberattack",
+   "20 novembre 2023",
+   "Article de presse",
+   "https://therecord.media/canadian-govt-armed-forces-rcmp-cyber"
+  ],
+  "bcbuild": [
+   "BleepingComputer",
+   "LockBit ransomware builder leaked online by “angry developer”",
+   "21 septembre 2022",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/lockbit-ransomware-builder-leaked-online-by-angry-developer-/"
+  ],
+  "sick": [
+   "The Record",
+   "Canada’s largest children’s hospital struggles to recover from pre-Christmas ransomware attack",
+   "27 décembre 2022, mis à jour par la suite",
+   "Article de presse",
+   "https://therecord.media/canadas-largest-childrens-hospital-struggles-to-recover-from-pre-christmas-ransomware-attack"
+  ],
+  "deep": [
+   "Deep Instinct",
+   "RaaS Evolved: LockBit 3.0 vs LockBit 4.0",
+   "25 mars 2025",
+   "Entreprise de recherche",
+   "https://www.deepinstinct.com/blog/raas-evolved-lockbit-3-0-vs-lockbit-4-0"
+  ],
+  "bchack": [
+   "BleepingComputer",
+   "LockBit ransomware gang hacked, victim negotiations exposed",
+   "7 mai 2025",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/lockbit-ransomware-gang-hacked-victim-negotiations-exposed/"
+  ],
+  "marys": [
+   "Global News",
+   "Ransomware attack cost town of St. Marys, Ont., $1.3M to manage: report",
+   "14 avril 2023",
+   "Article de presse",
+   "https://globalnews.ca/news/9624346/ransomware-attack-cost-st-marys-ont-1-3m-report"
+  ],
+  "indigo": [
+   "The Record",
+   "Canadian book giant says employee data was stolen during ransomware attack",
+   "1er mars 2023",
+   "Article de presse",
+   "https://therecord.media/indigo-book-seller-employee-data-ransomware-attack"
+  ],
+  "london": [
+   "BleepingComputer",
+   "LockBit says they stole data in London Drugs ransomware attack",
+   "21 mai 2024",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/lockbit-says-they-stole-data-in-london-drugs-ransomware-attack/"
+  ],
+  "boeing": [
+   "BleepingComputer",
+   "Boeing confirms cyberattack amid LockBit ransomware claims",
+   "2 novembre 2023",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/boeing-confirms-cyberattack-amid-lockbit-ransomware-claims/"
+  ],
+  "dfir": [
+   "The DFIR Report",
+   "Apache ActiveMQ Exploit Leads to LockBit Ransomware",
+   "23 février 2026",
+   "Entreprise de recherche",
+   "https://thedfirreport.com/2026/02/23/apache-activemq-exploit-leads-to-lockbit-ransomware/"
+  ]
+ }
+}

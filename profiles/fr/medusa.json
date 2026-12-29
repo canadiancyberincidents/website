@@ -1,0 +1,376 @@
+{
+ "group": "Medusa",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de location de rançongiciel",
+ "lede": "Un service criminel de rançongiciel qui, selon des organismes américains, avait touché plus de 500 victimes en date d’avril 2026.[[ic3]] Il a revendiqué une attaque contre l’entreprise canadienne de traitement des paiements Moneris en 2023.[[monrec]] Moneris a confirmé une tentative d’attaque et a dit que certains renseignements commerciaux avaient été pris.[[moneris]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Juin 2021[[ic3]]"
+  ],
+  [
+   "Autres noms",
+   "Spearwing. À ne pas confondre avec MedusaLocker[[mitre]][[ic3]]"
+  ],
+  [
+   "Base probable",
+   "Non confirmée. Des experts cités par The Record soupçonnent la Russie[[recummc]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Logiciels exposés à Internet et non corrigés, hameçonnage, accès achetés[[ic3]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Services professionnels, selon le nombre d’inscriptions sur le site de fuite[[rlive]]"
+  ],
+  [
+   "État actuel",
+   "Aucune fermeture annoncée à notre connaissance. Aucun nouveau nom sur le site de fuite d’avril à la mi-août 2026[[recaug]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : la Corée du Nord l’a utilisé, aucun État n’est connu pour le diriger",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   "Le Centre pour la cybersécurité dit que certains États protègent des cybercriminels, mais ne le dit pas de Medusa[[outlook]]"
+  ],
+  [
+   "Utilisé par un État",
+   "yes",
+   "Les pirates de Lazarus, soutenus par l’État nord-coréen, ont utilisé son rançongiciel, selon Symantec[[symlaz]]"
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Symantec qualifie son exploitant de groupe de cybercriminalité[[symlaz]]. Des organismes américains décrivent des demandes de rançon et des vols de données[[ic3]]"
+  ]
+ ],
+ "statep": [
+  "Medusa loue ses outils; le cas nord-coréen montre donc qui les a utilisés, pas qui dirige. Symantec a constaté leur usage contre une cible au Moyen-Orient et dans une tentative ratée contre une organisation de soins de santé américaine. L’entreprise dit qu’on ne sait pas clairement quelle partie de Lazarus était en cause.[[symlaz]]",
+  "Un autre utilisateur, que Microsoft appelle Storm-1175, serait basé en Chine, rapporte BleepingComputer.[[bleepstorm]] C’est un lieu, pas un lien avec un État. Microsoft le décrit comme un groupe criminel motivé par l’argent, et son rapport d’avril 2026 ne donne aucun lieu.[[msstorm]]"
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Non confirmé, la Russie est soupçonnée",
+   "The Record dit que des experts soulignent qu’il évite les anciens pays soviétiques, qu’il utilise des forums russophones et que ses outils contiennent de l’écriture cyrillique.[[recummc]] L’avis américain ne donne aucun lieu.[[ic3]]",
+   2
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il vole des données, verrouille des systèmes et exige un paiement.[[ic3]] Symantec a vu des demandes allant de 100 000 $ US à 15 millions de dollars américains.[[sym25]]",
+   3
+  ],
+  [
+   "Comment gagne-t-il de l’argent?",
+   "Il loue un rançongiciel",
+   "Des organismes américains disent qu’il fait appel à des partenaires, appelés affiliés, depuis au moins le début de 2023. Il offre aussi de 100 $ US à 1 million de dollars américains aux personnes qui vendent un accès à des réseaux.[[ic3]]",
+   4
+  ],
+  [
+   "Qui vise-t-il?",
+   "Quiconque a des logiciels non corrigés",
+   "Des organismes américains disent qu’il agit habituellement selon les occasions, même si le secteur de la santé est souvent touché.[[ic3]] Le Centre pour la cybersécurité l’a classé parmi les trois principales menaces par rançongiciel au Canada en 2024.[[outlook]]",
+   4
+  ],
+  [
+   "Payer règle-t-il le problème?",
+   "Pas toujours",
+   "Une victime a payé, puis un deuxième acteur de Medusa a dit que le négociateur avait volé l’argent et a redemandé la moitié de la somme.[[ic3]]",
+   4
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "Nous n’avons trouvé aucun signalement d’arrestation, d’accusation ou de sanction visant les exploitants de Medusa.",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Pouvons-nous corriger un système exposé à Internet en moins d’une journée?",
+   "Des organismes américains disent que les acteurs de Medusa utilisent des failles tout juste annoncées dans les 24 heures.[[ic3]]"
+  ],
+  [
+   "Remarquerions-nous un outil d’assistance à distance que nous n’avons pas installé?",
+   "Ils utilisent des outils légitimes comme AnyDesk, Atera, SimpleHelp et Splashtop.[[ic3]]"
+  ],
+  [
+   "Nos sauvegardes sont-elles hors ligne, et couvrent-elles les machines virtuelles?",
+   "Les acteurs de Medusa suppriment les clichés instantanés, puis arrêtent et chiffrent les machines virtuelles. Des organismes américains conseillent des sauvegardes hors ligne, chiffrées et impossibles à modifier.[[ic3]]"
+  ],
+  [
+   "Notre plan d’intervention fonctionne-t-il sans payer?",
+   "Au moins une victime qui avait payé s’est fait demander davantage.[[ic3]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Failles dans ScreenConnect, Fortinet EMS, GoAnywhere et BeyondTrust.[[ic3]] Storm-1175 a utilisé certaines failles environ une semaine avant qu’elles soient rendues publiques.[[msstorm]]"
+  ],
+  [
+   "Accès initial",
+   "T1566",
+   "Phishing",
+   "Décrit comme un moyen principal de voler des mots de passe.[[ic3]]"
+  ],
+  [
+   "Accès initial",
+   "T1650",
+   "Acquire Access",
+   "Mots de passe achetés à des courtiers en accès initial, qui vendent des moyens d’entrer dans des réseaux.[[mitre]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1003.001",
+   "OS Credential Dumping: LSASS Memory",
+   "Mimikatz et outils intégrés à Windows.[[ic3]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1219",
+   "Remote Access Software",
+   "AnyDesk, Atera, ConnectWise, SimpleHelp et d’autres.[[ic3]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1685",
+   "Disable or Modify Tools",
+   "Pilotes défectueux ou signés utilisés pour tenter d’arrêter les logiciels de sécurité.[[ic3]]"
+  ],
+  [
+   "Vol de données",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "Rclone, parfois renommé pour le cacher, envoie des données aux serveurs de Medusa.[[ic3]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1072",
+   "Software Deployment Tools",
+   "PDQ Deploy ou BigFix utilisés pour distribuer le rançongiciel.[[ic3]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Les fichiers verrouillés se terminent par .medusa.[[ic3]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490, T1529",
+   "Inhibit System Recovery, System Shutdown/Reboot",
+   "Clichés instantanés supprimés. Machines virtuelles arrêtées, puis chiffrées.[[ic3]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK cités dans l’avis du gouvernement américain, sauf T1650, qui vient de la page de MITRE sur Medusa. Les attaques ne comporteront pas toutes l’ensemble de ces lignes.",
+ "events": [
+  [
+   "Juin 2021",
+   "Première apparition, selon des organismes américains. C’est d’abord un groupe fermé, qui accepte plus tard des affiliés.[[ic3]]"
+  ],
+  [
+   "Février 2023",
+   "Un site de fuite ouvre.[[unit42]] Une intrusion touche les Minneapolis Public Schools le même mois.[[mps]]"
+  ],
+  [
+   "Novembre 2023",
+   "Il inscrit Moneris sur son site et exige 6 millions de dollars.[[monrec]]"
+  ],
+  [
+   "Mars 2025",
+   "Des organismes américains publient leur premier avis conjoint sur le groupe.[[ic3]]"
+  ],
+  [
+   "Février 2026",
+   "Symantec rapporte que le groupe nord-coréen Lazarus a utilisé le rançongiciel.[[symlaz]] Le University of Mississippi Medical Center est attaqué.[[ummc]]"
+  ],
+  [
+   "Août 2026",
+   "Microsoft dit que Storm-1175 est passé de Medusa à un nouveau rançongiciel appelé StormEncryptor.[[bleepstorm]] Des organismes américains portent leur décompte des victimes à plus de 500.[[ic3]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Moneris, Ontario",
+   "Novembre 2023",
+   "Confirmé comme tentative d’attaque par rançongiciel. Des renseignements commerciaux, comme des numéros d’identification de commerçants, ont été pris, mais les systèmes de paiement n’ont pas été touchés.[[moneris]]",
+   "Le groupe l’a inscrite sur son site et a exigé 6 millions de dollars. Moneris a dit n’avoir reçu aucune demande de rançon.[[monrec]]"
+  ],
+  [
+   "Minneapolis Public Schools, États-Unis",
+   "Février 2023",
+   "Confirmé. 105 617 personnes touchées.[[mps]]",
+   "Le groupe a revendiqué l’attaque, exigé 1 million de dollars américains et divulgué les données.[[mps]]"
+  ],
+  [
+   "PhilHealth, Philippines",
+   "Septembre 2023",
+   "Confirmé. Plusieurs sites Web et portails ont été mis hors ligne. Un responsable gouvernemental a dit que, selon une première analyse, des acteurs de Medusa étaient à l’intérieur depuis juin.[[philrec]]",
+   "Le groupe l’a inscrite sur son site de fuite, et un responsable gouvernemental a nommé Medusa.[[philrec]]"
+  ],
+  [
+   "SimonMed Imaging, États-Unis",
+   "Janvier 2025",
+   "Confirmé. Plus de 1,2 million de personnes touchées.[[simon]]",
+   "Le groupe a revendiqué l’attaque et exigé 1 million de dollars américains.[[simon]]"
+  ],
+  [
+   "University of Mississippi Medical Center, États-Unis",
+   "Février 2026",
+   "Confirmé. Son réseau a peut-être été consulté entre le 11 et le 19 février.[[ummc]] Ses 35 cliniques ont toutes fermé pendant un certain temps.[[recummc]]",
+   "Le groupe a revendiqué l’attaque et exigé 800 000 $ US.[[recummc]]"
+  ]
+ ],
+ "unknown": [
+  "<b>S’il est encore en activité.</b> The Record a dit en août 2026 qu’aucun nom n’avait été ajouté au site de fuite depuis avril.[[recaug]] Nous n’avons trouvé aucune annonce ni intervention policière qui l’explique.",
+  "<b>Comment il est organisé.</b> Des organismes américains décrivent un modèle d’affiliés.[[ic3]] En 2025, Symantec doutait qu’il fonctionne comme un service de location typique, parce que ses attaques se ressemblent beaucoup.[[sym25]]",
+  "<b>Quand il a commencé.</b> Des organismes américains disent juin 2021.[[ic3]] Unit 42 fait remonter le service de location à la fin de 2022.[[unit42]] Symantec dit que le groupe est devenu actif au début de 2023.[[sym25]]",
+  "<b>De quel « Medusa » parle un article.</b> Le FBI dit que ce groupe n’a aucun lien avec MedusaLocker ni avec un logiciel malveillant pour téléphones aussi appelé Medusa.[[ic3]] Les articles de presse les ont souvent confondus.[[bleep500]]"
+ ],
+ "sources": {
+  "ic3": [
+   "CISA, FBI et département de la Santé et des Services sociaux des États-Unis",
+   "#StopRansomware: Medusa Ransomware, AA25-071A (PDF)",
+   "Mis à jour le 18 août 2026",
+   "Gouvernement",
+   "https://www.ic3.gov/CSA/2026/260818.pdf"
+  ],
+  "outlook": [
+   "Centre canadien pour la cybersécurité",
+   "Ransomware Threat Outlook 2025 to 2027",
+   "28 janvier 2026",
+   "Gouvernement",
+   "https://www.cyber.gc.ca/en/guidance/ransomware-threat-outlook-2025-2027"
+  ],
+  "mitre": [
+   "MITRE ATT&CK",
+   "Medusa Group, G1051",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://attack.mitre.org/groups/G1051/"
+  ],
+  "symlaz": [
+   "Symantec et Carbon Black",
+   "North Korean Lazarus Group Now Working With Medusa Ransomware",
+   "24 février 2026",
+   "Entreprise de recherche",
+   "https://www.security.com/blog-post/lazarus-medusa-ransomware"
+  ],
+  "sym25": [
+   "Symantec",
+   "Medusa Ransomware Activity Continues to Increase",
+   "6 mars 2025",
+   "Entreprise de recherche",
+   "https://www.security.com/threat-intelligence/medusa-ransomware-attacks"
+  ],
+  "msstorm": [
+   "Microsoft Threat Intelligence",
+   "Storm-1175 focuses gaze on vulnerable web-facing assets in high-tempo Medusa ransomware operations",
+   "6 avril 2026",
+   "Entreprise de recherche",
+   "https://www.microsoft.com/en-us/security/blog/2026/04/06/storm-1175-focuses-gaze-on-vulnerable-web-facing-assets-in-high-tempo-medusa-ransomware-operations/"
+  ],
+  "unit42": [
+   "Palo Alto Networks Unit 42",
+   "Medusa Ransomware Turning Your Files into Stone",
+   "11 janvier 2024",
+   "Entreprise de recherche",
+   "https://unit42.paloaltonetworks.com/medusa-ransomware-escalation-new-leak-site/"
+  ],
+  "bleepstorm": [
+   "BleepingComputer, citant Microsoft",
+   "New StormEncryptor ransomware used by former Medusa affiliate",
+   "10 août 2026",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/new-stormencryptor-ransomware-used-by-former-medusa-affiliate/"
+  ],
+  "bleep500": [
+   "BleepingComputer",
+   "CISA: Medusa ransomware hit over 500 critical infrastructure orgs",
+   "19 août 2026",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/cisa-medusa-ransomware-hit-over-500-critical-infrastructure-orgs/"
+  ],
+  "recummc": [
+   "The Record",
+   "Medusa ransomware gang claims attacks on prominent Mississippi hospital, New Jersey county",
+   "17 mars 2026",
+   "Article de presse",
+   "https://therecord.media/medusa-ransomware-mississippi-cyber"
+  ],
+  "recaug": [
+   "The Record",
+   "More than 200 victims of Medusa ransomware identified over the last year, CISA says",
+   "18 août 2026",
+   "Article de presse",
+   "https://therecord.media/more-than-200-medusa-ransomware-victims-in-last-year-cisa"
+  ],
+  "moneris": [
+   "Moneris",
+   "Update on cyber security incident",
+   "25 novembre 2023",
+   "Avis de la victime",
+   "https://www.moneris.com/en/about-moneris/news/november-25,-c-,-update-on-cyber-security-incident"
+  ],
+  "monrec": [
+   "The Record",
+   "Canadian banking tech giant Moneris says it prevented ransomware attack",
+   "13 novembre 2023",
+   "Article de presse",
+   "https://therecord.media/moneris-canada-ransomware-attack-prevented"
+  ],
+  "mps": [
+   "The Record",
+   "Minneapolis school district says data breach affected more than 100,000 people",
+   "6 septembre 2023",
+   "Article de presse",
+   "https://therecord.media/minneapolis-schools-say-data-breach-affected-100000"
+  ],
+  "simon": [
+   "SecurityWeek",
+   "SimonMed Imaging Data Breach Impacts 1.2 Million",
+   "13 octobre 2025",
+   "Article de presse",
+   "https://www.securityweek.com/simonmed-imaging-data-breach-impacts-1-2-million/"
+  ],
+  "ummc": [
+   "University of Mississippi Medical Center, sur ClassAction.org",
+   "Notice of data breach (PDF)",
+   "2026",
+   "Avis de la victime",
+   "https://www.classaction.org/media/university-of-mississippi-medical-center-data-breach-web-notice-2026.pdf"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Medusa leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/medusa"
+  ],
+  "philrec": [
+   "The Record",
+   "Philippines state health org struggling to recover from ransomware attack",
+   "26 septembre 2023",
+   "Article de presse",
+   "https://therecord.media/philippines-state-health-insurer-struggles-with-ransomware"
+  ]
+ }
+}

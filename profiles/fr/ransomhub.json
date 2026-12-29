@@ -1,0 +1,398 @@
+{
+ "group": "Ransomhub",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de location de rançongiciel disparu",
+ "lede": "Un service criminel qui a loué un rançongiciel à d’autres pirates de février 2024 jusqu’à la mise hors ligne de ses systèmes vers le 1er avril 2025.[[cisa]][[gib25]] Des organismes américains avaient recensé au moins 210 victimes en août 2024.[[cisa]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Février 2024[[cisa]]"
+  ],
+  [
+   "Autres noms",
+   "Water Bakunawa, Gold Hubbard[[sophos]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue. Il recrutait sur un forum russophone[[eset]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Hameçonnage, systèmes exposés à Internet et non corrigés, mots de passe devinés[[cisa]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Services professionnels, 25 % des inscriptions[[rlive]]"
+  ],
+  [
+   "État actuel",
+   "Hors ligne depuis environ le 1er avril 2025[[gib25]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucune source trouvée indiquant qu’un État l’a dirigé, payé ou utilisé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   "Microsoft a vu le groupe criminel Evil Corp le déployer, mais aucune source que nous avons lue ne dit que c’était pour un État[[thnspider]]"
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Sophos dit que le groupe derrière lui est motivé par l’argent[[sophos]]"
+  ]
+ ],
+ "statep": [
+  "Evil Corp est un utilisateur du service, pas son exploitant.[[thnspider]] Le gouvernement britannique dit qu’Evil Corp a des liens avec l’État russe, et que son chef a tissé des relations avec le FSB et le renseignement militaire de la Russie.[[ukevil]] Cette déclaration ne mentionne pas RansomHub; nous ne considérons donc pas qu’un État a utilisé RansomHub.",
+  "RansomHub interdisait les attaques contre la Communauté des États indépendants (un groupe d’anciens pays soviétiques), Cuba, la Corée du Nord et la Chine.[[eset]] Cette règle ne montre pas de lien avec l’un de ces gouvernements."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Il cherchait des partenaires sur un forum russophone.[[eset]] Un fournisseur de sécurité dit qu’il a probablement des racines en Russie.[[socradar]] Aucune source policière ou gouvernementale que nous avons lue ne donne de lieu.",
+   1
+  ],
+  [
+   "Que voulait-il?",
+   "De l’argent",
+   "Sophos indique que ses buts sont l’extorsion et le gain financier.[[sophos]]",
+   3
+  ],
+  [
+   "Comment gagnait-il de l’argent?",
+   "Il louait un rançongiciel",
+   "Des partenaires, appelés affiliés, gardaient au départ 90 % de chaque rançon.[[eset]] Le groupe a fait passer sa propre part de 10 % à 15 % en janvier 2025.[[gib25]]",
+   3
+  ],
+  [
+   "Qui visait-il?",
+   "De nombreux secteurs, surtout aux États-Unis",
+   "Environ 41 % de ses inscriptions étaient aux États-Unis. Le Canada et le Brésil suivaient, avec 35 chacun.[[rlive]] Trend Micro n’a vu aucune préférence claire pour un secteur.[[trend]]",
+   3
+  ],
+  [
+   "Est-ce un nouveau groupe ou un ancien?",
+   "Du code plus ancien, probablement de nouveaux exploitants",
+   "Symantec dit que son rançongiciel est très probablement une version mise à jour d’un rançongiciel antérieur appelé Knight. L’entreprise croit peu probable que les créateurs de Knight l’exploitent.[[symantec]] Le code de Knight a été mis en vente en février 2024, le mois où RansomHub est apparu.[[bknight]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "Nous n’avons trouvé aucun signalement d’arrestation ou d’accusation liée à l’exploitation de RansomHub.",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Nos systèmes exposés à Internet sont-ils corrigés, y compris les pare-feu et les VPN?",
+   "Des organismes américains citent des failles connues dans des produits Citrix, Fortinet, F5 et Confluence parmi ses moyens d’accès.[[cisa]]"
+  ],
+  [
+   "Le personnel reconnaîtrait-il une fausse mise à jour de navigateur?",
+   "Certaines attaques de RansomHub ont commencé par SocGholish, un logiciel malveillant déguisé en mise à jour logicielle.[[guidepoint]][[trendsoc]]"
+  ],
+  [
+   "Serions-nous alertés si nos logiciels de sécurité cessaient de fonctionner?",
+   "Les exploitants ont créé et tenu à jour leur propre outil, EDRKillShifter, pour les désactiver.[[eset]]"
+  ],
+  [
+   "Une connexion à distance sans deuxième facteur serait-elle acceptée?",
+   "Des affiliés ont utilisé la pulvérisation de mots de passe, qui essaie des mots de passe courants sur de nombreux comptes. Des organismes américains conseillent une authentification multifacteur résistante à l’hameçonnage.[[cisa]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Accès initial",
+   "T1566",
+   "Phishing",
+   "Courriels d’hameçonnage.[[cisa]] Trend Micro a aussi vu des appels téléphoniques servant à faire réinitialiser des mots de passe.[[trend]]"
+  ],
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Failles connues dans des produits Citrix, Fortinet, F5, Confluence et autres.[[cisa]]"
+  ],
+  [
+   "Accès initial",
+   "T1110.003",
+   "Password Spraying",
+   "Visait des comptes exposés dans des fuites de données antérieures.[[cisa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1003",
+   "OS Credential Dumping",
+   "Mimikatz utilisé pour recueillir des mots de passe.[[cisa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1021.001",
+   "Remote Desktop Protocol",
+   "Utilisé pour passer d’un système à l’autre.[[cisa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1219",
+   "Remote Access Software",
+   "AnyDesk parmi les outils observés.[[cisa]]"
+  ],
+  [
+   "Dissimulation",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Un outil propre à RansomHub utilisé dans certains cas pour désactiver les logiciels de sécurité.[[cisa]]"
+  ],
+  [
+   "Vol de données",
+   "T1048, T1537",
+   "Exfiltration Over Alternative Protocol, Transfer Data to Cloud Account",
+   "WinSCP, Rclone et le stockage d’Amazon parmi les méthodes, selon l’affilié.[[cisa]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Ne verrouille que des parties des gros fichiers.[[cisa]] Versions pour Windows et VMware ESXi.[[sophos]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Supprime les clichés instantanés de Windows, les points de restauration intégrés.[[cisa]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK cités dans l’avis conjoint américain AA24-242A. T1048 y figure sous forme de deux sous-techniques. Les affiliés ne travaillaient pas tous de la même façon; aucune attaque ne comportera donc toutes ces lignes.",
+ "events": [
+  [
+   "Février 2024",
+   "Cherche des partenaires sur le forum RAMP le 2 février. ESET date sa première victime inscrite du 10 février.[[eset]] Sophos dit le 17 février.[[sophos]]"
+  ],
+  [
+   "Avril 2024",
+   "Divulgue des données qu’il dit volées à Change Healthcare, après l’arrivée d’un affilié d’ALPHV qui disait encore détenir les données.[[rchange]]"
+  ],
+  [
+   "Juillet 2024",
+   "Microsoft dit que le groupe Scattered Spider a ajouté RansomHub à ses outils.[[thnspider]]"
+  ],
+  [
+   "Août 2024",
+   "Des organismes américains publient un avertissement conjoint et recensent au moins 210 victimes depuis février.[[cisa]]"
+  ],
+  [
+   "Novembre 2024",
+   "Dit à ses affiliés que les attaques contre des institutions gouvernementales sont strictement interdites.[[gib25]]"
+  ],
+  [
+   "Avril 2025",
+   "Ses systèmes sont mis hors ligne. Son rival DragonForce affirme que RansomHub « decided to move to our infrastructure » (a décidé de passer à notre infrastructure).[[thnrh]] Group-IB dit que certains affiliés sont peut-être passés à Qilin.[[gib25]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Park’N Fly, Canada",
+   "Juillet 2024",
+   "Confirmé. Renseignements personnels d’environ un million de clients consultés au moyen d’une connexion VPN à distance.[[parkctv]]",
+   "Le groupe a revendiqué l’attaque sur son site de fuite, disant que les pourparlers sur la rançon avaient échoué. L’entreprise n’avait pas confirmé le rôle du groupe.[[parkcomp]]"
+  ],
+  [
+   "Change Healthcare, États-Unis",
+   "Février 2024",
+   "L’attaque de février est confirmée et a été liée à ALPHV. RansomHub est arrivé plus tard, pour exiger de l’argent de nouveau.[[rchange]]",
+   "Le site de fuite du groupe a publié des fichiers en avril 2024 et exigé un autre paiement. BleepingComputer n’a pas pu vérifier leur origine.[[rchange]]"
+  ],
+  [
+   "Rite Aid, États-Unis",
+   "Juin 2024",
+   "Confirmé. Renseignements de 2,2 millions de clients volés.[[rite]]",
+   "Le groupe l’a inscrite sur son site de fuite et a affirmé détenir plus de 10 Go de données de clients. L’entreprise n’a pas nommé l’attaquant.[[rite]]"
+  ],
+  [
+   "Halliburton, États-Unis",
+   "Août 2024",
+   "Confirmé. Données volées, avec des pertes de 35 millions de dollars américains.[[bhal2]]",
+   "BleepingComputer a relié un fichier cité dans l’avertissement de Halliburton à ses fournisseurs au rançongiciel de RansomHub.[[bhal]] Le groupe a aussi revendiqué l’attaque.[[b210]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Pourquoi il a été mis hors ligne.</b> DragonForce a affirmé avoir intégré RansomHub. PRODAFT a évoqué le départ de membres.[[thnrh]] Aucune source que nous avons lue ne tranche la question.",
+  "<b>Quand exactement il a pris fin.</b> Sophos dit mars 2025.[[sophos]] Trend Micro dit que son site de fuite a cessé de fonctionner le 31 mars.[[trend]] Group-IB dit que l’opération est hors service depuis le 1er avril.[[gib25]] Rapid7 situe aussi la fin au début d’avril.[[rapid7]]",
+  "<b>Qui a pris la relève.</b> Trend Micro dit que DragonForce a repris RansomHub.[[trend]] Ransomware.live indique comme successeur un groupe appelé Devman, sans donner de raison.[[rlive]]",
+  "<b>Combien de victimes il a faites.</b> Trend Micro a compté 748 victimes sur le site de fuite.[[trend]] Ransomware.live en liste 842.[[rlive]] Les deux chiffres reposent sur les affirmations du groupe."
+ ],
+ "sources": {
+  "cisa": [
+   "CISA, FBI, MS-ISAC et département américain de la Santé",
+   "#StopRansomware: RansomHub Ransomware (AA24-242A)",
+   "29 août 2024",
+   "Gouvernement",
+   "https://cisa.gov/news-events/cybersecurity-advisories/aa24-242a"
+  ],
+  "ukevil": [
+   "Ministère britannique des Affaires étrangères, du Commonwealth et du Développement",
+   "UK sanctions members of notorious ‘Evil Corp’ cyber-crime gang, after Lammy calls out Putin’s mafia state",
+   "1er octobre 2024",
+   "Gouvernement",
+   "https://gov.uk/government/news/uk-sanctions-members-of-notorious-evil-corp-cyber-crime-gang-after-lammy-calls-out-putins-mafia-state"
+  ],
+  "eset": [
+   "ESET",
+   "Shifting the sands of RansomHub’s EDRKillShifter",
+   "26 mars 2025",
+   "Entreprise de recherche",
+   "https://www.eset.com/blog/en/research/shifting-sands-ransomhub-edrkillshifter/"
+  ],
+  "gib25": [
+   "Group-IB",
+   "Ransomware debris: an analysis of the RansomHub operation",
+   "30 avril 2025",
+   "Entreprise de recherche",
+   "https://www.group-ib.com/blog/ransomware-debris/"
+  ],
+  "symantec": [
+   "Symantec",
+   "RansomHub: New Ransomware has Origins in Older Knight",
+   "5 juin 2024",
+   "Entreprise de recherche",
+   "https://www.security.com/threat-intelligence/ransomhub-knight-ransomware"
+  ],
+  "sophos": [
+   "Sophos",
+   "Threat profile: GOLD HUBBARD",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://www.sophos.com/en-us/threat-profiles/gold-hubbard"
+  ],
+  "trend": [
+   "Trend Micro",
+   "Ransomware Spotlight: RansomHub",
+   "Mis à jour le 8 août 2025",
+   "Entreprise de recherche",
+   "https://www.trendaisecurity.com/zh-hk/resources-insights/research/ransomware-spotlight-ransomhub"
+  ],
+  "trendsoc": [
+   "Trend Micro",
+   "SocGholish’s Intrusion Techniques Facilitate Distribution of RansomHub Ransomware",
+   "14 mars 2025",
+   "Entreprise de recherche",
+   "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/socgholishs-intrusion-techniques-facilitate-distribution-of-rans"
+  ],
+  "guidepoint": [
+   "GuidePoint Security",
+   "RansomHub Affiliate leverages Python-based backdoor",
+   "15 janvier 2025",
+   "Entreprise de recherche",
+   "https://www.guidepointsecurity.com/blog/ransomhub-affiliate-leverage-python-based-backdoor/"
+  ],
+  "rapid7": [
+   "Rapid7",
+   "Q2 2025 Ransomware Trends Analysis: Boom and Bust",
+   "22 juillet 2025",
+   "Entreprise de recherche",
+   "https://www.rapid7.com/blog/post/q2-2025-ransomware-trends-analysis-boom-and-bust/"
+  ],
+  "socradar": [
+   "SOCRadar",
+   "Dark Web Profile: RansomHub",
+   "Mis à jour le 22 janvier 2025",
+   "Blogue d’un fournisseur de sécurité",
+   "https://socradar.io/blog/dark-web-profile-ransomhub/"
+  ],
+  "thnrh": [
+   "The Hacker News",
+   "RansomHub Went Dark April 1; Affiliates Fled to Qilin, DragonForce Claimed Control",
+   "30 avril 2025",
+   "Article de presse",
+   "https://thehackernews.com/2025/04/ransomhub-went-dark-april-1-affiliates.html"
+  ],
+  "thnspider": [
+   "The Hacker News, citant Microsoft",
+   "Scattered Spider Adopts RansomHub and Qilin Ransomware for Cyber Attacks",
+   "17 juillet 2024",
+   "Article de presse",
+   "https://thehackernews.com/2024/07/scattered-spider-adopts-ransomhub-and.html"
+  ],
+  "bknight": [
+   "BleepingComputer, citant Symantec",
+   "RansomHub extortion gang linked to now-defunct Knight ransomware",
+   "5 juin 2024",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/ransomhub-extortion-gang-linked-to-now-defunct-knight-ransomware/"
+  ],
+  "rchange": [
+   "BleepingComputer",
+   "Ransomware gang starts leaking alleged stolen Change Healthcare data",
+   "15 avril 2024",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/ransomware-gang-starts-leaking-alleged-stolen-change-healthcare-data/"
+  ],
+  "rite": [
+   "BleepingComputer",
+   "Rite Aid says June data breach impacts 2.2 million people",
+   "16 juillet 2024",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/rite-aid-says-june-data-breach-impacts-22-million-people/"
+  ],
+  "bhal": [
+   "BleepingComputer",
+   "Halliburton cyberattack linked to RansomHub ransomware gang",
+   "29 août 2024",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/halliburton-cyberattack-linked-to-ransomhub-ransomware-gang/"
+  ],
+  "bhal2": [
+   "BleepingComputer",
+   "Halliburton reports $35 million loss after ransomware attack",
+   "11 novembre 2024",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/halliburton-says-ransomware-attack-led-to-35-million-in-losses/"
+  ],
+  "b210": [
+   "BleepingComputer",
+   "FBI: RansomHub ransomware breached 210 victims since February",
+   "29 août 2024",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/fbi-ransomhub-ransomware-breached-210-victims-since-february/"
+  ],
+  "parkctv": [
+   "CTV News",
+   "Personal information of 1 million Park’N Fly customers accessed during data breach",
+   "Août 2024",
+   "Article de presse",
+   "https://edmonton.ctvnews.ca/personal-information-of-1-million-park-n-fly-customers-accessed-during-data-breach-1.7014566"
+  ],
+  "parkcomp": [
+   "Comparitech",
+   "Ransomware gang claims it breached Canada’s Park’N Fly airport shuttle service",
+   "5 septembre 2024",
+   "Article de presse",
+   "https://comparitech.com/news/ransomware-gang-claims-it-breached-canadas-parkn-fly-airport-shuttle-service-1-million-records-compromised"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Ransomhub leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/ransomhub"
+  ]
+ }
+}

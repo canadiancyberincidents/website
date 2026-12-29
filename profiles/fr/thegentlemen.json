@@ -1,0 +1,384 @@
+{
+ "group": "Thegentlemen",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de location de rançongiciel",
+ "lede": "Un service criminel qui loue un rançongiciel à d’autres pirates et leur laisse 90 % de chaque rançon.[[cpleak]] ReliaQuest, une entreprise de sécurité, a compté 300 attaques revendiquées par le groupe de mars à mai 2026, plus que tout autre groupe qu’elle suivait.[[infosec]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Milieu de 2025, selon Microsoft[[ms]]. The Hacker News dit mars 2025[[thn]]"
+  ],
+  [
+   "Autres noms",
+   "Storm-2697, Gold Sherwood, Phantom Mantis[[ms]][[sophos]][[thn]]"
+  ],
+  [
+   "Base probable",
+   "Non confirmée. Son principal exploitant parle russe[[sophos]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Pare-feu et VPN non corrigés, mots de passe devinés ou volés, accès achetés[[unit42]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Fabrication, 103 des 580 victimes revendiquées au 7 juillet 2026[[unit42]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé dans les sources que nous avons lues",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   "Le Centre pour la cybersécurité dit que certains États protègent des cybercriminels, mais ne nomme pas The Gentlemen[[outlook]]"
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Microsoft qualifie son exploitant de « financially motivated threat actor » (auteur de menace motivé par l’argent)[[ms]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien. Check Point a étudié les clavardages internes divulgués du groupe, et son rapport n’aborde aucun lien avec un État.[[cpleak]]",
+  "Le groupe interdit les attaques contre la Russie et la Communauté des États indépendants, un groupe d’anciens pays soviétiques.[[sophos]][[ssc]] Sophos dit que la plupart des groupes de location de rançongiciel ont la même règle.[[sophos]] À elle seule, cette règle ne montre pas la protection d’un État."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Non confirmé",
+   "Sophos décrit le principal exploitant comme russophone.[[sophos]] Des clavardages divulgués cités par Check Point contiennent du texte en russe.[[cpleak]] Krebs on Security a relié des comptes de forum de l’administrateur présumé à des adresses Internet en Russie, ce qui ne prouve pas d’où le groupe travaille.[[krebs]]",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Microsoft décrit l’exploitant comme motivé par l’argent.[[ms]] Dans une négociation divulguée, une demande de 250 000 $ US s’est réglée à environ 190 000 $ US.[[cpleak]]",
+   3
+  ],
+  [
+   "Comment gagne-t-il de l’argent?",
+   "Il loue un rançongiciel",
+   "Des partenaires, appelés affiliés, mènent les attaques et gardent 90 %. L’exploitant prend 10 %.[[cpleak]] Check Point dit que la part habituelle est de 80 %.[[cpapr]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "De nombreux secteurs, surtout les fabricants",
+   "Ses 580 victimes revendiquées au 7 juillet 2026 étaient réparties dans 77 pays, et 103 étaient des fabricants.[[unit42]] SecurityScorecard n’a trouvé aucun secteur exclu par ses règles.[[ssc]]",
+   3
+  ],
+  [
+   "D’où vient-il?",
+   "Un ancien partenaire de Qilin",
+   "Sophos dit que son principal exploitant était un affilié de Qilin avant de lancer ce groupe.[[sophos]] Group-IB dit que l’équipe s’appelait alors ArmCorp et a eu un différend avec Qilin au sujet d’un paiement en juillet 2025.[[groupib]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "Nous n’avons trouvé aucun signalement d’arrestation, d’accusation ou de sanction visant le groupe.",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Nos pare-feu Fortinet sont-ils corrigés, et leur page d’administration est-elle inaccessible depuis Internet?",
+   "Group-IB dit que le principal moyen d’accès du groupe est CVE-2024-55591, une faille qui permet aux attaquants de contourner la connexion sur les pare-feu Fortinet.[[groupib]] SecurityScorecard dit qu’elle ne fonctionne que si la console d’administration est accessible depuis Internet.[[ssc]]"
+  ],
+  [
+   "Chaque connexion VPN exige-t-elle un deuxième facteur?",
+   "SecurityScorecard cite, parmi les moyens d’accès du groupe, des VPN Fortinet ouverts avec des mots de passe volés et sans authentification multifacteur.[[ssc]]"
+  ],
+  [
+   "Un attaquant peut-il désactiver nos logiciels de sécurité?",
+   "Le rançongiciel désactive la protection en temps réel de Microsoft Defender. Microsoft recommande la protection contre les falsifications.[[ms]]"
+  ],
+  [
+   "Avons-nous des sauvegardes hors ligne que nous avons testées?",
+   "Le rançongiciel supprime les clichés instantanés de Windows et arrête les services de sauvegarde.[[ms]] Unit 42 conseille de conserver et de tester des sauvegardes hors ligne.[[unit42]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "CVE-2024-55591 dans les pare-feu Fortinet.[[groupib]] Dans un cas de 2025, un pare-feu FortiGate exposé était le point d’entrée probable.[[trend]]"
+  ],
+  [
+   "Accès initial",
+   "T1110.001",
+   "Brute Force: Password Guessing",
+   "Tentatives de deviner des mots de passe sur des VPN Fortinet.[[groupib]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1078.002",
+   "Valid Accounts: Domain Accounts",
+   "Comptes de domaine compromis utilisés dans le cas de 2025.[[trend]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Defender désactivé, et pilotes signés mais défectueux utilisés pour arrêter les logiciels de sécurité.[[groupib]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1219",
+   "Remote Access Software",
+   "AnyDesk installé dans le cas de 2025.[[trend]]"
+  ],
+  [
+   "Propagation",
+   "T1484.001",
+   "Group Policy Modification",
+   "Outils de stratégie de groupe de Windows utilisés dans le cas de 2025, probablement pour imposer des réglages à tout le domaine.[[trend]]"
+  ],
+  [
+   "Propagation",
+   "T1021.002",
+   "SMB/Windows Admin Shares",
+   "PsExec utilisé pour passer d’une machine à l’autre.[[trend]] Un réglage facultatif fait que le rançongiciel se copie sur les autres ordinateurs qu’il peut atteindre.[[ms]]"
+  ],
+  [
+   "Vol de données",
+   "T1048",
+   "Exfiltration Over Alternative Protocol",
+   "Rclone configuré pour utiliser SFTP.[[groupib]] WinSCP dans le cas de 2025.[[trend]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Clichés instantanés supprimés. Services de sauvegarde, de base de données et de virtualisation arrêtés.[[ms]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Des versions existent pour Windows, Linux et VMware ESXi.[[sophos]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK cités dans les rapports de Trend Micro et de Group-IB. Celui de Trend Micro porte sur une seule campagne de 2025. Les affiliés ne travaillent pas tous de la même façon; aucune attaque ne comportera donc toutes ces lignes.",
+ "events": [
+  [
+   "Juillet 2025",
+   "L’exploitant accuse publiquement Qilin d’avoir mal géré un paiement. Group-IB dit que la rupture était probablement déjà prévue.[[groupib]]"
+  ],
+  [
+   "Septembre 2025",
+   "Trend Micro décrit un groupe « previously undocumented » (jamais documenté auparavant) ayant des victimes dans au moins 17 pays.[[trend]] Le groupe commence à offrir son rançongiciel à des affiliés.[[ms]]"
+  ],
+  [
+   "Décembre 2025",
+   "Le complexe énergétique d’Oltenia, en Roumanie, est touché. L’entreprise dit que le système énergétique national n’est pas en danger.[[oltenia]]"
+  ],
+  [
+   "Mars à mai 2026",
+   "ReliaQuest compte 300 revendications, devant les 289 de Qilin.[[infosec]]"
+  ],
+  [
+   "Mai 2026",
+   "L’administrateur admet que la base de données interne du groupe a été divulguée.[[cpleak]] Microsoft signale que le rançongiciel peut se propager de lui-même d’un ordinateur à l’autre.[[ms]]"
+  ],
+  [
+   "Septembre 2026",
+   "Il dépasse de nouveau Qilin pour le mois, mais Qilin domine le trimestre par un faible écart.[[cpq3]]"
+  ],
+  [
+   "Octobre 2026",
+   "Le Saskatoon Tribal Council révèle un incident survenu en août.[[stc]] Le groupe l’avait inscrit sur son site quelques jours plus tôt.[[stcrl]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Saskatoon Tribal Council, Saskatchewan",
+   "Août 2026",
+   "Confirmé. Des dossiers de santé, des dossiers financiers et des dossiers de services à l’enfance et à la famille sont peut-être touchés. Le reportage ne dit pas qui en est l’auteur.[[stc]]",
+   "Le groupe l’a inscrit sur son site de fuite le 9 octobre 2026.[[stcrl]]"
+  ],
+  [
+   "Complexe énergétique d’Oltenia, Roumanie",
+   "Décembre 2025",
+   "Confirmé. Certains fichiers chiffrés, courriel et systèmes de gestion non disponibles.[[oltenia]]",
+   "L’entreprise a elle-même nommé le rançongiciel Gentlemen. Le groupe ne l’avait pas inscrite au 29 décembre 2025.[[oltenia]]"
+  ],
+  [
+   "Hospital Caribbean Medical Center, Porto Rico",
+   "Février 2026",
+   "Confirmé comme cyberattaque. L’hôpital n’a pas parlé de rançongiciel, et la date de l’attaque n’est pas claire. Jusqu’à 92 000 personnes touchées, selon un registre du département américain de la Santé.[[hipaa]]",
+   "Le groupe l’a inscrit sur son site de fuite le 17 février 2026.[[hipaa]]"
+  ],
+  [
+   "TKMS, Allemagne",
+   "Juin 2026",
+   "Confirmé dans un établissement nord-américain de sa filiale Atlas Elektronik.[[tkmsde]] TKMS dit qu’aucune information militaire sensible n’a été compromise.[[tkms]] La date est celle de l’inscription par le groupe.",
+   "Le groupe l’a inscrite le 28 juin 2026 et a affirmé détenir plus de 1 To de données, ce qui n’est pas vérifié.[[tkms]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Combien de revendications sont réelles.</b> Comparitech a compté 600 revendications de janvier à juillet 2026. Elle en a trouvé 68 confirmées par l’organisation concernée. Aucune des 18 revendications canadiennes qu’elle a comptées n’était confirmée.[[compari]]",
+  "<b>Le nombre total de victimes.</b> SecurityScorecard a compté 1 157 publications sur le site de fuite au 14 novembre 2026.[[ssc]] Ces publications sont les propres affirmations du groupe.",
+  "<b>S’il est le groupe le plus actif.</b> ReliaQuest l’a classé premier pour mars à mai 2026.[[infosec]] Check Point a classé Qilin premier pour juillet à septembre.[[cpq3]]",
+  "<b>Qui le dirige.</b> Krebs a publié le nom de l’administrateur présumé.[[krebs]] Nous ne le répétons pas ici, car ce reportage ne mentionne aucune accusation contre cette personne."
+ ],
+ "sources": {
+  "ms": [
+   "Microsoft Threat Intelligence",
+   "The Gentlemen ransomware: Dissecting a self-propagating Go encryptor",
+   "28 mai 2026",
+   "Entreprise de recherche",
+   "https://www.microsoft.com/en-us/security/blog/2026/05/28/the-gentlemen-ransomware-dissecting-a-self-propagating-go-encryptor/"
+  ],
+  "cpleak": [
+   "Check Point Research",
+   "Thus Spoke… The Gentlemen",
+   "13 mai 2026",
+   "Entreprise de recherche",
+   "https://research.checkpoint.com/2026/thus-spoke-the-gentlemen/"
+  ],
+  "cpapr": [
+   "Check Point",
+   "The Gentlemen: A New Ransomware Threat Climbing the Charts, Fast",
+   "20 avril 2026",
+   "Entreprise de recherche",
+   "https://blog.checkpoint.com/research/the-gentlemen-a-new-ransomware-threat-climbing-the-charts-fast/"
+  ],
+  "cpq3": [
+   "Check Point Research",
+   "The State of Ransomware Q3 2026",
+   "18 novembre 2026",
+   "Entreprise de recherche",
+   "https://research.checkpoint.com/2026/the-state-of-ransomware-q3-2026/"
+  ],
+  "sophos": [
+   "Sophos",
+   "GOLD SHERWOOD threat profile",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://www.sophos.com/en-us/threat-profiles/gold-sherwood"
+  ],
+  "unit42": [
+   "Palo Alto Networks Unit 42",
+   "No Manners Here: The Ruthless Rise of The Gentlemen Ransomware",
+   "10 juillet 2026",
+   "Entreprise de recherche",
+   "https://unit42.paloaltonetworks.com/the-gentlemen-ransomware/"
+  ],
+  "groupib": [
+   "Group-IB",
+   "Hasta la vista, Hastalamuerte: An Overview of The Gentlemen’s TTPs",
+   "19 mars 2026",
+   "Entreprise de recherche",
+   "https://www.group-ib.com/blog/hastalamuerte-gentlemen-raas-ttps"
+  ],
+  "trend": [
+   "Trend Micro",
+   "Unmasking The Gentlemen Ransomware: Tactics, Techniques, and Procedures Revealed",
+   "9 septembre 2025",
+   "Entreprise de recherche",
+   "https://www.trendaisecurity.com/en-gb/resources-insights/trendai-security-blog/unmasking-the-gentlemen-ransomware"
+  ],
+  "ssc": [
+   "SecurityScorecard",
+   "Inside the 2026 RaaS Rulebooks",
+   "4 décembre 2026",
+   "Entreprise de recherche",
+   "https://securityscorecard.com/resources/research/inside-the-2026-raas-rulebooks/"
+  ],
+  "compari": [
+   "Comparitech",
+   "The Gentlemen ransomware: stats on attacks, ransoms and data breaches",
+   "Mis à jour le 20 août 2026",
+   "Article de presse",
+   "https://www.comparitech.com/news/the-gentlemen-ransomware-stats-on-attacks-ransoms-data-breaches/"
+  ],
+  "infosec": [
+   "Infosecurity Magazine, citant ReliaQuest",
+   "The Gentlemen Overtakes Qilin as Most Prolific Ransomware Threat",
+   "Juillet 2026",
+   "Article de presse",
+   "https://www.infosecurity-magazine.com/news/the-gentlemen-most-prolific/"
+  ],
+  "thn": [
+   "The Hacker News, citant PRODAFT et Microsoft",
+   "The Gentlemen Ransomware Claims 478 Victims, Can Spread Like a Worm",
+   "11 juin 2026",
+   "Article de presse",
+   "https://thehackernews.com/2026/06/the-gentlemen-ransomware-claims-478.html"
+  ],
+  "krebs": [
+   "Krebs on Security",
+   "Who Runs the Ransomware Group ‘The Gentlemen?’",
+   "10 juin 2026",
+   "Article de presse",
+   "https://krebsonsecurity.com/2026/06/who-runs-the-ransomware-group-the-gentlemen/"
+  ],
+  "outlook": [
+   "Centre canadien pour la cybersécurité",
+   "Ransomware Threat Outlook 2025 to 2027",
+   "28 janvier 2026",
+   "Gouvernement",
+   "https://www.cyber.gc.ca/en/guidance/ransomware-threat-outlook-2025-2027"
+  ],
+  "stc": [
+   "MBC Radio",
+   "Saskatoon Tribal Council investigating cybersecurity incident",
+   "13 octobre 2026",
+   "Article de presse",
+   "https://www.mbcradio.com/2026/10/saskatoon-tribal-council-investigating-cybersecurity-incident"
+  ],
+  "stcrl": [
+   "Ransomware.live",
+   "Listing for Saskatoon Tribal Council",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/U2Fza2F0b29uIFRyaWJhbCBDb3VuY2lsQHRoZWdlbnRsZW1lbg=="
+  ],
+  "oltenia": [
+   "Security Affairs, citant l’entreprise",
+   "Romania’s Oltenia Energy Complex suffers major ransomware attack",
+   "29 décembre 2025",
+   "Article de presse",
+   "https://securityaffairs.com/186290/cyber-crime/romanias-oltenia-energy-complex-suffers-major-ransomware-attack.html"
+  ],
+  "hipaa": [
+   "The HIPAA Journal",
+   "Ransomware Attack on Hospital Caribbean Medical Center Affects 92,000 Individuals",
+   "22 avril 2026",
+   "Article de presse",
+   "https://www.hipaajournal.com/hospital-caribbean-medical-center-data-breach/"
+  ],
+  "tkms": [
+   "Dataminr",
+   "Cyber Intel Brief: The Gentlemen Ransomware Group Claims TKMS/Atlas Elektronik Breach",
+   "14 juillet 2026",
+   "Entreprise de recherche",
+   "https://www.dataminr.com/resources/intel-brief/gentlemen-ransomware-claims-tkms-atlas-elektronik-breach/"
+  ],
+  "tkmsde": [
+   "Trading-Treff",
+   "TKMS stock: cyberattack on Atlas Elektronik (en allemand)",
+   "5 juillet 2026",
+   "Article de presse",
+   "https://trading-treff.de/aktien/tkms-aktie-cyberangriff-auf-atlas-elektronik"
+  ]
+ }
+}

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28",
- "last_added": "2026-12-28T20:24:49-05:00",
+ "updated": "2026-12-29",
+ "last_added": "2026-12-29T06:21:40-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
@@ -4434,7 +4434,9 @@
    "date": "2025-12-03",
    "org": "Freedom Mobile",
    "title": "Freedom Mobile says subcontractor account used to access customer data",
+   "title_fr": "Freedom Mobile dit que le compte d’un sous-traitant a servi à consulter des données de clients",
    "summary": "Detected Oct 23; contact and personal details exposed.",
+   "summary_fr": "Détecté le 23 octobre; coordonnées et renseignements personnels exposés.",
    "sector": "Telecom",
    "province": "ON",
    "status": "confirmed",
@@ -4669,7 +4671,9 @@
    "date": "2025-10-23",
    "org": "Freedom Mobile",
    "title": "Freedom Mobile customer data accessed via subcontractor credentials",
+   "title_fr": "Des données de clients de Freedom Mobile consultées avec les identifiants d’un sous-traitant",
    "summary": "Personal customer info exposed; payment data and passwords not involved.",
+   "summary_fr": "Des renseignements personnels de clients exposés; les données de paiement et les mots de passe ne sont pas touchés.",
    "sector": "Telecom",
    "province": "ON",
    "status": "confirmed",
@@ -4677,14 +4681,30 @@
     {
      "name": "Freedom Mobile",
      "url": "https://www.freedommobile.ca/en-CA/privacy-notice"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/personal-information-compromised-in-freedom-mobile-data-breach/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "A limited number of customers",
+    "people_fr": "Un nombre limité de clients",
+    "data": [
+     "contact",
+     "dob",
+     "account"
+    ],
+    "attack": "login"
+   }
   },
   {
    "date": "2025-10-14",
    "org": "Kelowna International Airport",
    "title": "Kelowna airport displays and PA system hijacked via cloud vendor",
+   "title_fr": "Les écrans et les haut-parleurs de l’aéroport de Kelowna détournés par l’entremise d’un fournisseur infonuagique",
    "summary": "Systems isolated and restored same day; some flight delays.",
+   "summary_fr": "Systèmes isolés et rétablis le jour même; quelques vols retardés.",
    "sector": "Transportation",
    "province": "BC",
    "status": "confirmed",
@@ -4693,13 +4713,18 @@
      "name": "Kelowna International Airport",
      "url": "https://ylw.kelowna.ca/news-events/news/ylw-provides-update-cyber-security-incident"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "supplier"
+   }
   },
   {
    "date": "2025-10-14",
    "org": "Vancouver International Airport",
    "title": "Vancouver airport display systems hacked with political messages",
-   "summary": "Some flights delayed while systems were restored.",
+   "title_fr": "Les systèmes d’affichage de l’aéroport de Vancouver piratés pour diffuser des messages politiques",
+   "summary": "The cited report names the Kelowna, Victoria and Windsor airports, not Vancouver's.",
+   "summary_fr": "Le reportage cité nomme les aéroports de Kelowna, de Victoria et de Windsor, pas celui de Vancouver.",
    "sector": "Transportation",
    "province": "BC",
    "status": "confirmed",
@@ -4708,13 +4733,16 @@
      "name": "CTV News",
      "url": "https://www.ctvnews.ca/vancouver/article/flights-delayed-after-bc-airport-hacked-with-pro-hamas-messages/"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2025-10-14",
    "org": "Windsor International Airport",
    "title": "Windsor airport displays and PA compromised through cloud provider",
+   "title_fr": "Les écrans et les haut-parleurs de l’aéroport de Windsor compromis par l’entremise d’un fournisseur infonuagique",
    "summary": "Quickly contained; flights largely unaffected.",
+   "summary_fr": "Incident vite maîtrisé; vols peu touchés.",
    "sector": "Transportation",
    "province": "ON",
    "status": "confirmed",
@@ -4722,14 +4750,21 @@
     {
      "name": "Windsor International Airport",
      "url": "https://flyyqg.ca/news/"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/hackers-breach-four-north-american-airports-broadcast-anti-israel-messages/"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2025-10-02",
    "org": "Canadian Tire Corporation",
    "title": "Canadian Tire e-commerce database breach hits SportChek, Mark's, Party City customers",
+   "title_fr": "Une intrusion dans une base de données de commerce électronique de Canadian Tire touche des clients de SportChek, L’Équipeur et Party City",
    "summary": "Customer names, contact details and some account data exposed.",
+   "summary_fr": "Des noms, des coordonnées et certaines données de compte de clients ont été exposés.",
    "sector": "Retail",
    "province": "ON",
    "status": "confirmed",
@@ -4741,14 +4776,35 @@
     {
      "name": "Security Affairs",
      "url": "https://securityaffairs.com/188659/data-breach/canadian-tire-2025-data-breach-impacts-38-million-users.html"
+    },
+    {
+     "name": "Canadian Tire Corporation",
+     "url": "https://corp.canadiantire.ca/English/Cyber-Incident/default.aspx"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/canadian-tire-data-breach-impacts-38-million-accounts/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "More than 38 million accounts, according to media reports",
+    "people_fr": "Plus de 38 millions de comptes, selon les médias",
+    "data": [
+     "contact",
+     "dob",
+     "password",
+     "card"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2025-09-15",
    "org": "City of Yellowknife",
    "title": "Yellowknife goes cash-only at city facilities after cyber incident",
+   "title_fr": "Yellowknife n’accepte que l’argent comptant dans ses installations municipales après un cyberincident",
    "summary": "Card payments and library computers down; critical systems unaffected.",
+   "summary_fr": "Paiements par carte et ordinateurs de la bibliothèque hors service; systèmes essentiels non touchés.",
    "sector": "Municipal",
    "province": "NT",
    "status": "confirmed",
@@ -4764,8 +4820,13 @@
     {
      "name": "Cabin Radio",
      "url": "https://cabinradio.ca/259832/news/yellowknife/cybersecurity-incident-over-and-some-services-restored-says-city/"
+    },
+    {
+     "name": "City of Yellowknife",
+     "url": "https://www.yellowknife.ca/news/city-network-security-incident-resolved"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2025-09-15",
@@ -4796,7 +4857,9 @@
    "date": "2025-09-10",
    "org": "Oxford County",
    "title": "Oxford County, Ontario confirms personal data compromised",
+   "title_fr": "Le comté d’Oxford, en Ontario, confirme que des données personnelles ont été compromises",
    "summary": "Unusual activity led to exposure of data from several programs.",
+   "summary_fr": "Une activité inhabituelle a mené à l’exposition de données de plusieurs programmes.",
    "sector": "Municipal",
    "province": "ON",
    "status": "confirmed",
@@ -4804,14 +4867,27 @@
     {
      "name": "Oxford County",
      "url": "https://www.oxfordcounty.ca/news/posts/notice-of-compromised-personal-and-private-information-for-some-oxford-county-services/"
+    },
+    {
+     "name": "London Free Press via FIPA",
+     "url": "https://fipa.bc.ca/nm/up-to-4000-current-past-oxford-county-staff-may-be-affected-by-hackers/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Up to 4,000 current and former employees, according to media reports; no figure given for residents",
+    "people_fr": "Jusqu’à 4 000 employés actuels et anciens, selon les médias; aucun chiffre fourni pour les résidents",
+    "data": [
+     "unspecified"
+    ]
+   }
   },
   {
    "date": "2025-09-01",
    "org": "Agility PR Solutions",
    "title": "Agility PR affected by Salesloft Drift breach",
+   "title_fr": "Agility PR touchée par la fuite de données de Salesloft Drift",
    "summary": "Limited business contact and support-ticket details were exposed for a few clients.",
+   "summary_fr": "Des coordonnées professionnelles et des détails de demandes de soutien limités ont été exposés pour quelques clients.",
    "sector": "Professional services",
    "province": "ON",
    "status": "confirmed",
@@ -4820,13 +4896,25 @@
      "name": "Nudge Security Drift tracker",
      "url": "https://driftbreach.com/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "A small number of clients",
+    "people_fr": "Un petit nombre de clients",
+    "data": [
+     "contact"
+    ],
+    "other": "support ticket details",
+    "other_fr": "détails de demandes de soutien",
+    "attack": "supplier"
+   }
   },
   {
    "date": "2025-08-31",
    "org": "Bridgestone Joliette plant",
    "title": "Cyber incident halts Bridgestone tire plant in Joliette, Quebec",
+   "title_fr": "Un cyberincident paralyse l’usine de pneus de Bridgestone à Joliette, au Québec",
    "summary": "Production stopped, affecting over 1,000 workers.",
+   "summary_fr": "Production interrompue, ce qui touche plus de 1 000 travailleurs.",
    "sector": "Manufacturing",
    "province": "QC",
    "status": "confirmed",
@@ -4834,14 +4922,25 @@
     {
      "name": "Le Journal de Québec",
      "url": "https://www.journaldequebec.com/2025/09/02/lusine-bridgestone-a-joliette-a-larret-en-raison-dune-cyberattaque"
+    },
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/bridgestone-confirms-limited-cyber"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ]
+   }
   },
   {
    "date": "2025-08-30",
    "org": "Wealthsimple",
    "title": "Wealthsimple breach via third-party software exposes some client data",
+   "title_fr": "Une fuite chez Wealthsimple par l’entremise d’un logiciel tiers expose des données de certains clients",
    "summary": "Supply-chain compromise; funds and accounts not affected.",
+   "summary_fr": "Compromission de la chaîne d’approvisionnement; les fonds et les comptes ne sont pas touchés.",
    "sector": "Finance",
    "province": "ON",
    "status": "confirmed",
@@ -4854,7 +4953,21 @@
      "name": "Security Affairs",
      "url": "https://securityaffairs.com/181999/data-breach/canadian-investment-platform-wealthsimple-disclosed-a-data-breach.html"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Less than 1% of clients",
+    "people_fr": "Moins de 1 % des clients",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "id",
+     "account"
+    ],
+    "other": "IP addresses",
+    "other_fr": "adresses IP",
+    "attack": "supplier"
+   }
   },
   {
    "date": "2025-08-17",
@@ -11823,6 +11936,32 @@
   }
  ],
  "claims": [
+  {
+   "date": "2026-12-28",
+   "org": "Viewit",
+   "group": "Play",
+   "sector": "Unknown",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/Vmlld2l0QHBsYXk"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "org": "stoneridgeinsurance.ca",
+   "group": "Braincipher",
+   "sector": "Financial Services",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/c3RvbmVyaWRnZWluc3VyYW5jZS5jYUBCcmFpbkNpcGhlcg"
+    }
+   ]
+  },
   {
    "date": "2026-12-27",
    "org": "City of Waterloo",
