@@ -5563,6 +5563,32 @@
   },
   {
    "date": "2025-04-25",
+   "id": "totalmed-solutions-sante-2025-03",
+   "org": "TotalMed Solutions Santé",
+   "title": "Email accounts of Montreal clinic TotalMed accessed, exposing city employee data",
+   "title_fr": "Des comptes de courriel de la clinique montréalaise TotalMed consultés, exposant des données d’employés de la Ville",
+   "summary": "Intruders got into two email inboxes in late March 2025; the clinic examines city employees who are off work.",
+   "summary_fr": "Des intrus ont accédé à deux boîtes de courriel à la fin de mars 2025; la clinique examine des employés de la Ville en arrêt de travail.",
+   "sector": "Health",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "La Presse",
+     "url": "https://www.lapresse.ca/actualites/grand-montreal/2025-04-25/cyberattaque/les-infos-de-centaines-d-employes-municipaux-compromises.php"
+    }
+   ],
+   "facts": {
+    "people": "Hundreds of City of Montreal employees, according to media reports",
+    "people_fr": "Des centaines d’employés de la Ville de Montréal, selon les médias",
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2025-04-25",
    "org": "Nova Scotia Power / Emera",
    "title": "Nova Scotia Power hit by ransomware; customer data stolen and later leaked",
    "title_fr": "Nova Scotia Power frappée par un rançongiciel; des données de clients volées, puis publiées",
@@ -5963,33 +5989,8 @@
    "same_as": "2025-04-25 Nova Scotia Power / Emera"
   },
   {
-   "date": "2025-03-15",
-   "org": "TotalMed Solutions Santé",
-   "title": "Email accounts of Montreal clinic TotalMed accessed, exposing city employee data",
-   "title_fr": "Des comptes de courriel de la clinique montréalaise TotalMed consultés, exposant des données d’employés de la Ville",
-   "summary": "Intruders got into two email inboxes in late March 2025; the clinic examines city employees who are off work.",
-   "summary_fr": "Des intrus ont accédé à deux boîtes de courriel à la fin de mars 2025; la clinique examine des employés de la Ville en arrêt de travail.",
-   "sector": "Health",
-   "province": "QC",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "La Presse",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2025-04-25/cyberattaque/les-infos-de-centaines-d-employes-municipaux-compromises.php"
-    }
-   ],
-   "approx": 1,
-   "facts": {
-    "people": "Hundreds of City of Montreal employees, according to media reports",
-    "people_fr": "Des centaines d’employés de la Ville de Montréal, selon les médias",
-    "data": [
-     "unspecified"
-    ],
-    "attack": "unauthorized"
-   }
-  },
-  {
-   "date": "2025-03-15",
+   "date": "2025-03-03",
+   "id": "qualinet-2025-03",
    "org": "Qualinet",
    "title": "Quebec City cleaning company Qualinet hit by cyberattack",
    "title_fr": "L’entreprise de nettoyage Qualinet, de Québec, victime d’une cyberattaque",
@@ -6008,7 +6009,6 @@
      "url": "https://www.noovo.info/nouvelle/le-groupe-qualinet-a-ete-victime-dune-cyberattaque.html"
     }
    ],
-   "approx": 1,
    "facts": {
     "attack": "unauthorized"
    }
@@ -6114,8 +6114,8 @@
   {
    "date": "2025-02-22",
    "org": "Ganong",
-   "title": "Ransomware hits candy maker Ganong in St. Stephen, N.B.",
-   "title_fr": "Un rançongiciel touche le confiseur Ganong à St. Stephen, au Nouveau-Brunswick",
+   "title": "Cyber incident hits candy maker Ganong in St. Stephen, N.B.",
+   "title_fr": "Un cyberincident touche le confiseur Ganong à St. Stephen, au Nouveau-Brunswick",
    "summary": "Ganong called it an IT security incident and declined to say whether it was ransomware; operations returned to normal.",
    "summary_fr": "Ganong a parlé d’un incident de sécurité informatique et a refusé de dire s’il s’agissait d’un rançongiciel; ses activités sont revenues à la normale.",
    "sector": "Manufacturing",
@@ -6273,42 +6273,6 @@
     }
    ],
    "facts": {}
-  },
-  {
-   "date": "2025-01-28",
-   "org": "PowerSchool (Newfoundland and Labrador schools)",
-   "title": "N.L. issues update on PowerSchool breach affecting provincial schools",
-   "title_fr": "Terre-Neuve-et-Labrador fait le point sur la fuite de PowerSchool touchant les écoles de la province",
-   "summary": "Data on current and former students and on teachers was accessed through school software supplier PowerSchool.",
-   "summary_fr": "Des données sur des élèves actuels et anciens et sur des enseignants ont été consultées par l’entremise du fournisseur de logiciels PowerSchool.",
-   "sector": "Education",
-   "province": "NL",
-   "status": "affects",
-   "sources": [
-    {
-     "name": "Government of Newfoundland and Labrador",
-     "url": "https://www.gov.nl.ca/releases/2025/education/0128n03/"
-    },
-    {
-     "name": "Government of Newfoundland and Labrador",
-     "url": "https://www.gov.nl.ca/education/powerschool-cybersecurity-incident/"
-    }
-   ],
-   "facts": {
-    "people": "About 271,000 students and 14,400 teachers",
-    "people_fr": "Environ 271 000 élèves et 14 400 enseignants",
-    "data": [
-     "contact",
-     "dob",
-     "sin",
-     "health",
-     "id",
-     "school"
-    ],
-    "other": "custodial and discipline alerts",
-    "other_fr": "alertes sur la garde et la discipline",
-    "attack": "supplier"
-   }
   },
   {
    "date": "2025-01-20",
@@ -6684,6 +6648,78 @@
    "facts": {}
   },
   {
+   "date": "2025-01-08",
+   "id": "powerschool-newfoundland-and-labrador-schools-2025-01-28",
+   "org": "PowerSchool (Newfoundland and Labrador schools)",
+   "title": "N.L. issues update on PowerSchool breach affecting provincial schools",
+   "title_fr": "Terre-Neuve-et-Labrador fait le point sur la fuite de PowerSchool touchant les écoles de la province",
+   "summary": "Data on current and former students and on teachers was accessed through school software supplier PowerSchool.",
+   "summary_fr": "Des données sur des élèves actuels et anciens et sur des enseignants ont été consultées par l’entremise du fournisseur de logiciels PowerSchool.",
+   "sector": "Education",
+   "province": "NL",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "Government of Newfoundland and Labrador",
+     "url": "https://www.gov.nl.ca/releases/2025/education/0128n03/"
+    },
+    {
+     "name": "Government of Newfoundland and Labrador",
+     "url": "https://www.gov.nl.ca/education/powerschool-cybersecurity-incident/"
+    }
+   ],
+   "facts": {
+    "people": "About 271,000 students and 14,400 teachers",
+    "people_fr": "Environ 271 000 élèves et 14 400 enseignants",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "health",
+     "id",
+     "school"
+    ],
+    "other": "custodial and discipline alerts",
+    "other_fr": "alertes sur la garde et la discipline",
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2025-01-06",
+   "id": "international-civil-aviation-organization-icao-2024-12",
+   "org": "International Civil Aviation Organization (ICAO)",
+   "title": "Unauthorized access reported at Montreal-based UN aviation agency ICAO",
+   "title_fr": "Un accès non autorisé signalé à l’OACI, l’agence d’aviation de l’ONU basée à Montréal",
+   "summary": "Job application records from 2016 to 2024 in a recruitment database were exposed; ICAO disclosed it in January 2025.",
+   "summary_fr": "Des dossiers de candidature de 2016 à 2024 provenant d’une base de données de recrutement ont été exposés; l’OACI l’a révélé en janvier 2025.",
+   "sector": "Government",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "ICAO",
+     "url": "https://www.icao.int/Newsroom/Pages/ICAO-statement-on-reported-security-incident.aspx"
+    },
+    {
+     "name": "ICAO (updated statement)",
+     "url": "https://www.icao.int/news/update-2-icao-statement-reported-security-incident"
+    },
+    {
+     "name": "Reuters via The Star",
+     "url": "https://thestar.com.my/news/world/2025/01/08/un-aviation-agency-probe-involves-alleged-release-of-recruitment-data"
+    }
+   ],
+   "facts": {
+    "people": "11,929 people",
+    "people_fr": "11 929 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "work"
+    ]
+   }
+  },
+  {
    "date": "2025-01-05",
    "org": "Upper Canada District School Board",
    "title": "Cyber incident hits Upper Canada District School Board",
@@ -6811,37 +6847,6 @@
     "other": "names",
     "other_fr": "noms",
     "attack": "supplier"
-   }
-  },
-  {
-   "date": "2024-12-15",
-   "org": "International Civil Aviation Organization (ICAO)",
-   "title": "Unauthorized access reported at Montreal-based UN aviation agency ICAO",
-   "title_fr": "Un accès non autorisé signalé à l’OACI, l’agence d’aviation de l’ONU basée à Montréal",
-   "summary": "Job application records from 2016 to 2024 in a recruitment database were exposed; ICAO disclosed it in January 2025.",
-   "summary_fr": "Des dossiers de candidature de 2016 à 2024 provenant d’une base de données de recrutement ont été exposés; l’OACI l’a révélé en janvier 2025.",
-   "sector": "Government",
-   "province": "QC",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "ICAO",
-     "url": "https://www.icao.int/Newsroom/Pages/ICAO-statement-on-reported-security-incident.aspx"
-    },
-    {
-     "name": "ICAO (updated statement)",
-     "url": "https://www.icao.int/news/update-2-icao-statement-reported-security-incident"
-    }
-   ],
-   "approx": 1,
-   "facts": {
-    "people": "11,929 people",
-    "people_fr": "11 929 personnes",
-    "data": [
-     "contact",
-     "dob",
-     "work"
-    ]
    }
   },
   {
@@ -7267,6 +7272,75 @@
    }
   },
   {
+   "date": "2024-07-01",
+   "id": "mercku-2024-06",
+   "org": "Mercku",
+   "title": "Router maker Mercku's support portal hacked to send phishing replies",
+   "title_fr": "Le portail d’assistance du fabricant de routeurs Mercku piraté pour envoyer des réponses d’hameçonnage",
+   "summary": "The portal answered new support tickets with phishing emails posing as a MetaMask notice.",
+   "summary_fr": "Le portail répondait aux nouvelles demandes d’assistance par des courriels d’hameçonnage imitant un avis de MetaMask.",
+   "sector": "Technology",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/router-makers-support-portal-hacked-replies-with-metamask-phishing/"
+    }
+   ],
+   "facts": {}
+  },
+  {
+   "date": "2024-06-27",
+   "id": "federated-co-op-limited-2024-06",
+   "org": "Federated Co-op Limited",
+   "title": "Cyber incident at Federated Co-op leaves some store shelves bare",
+   "title_fr": "Un cyberincident chez Federated Co-op laisse des tablettes vides dans certains magasins",
+   "summary": "Some systems were shut down, disrupting supply; the company later investigated claims that data had been copied.",
+   "summary_fr": "Certains systèmes ont été arrêtés, ce qui a perturbé l’approvisionnement; l’entreprise a plus tard enquêté sur des affirmations selon lesquelles des données avaient été copiées.",
+   "sector": "Retail",
+   "province": "SK",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Cabin Radio",
+     "url": "https://cabinradio.ca/190735/news/yellowknife/cyber-attack-leads-to-some-bare-shelves-at-yk-co-op/"
+    },
+    {
+     "name": "CTV News Regina",
+     "url": "https://regina.ctvnews.ca/co-op-aware-of-claims-it-data-copied-in-cybersecurity-incident-1.6958445"
+    },
+    {
+     "name": "Convenience Store News Canada",
+     "url": "https://ccentral.ca/federated-co-op-investigating-potential-data-leak-after-cyberattack-june"
+    }
+   ],
+   "facts": {}
+  },
+  {
+   "date": "2024-06-25",
+   "id": "agropur-2024-06",
+   "org": "Agropur",
+   "title": "Dairy co-op Agropur data breach exposes customer information",
+   "title_fr": "Une fuite de données chez la coopérative laitière Agropur expose des renseignements de clients",
+   "summary": "Agropur said part of its shared online directory was affected, but not its transactional systems.",
+   "summary_fr": "Agropur a dit qu’une partie de son répertoire en ligne partagé avait été touchée, mais pas ses systèmes transactionnels.",
+   "sector": "Agriculture",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/dairy-giant-agropur-says-data-breach-exposed-customer-info/"
+    },
+    {
+     "name": "Canadian Grocer",
+     "url": "https://canadiangrocer.com/dairy-co-operative-agropur-hit-limited-cyberincident"
+    }
+   ],
+   "facts": {}
+  },
+  {
    "date": "2024-06-25",
    "org": "Cowichan Valley School District",
    "title": "Cowichan Valley School District investigating cyber incident",
@@ -7294,71 +7368,6 @@
   },
   {
    "date": "2024-06-15",
-   "org": "Mercku",
-   "title": "Router maker Mercku's support portal hacked to send phishing replies",
-   "title_fr": "Le portail d’assistance du fabricant de routeurs Mercku piraté pour envoyer des réponses d’hameçonnage",
-   "summary": "The portal answered new support tickets with phishing emails posing as a MetaMask notice.",
-   "summary_fr": "Le portail répondait aux nouvelles demandes d’assistance par des courriels d’hameçonnage imitant un avis de MetaMask.",
-   "sector": "Technology",
-   "province": "ON",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/router-makers-support-portal-hacked-replies-with-metamask-phishing/"
-    }
-   ],
-   "approx": 1,
-   "facts": {}
-  },
-  {
-   "date": "2024-06-15",
-   "org": "Agropur",
-   "title": "Dairy co-op Agropur data breach exposes customer information",
-   "title_fr": "Une fuite de données chez la coopérative laitière Agropur expose des renseignements de clients",
-   "summary": "Agropur said part of its shared online directory was affected, but not its transactional systems.",
-   "summary_fr": "Agropur a dit qu’une partie de son répertoire en ligne partagé avait été touchée, mais pas ses systèmes transactionnels.",
-   "sector": "Agriculture",
-   "province": "QC",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/dairy-giant-agropur-says-data-breach-exposed-customer-info/"
-    },
-    {
-     "name": "Canadian Grocer",
-     "url": "https://canadiangrocer.com/dairy-co-operative-agropur-hit-limited-cyberincident"
-    }
-   ],
-   "approx": 1,
-   "facts": {}
-  },
-  {
-   "date": "2024-06-15",
-   "org": "Federated Co-op Limited",
-   "title": "Cyber incident at Federated Co-op leaves some store shelves bare",
-   "title_fr": "Un cyberincident chez Federated Co-op laisse des tablettes vides dans certains magasins",
-   "summary": "Some systems were shut down, disrupting supply; the company later investigated claims that data had been copied.",
-   "summary_fr": "Certains systèmes ont été arrêtés, ce qui a perturbé l’approvisionnement; l’entreprise a plus tard enquêté sur des affirmations selon lesquelles des données avaient été copiées.",
-   "sector": "Retail",
-   "province": "SK",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "Cabin Radio",
-     "url": "https://cabinradio.ca/190735/news/yellowknife/cyber-attack-leads-to-some-bare-shelves-at-yk-co-op/"
-    },
-    {
-     "name": "CTV News Regina",
-     "url": "https://regina.ctvnews.ca/co-op-aware-of-claims-it-data-copied-in-cybersecurity-incident-1.6958445"
-    }
-   ],
-   "approx": 1,
-   "facts": {}
-  },
-  {
-   "date": "2024-06-15",
    "org": "Toronto District School Board (TDSB)",
    "title": "Suspected cyberattack on Toronto District School Board IT systems",
    "title_fr": "Cyberattaque présumée contre les systèmes informatiques du Toronto District School Board",
@@ -7375,29 +7384,6 @@
    ],
    "approx": 1,
    "same_as": "2024-06-12 Toronto District School Board"
-  },
-  {
-   "date": "2024-06-15",
-   "org": "Hands TheFamilyHelpNetwork.ca",
-   "title": "North Bay family support agency hit by cyberattack",
-   "title_fr": "Un organisme d’aide aux familles de North Bay victime d’une cyberattaque",
-   "summary": "The agency isolated its systems and reported little effect on client services while it investigated.",
-   "summary_fr": "L’organisme a isolé ses systèmes et signalé peu d’effets sur les services à la clientèle pendant l’enquête.",
-   "sector": "Social services",
-   "province": "ON",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "Hands TheFamilyHelpNetwork.ca",
-     "url": "https://thefamilyhelpnetwork.ca/update-on-recent-technology-issues/"
-    },
-    {
-     "name": "CTV News",
-     "url": "https://northernontario.ctvnews.ca/video/c2938026-no-client-info-affected-by-north-bay-cyber-attack"
-    }
-   ],
-   "approx": 1,
-   "facts": {}
   },
   {
    "date": "2024-06-12",
@@ -7435,6 +7421,29 @@
     ],
     "attack": "ransomware"
    }
+  },
+  {
+   "date": "2024-06-06",
+   "id": "hands-thefamilyhelpnetwork-ca-2024-06",
+   "org": "Hands TheFamilyHelpNetwork.ca",
+   "title": "North Bay family support agency hit by cyberattack",
+   "title_fr": "Un organisme d’aide aux familles de North Bay victime d’une cyberattaque",
+   "summary": "The agency isolated its systems and reported little effect on client services while it investigated.",
+   "summary_fr": "L’organisme a isolé ses systèmes et signalé peu d’effets sur les services à la clientèle pendant l’enquête.",
+   "sector": "Social services",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Hands TheFamilyHelpNetwork.ca",
+     "url": "https://thefamilyhelpnetwork.ca/update-on-recent-technology-issues/"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://northernontario.ctvnews.ca/video/c2938026-no-client-info-affected-by-north-bay-cyber-attack"
+    }
+   ],
+   "facts": {}
   },
   {
    "date": "2024-06-01",
@@ -7523,7 +7532,8 @@
    }
   },
   {
-   "date": "2024-05-15",
+   "date": "2024-05-30",
+   "id": "newfoundland-broadcasting-company-ntv-2024-05",
    "org": "Newfoundland Broadcasting Company (NTV)",
    "title": "Newfoundland Broadcasting Co. hit by cyberattack",
    "title_fr": "Newfoundland Broadcasting Co. victime d’une cyberattaque",
@@ -7546,7 +7556,6 @@
      "url": "https://ntv.ca/news/newfoundland-broadcasting-co-victim-of-cyberattack/"
     }
    ],
-   "approx": 1,
    "facts": {
     "attack": "unauthorized"
    }
@@ -26080,7 +26089,7 @@
      "url": "https://www.ransomware.live/group/rhysida"
     }
    ],
-   "related": "2025-03-15 Qualinet"
+   "related": "2025-03-03 Qualinet"
   },
   {
    "date": "2025-01-10",
@@ -28983,7 +28992,7 @@
      "url": "https://www.ransomware.live/group/akira"
     }
    ],
-   "related": "2024-06-15 Federated Co-op Limited"
+   "related": "2024-06-27 Federated Co-op Limited"
   },
   {
    "date": "2024-07-05",
@@ -29490,7 +29499,7 @@
      "url": "https://www.ransomware.live/group/incransom"
     }
    ],
-   "related": "2024-06-15 Hands TheFamilyHelpNetwork.ca"
+   "related": "2024-06-06 Hands TheFamilyHelpNetwork.ca"
   },
   {
    "date": "2024-05-22",
