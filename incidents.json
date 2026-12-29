@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-28",
- "last_added": "2026-12-28T19:14:06-05:00",
+ "last_added": "2026-12-28T19:21:09-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
@@ -3159,6 +3159,24 @@
    }
   },
   {
+   "date": "2026-07-14",
+   "org": "WestJet",
+   "title": "WestJet commits to outside security review after 2025 breach",
+   "title_fr": "WestJet s’engage à faire évaluer sa sécurité à l’externe après la fuite de 2025",
+   "summary": "The Privacy Commissioner says an intruder tricked their way past multi-factor authentication into an employee's administrator account; the investigation stays open until WestJet meets its commitments.",
+   "summary_fr": "Selon le commissaire à la protection de la vie privée, un intrus a contourné par la ruse l’authentification multifacteur pour accéder au compte d’administrateur d’un employé; l’enquête reste ouverte jusqu’à ce que WestJet respecte ses engagements.",
+   "sector": "Transportation",
+   "province": "AB",
+   "status": "notice",
+   "sources": [
+    {
+     "name": "Office of the Privacy Commissioner of Canada",
+     "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_260714/"
+    }
+   ],
+   "same_as": "2025-06-13 WestJet"
+  },
+  {
    "date": "2026-07-09",
    "org": "Loyalist College",
    "title": "Loyalist College says attacker copied data and encrypted systems",
@@ -3455,6 +3473,24 @@
     ],
     "attack": "unauthorized"
    }
+  },
+  {
+   "date": "2026-05-07",
+   "org": "Canada Revenue Agency",
+   "title": "Privacy Commissioner finds gaps in CRA's handling of more than 42,000 breaches",
+   "title_fr": "Le commissaire à la protection de la vie privée relève des lacunes dans la gestion par l’ARC de plus de 42 000 atteintes",
+   "summary": "A special report to Parliament covers breaches since 2020 and says mandatory multi-factor authentication came late; the agency fully accepted eight of nine recommendations and one in part.",
+   "summary_fr": "Un rapport spécial au Parlement porte sur les atteintes survenues depuis 2020 et indique que l’authentification multifacteur obligatoire a tardé; l’agence a accepté entièrement huit des neuf recommandations, et une en partie.",
+   "sector": "Government",
+   "province": "",
+   "status": "notice",
+   "sources": [
+    {
+     "name": "Office of the Privacy Commissioner of Canada",
+     "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_260507/"
+    }
+   ],
+   "same_as": "2024-10-29 Canada Revenue Agency"
   },
   {
    "date": "2026-05-07",
@@ -4216,6 +4252,29 @@
    "same_as": "2025-08-11 Canadian Investment Regulatory Organization (CIRO)"
   },
   {
+   "date": "2026-01-13",
+   "org": "Staples Canada",
+   "title": "Staples Canada resold returned laptops without fully erasing personal information",
+   "title_fr": "Bureau en gros a revendu des ordinateurs portables retournés sans effacer complètement les renseignements personnels",
+   "summary": "An improper disclosure, not a hack: the Privacy Commissioner found some of the same problems as in a 2011 audit, and the retailer says it will follow the recommendations.",
+   "summary_fr": "Une divulgation inappropriée, et non un piratage : le commissaire à la protection de la vie privée a relevé certains des mêmes problèmes que lors d’une vérification de 2011, et le détaillant dit qu’il suivra les recommandations.",
+   "sector": "Retail",
+   "province": "ON",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Office of the Privacy Commissioner of Canada",
+     "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_260113/"
+    }
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "exposed"
+   }
+  },
+  {
    "date": "2026-01-12",
    "org": "Freedom Mobile",
    "title": "Freedom Mobile customer platform accessed with subcontractor credentials",
@@ -4971,8 +5030,10 @@
   {
    "date": "2025-06-13",
    "org": "WestJet",
-   "title": "WestJet cyberattack exposes data of about 1.2 million passengers",
-   "summary": "Attack linked in reports to Scattered Spider.",
+   "title": "WestJet cyberattack exposes data of more than five million people",
+   "title_fr": "Une cyberattaque contre WestJet expose les données de plus de cinq millions de personnes",
+   "summary": "Attack linked in reports to Scattered Spider. An early figure was about 1.2 million passengers; the Privacy Commissioner later put the total at more than five million current and former customers and employees.",
+   "summary_fr": "Attaque liée à Scattered Spider selon des reportages. Un premier chiffre faisait état d’environ 1,2 million de passagers; le commissaire à la protection de la vie privée a ensuite établi le total à plus de cinq millions de clients et d’employés, actuels et anciens.",
    "sector": "Transportation",
    "province": "AB",
    "status": "confirmed",
@@ -4993,7 +5054,19 @@
      "name": "CityNews Calgary",
      "url": "https://calgary.citynews.ca/2025/06/14/westjet-says-it-is-dealing-with-cybersecurity-incident/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "More than five million current and former customers and employees",
+    "people_fr": "Plus de cinq millions de clients et d’employés, actuels et anciens",
+    "data": [
+     "contact",
+     "dob",
+     "id"
+    ],
+    "other": "gender and recent travel bookings",
+    "other_fr": "genre et réservations de voyage récentes",
+    "attack": "login"
+   }
   },
   {
    "date": "2025-05-27",
@@ -5923,7 +5996,9 @@
    "date": "2024-10-29",
    "org": "Canada Revenue Agency",
    "title": "Privacy commissioner probes CRA over tens of thousands of account breaches",
+   "title_fr": "Le commissaire à la protection de la vie privée enquête sur l’ARC au sujet de dizaines de milliers de comptes compromis",
    "summary": "CBC's Fifth Estate reported hijacked taxpayer accounts and fraudulent payouts.",
+   "summary_fr": "L’émission The Fifth Estate de CBC a fait état de comptes de contribuables détournés et de versements frauduleux.",
    "sector": "Government",
    "province": "",
    "status": "confirmed",
@@ -5936,7 +6011,15 @@
      "name": "CBC News",
      "url": "https://amp.cbc.ca/news/canada/canada-revenue-agency-taxpayer-accounts-hacked-1.7363440"
     }
-   ]
+   ],
+   "facts": {
+    "people": "More than 42,000 individual breaches since 2020",
+    "people_fr": "Plus de 42 000 atteintes individuelles depuis 2020",
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2024-10-17",
