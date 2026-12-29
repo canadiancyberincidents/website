@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>Canadian cyber incidents: Yukon</title><link>https://canadiancyberincidents.com/province/yukon/</link><atom:link href="https://canadiancyberincidents.com/feeds/yukon.xml" rel="self" type="application/rss+xml"/>
-<description>Incidents in Yukon. Leak-site claims are not confirmed breaches.</description><language>en-ca</language><lastBuildDate>Tue, 29 Dec 2026 00:21:09 GMT</lastBuildDate>
+<description>Incidents in Yukon. Leak-site claims are not confirmed breaches.</description><language>en-ca</language><lastBuildDate>Tue, 29 Dec 2026 00:35:19 GMT</lastBuildDate>
 <item><title>Cyberattack knocks Yukon.ca offline</title><link>https://canadiancyberincidents.com/incident/government-of-yukon-2023-09-14/</link><guid isPermaLink="false">2023-09-14|Government of Yukon|Cyberattack knocks Yukon.ca offline</guid><pubDate>Thu, 14 Sep 2023 12:00:00 GMT</pubDate><category>Government</category><description>Public-facing government sites down for most of a day. Organization: Government of Yukon. Sources: Global News.</description></item>
 <item><title>DDoS knocks Yukon and Nunavut government websites offline</title><link>https://canadiancyberincidents.com/incident/government-of-yukon-2023-09-14/</link><guid isPermaLink="false">2023-09-14|Governments of Yukon and Nunavut|DDoS knocks Yukon and Nunavut government websites offline</guid><pubDate>Thu, 14 Sep 2023 12:00:00 GMT</pubDate><category>Government</category><description>Organization: Governments of Yukon and Nunavut. Sources: CBC News.</description></item>
 </channel></rss>

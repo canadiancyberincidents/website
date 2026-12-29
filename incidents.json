@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-28",
- "last_added": "2026-12-28T19:21:09-05:00",
+ "last_added": "2026-12-28T19:35:19-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
@@ -2230,6 +2230,24 @@
    }
   },
   {
+   "date": "2026-10-27",
+   "org": "Crime Stoppers (via Navigate360)",
+   "title": "Privacy Commissioner investigates the firm behind the Crime Stoppers tip platform",
+   "title_fr": "Le commissaire à la protection de la vie privée enquête sur l’entreprise derrière la plateforme de signalement d’Échec au crime",
+   "summary": "The investigation covers Navigate360's security safeguards at the time of the breach; federal private-sector privacy law generally does not apply to not-for-profits such as Crime Stoppers.",
+   "summary_fr": "L’enquête porte sur les mesures de sécurité de Navigate360 au moment de la fuite; la loi fédérale sur la protection des renseignements personnels dans le secteur privé ne s’applique généralement pas aux organismes sans but lucratif comme Échec au crime.",
+   "sector": "Justice",
+   "province": "",
+   "status": "notice",
+   "sources": [
+    {
+     "name": "Office of the Privacy Commissioner of Canada",
+     "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261027/"
+    }
+   ],
+   "same_as": "2026-10-18 Crime Stoppers (via Navigate360)"
+  },
+  {
    "date": "2026-10-25",
    "org": "York University",
    "title": "York University form submissions dating to 2007 stolen",
@@ -2431,6 +2449,24 @@
     ],
     "attack": "supplier"
    }
+  },
+  {
+   "date": "2026-10-14",
+   "org": "WestJet",
+   "title": "Privacy Commissioner closes WestJet investigation",
+   "title_fr": "Le commissaire à la protection de la vie privée clôt son enquête sur WestJet",
+   "summary": "The office says the airline has met all the commitments it made in July, including an outside review of its new security measures.",
+   "summary_fr": "Le Commissariat dit que le transporteur a respecté tous les engagements pris en juillet, dont une évaluation externe de ses nouvelles mesures de sécurité.",
+   "sector": "Transportation",
+   "province": "AB",
+   "status": "notice",
+   "sources": [
+    {
+     "name": "Office of the Privacy Commissioner of Canada",
+     "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261014/"
+    }
+   ],
+   "same_as": "2025-06-13 WestJet"
   },
   {
    "date": "2026-10-13",
@@ -3163,8 +3199,8 @@
    "org": "WestJet",
    "title": "WestJet commits to outside security review after 2025 breach",
    "title_fr": "WestJet s’engage à faire évaluer sa sécurité à l’externe après la fuite de 2025",
-   "summary": "The Privacy Commissioner says an intruder tricked their way past multi-factor authentication into an employee's administrator account; the investigation stays open until WestJet meets its commitments.",
-   "summary_fr": "Selon le commissaire à la protection de la vie privée, un intrus a contourné par la ruse l’authentification multifacteur pour accéder au compte d’administrateur d’un employé; l’enquête reste ouverte jusqu’à ce que WestJet respecte ses engagements.",
+   "summary": "The Privacy Commissioner says an intruder tricked their way past multi-factor authentication into an employee's administrator account; the investigation was to stay open until WestJet met its commitments.",
+   "summary_fr": "Selon le commissaire à la protection de la vie privée, un intrus a contourné par la ruse l’authentification multifacteur pour accéder au compte d’administrateur d’un employé; l’enquête devait rester ouverte jusqu’à ce que WestJet respecte ses engagements.",
    "sector": "Transportation",
    "province": "AB",
    "status": "notice",
@@ -3744,6 +3780,24 @@
     ],
     "attack": "unauthorized"
    }
+  },
+  {
+   "date": "2026-03-25",
+   "org": "Nova Scotia Power",
+   "title": "Nova Scotia Power commits to stronger security after 2025 breach",
+   "title_fr": "Nova Scotia Power s’engage à renforcer sa sécurité après la fuite de 2025",
+   "summary": "In an agreement with the federal Privacy Commissioner, the utility made specific security commitments; the investigation was to stay open until they were met.",
+   "summary_fr": "Dans une entente avec le commissaire fédéral à la protection de la vie privée, le service public a pris des engagements précis en matière de sécurité; l’enquête devait rester ouverte jusqu’à ce qu’ils soient respectés.",
+   "sector": "Utilities",
+   "province": "NS",
+   "status": "notice",
+   "sources": [
+    {
+     "name": "Office of the Privacy Commissioner of Canada",
+     "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_260325/"
+    }
+   ],
+   "same_as": "2025-04-25 Nova Scotia Power / Emera"
   },
   {
    "date": "2026-03-25",
@@ -4905,6 +4959,24 @@
    "same_as": "2025-08-17 Government of Canada (CRA, ESDC, CBSA) / 2Keys MFA provider"
   },
   {
+   "date": "2025-07-22",
+   "org": "PowerSchool",
+   "title": "Privacy Commissioner ends PowerSchool investigation after security commitments",
+   "title_fr": "Le commissaire à la protection de la vie privée met fin à son enquête sur PowerSchool après des engagements en matière de sécurité",
+   "summary": "The company agreed to strengthen its security measures and the federal office said it would monitor them; Ontario and Alberta investigations continued.",
+   "summary_fr": "L’entreprise a accepté de renforcer ses mesures de sécurité et le Commissariat fédéral a dit qu’il en assurerait le suivi; les enquêtes de l’Ontario et de l’Alberta se poursuivaient.",
+   "sector": "Education",
+   "province": "",
+   "status": "notice",
+   "sources": [
+    {
+     "name": "Office of the Privacy Commissioner of Canada",
+     "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2025/nr-c-20250722/"
+    }
+   ],
+   "same_as": "2024-12-28 PowerSchool"
+  },
+  {
    "date": "2025-07-21",
    "org": "Town of Devon",
    "title": "Alberta's Town of Devon responds to cyber incident affecting servers",
@@ -5005,6 +5077,24 @@
    ]
   },
   {
+   "date": "2025-06-17",
+   "org": "23andMe",
+   "title": "Privacy watchdogs find 23andMe failed to protect customers' genetic data",
+   "title_fr": "Des autorités de protection de la vie privée concluent que 23andMe n’a pas protégé les données génétiques de ses clients",
+   "summary": "The Canadian and U.K. regulators found weak safeguards, poor detection and inadequate notices to regulators and customers; the U.K. fined the company £2.31 million.",
+   "summary_fr": "Les autorités canadienne et britannique ont relevé des mesures de sécurité insuffisantes, une détection déficiente et des avis inadéquats aux autorités et aux clients; le Royaume-Uni a imposé à l’entreprise une amende de 2,31 millions de livres sterling.",
+   "sector": "Health",
+   "province": "",
+   "status": "notice",
+   "sources": [
+    {
+     "name": "Office of the Privacy Commissioner of Canada",
+     "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2025/nr-c_250617/"
+    }
+   ],
+   "same_as": "2023-10-06 23andMe"
+  },
+  {
    "date": "2025-06-13",
    "org": "WestJet",
    "title": "WestJet cyberattack exposes data of more than five million people",
@@ -5044,6 +5134,24 @@
     "other_fr": "genre et réservations de voyage récentes",
     "attack": "login"
    }
+  },
+  {
+   "date": "2025-05-28",
+   "org": "Nova Scotia Power",
+   "title": "Privacy Commissioner opens investigation into Nova Scotia Power breach",
+   "title_fr": "Le commissaire à la protection de la vie privée ouvre une enquête sur la fuite chez Nova Scotia Power",
+   "summary": "The federal office acted after receiving complaints about the breach.",
+   "summary_fr": "Le Commissariat fédéral a agi après avoir reçu des plaintes au sujet de la fuite.",
+   "sector": "Utilities",
+   "province": "NS",
+   "status": "notice",
+   "sources": [
+    {
+     "name": "Office of the Privacy Commissioner of Canada",
+     "url": "https://www.priv.gc.ca/en/opc-news/speeches-and-statements/2025/s-d_20250528/"
+    }
+   ],
+   "same_as": "2025-04-25 Nova Scotia Power / Emera"
   },
   {
    "date": "2025-05-27",
@@ -5099,7 +5207,9 @@
    "date": "2025-04-25",
    "org": "Nova Scotia Power / Emera",
    "title": "Nova Scotia Power hit by ransomware; customer data stolen and later leaked",
+   "title_fr": "Nova Scotia Power frappée par un rançongiciel; des données de clients volées, puis publiées",
    "summary": "Intrusion around March 19, found April 25; SINs and bank details possibly taken.",
+   "summary_fr": "Intrusion vers le 19 mars, découverte le 25 avril; des NAS et des coordonnées bancaires ont peut-être été pris.",
    "sector": "Utilities",
    "province": "NS",
    "status": "confirmed",
@@ -5120,7 +5230,20 @@
      "name": "Office of the Privacy Commissioner of Canada",
      "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2026/2026-ns-power-ca/"
     }
-   ]
+   ],
+   "facts": {
+    "people": "More than 900,000 current and former customers",
+    "people_fr": "Plus de 900 000 clients actuels et anciens",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "id",
+     "bank",
+     "account"
+    ],
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2025-04-21",
@@ -5141,6 +5264,7 @@
    "date": "2025-04-15",
    "org": "Emera",
    "title": "Emera, Nova Scotia Power parent, responds to cybersecurity incident",
+   "title_fr": "Emera, société mère de Nova Scotia Power, réagit à un incident de cybersécurité",
    "summary": "",
    "sector": "Energy",
    "province": "NS",
@@ -5158,6 +5282,7 @@
    "date": "2025-04-15",
    "org": "Nova Scotia Power",
    "title": "Nova Scotia Power cyber incident hits certain IT systems",
+   "title_fr": "Un cyberincident touche certains systèmes informatiques de Nova Scotia Power",
    "summary": "",
    "sector": "Energy",
    "province": "NS",
@@ -5344,7 +5469,9 @@
    "date": "2025-03-19",
    "org": "Nova Scotia Power",
    "title": "Ransomware and data theft at Nova Scotia Power began via compromised website",
+   "title_fr": "Le rançongiciel et le vol de données chez Nova Scotia Power ont commencé par un site Web compromis",
    "summary": "Billing and internal systems disrupted; power delivery unaffected.",
+   "summary_fr": "Systèmes de facturation et systèmes internes perturbés; la distribution d’électricité n’a pas été touchée.",
    "sector": "Energy",
    "province": "NS",
    "status": "confirmed",
@@ -5485,6 +5612,24 @@
      "url": "https://www.hinton.ca/CivicAlerts.aspx?AID=3202"
     }
    ]
+  },
+  {
+   "date": "2025-02-11",
+   "org": "PowerSchool",
+   "title": "Privacy Commissioner opens investigation into PowerSchool breach",
+   "title_fr": "Le commissaire à la protection de la vie privée ouvre une enquête sur la fuite chez PowerSchool",
+   "summary": "It follows a breach report from the company and a complaint.",
+   "summary_fr": "Elle fait suite à une déclaration de fuite de l’entreprise et à une plainte.",
+   "sector": "Education",
+   "province": "",
+   "status": "notice",
+   "sources": [
+    {
+     "name": "Office of the Privacy Commissioner of Canada",
+     "url": "https://www.priv.gc.ca/en/opc-news/speeches-and-statements/2025/s-d_20250211/"
+    }
+   ],
+   "same_as": "2024-12-28 PowerSchool"
   },
   {
    "date": "2025-02-07",
@@ -7368,6 +7513,43 @@
     }
    ],
    "approx": 1
+  },
+  {
+   "date": "2023-10-06",
+   "org": "23andMe",
+   "title": "23andMe breach exposes ancestry and health details of nearly 320,000 Canadians",
+   "title_fr": "La fuite chez 23andMe expose des données d’ascendance et de santé de près de 320 000 Canadiens",
+   "summary": "An intruder used passwords stolen from other sites to enter customer accounts between April and September 2023, then reached the data of their genetic relatives; almost 7 million people were affected worldwide.",
+   "summary_fr": "Un intrus a utilisé des mots de passe volés sur d’autres sites pour entrer dans des comptes de clients d’avril à septembre 2023, puis a atteint les données de leurs parents génétiques; près de 7 millions de personnes ont été touchées dans le monde.",
+   "sector": "Health",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "Office of the Privacy Commissioner of Canada",
+     "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2025/nr-c_250617/"
+    },
+    {
+     "name": "Office of the Privacy Commissioner of Canada",
+     "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2025/bg_23andme_250617/"
+    },
+    {
+     "name": "Engadget",
+     "url": "https://www.engadget.com/23andme-user-data-breached-in-credential-stuffing-attack-231757254.html"
+    }
+   ],
+   "facts": {
+    "people": "Nearly 320,000 people in Canada",
+    "people_fr": "Près de 320 000 personnes au Canada",
+    "data": [
+     "contact",
+     "dob",
+     "health"
+    ],
+    "other": "ancestry, race and ethnicity, sex at birth, gender and information about relatives",
+    "other_fr": "ascendance, race et origine ethnique, sexe à la naissance, genre et renseignements sur des membres de la famille",
+    "attack": "login"
+   }
   },
   {
    "date": "2023-09-28",
