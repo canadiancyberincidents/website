@@ -4107,8 +4107,8 @@
    "org": "Canada Goose",
    "title": "ShinyHunters leaks ~582,000 Canada Goose customer records",
    "title_fr": "ShinyHunters publie environ 582 000 dossiers de clients de Canada Goose",
-   "summary": "The company found no sign of a breach of its own systems; ShinyHunters says the data came from a third-party payment processor.",
-   "summary_fr": "L’entreprise n’a trouvé aucun signe d’intrusion dans ses propres systèmes; ShinyHunters dit que les données proviennent d’un processeur de paiement externe.",
+   "summary": "The company said the data relates to past transactions and came from a breach at a third party in August 2025, not from its own systems.",
+   "summary_fr": "L’entreprise a dit que les données concernent d’anciennes transactions et proviennent d’une fuite survenue chez un tiers en août 2025, et non de ses propres systèmes.",
    "sector": "Retail",
    "province": "ON",
    "status": "confirmed",
@@ -4134,6 +4134,8 @@
      "account",
      "card"
     ],
+    "other": "IP addresses and device information",
+    "other_fr": "adresses IP et renseignements sur les appareils",
     "attack": "supplier"
    }
   },
@@ -5333,9 +5335,7 @@
      "url": "https://monitor.canadagoose.com/"
     }
    ],
-   "facts": {
-    "unread": true
-   }
+   "same_as": "2026-02-15 Canada Goose"
   },
   {
    "date": "2025-06-27",
