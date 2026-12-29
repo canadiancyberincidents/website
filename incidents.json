@@ -124,8 +124,8 @@
    "org": "PointClickCare",
    "title": "PointClickCare pulls senior-care records platform offline after suspicious activity",
    "title_fr": "PointClickCare met hors ligne sa plateforme de dossiers de soins aux aînés après une activité suspecte",
-   "summary": "Toronto-based firm's outage hit care homes in Canada and the U.S.; no confirmation that data was accessed.",
-   "summary_fr": "La panne de l’entreprise torontoise a touché des établissements de soins au Canada et aux États-Unis; rien ne confirme que des données ont été consultées.",
+   "summary": "Toronto-based firm's outage hit care homes in Canada and the U.S. The company later said it had detected suspicious activity in its QuickMAR service on Dec. 20 and notified police; no confirmation that data was accessed.",
+   "summary_fr": "La panne de l’entreprise torontoise a touché des établissements de soins au Canada et aux États-Unis. L’entreprise a dit par la suite avoir détecté une activité suspecte dans son service QuickMAR le 20 décembre et avoir avisé la police; rien ne confirme que des données ont été consultées.",
    "sector": "Technology",
    "province": "ON",
    "status": "confirmed",
@@ -133,6 +133,10 @@
     {
      "name": "DysruptionHub",
      "url": "https://dysruptionhub.com/pointclickcare-senior-care-records-outage/"
+    },
+    {
+     "name": "McKnight's Long-Term Care News",
+     "url": "https://www.mcknights.com/news/pointclickcare-restores-most-services-after-two-day-outage/"
     }
    ],
    "facts": {}
