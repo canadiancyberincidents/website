@@ -1386,7 +1386,7 @@
 2022-09-11,canadiansolar.com,Lockbit3,Unknown,Other sectors,,,,https://www.ransomware.live/id/Y2FuYWRpYW5zb2xhci5jb21AbG9ja2JpdDM
 2022-09-08,The Checker Transportation Group,Alphv,Transportation,Transportation,,,,https://www.ransomware.live/id/VGhlIENoZWNrZXIgVHJhbnNwb3J0YXRpb24gR3JvdXBAYWxwaHY
 2022-08-29,Laferté,Alphv,Retail & E-Commerce,Retail,,,,https://www.ransomware.live/group/alphv
-2022-08-23,Bombardier Recreational Products,Ransomexx,Manufacturing,Manufacturing and construction,,,,https://www.ransomware.live/id/Qm9tYmFyZGllciBSZWNyZWF0aW9uYWwgUHJvZHVjdHNAcmFuc29tZXh4
+2022-08-23,Bombardier Recreational Products,Ransomexx,Manufacturing,Manufacturing and construction,,,https://canadiancyberincidents.com/incident/brp-bombardier-recreational-products-2022-08-08/,https://www.ransomware.live/id/Qm9tYmFyZGllciBSZWNyZWF0aW9uYWwgUHJvZHVjdHNAcmFuc29tZXh4
 2022-08-18,traveldoc.ca,Lockbit3,Professional Services,Professional and legal services,,,,https://www.ransomware.live/id/dHJhdmVsZG9jLmNhQGxvY2tiaXQz
 2022-08-06,newwestmetals.com,Lockbit3,Manufacturing,Manufacturing and construction,,,,https://www.ransomware.live/id/bmV3d2VzdG1ldGFscy5jb21AbG9ja2JpdDM
 2022-08-06,Trade-Mark Industrial Inc.,Blackbasta,Manufacturing,Manufacturing and construction,,,,https://www.ransomware.live/id/VHJhZGUtTWFyayBJbmR1c3RyaWFsIEluYy5AYmxhY2tiYXN0YQ
@@ -1503,7 +1503,7 @@
 2020-12-20,Commport Communications,Lorenz,Technology,"Technology, telecom and media",,,,https://www.ransomware.live/id/Q29tbXBvcnQgQ29tbXVuaWNhdGlvbnNAbG9yZW56
 2020-12-12,Nygard International,Netwalker,Retail & E-Commerce,Retail,,,,https://www.ransomware.live/id/TnlnYXJkIEludGVybmF0aW9uYWxAbmV0d2Fsa2Vy
 2020-12-01,TransLink (Metro Vancouver transit system),Egregor,Transportation,Transportation,,,https://canadiancyberincidents.com/incident/translink-2020-12-01/,https://www.ransomware.live/id/VHJhbnNMaW5rIChNZXRybyBWYW5jb3V2ZXIgdHJhbnNpdCBzeXN0ZW0pQGVncmVnb3I
-2020-11-01,Colliers International Group,Nefilim,Professional Services,Professional and legal services,,,,https://www.insurancebusinessmag.com/ca/news/cyber/colliers-international-group-gets-slammed-by-cyberattack-244294.aspx
+2020-11-01,Colliers International Group,Nefilim,Professional Services,Professional and legal services,,,https://canadiancyberincidents.com/incident/colliers-international-group-2020-11-05/,https://www.insurancebusinessmag.com/ca/news/cyber/colliers-international-group-gets-slammed-by-cyberattack-244294.aspx
 2020-10-19,Société de transport de Montréal (STM) (public transport agency),Ransomexx,Transportation,Transportation,,,https://canadiancyberincidents.com/incident/societe-de-transport-de-montreal-stm-2020-10-19/,https://www.ransomware.live/id/U29jacOpdMOpIGRlIHRyYW5zcG9ydCBkZSBNb250csOpYWwgKFNUTSkgKHB1YmxpYyB0cmFuc3BvcnQgYWdlbmN5KUByYW5zb21leHg
 2020-08-19,4 Canadian courier divisions of TFI International's Canpar Express,Doppelpaymer,Transportation,Transportation,,,https://canadiancyberincidents.com/incident/tfi-international-canpar-loomis-express-ics-courier-2020-08-19/,https://www.ransomware.live/id/NCBDYW5hZGlhbiBjb3VyaWVyIGRpdmlzaW9ucyBvZiBURkkgSW50ZXJuYXRpb25hbCdzIENhbnBhciBFeHByZXNzQGRvcHBlbHBheW1lcg
 2020-08-01,Brookfield Residential,Darkside,Manufacturing,Manufacturing and construction,,,https://canadiancyberincidents.com/incident/brookfield-residential-2020-08-16/,https://www.ransomware.live/group/darkside
