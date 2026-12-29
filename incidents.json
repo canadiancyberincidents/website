@@ -1209,7 +1209,8 @@
    "org": "LCBO",
    "title": "LCBO takes online ordering offline during security checks",
    "title_fr": "La LCBO suspend les commandes en ligne pendant des vérifications de sécurité",
-   "summary": "",
+   "summary": "Its websites and app were down from December 9 to 12. LCBO said files with a small amount of customer information were accessed, but no credit card or financial information; affected customers are to be contacted.",
+   "summary_fr": "Ses sites Web et son application ont été hors service du 9 au 12 décembre. La LCBO a dit que des fichiers contenant une petite quantité de renseignements sur des clients avaient été consultés, mais aucune donnée de carte de crédit ni donnée financière; les clients touchés doivent être avisés.",
    "sector": "Retail",
    "province": "ON",
    "status": "confirmed",
@@ -1217,10 +1218,25 @@
     {
      "name": "LCBO",
      "url": "https://lcbo.com/content/dbwl/en/basepage/home/updates/update-on-unavailability-of-lcbo-websites.html"
+    },
+    {
+     "name": "LCBO (Dec. 12, 2026)",
+     "url": "https://www.doingbusinesswithlcbo.com/content/dbwl/en/basepage/home/updates/lcbo-online-ordering-resumes.html"
+    },
+    {
+     "name": "Just Drinks (Yahoo News)",
+     "url": "https://www.yahoo.com/news/world/articles/lcbo-resumes-online-ordering-security-121842125.html"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/toronto/article/lcbos-retail-wholesale-online-ordering-unavailable-following-security-related-incident/"
     }
    ],
    "facts": {
-    "unread": true
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
    }
   },
   {
@@ -1370,23 +1386,23 @@
    "org": "GBTel",
    "title": "GBTel reports breach of some customer records",
    "title_fr": "GBTel signale une fuite touchant certains dossiers de clients",
-   "summary": "ICCSO tracker lists it as a confirmed data breach; further details were not available.",
-   "summary_fr": "Le site de suivi ICCSO la recense comme une fuite de données confirmée; aucun autre détail n’était disponible.",
+   "summary": "The Owen Sound provider said a compromised access key was used to reach Wi-Fi payment records: emails, postal codes, and card type, last four digits and expiry date. Full card numbers were not included.",
+   "summary_fr": "Le fournisseur d’Owen Sound a dit qu’une clé d’accès compromise avait servi à consulter des dossiers de paiement Wi-Fi : courriels, codes postaux, ainsi que le type, les quatre derniers chiffres et la date d’expiration des cartes. Les numéros de carte complets n’y figuraient pas.",
    "sector": "Telecom",
    "province": "ON",
    "status": "confirmed",
    "sources": [
     {
-     "name": "ICCSO",
-     "url": "https://iccso.org.uk/incident-tracker/country/canada"
-    },
-    {
-     "name": "Data Breaches Digest",
-     "url": "https://www.dbdigest.com/2026/11/data-breaches-digest-week-49-2026.html"
+     "name": "Owen Sound Sun Times",
+     "url": "https://www.owensoundsuntimes.com/news/gbtel-confirms-data-breach-involving-some-customer-records/"
     }
    ],
    "facts": {
-    "unread": true
+    "data": [
+     "contact",
+     "card"
+    ],
+    "attack": "login"
    }
   },
   {
