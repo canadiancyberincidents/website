@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-28",
- "last_added": "2026-12-28T19:08:24-05:00",
+ "last_added": "2026-12-28T19:14:06-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
@@ -2542,6 +2542,24 @@
   },
   {
    "date": "2026-09-21",
+   "org": "IDScan.net",
+   "title": "Privacy Commissioner opens investigation into IDScan.net breach",
+   "title_fr": "Le commissaire à la protection de la vie privée ouvre une enquête sur la fuite chez IDScan.net",
+   "summary": "It will look at the security safeguards in place at the time and whether people affected were properly notified.",
+   "summary_fr": "Elle portera sur les mesures de sécurité en place au moment de la fuite et déterminera si les personnes touchées ont été avisées adéquatement.",
+   "sector": "Technology",
+   "province": "",
+   "status": "notice",
+   "sources": [
+    {
+     "name": "Office of the Privacy Commissioner of Canada",
+     "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_260921/"
+    }
+   ],
+   "same_as": "2026-09-10 IDScan.net"
+  },
+  {
+   "date": "2026-09-21",
    "org": "Burnaby School District 41",
    "title": "Burnaby schools' phones and networks down; student data copied",
    "title_fr": "Téléphones et réseaux des écoles de Burnaby en panne; des données d’élèves copiées",
@@ -3793,8 +3811,8 @@
    "org": "Loblaw",
    "title": "Loblaw confirms breach of customer account data",
    "title_fr": "Loblaw confirme une fuite de données de comptes de clients",
-   "summary": "Initially contact info; later put at about two million Canadians. OPC investigated.",
-   "summary_fr": "D’abord des coordonnées; le nombre a ensuite été établi à environ deux millions de Canadiens. Le Commissariat à la protection de la vie privée a enquêté.",
+   "summary": "Initially contact info; later put at about two million Canadians. The Privacy Commissioner's investigation was still open as of October 26, 2026.",
+   "summary_fr": "D’abord des coordonnées; le nombre a ensuite été établi à environ deux millions de Canadiens. L’enquête du commissaire à la protection de la vie privée était toujours ouverte en date du 26 octobre 2026.",
    "sector": "Retail",
    "province": "ON",
    "status": "confirmed",
