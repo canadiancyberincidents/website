@@ -4107,8 +4107,8 @@
    "org": "Canada Goose",
    "title": "ShinyHunters leaks ~582,000 Canada Goose customer records",
    "title_fr": "ShinyHunters publie environ 582 000 dossiers de clients de Canada Goose",
-   "summary": "Company says data likely came from a third-party payment processor, not its systems.",
-   "summary_fr": "L’entreprise dit que les données proviennent probablement d’un processeur de paiement externe, et non de ses systèmes.",
+   "summary": "The company found no sign of a breach of its own systems; ShinyHunters says the data came from a third-party payment processor.",
+   "summary_fr": "L’entreprise n’a trouvé aucun signe d’intrusion dans ses propres systèmes; ShinyHunters dit que les données proviennent d’un processeur de paiement externe.",
    "sector": "Retail",
    "province": "ON",
    "status": "confirmed",
@@ -4116,11 +4116,24 @@
     {
      "name": "CanadaBreaches",
      "url": "https://canadabreaches.ca/breach/canada-goose-2026"
+    },
+    {
+     "name": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/CanadaGoose"
+    },
+    {
+     "name": "TechRadar",
+     "url": "https://www.techradar.com/pro/security/canada-goose-confirms-data-leak-around-600-000-customers-thought-to-be-affected"
     }
    ],
    "facts": {
     "people": "About 582,000 customer records",
     "people_fr": "Environ 582 000 dossiers de clients",
+    "data": [
+     "contact",
+     "account",
+     "card"
+    ],
     "attack": "supplier"
    }
   },
@@ -4993,7 +5006,9 @@
    "date": "2025-08-17",
    "org": "Government of Canada (CRA, ESDC, CBSA) / 2Keys MFA provider",
    "title": "MFA vendor breach exposes contact info of federal online-account users",
+   "title_fr": "Une fuite chez un fournisseur d’authentification multifacteur expose les coordonnées d’utilisateurs de comptes fédéraux en ligne",
    "summary": "Phone numbers and emails exposed; phishing texts followed. Disclosed Sept 9.",
+   "summary_fr": "Des numéros de téléphone et des adresses courriel ont été exposés; des textos d’hameçonnage ont suivi. Révélé le 9 septembre.",
    "sector": "Government",
    "province": "",
    "status": "confirmed",
@@ -5002,13 +5017,21 @@
      "name": "Treasury Board of Canada Secretariat",
      "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2025/09/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-data-security-incident.html"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2025-08-17",
    "org": "Government of Canada / 2Keys Corporation",
    "title": "Federal MFA provider flaw exposes contact info of online service users",
+   "title_fr": "Une faille chez un fournisseur fédéral d’authentification multifacteur expose les coordonnées d’utilisateurs de services en ligne",
    "summary": "Phone numbers and emails accessed; phishing texts followed.",
+   "summary_fr": "Des numéros de téléphone et des adresses courriel ont été consultés; des textos d’hameçonnage ont suivi.",
    "sector": "Government",
    "province": "",
    "status": "confirmed",
@@ -5024,7 +5047,9 @@
    "date": "2025-08-16",
    "org": "Bragg Gaming Group",
    "title": "Toronto gaming tech firm Bragg discloses cyber incident on internal systems",
-   "summary": "",
+   "title_fr": "L’entreprise torontoise de technologie du jeu Bragg révèle un cyberincident dans ses systèmes internes",
+   "summary": "The breach was limited to its internal computer environment, and the company sees no indication that personal information was affected.",
+   "summary_fr": "L’intrusion s’est limitée à son environnement informatique interne, et l’entreprise ne voit aucun indice que des renseignements personnels ont été touchés.",
    "sector": "Technology",
    "province": "ON",
    "status": "confirmed",
@@ -5036,14 +5061,25 @@
     {
      "name": "Bragg Gaming Group",
      "url": "https://investors.bragg.group/pr/news-details/2025/Bragg-Gaming-Group-Announces-Cyber-Security-Incident/default.aspx"
+    },
+    {
+     "name": "Bragg Gaming Group (SEC filing)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1867834/000110465925079910/tm2523784d3_ex99-1.htm"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ]
+   }
   },
   {
    "date": "2025-08-11",
    "org": "Canadian Investment Regulatory Organization (CIRO)",
    "title": "Investment regulator CIRO hit by cyber incident affecting investor data",
+   "title_fr": "L’organisme de réglementation des placements OCRI touché par un cyberincident visant des données d’investisseurs",
    "summary": "Later reported to involve about 750,000 investors.",
+   "summary_fr": "On a plus tard signalé qu’environ 750 000 investisseurs étaient touchés.",
    "sector": "Finance",
    "province": "ON",
    "status": "confirmed",
@@ -5059,14 +5095,33 @@
     {
      "name": "CIRO",
      "url": "https://www.ciro.ca/newsroom/publications/cybersecurity-incident-update"
+    },
+    {
+     "name": "CIRO",
+     "url": "https://www.ciro.ca/newsroom/publications/canadian-investment-regulatory-organization-update-regarding-unauthorized-access-some-canadian"
     }
-   ]
+   ],
+   "facts": {
+    "people": "About 750,000 investors",
+    "people_fr": "Environ 750 000 investisseurs",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "id",
+     "bank",
+     "account"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2025-08-08",
    "org": "House of Commons",
    "title": "House of Commons hit by cyberattack from threat actor",
-   "summary": "",
+   "title_fr": "La Chambre des communes victime d’une cyberattaque menée par un auteur de menace",
+   "summary": "An internal email said the attacker used a recent Microsoft flaw to reach a database of employee and device information.",
+   "summary_fr": "Selon un courriel interne, l’attaquant a utilisé une faille récente de Microsoft pour atteindre une base de données sur les employés et leurs appareils.",
    "sector": "Government",
    "province": "ON",
    "status": "confirmed",
@@ -5082,14 +5137,28 @@
     {
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/canadas-house-of-commons-investigating-data-breach-after-cyberattack/"
+    },
+    {
+     "name": "TechRadar",
+     "url": "https://www.techradar.com/pro/security/canadas-house-of-commons-hit-by-cyberattack-data-possibly-leaked-online-could-microsoft-sharepoint-be-to-blame"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "contact"
+    ],
+    "other": "job titles, office locations and device details",
+    "other_fr": "titres de poste, emplacements des bureaux et détails sur les appareils",
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2025-08-06",
    "org": "Plazek Auto Recycling and other auto recyclers",
    "title": "Ransomware via SimpleHelp hits hundreds of auto recyclers incl. Hamilton firm",
+   "title_fr": "Un rançongiciel passé par SimpleHelp touche des centaines de recycleurs automobiles, dont une entreprise de Hamilton",
    "summary": "More than 300 recyclers across North America affected.",
+   "summary_fr": "Plus de 300 recycleurs touchés en Amérique du Nord.",
    "sector": "Other",
    "province": "ON",
    "status": "confirmed",
@@ -5098,13 +5167,18 @@
      "name": "Collision Repair Magazine",
      "url": "https://www.collisionrepairmag.com/news/recycling/article/15753071/data-heist-ransomware-hits-hundreds-of-auto-recyclers"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2025-08-03",
    "org": "Canada Border Services Agency (CBSA)",
    "title": "CBSA MFA service users' emails accessed through provider flaw",
+   "title_fr": "Les adresses courriel d’utilisateurs du service d’authentification multifacteur de l’ASFC consultées par une faille du fournisseur",
    "summary": "Exposure ran August 3 to 15.",
+   "summary_fr": "L’exposition a duré du 3 au 15 août.",
    "sector": "Government",
    "province": "",
    "status": "confirmed",
@@ -5120,7 +5194,9 @@
    "date": "2025-08-03",
    "org": "Canada Revenue Agency (CRA)",
    "title": "CRA MFA users' phone numbers accessed through provider flaw",
+   "title_fr": "Les numéros de téléphone d’utilisateurs de l’authentification multifacteur de l’ARC consultés par une faille du fournisseur",
    "summary": "Exposure ran August 3 to 15.",
+   "summary_fr": "L’exposition a duré du 3 au 15 août.",
    "sector": "Government",
    "province": "",
    "status": "confirmed",
@@ -5136,7 +5212,9 @@
    "date": "2025-08-03",
    "org": "Employment and Social Development Canada (ESDC)",
    "title": "ESDC MFA users' phone numbers accessed through provider flaw",
+   "title_fr": "Les numéros de téléphone d’utilisateurs de l’authentification multifacteur d’EDSC consultés par une faille du fournisseur",
    "summary": "Exposure ran August 3 to 15.",
+   "summary_fr": "L’exposition a duré du 3 au 15 août.",
    "sector": "Government",
    "province": "",
    "status": "confirmed",
@@ -5170,7 +5248,9 @@
    "date": "2025-07-21",
    "org": "Town of Devon",
    "title": "Alberta's Town of Devon responds to cyber incident affecting servers",
+   "title_fr": "La ville albertaine de Devon intervient après un cyberincident touchant ses serveurs",
    "summary": "Some personal information may have been accessed.",
+   "summary_fr": "Des renseignements personnels ont peut-être été consultés.",
    "sector": "Municipal",
    "province": "AB",
    "status": "confirmed",
@@ -5182,14 +5262,25 @@
     {
      "name": "OneFM",
      "url": "https://www.onefm.ca/leduc/news/leduc-news/town-of-devon-investigates-cyber-security-incident/"
+    },
+    {
+     "name": "Town of Devon",
+     "url": "https://www.devon.ca/Government/News-Publications/Community-News/town-of-devon-cybersecurity-update-feb-13-2026"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ]
+   }
   },
   {
    "date": "2025-07-20",
    "org": "Colabor Group",
    "title": "Quebec food distributor Colabor reports cyber incident hitting internal IT",
-   "summary": "",
+   "title_fr": "Le distributeur alimentaire québécois Colabor signale un cyberincident touchant ses systèmes informatiques internes",
+   "summary": "Personal information of some employees may have been compromised; credit monitoring was offered to all staff.",
+   "summary_fr": "Les renseignements personnels de certains employés ont peut-être été compromis; une surveillance du crédit a été offerte à tout le personnel.",
    "sector": "Retail",
    "province": "QC",
    "status": "confirmed",
@@ -5206,13 +5297,22 @@
      "name": "GlobeNewswire",
      "url": "https://www.globenewswire.com/de/news-release/2025/07/21/3119097/0/en/Colabor-Group-Inc-Announces-a-Cybersecurity-Incident.html"
     }
-   ]
+   ],
+   "facts": {
+    "people": "Some employees",
+    "people_fr": "Certains employés",
+    "data": [
+     "unspecified"
+    ]
+   }
   },
   {
    "date": "2025-07-04",
    "org": "Canada Goose Holdings Inc.",
    "title": "Canada Goose customer data obtained via external service provider",
+   "title_fr": "Des données de clients de Canada Goose obtenues par l’entremise d’un fournisseur de services externe",
    "summary": "Contact, purchase and some payment data affected.",
+   "summary_fr": "Des coordonnées, des achats et certaines données de paiement sont touchés.",
    "sector": "Retail",
    "province": "ON",
    "status": "confirmed",
@@ -5221,7 +5321,10 @@
      "name": "Canada Goose",
      "url": "https://monitor.canadagoose.com/"
     }
-   ]
+   ],
+   "facts": {
+    "unread": true
+   }
   },
   {
    "date": "2025-06-27",
@@ -5251,7 +5354,9 @@
    "date": "2025-06-24",
    "org": "Pembroke Regional Hospital",
    "title": "Cyber incident forces Pembroke hospital to cancel some procedures",
+   "title_fr": "Un cyberincident force l’hôpital de Pembroke à annuler certaines interventions",
    "summary": "Preliminary review found no patient data compromised.",
+   "summary_fr": "Un examen préliminaire n’a révélé aucune donnée de patient compromise.",
    "sector": "Health",
    "province": "ON",
    "status": "confirmed",
@@ -5264,7 +5369,12 @@
      "name": "PembrokeToday",
      "url": "https://www.pembroketoday.ca/?p=134285"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ]
+   }
   },
   {
    "date": "2025-06-17",
@@ -5347,7 +5457,9 @@
    "date": "2025-05-27",
    "org": "Eastern Platinum (Eastplats)",
    "title": "Vancouver mining firm Eastern Platinum reports cyber incident",
-   "summary": "",
+   "title_fr": "La société minière vancouvéroise Eastern Platinum signale un cyberincident",
+   "summary": "Some internal files were disclosed without authorization; operations were not disrupted.",
+   "summary_fr": "Certains fichiers internes ont été divulgués sans autorisation; les activités n’ont pas été perturbées.",
    "sector": "Mining",
    "province": "BC",
    "status": "confirmed",
@@ -5355,8 +5467,16 @@
     {
      "name": "Eastern Platinum",
      "url": "https://www.eastplats.com/investors/news-releases/2025/eastern-platinum-limited-announces-cybersecurity-incident/"
+    },
+    {
+     "name": "Mining Weekly",
+     "url": "https://www.miningweekly.com/article/eastplats-advises-of-cybersecurity-incident-confirms-no-disruption-to-operations-2025-06-17"
     }
-   ]
+   ],
+   "facts": {
+    "other": "internal company files",
+    "other_fr": "fichiers internes de l’entreprise"
+   }
   },
   {
    "date": "2025-05-08",
