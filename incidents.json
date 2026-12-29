@@ -5794,7 +5794,9 @@
    "date": "2025-01-13",
    "org": "PowerSchool (Brant Haldimand Norfolk Catholic DSB)",
    "title": "Brant Catholic school board among Canadian boards hit by PowerSchool breach",
-   "summary": "",
+   "title_fr": "Le conseil catholique de Brant parmi les conseils canadiens touchés par la fuite chez PowerSchool",
+   "summary": "Student and staff information was potentially accessed; the board was still working out exactly what was involved.",
+   "summary_fr": "Des renseignements d’élèves et du personnel ont peut-être été consultés; le conseil cherchait encore à établir lesquels.",
    "sector": "Education",
    "province": "ON",
    "status": "affects",
@@ -5803,7 +5805,13 @@
      "name": "CBC News",
      "url": "https://www.cbc.ca/lite/story/1.7429903"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "supplier"
+   }
   },
   {
    "date": "2025-01-12",
@@ -6028,7 +6036,9 @@
    "date": "2025-01-09",
    "org": "Alcool NB Liquor (ANBL)",
    "title": "Cyberattack disrupts New Brunswick's provincial liquor retailer",
-   "summary": "",
+   "title_fr": "Une cyberattaque perturbe la société des alcools du Nouveau-Brunswick",
+   "summary": "Stores took only cash for days; the retailer said it was not ransomware and that there was no evidence company or customer information was affected.",
+   "summary_fr": "Les magasins n’ont accepté que l’argent comptant pendant des jours; le détaillant a dit qu’il ne s’agissait pas d’un rançongiciel et que rien n’indiquait que des renseignements de l’entreprise ou des clients étaient touchés.",
    "sector": "Retail",
    "province": "NB",
    "status": "confirmed",
@@ -6037,7 +6047,8 @@
      "name": "CBC News",
      "url": "https://www.cbc.ca/news/canada/new-brunswick/nb-liquor-cyber-issues-1.7432018"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2025-01-05",
@@ -7312,7 +7323,9 @@
    "date": "2023-12-31",
    "org": "Memorial University, Grenfell Campus",
    "title": "Cyberattack hits Memorial University's Grenfell Campus",
-   "summary": "",
+   "title_fr": "Une cyberattaque frappe le campus Grenfell de l’Université Memorial",
+   "summary": "Servers and workstations were encrypted; the university said in January 2024 that it had no evidence any personal information was compromised.",
+   "summary_fr": "Des serveurs et des postes de travail ont été chiffrés; l’université a dit en janvier 2024 n’avoir aucune preuve que des renseignements personnels avaient été compromis.",
    "sector": "Education",
    "province": "NL",
    "status": "confirmed",
@@ -7320,8 +7333,15 @@
     {
      "name": "CBC News",
      "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/grenfell-cybersecurity-issue-12-31-1.7071898"
+    },
+    {
+     "name": "Memorial University Gazette",
+     "url": "https://gazette.mun.ca/campus-and-community/cybersecurity-incident/"
     }
-   ]
+   ],
+   "facts": {
+    "attack": "ransomware"
+   }
   },
   {
    "date": "2023-12-28",
@@ -7389,7 +7409,9 @@
    "date": "2023-12-13",
    "org": "London Public Library",
    "title": "Cyberattack causes major outage at London Public Library",
-   "summary": "",
+   "title_fr": "Une cyberattaque cause une panne majeure à la bibliothèque publique de London",
+   "summary": "The website and electronic borrowing went down and three branches closed; some employees' personal information was accessed, with no sign that patrons' was.",
+   "summary_fr": "Le site Web et les prêts électroniques ont été interrompus et trois succursales ont fermé; des renseignements personnels de certains employés ont été consultés, mais rien n’indique que ceux des usagers l’ont été.",
    "sector": "Government",
    "province": "ON",
    "status": "confirmed",
@@ -7397,14 +7419,26 @@
     {
      "name": "CBC News",
      "url": "https://www.cbc.ca/news/canada/london/cyber-incident-behind-major-system-outage-at-london-public-library-1.7058881"
+    },
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/10203931/london-public-library-cyberattack/"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2023-12-01",
    "org": "Memorial University (Grenfell Campus)",
    "title": "Ransomware attack on MUN's Grenfell campus delays winter term",
+   "title_fr": "Une attaque par rançongiciel contre le campus Grenfell de l’Université Memorial retarde le trimestre d’hiver",
    "summary": "Classes pushed back a week; IT problems lingered for months.",
+   "summary_fr": "Rentrée reportée d’une semaine; les problèmes informatiques ont duré des mois.",
    "sector": "Education",
    "province": "NL",
    "status": "confirmed",
@@ -8848,7 +8882,9 @@
    "date": "2023-04-12",
    "org": "Port of Montreal",
    "title": "Port of Montreal website targeted in DDoS",
-   "summary": "Marked uncertain by KonBriefing.",
+   "title_fr": "Le site Web du Port de Montréal visé par une attaque par déni de service",
+   "summary": "The website went offline; the port said operations were unaffected and there was no risk of a data breach.",
+   "summary_fr": "Le site Web a été mis hors service; le port a dit que ses activités n’étaient pas touchées et qu’il n’y avait aucun risque de fuite de données.",
    "sector": "Transportation",
    "province": "QC",
    "status": "confirmed",
@@ -8857,13 +8893,20 @@
      "name": "CBC News",
      "url": "https://www.cbc.ca/news/canada/nova-scotia/port-halifax-montreal-cyberattack-website-1.6808370"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ]
+   }
   },
   {
    "date": "2023-04-12",
    "org": "Port of Quebec",
-   "title": "Port of Quebec website targeted in DDoS",
-   "summary": "",
+   "title": "Port of Quebec website goes down as pro-Russian hackers claim attack",
+   "title_fr": "Le site Web du Port de Québec tombe en panne; des pirates prorusses revendiquent une attaque",
+   "summary": "The port did not confirm an attack at the time, citing a problem with an externally hosted server; operations were not affected.",
+   "summary_fr": "Le port n’a pas confirmé d’attaque à ce moment-là, évoquant un problème de serveur hébergé à l’externe; ses activités n’ont pas été touchées.",
    "sector": "Transportation",
    "province": "QC",
    "status": "confirmed",
@@ -8871,14 +8914,21 @@
     {
      "name": "CBC News",
      "url": "https://www.cbc.ca/news/canada/nova-scotia/port-halifax-montreal-cyberattack-website-1.6808370"
+    },
+    {
+     "name": "Le Devoir",
+     "url": "https://www.ledevoir.com/societe/788820/des-pirates-prorusses-visent-le-port-de-quebec-et-la-banque-laurentienne"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2023-04-12",
    "org": "Port of Halifax",
    "title": "Port of Halifax website targeted in DDoS",
-   "summary": "",
+   "title_fr": "Le site Web du Port de Halifax visé par une attaque par déni de service",
+   "summary": "The public website was down for about a day; the port said internal data was not compromised and operations continued.",
+   "summary_fr": "Le site Web public a été hors service environ une journée; le port a dit que ses données internes n’avaient pas été compromises et que ses activités se poursuivaient.",
    "sector": "Transportation",
    "province": "NS",
    "status": "confirmed",
@@ -8887,7 +8937,12 @@
      "name": "CBC News",
      "url": "https://www.cbc.ca/news/canada/nova-scotia/port-halifax-montreal-cyberattack-website-1.6808370"
     }
-   ]
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ]
+   }
   },
   {
    "date": "2023-04-11",
