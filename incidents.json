@@ -11316,7 +11316,8 @@
    "org": "Ville d'Alma",
    "title": "DDoS paralyzes City of Alma websites",
    "title_fr": "Une attaque DDoS paralyse les sites Web de la Ville d’Alma",
-   "summary": "",
+   "summary": "The attack hit the server hosting three city websites; the city said it was not the direct target and no personal data was compromised.",
+   "summary_fr": "L’attaque a touché le serveur hébergeant trois sites de la ville; la ville a dit ne pas être directement visée et qu’aucune donnée personnelle n’était compromise.",
    "sector": "Municipal",
    "province": "QC",
    "status": "confirmed",
@@ -11327,7 +11328,9 @@
     }
    ],
    "facts": {
-    "unread": true
+    "data": [
+     "none"
+    ]
    }
   },
   {
@@ -11717,7 +11720,8 @@
    "org": "TD Bank",
    "title": "Russian hackers reportedly DDoS TD Bank website",
    "title_fr": "Des pirates russes auraient mené une attaque DDoS contre le site Web de la Banque TD",
-   "summary": "",
+   "summary": "TD's mobile site was down for about seven hours; a pro-Russian group claimed the attack, and the bank did not respond to questions.",
+   "summary_fr": "Le site mobile de la TD a été en panne pendant environ sept heures; un groupe prorusse a revendiqué l’attaque, et la banque n’a pas répondu aux questions.",
    "sector": "Finance",
    "province": "ON",
    "status": "confirmed",
@@ -11727,9 +11731,7 @@
      "url": "https://www.journaldemontreal.com/2023/03/06/cyberattaque-des-pirates-russes-auraient-attaque-la-banque-td"
     }
    ],
-   "facts": {
-    "unread": true
-   }
+   "facts": {}
   },
   {
    "date": "2023-02-24",
@@ -11767,7 +11769,8 @@
    "org": "Groupe Cloutier",
    "title": "Trois-Rivières financial services firm Groupe Cloutier reports cyber incident",
    "title_fr": "La firme de services financiers Groupe Cloutier, de Trois-Rivières, signale un cyberincident",
-   "summary": "",
+   "summary": "The company said some clients' personal information was potentially compromised, with no sign of misuse.",
+   "summary_fr": "L’entreprise a dit que des renseignements personnels de certains clients avaient été potentiellement compromis, sans indice d’utilisation malveillante.",
    "sector": "Finance",
    "province": "QC",
    "status": "confirmed",
@@ -11779,7 +11782,13 @@
    ],
    "approx": 1,
    "facts": {
-    "unread": true
+    "people": "Some clients",
+    "people_fr": "Certains clients",
+    "data": [
+     "contact",
+     "dob",
+     "sin"
+    ]
    }
   },
   {
@@ -12704,7 +12713,8 @@
    "org": "Bibliothèque et Archives nationales du Québec (BAnQ)",
    "title": "Cyberattack knocks out Quebec national library online services",
    "title_fr": "Une cyberattaque met hors service les services en ligne de la bibliothèque nationale du Québec",
-   "summary": "",
+   "summary": "Reservations, digital resources and Wi-Fi were interrupted; the library said no user data was stolen and no ransomware was used.",
+   "summary_fr": "Les réservations, les ressources numériques et le Wi-Fi ont été interrompus; l’établissement a dit qu’aucune donnée d’usager n’avait été volée et qu’aucun rançongiciel n’avait été utilisé.",
    "sector": "Government",
    "province": "QC",
    "status": "confirmed",
@@ -12712,10 +12722,21 @@
     {
      "name": "BAnQ (Facebook)",
      "url": "https://www.facebook.com/banqweb20/"
+    },
+    {
+     "name": "Le Devoir",
+     "url": "https://www.ledevoir.com/culture/719634/banq-subit-une-cyberattaque"
+    },
+    {
+     "name": "La Presse",
+     "url": "https://www.lapresse.ca/actualites/2022-06-03/interruption-des-services-en-ligne-de-banq.php"
     }
    ],
    "facts": {
-    "unread": true
+    "data": [
+     "none"
+    ],
+    "attack": "unauthorized"
    }
   },
   {
