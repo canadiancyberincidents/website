@@ -8587,6 +8587,24 @@
    }
   },
   {
+   "date": "2024-01-24",
+   "org": "Centre de communication santé (CCSC), Quebec City",
+   "title": "Quebec City ambulance dispatch centre hit by ransomware",
+   "title_fr": "La centrale de répartition des ambulances de Québec touchée par un rançongiciel",
+   "summary": "Call-taking continued under a contingency plan while IT systems were restored.",
+   "summary_fr": "La prise d’appels s’est poursuivie grâce à un plan d’urgence pendant le rétablissement des systèmes informatiques.",
+   "sector": "Health",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CTV News Montreal",
+     "url": "https://montreal.ctvnews.ca/quebec-city-ambulance-dispatch-hit-by-ransomware-attack-1.6743464"
+    }
+   ],
+   "same_as": "2024-01-24 Centre de Communication Santé des Capitales (CCSC)"
+  },
+  {
    "date": "2024-01-11",
    "org": "Town of Greater Napanee",
    "title": "Town of Greater Napanee targeted by hackers",
@@ -8669,25 +8687,6 @@
     "other_fr": "renseignements sur les revenus; données de carte limitées aux quatre derniers chiffres et aux dates d’expiration",
     "attack": "ransomware"
    }
-  },
-  {
-   "date": "2024-01-01",
-   "org": "Centre de communication santé (CCSC), Quebec City",
-   "title": "Quebec City ambulance dispatch centre hit by ransomware",
-   "title_fr": "La centrale de répartition des ambulances de Québec touchée par un rançongiciel",
-   "summary": "Call-taking continued under a contingency plan while IT systems were restored.",
-   "summary_fr": "La prise d’appels s’est poursuivie grâce à un plan d’urgence pendant le rétablissement des systèmes informatiques.",
-   "sector": "Health",
-   "province": "QC",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "CTV News Montreal",
-     "url": "https://montreal.ctvnews.ca/quebec-city-ambulance-dispatch-hit-by-ransomware-attack-1.6743464"
-    }
-   ],
-   "approx": 1,
-   "same_as": "2024-01-24 Centre de Communication Santé des Capitales (CCSC)"
   },
   {
    "date": "2023-12-31",
@@ -9487,6 +9486,32 @@
    ]
   },
   {
+   "date": "2023-09-17",
+   "org": "Canada Border Services Agency",
+   "title": "DDoS disrupts CBSA airport kiosks and eGates",
+   "title_fr": "Une attaque DDoS perturbe les bornes et les portes électroniques de l’ASFC dans les aéroports",
+   "summary": "Pro-Russian NoName claimed attacks on CBSA and CATSA.",
+   "summary_fr": "Le groupe prorusse NoName a revendiqué des attaques contre l’ASFC et l’ACSTA.",
+   "sector": "Government",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/canada-border-checkpoint-outages-ddos-attack-russia"
+    },
+    {
+     "name": "IT World Canada",
+     "url": "https://itworldcanada.com/?p=547272"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2023/09/20/outage-at-canadian-airports-was-from-a-ddos-attack"
+    }
+   ],
+   "same_as": "2023-09-17 Canada Border Services Agency (CBSA)"
+  },
+  {
    "date": "2023-09-15",
    "org": "Air Canada",
    "title": "Unauthorized access to Air Canada internal system",
@@ -9632,33 +9657,6 @@
      "url": "https://globalnews.ca/news/9958998/quebec-government-websites-hit-cyberattack"
     }
    ]
-  },
-  {
-   "date": "2023-09-01",
-   "org": "Canada Border Services Agency",
-   "title": "DDoS disrupts CBSA airport kiosks and eGates",
-   "title_fr": "Une attaque DDoS perturbe les bornes et les portes électroniques de l’ASFC dans les aéroports",
-   "summary": "Pro-Russian NoName claimed attacks on CBSA and CATSA.",
-   "summary_fr": "Le groupe prorusse NoName a revendiqué des attaques contre l’ASFC et l’ACSTA.",
-   "sector": "Government",
-   "province": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "The Record",
-     "url": "https://therecord.media/canada-border-checkpoint-outages-ddos-attack-russia"
-    },
-    {
-     "name": "IT World Canada",
-     "url": "https://itworldcanada.com/?p=547272"
-    },
-    {
-     "name": "DataBreaches.net",
-     "url": "https://databreaches.net/2023/09/20/outage-at-canadian-airports-was-from-a-ddos-attack"
-    }
-   ],
-   "approx": 1,
-   "same_as": "2023-09-17 Canada Border Services Agency (CBSA)"
   },
   {
    "date": "2023-08-10",
