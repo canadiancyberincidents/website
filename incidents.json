@@ -1381,9 +1381,7 @@
      "url": "https://www.latribune.ca/actualites/actualites-locales/sherbrooke/2026/12/07/luniversite-de-sherbrooke-visee-par-une-cyberattaque-276VUTACMND7BFVEOBGS4SLQDQ/"
     }
    ],
-   "facts": {
-    "unread": true
-   }
+   "facts": {}
   },
   {
    "date": "2026-12-03",
@@ -3032,7 +3030,8 @@
    "org": "Delta School District",
    "title": "Delta School District website disrupted by cyberattack",
    "title_fr": "Le site Web du district scolaire de Delta perturbé par une cyberattaque",
-   "summary": "",
+   "summary": "The DeltaLearns site was taken offline; the district found no evidence that personal information was accessed but could not rule it out, and notified staff and families.",
+   "summary_fr": "Le site DeltaLearns a été mis hors ligne; le district n’a trouvé aucune preuve que des renseignements personnels ont été consultés, mais n’a pas pu l’exclure, et a avisé le personnel et les familles.",
    "sector": "Education",
    "province": "BC",
    "status": "confirmed",
@@ -3043,7 +3042,12 @@
     }
    ],
    "facts": {
-    "unread": true
+    "data": [
+     "unspecified"
+    ],
+    "other": "forms submitted to the Learning Services Department",
+    "other_fr": "formulaires soumis au service de soutien à l’apprentissage",
+    "attack": "unauthorized"
    }
   },
   {
@@ -3645,9 +3649,7 @@
      "url": "https://www.winnipegfreepress.com/breakingnews/2026/04/28/rm-of-gimli-hit-by-cyber-attack"
     }
    ],
-   "facts": {
-    "unread": true
-   }
+   "facts": {}
   },
   {
    "date": "2026-04-22",
@@ -4272,8 +4274,8 @@
    "org": "Unigym Gatineau",
    "title": "Gatineau gymnastics centre warns members of possible data breach",
    "title_fr": "Un centre de gymnastique de Gatineau avertit ses membres d’une possible fuite de données",
-   "summary": "Cyber incident hit the club's IT systems; impact on member data assessed.",
-   "summary_fr": "Un cyberincident a touché les systèmes informatiques du club; les répercussions sur les données des membres sont à l’étude.",
+   "summary": "Contact details of some 21,000 members may have been stolen; the club says it kept financial information on file for only about 300 competitive members.",
+   "summary_fr": "Les coordonnées de quelque 21 000 membres ont peut-être été volées; le club dit n’avoir conservé des renseignements financiers que pour environ 300 membres en compétition.",
    "sector": "Other",
    "province": "QC",
    "status": "confirmed",
@@ -4284,7 +4286,15 @@
     }
    ],
    "facts": {
-    "unread": true
+    "people": "Some 21,000 members may be affected",
+    "people_fr": "Quelque 21 000 membres sont peut-être touchés",
+    "data": [
+     "contact",
+     "sin",
+     "id",
+     "bank",
+     "card"
+    ]
    }
   },
   {
@@ -5662,7 +5672,9 @@
    "date": "2025-01-31",
    "org": "Hamilton-Wentworth District School Board",
    "title": "Hamilton-Wentworth school board investigates cyber incident",
-   "summary": "",
+   "title_fr": "Le conseil scolaire de Hamilton-Wentworth enquête sur un cyberincident",
+   "summary": "The board shut off internet in its schools as a precaution; it said at the time that there were no signs of a privacy breach or data theft.",
+   "summary_fr": "Le conseil a coupé Internet dans ses écoles par précaution; il a dit à ce moment-là n’avoir vu aucun signe d’atteinte à la vie privée ni de vol de données.",
    "sector": "Education",
    "province": "ON",
    "status": "confirmed",
@@ -5671,7 +5683,8 @@
      "name": "CBC News",
      "url": "https://www.cbc.ca/news/canada/hamilton/hwdsb-cyber-incident-1.7446970"
     }
-   ]
+   ],
+   "facts": {}
   },
   {
    "date": "2025-01-28",
@@ -6893,7 +6906,9 @@
    "date": "2024-02-21",
    "org": "Innomar Strategies (Cencora)",
    "title": "Innomar breach exposes health data of 7,293 patients at Saskatchewan clinics",
-   "summary": "Attackers used stolen credentials on a Cencora affiliate server; Sask. privacy commissioner reported.",
+   "title_fr": "La fuite chez Innomar expose les données de santé de 7 293 patients de cliniques de la Saskatchewan",
+   "summary": "Attackers got into a Cencora affiliate's server, then obtained credentials to reach Innomar's systems, according to Saskatchewan's privacy commissioner.",
+   "summary_fr": "Des attaquants sont entrés dans un serveur d’une société affiliée à Cencora, puis ont obtenu des identifiants pour atteindre les systèmes d’Innomar, selon le commissaire à la protection de la vie privée de la Saskatchewan.",
    "sector": "Health",
    "province": "SK",
    "status": "confirmed",
@@ -6902,7 +6917,20 @@
      "name": "CBC News",
      "url": "https://amp.cbc.ca/news/canada/saskatchewan/sask-privacy-breach-1.7399543"
     }
-   ]
+   ],
+   "facts": {
+    "people": "7,293 people in Saskatchewan",
+    "people_fr": "7 293 personnes en Saskatchewan",
+    "data": [
+     "contact",
+     "dob",
+     "health",
+     "id"
+    ],
+    "other": "signatures",
+    "other_fr": "signatures",
+    "attack": "login"
+   }
   },
   {
    "date": "2024-02-18",
