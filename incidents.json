@@ -9451,6 +9451,48 @@
    "facts": {}
   },
   {
+   "date": "2023-09-20",
+   "id": "air-canada-2023-09",
+   "org": "Air Canada",
+   "title": "Unauthorized access to Air Canada internal system",
+   "title_fr": "Accès non autorisé à un système interne d’Air Canada",
+   "summary": "Personal information of some employees was accessed; no customer data or flight operations affected. BianLian later claimed it.",
+   "summary_fr": "Des renseignements personnels de certains employés ont été consultés; aucune donnée de clients ni opération de vol touchée. BianLian a plus tard revendiqué l’attaque.",
+   "sector": "Transportation",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Air Canada",
+     "url": "https://media.aircanada.com/Air-Canada-Cyber-Statement"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://montreal.ctvnews.ca/air-canada-system-briefly-breached-customer-info-and-flight-ops-unaffected-1.6571066"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/air-canada-limited-employee-info-accessed"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/air-canada-says-employee-information-accessed-in-cyberattack/"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/bianlian-extortion-group-claims-recent-air-canada-breach/?web_view=true"
+    }
+   ],
+   "facts": {
+    "people": "Some employees",
+    "people_fr": "Certains employés",
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
    "date": "2023-09-17",
    "org": "Canada Border Services Agency (CBSA)",
    "title": "DDoS attacks behind CBSA system problems",
@@ -9527,67 +9569,6 @@
    "same_as": "2023-09-17 Canada Border Services Agency (CBSA)"
   },
   {
-   "date": "2023-09-15",
-   "org": "Air Canada",
-   "title": "Unauthorized access to Air Canada internal system",
-   "title_fr": "Accès non autorisé à un système interne d’Air Canada",
-   "summary": "Personal information of some employees was accessed; no customer data or flight operations affected. BianLian later claimed it.",
-   "summary_fr": "Des renseignements personnels de certains employés ont été consultés; aucune donnée de clients ni opération de vol touchée. BianLian a plus tard revendiqué l’attaque.",
-   "sector": "Transportation",
-   "province": "QC",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "Air Canada",
-     "url": "https://media.aircanada.com/Air-Canada-Cyber-Statement"
-    },
-    {
-     "name": "CTV News",
-     "url": "https://montreal.ctvnews.ca/air-canada-system-briefly-breached-customer-info-and-flight-ops-unaffected-1.6571066"
-    },
-    {
-     "name": "The Record",
-     "url": "https://therecord.media/air-canada-limited-employee-info-accessed"
-    },
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/air-canada-says-employee-information-accessed-in-cyberattack/"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/bianlian-extortion-group-claims-recent-air-canada-breach/?web_view=true"
-    }
-   ],
-   "approx": 1,
-   "facts": {
-    "people": "Some employees",
-    "people_fr": "Certains employés",
-    "data": [
-     "unspecified"
-    ],
-    "attack": "unauthorized"
-   }
-  },
-  {
-   "date": "2023-09-15",
-   "org": "International Joint Commission",
-   "title": "US-Canada water commission investigates cyberattack",
-   "title_fr": "La commission des eaux canado-américaine enquête sur une cyberattaque",
-   "summary": "The commission confirmed an incident; the NoEscape group claimed it.",
-   "summary_fr": "La Commission mixte internationale a confirmé un incident; le groupe NoEscape l’a revendiqué.",
-   "sector": "Government",
-   "province": "ON",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "The Record",
-     "url": "https://therecord.media/us-canada-water-commission-investigating-cyberattack"
-    }
-   ],
-   "approx": 1,
-   "facts": {}
-  },
-  {
    "date": "2023-09-14",
    "org": "Government of Yukon",
    "title": "Cyberattack knocks Yukon.ca offline",
@@ -9616,8 +9597,8 @@
   {
    "date": "2023-09-14",
    "org": "Government of Prince Edward Island",
-   "title": "Cyberattack crashes PEI government website during Hurricane Lee",
-   "title_fr": "Une cyberattaque fait tomber le site Web du gouvernement de l’Î.-P.-É. pendant l’ouragan Lee",
+   "title": "Cyberattack crashes PEI government website as Hurricane Lee approaches",
+   "title_fr": "Une cyberattaque fait tomber le site Web du gouvernement de l’Î.-P.-É. à l’approche de l’ouragan Lee",
    "summary": "Province said no data compromised.",
    "summary_fr": "La province a dit qu’aucune donnée n’avait été compromise.",
    "sector": "Government",
@@ -9659,6 +9640,25 @@
     }
    ],
    "same_as": "2023-09-14 Government of Yukon"
+  },
+  {
+   "date": "2023-09-13",
+   "id": "international-joint-commission-2023-09",
+   "org": "International Joint Commission",
+   "title": "US-Canada water commission investigates cyberattack",
+   "title_fr": "La commission des eaux canado-américaine enquête sur une cyberattaque",
+   "summary": "The commission confirmed an incident; the NoEscape group claimed it.",
+   "summary_fr": "La Commission mixte internationale a confirmé un incident; le groupe NoEscape l’a revendiqué.",
+   "sector": "Government",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/us-canada-water-commission-investigating-cyberattack"
+    }
+   ],
+   "facts": {}
   },
   {
    "date": "2023-09-13",
@@ -9750,6 +9750,84 @@
    }
   },
   {
+   "date": "2023-08-16",
+   "id": "conversion-digital-2023-07",
+   "org": "Conversion Digital",
+   "title": "Toronto marketing firm Conversion Digital hit by cyberattack",
+   "title_fr": "L’entreprise de marketing torontoise Conversion Digital victime d’une cyberattaque",
+   "summary": "LCBO email subscriber data held by the company was accessed.",
+   "summary_fr": "Des données d’abonnés aux courriels de la LCBO, que l’entreprise détenait, ont été consultées.",
+   "sector": "Technology",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/nouvelle/2003599/lcbo-attaque-hack-courriels-promo"
+    },
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/9900135/lcbo-emails-data-breach"
+    },
+    {
+     "name": "insauga",
+     "url": "https://insauga.com/lcbo-warns-subscribers-to-its-promotional-emails-of-data-breach"
+    },
+    {
+     "name": "IT World Canada",
+     "url": "https://itworldcanada.com/?p=544845"
+    }
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob"
+    ],
+    "other": "Aeroplan numbers",
+    "other_fr": "numéros Aéroplan",
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2023-08-16",
+   "id": "liquor-control-board-of-ontario-lcbo-2023-07",
+   "org": "Liquor Control Board of Ontario (LCBO)",
+   "title": "LCBO email subscribers' data accessed in breach at marketing vendor",
+   "title_fr": "Des données d’abonnés aux courriels de la LCBO consultées lors d’une fuite chez un fournisseur de marketing",
+   "summary": "Names and emails of some promotional email subscribers were accessed; birth dates and Aeroplan numbers may also be involved.",
+   "summary_fr": "Des noms et des adresses courriel d’abonnés à ses courriels promotionnels ont été consultés; des dates de naissance et des numéros Aéroplan sont peut-être aussi en cause.",
+   "sector": "Retail",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/nouvelle/2003599/lcbo-attaque-hack-courriels-promo"
+    },
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/9900135/lcbo-emails-data-breach"
+    },
+    {
+     "name": "insauga",
+     "url": "https://insauga.com/lcbo-warns-subscribers-to-its-promotional-emails-of-data-breach"
+    },
+    {
+     "name": "IT World Canada",
+     "url": "https://itworldcanada.com/?p=544845"
+    }
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob"
+    ],
+    "other": "Aeroplan numbers",
+    "other_fr": "numéros Aéroplan",
+    "attack": "supplier"
+   }
+  },
+  {
    "date": "2023-08-10",
    "org": "Alberta Dental Service Corporation",
    "title": "Alberta dental benefits administrator breach hits ~1.47M people",
@@ -9776,10 +9854,49 @@
    "same_as": "2023-07-09 Alberta Dental Service Corporation (ADSC)"
   },
   {
-   "date": "2023-08-01",
+   "date": "2023-08-04",
+   "id": "beneva-via-ey-2023-06",
+   "org": "Beneva (via EY)",
+   "title": "Beneva clients exposed through EY MOVEit compromise",
+   "title_fr": "Des clients de Beneva exposés par la compromission de MOVEit chez EY",
+   "summary": "Files held by EY, Beneva's auditor, were stolen; under 1% of clients were affected.",
+   "summary_fr": "Des fichiers détenus par EY, l’auditeur de Beneva, ont été volés; moins de 1 % des clients sont touchés.",
+   "sector": "Insurance",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Noovo Info",
+     "url": "https://www.noovo.info/nouvelle/des-clients-de-beneva-touches-par-une-fuite-de-donnees-personnelles.html"
+    },
+    {
+     "name": "Packetlabs",
+     "url": "https://www.packetlabs.net/posts/the-biggest-cyberattacks-in-canada/"
+    },
+    {
+     "name": "La Presse",
+     "url": "https://www.lapresse.ca/actualites/2023-11-06/250-000-travailleurs-de-la-construction-victimes-d-une-fuite-de-donnees.php"
+    }
+   ],
+   "facts": {
+    "people": "Under 1% of clients",
+    "people_fr": "Moins de 1 % des clients",
+    "data": [
+     "dob",
+     "bank",
+     "health"
+    ],
+    "other": "names",
+    "other_fr": "noms",
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2023-08-03",
+   "id": "commission-des-services-electriques-de-montreal-2023-08",
    "org": "Commission des services électriques de Montréal",
-   "title": "LockBit hits Montreal's underground electrical conduit agency",
-   "title_fr": "LockBit frappe l’organisme montréalais responsable des conduits électriques souterrains",
+   "title": "Ransomware hits Montreal's underground electrical conduit agency",
+   "title_fr": "Un rançongiciel touche l’organisme montréalais responsable des conduits électriques souterrains",
    "summary": "CSEM refused to pay and rebuilt its systems; some stolen data was published.",
    "summary_fr": "La CSEM a refusé de payer et a reconstruit ses systèmes; certaines données volées ont été publiées.",
    "sector": "Municipal",
@@ -9795,7 +9912,6 @@
      "url": "https://securityaffairs.com/150247/cyber-crime/lockbit-ransomware-csem.html"
     }
    ],
-   "approx": 1,
    "facts": {
     "other": "engineering, construction and management plans",
     "other_fr": "plans d’ingénierie, de construction et de gestion",
@@ -9805,8 +9921,8 @@
   {
    "date": "2023-07-28",
    "org": "Louis Garneau Sports",
-   "title": "Louis Garneau Sports website manipulated, data breach notified",
-   "title_fr": "Le site Web de Louis Garneau Sports manipulé; avis de fuite de données",
+   "title": "Malicious code on Louis Garneau Sports website exposes customer card details",
+   "title_fr": "Du code malveillant sur le site Web de Louis Garneau Sports expose des données de carte de clients",
    "summary": "Unauthorized code sat on the website from June 8 to July 28, 2023, exposing customers' contact and card details.",
    "summary_fr": "Du code non autorisé est resté sur le site du 8 juin au 28 juillet 2023, exposant des coordonnées et des données de carte de clients.",
    "sector": "Retail",
@@ -9830,6 +9946,90 @@
      "card"
     ],
     "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2023-07-24",
+   "id": "advanced-data-systems-ads-2023-07",
+   "org": "Advanced Data Systems (ADS)",
+   "title": "Cyberattack on IT provider Advanced Data Systems",
+   "title_fr": "Cyberattaque contre le fournisseur informatique Advanced Data Systems",
+   "summary": "ADS maintains databases for the Nunatsiavut Government, whose data may have been accessed.",
+   "summary_fr": "ADS gère des bases de données du gouvernement du Nunatsiavut, dont les données ont peut-être été consultées.",
+   "sector": "Technology",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Nunatsiavut Government",
+     "url": "https://nunatsiavut.com/media-release-public-notice-of-privacy-breach-of-personal-and-health-information/"
+    },
+    {
+     "name": "Nunatsiavut Government (full notice, PDF)",
+     "url": "https://nunatsiavut.com/wp-content/uploads/2023/09/MEDIA-RELEASE-Public-Notice-of-Privacy-Breach.pdf"
+    },
+    {
+     "name": "NTV",
+     "url": "https://ntv.ca/health/nunatsiavut-government-advises-of-privacy-breach-of-personal-and-health-information/"
+    }
+   ],
+   "facts": {
+    "people": "More than 7,500 people",
+    "people_fr": "Plus de 7 500 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "health",
+     "bank",
+     "id",
+     "school"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2023-07-24",
+   "id": "nunatsiavut-government-2023-07",
+   "org": "Nunatsiavut Government",
+   "title": "Nunatsiavut Government data possibly accessed in IT provider hack",
+   "title_fr": "Des données du gouvernement du Nunatsiavut peut-être consultées lors du piratage d’un fournisseur informatique",
+   "summary": "Personal and health information of more than 7,500 people may have been accessed.",
+   "summary_fr": "Les renseignements personnels et de santé de plus de 7 500 personnes ont peut-être été consultés.",
+   "sector": "Government",
+   "province": "NL",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Nunatsiavut Government",
+     "url": "https://nunatsiavut.com/media-release-public-notice-of-privacy-breach-of-personal-and-health-information/"
+    },
+    {
+     "name": "CBC News",
+     "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/data-breach-nunatsiavut-hacking-sin-numbers-1.6967720"
+    },
+    {
+     "name": "Nunatsiavut Government (full notice, PDF)",
+     "url": "https://nunatsiavut.com/wp-content/uploads/2023/09/MEDIA-RELEASE-Public-Notice-of-Privacy-Breach.pdf"
+    },
+    {
+     "name": "NTV",
+     "url": "https://ntv.ca/health/nunatsiavut-government-advises-of-privacy-breach-of-personal-and-health-information/"
+    }
+   ],
+   "facts": {
+    "people": "More than 7,500 people",
+    "people_fr": "Plus de 7 500 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "health",
+     "bank",
+     "id",
+     "school"
+    ],
+    "attack": "supplier"
    }
   },
   {
@@ -9857,169 +10057,8 @@
    }
   },
   {
-   "date": "2023-07-15",
-   "org": "Liquor Control Board of Ontario (LCBO)",
-   "title": "LCBO hit again via marketing vendor's compromised email system",
-   "title_fr": "La LCBO touchée de nouveau par le système de courriel compromis d’un fournisseur de marketing",
-   "summary": "Names and emails of some promotional email subscribers were accessed; birth dates and Aeroplan numbers may also be involved.",
-   "summary_fr": "Des noms et des adresses courriel d’abonnés à ses courriels promotionnels ont été consultés; des dates de naissance et des numéros Aéroplan sont peut-être aussi en cause.",
-   "sector": "Retail",
-   "province": "ON",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "Radio-Canada",
-     "url": "https://ici.radio-canada.ca/nouvelle/2003599/lcbo-attaque-hack-courriels-promo"
-    },
-    {
-     "name": "Global News",
-     "url": "https://globalnews.ca/news/9900135/lcbo-emails-data-breach"
-    },
-    {
-     "name": "insauga",
-     "url": "https://insauga.com/lcbo-warns-subscribers-to-its-promotional-emails-of-data-breach"
-    },
-    {
-     "name": "IT World Canada",
-     "url": "https://itworldcanada.com/?p=544845"
-    }
-   ],
-   "approx": 1,
-   "facts": {
-    "data": [
-     "contact",
-     "dob"
-    ],
-    "other": "Aeroplan numbers",
-    "other_fr": "numéros Aéroplan",
-    "attack": "supplier"
-   }
-  },
-  {
-   "date": "2023-07-15",
-   "org": "Conversion Digital",
-   "title": "Toronto marketing firm Conversion Digital hit by cyberattack",
-   "title_fr": "L’entreprise de marketing torontoise Conversion Digital victime d’une cyberattaque",
-   "summary": "LCBO email subscriber data held by the company was accessed.",
-   "summary_fr": "Des données d’abonnés aux courriels de la LCBO, que l’entreprise détenait, ont été consultées.",
-   "sector": "Technology",
-   "province": "ON",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "Radio-Canada",
-     "url": "https://ici.radio-canada.ca/nouvelle/2003599/lcbo-attaque-hack-courriels-promo"
-    },
-    {
-     "name": "Global News",
-     "url": "https://globalnews.ca/news/9900135/lcbo-emails-data-breach"
-    },
-    {
-     "name": "insauga",
-     "url": "https://insauga.com/lcbo-warns-subscribers-to-its-promotional-emails-of-data-breach"
-    },
-    {
-     "name": "IT World Canada",
-     "url": "https://itworldcanada.com/?p=544845"
-    }
-   ],
-   "approx": 1,
-   "facts": {
-    "data": [
-     "contact",
-     "dob"
-    ],
-    "other": "Aeroplan numbers",
-    "other_fr": "numéros Aéroplan",
-    "attack": "unauthorized"
-   }
-  },
-  {
-   "date": "2023-07-15",
-   "org": "Advanced Data Systems (ADS)",
-   "title": "Cyberattack on IT provider Advanced Data Systems",
-   "title_fr": "Cyberattaque contre le fournisseur informatique Advanced Data Systems",
-   "summary": "ADS maintains databases for the Nunatsiavut Government, whose data may have been accessed.",
-   "summary_fr": "ADS gère des bases de données du gouvernement du Nunatsiavut, dont les données ont peut-être été consultées.",
-   "sector": "Technology",
-   "province": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "Nunatsiavut Government",
-     "url": "https://nunatsiavut.com/media-release-public-notice-of-privacy-breach-of-personal-and-health-information/"
-    },
-    {
-     "name": "Nunatsiavut Government (full notice, PDF)",
-     "url": "https://nunatsiavut.com/wp-content/uploads/2023/09/MEDIA-RELEASE-Public-Notice-of-Privacy-Breach.pdf"
-    },
-    {
-     "name": "NTV",
-     "url": "https://ntv.ca/health/nunatsiavut-government-advises-of-privacy-breach-of-personal-and-health-information/"
-    }
-   ],
-   "approx": 1,
-   "facts": {
-    "people": "More than 7,500 people",
-    "people_fr": "Plus de 7 500 personnes",
-    "data": [
-     "contact",
-     "dob",
-     "sin",
-     "health",
-     "bank",
-     "id",
-     "school"
-    ],
-    "attack": "unauthorized"
-   }
-  },
-  {
-   "date": "2023-07-15",
-   "org": "Nunatsiavut Government",
-   "title": "Nunatsiavut Government data stolen via IT provider attack",
-   "title_fr": "Des données du gouvernement du Nunatsiavut volées dans une attaque contre un fournisseur informatique",
-   "summary": "Personal and health information of more than 7,500 people may have been accessed.",
-   "summary_fr": "Les renseignements personnels et de santé de plus de 7 500 personnes ont peut-être été consultés.",
-   "sector": "Government",
-   "province": "NL",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "Nunatsiavut Government",
-     "url": "https://nunatsiavut.com/media-release-public-notice-of-privacy-breach-of-personal-and-health-information/"
-    },
-    {
-     "name": "CBC News",
-     "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/data-breach-nunatsiavut-hacking-sin-numbers-1.6967720"
-    },
-    {
-     "name": "Nunatsiavut Government (full notice, PDF)",
-     "url": "https://nunatsiavut.com/wp-content/uploads/2023/09/MEDIA-RELEASE-Public-Notice-of-Privacy-Breach.pdf"
-    },
-    {
-     "name": "NTV",
-     "url": "https://ntv.ca/health/nunatsiavut-government-advises-of-privacy-breach-of-personal-and-health-information/"
-    }
-   ],
-   "approx": 1,
-   "facts": {
-    "people": "More than 7,500 people",
-    "people_fr": "Plus de 7 500 personnes",
-    "data": [
-     "contact",
-     "dob",
-     "sin",
-     "health",
-     "bank",
-     "id",
-     "school"
-    ],
-    "attack": "supplier"
-   }
-  },
-  {
-   "date": "2023-07-15",
+   "date": "2023-07-13",
+   "id": "health-employers-association-of-bc-heabc-2023-07",
    "org": "Health Employers Association of BC (HEABC)",
    "title": "Unauthorized access at Health Employers Association of BC",
    "title_fr": "Accès non autorisé à la Health Employers Association of BC",
@@ -10046,7 +10085,6 @@
      "url": "https://globalnews.ca/news/9870328/bc-data-breach-health-care"
     }
    ],
-   "approx": 1,
    "facts": {
     "data": [
      "contact",
@@ -10131,6 +10169,41 @@
    }
   },
   {
+   "date": "2023-06-25",
+   "id": "kativik-regional-government-krg-2023-06",
+   "org": "Kativik Regional Government (KRG)",
+   "title": "Security breach hits Kativik Regional Government network in Nunavik",
+   "title_fr": "Une atteinte à la sécurité touche le réseau de l’Administration régionale Kativik, au Nunavik",
+   "summary": "Internal phones and email were down for about a week.",
+   "summary_fr": "Les téléphones internes et le courriel ont été hors service pendant environ une semaine.",
+   "sector": "Government",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Kativik Regional Government (Facebook)",
+     "url": "https://www.facebook.com/kativikregionalgovernment/posts/pfbid02Gngn1ZJ8EwRXjcym3DMo9CWWfXvA71KDQwk266tyoYFPzZQBWW4T5QAUuDFEeSrGl"
+    },
+    {
+     "name": "Nunatsiaq News (June 27, 2023)",
+     "url": "https://nunatsiaq.com/stories/article/krgs-communications-network-breached-impact-not-yet-known/"
+    },
+    {
+     "name": "Nunatsiaq News (July 5, 2023)",
+     "url": "https://nunatsiaq.com/stories/article/krg-says-recovery-from-security-breach-may-take-months/"
+    },
+    {
+     "name": "Nunatsiaq News (Sept. 11, 2023)",
+     "url": "https://nunatsiaq.com/stories/article/krg-still-in-recovery-mode-after-june-cybersecurity-incident/"
+    },
+    {
+     "name": "KRG administration report (PDF)",
+     "url": "https://www.krg.ca/en-CA/assets/Council/2023/Sept/Administration_Activity_Report.pdf"
+    }
+   ],
+   "facts": {}
+  },
+  {
    "date": "2023-06-23",
    "org": "Suncor Energy / Petro-Canada",
    "title": "Suncor confirms cyberattack after nationwide Petro-Canada outages",
@@ -10170,45 +10243,10 @@
    }
   },
   {
-   "date": "2023-06-15",
-   "org": "Kativik Regional Government (KRG)",
-   "title": "Security breach hits Kativik Regional Government network in Nunavik",
-   "title_fr": "Une atteinte à la sécurité touche le réseau de l’Administration régionale Kativik, au Nunavik",
-   "summary": "Internal phones and email were down for about a week.",
-   "summary_fr": "Les téléphones internes et le courriel ont été hors service pendant environ une semaine.",
-   "sector": "Government",
-   "province": "QC",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "Kativik Regional Government (Facebook)",
-     "url": "https://www.facebook.com/kativikregionalgovernment/posts/pfbid02Gngn1ZJ8EwRXjcym3DMo9CWWfXvA71KDQwk266tyoYFPzZQBWW4T5QAUuDFEeSrGl"
-    },
-    {
-     "name": "Nunatsiaq News (June 27, 2023)",
-     "url": "https://nunatsiaq.com/stories/article/krgs-communications-network-breached-impact-not-yet-known/"
-    },
-    {
-     "name": "Nunatsiaq News (July 5, 2023)",
-     "url": "https://nunatsiaq.com/stories/article/krg-says-recovery-from-security-breach-may-take-months/"
-    },
-    {
-     "name": "Nunatsiaq News (Sept. 11, 2023)",
-     "url": "https://nunatsiaq.com/stories/article/krg-still-in-recovery-mode-after-june-cybersecurity-incident/"
-    },
-    {
-     "name": "KRG administration report (PDF)",
-     "url": "https://www.krg.ca/en-CA/assets/Council/2023/Sept/Administration_Activity_Report.pdf"
-    }
-   ],
-   "approx": 1,
-   "facts": {}
-  },
-  {
    "date": "2023-06-08",
    "org": "Tennis Canada",
-   "title": "Tennis Canada data leaked on the dark web",
-   "title_fr": "Des données de Tennis Canada divulguées sur le Web caché",
+   "title": "Tennis Canada hit by cyber incident; employee data reported stolen",
+   "title_fr": "Tennis Canada touchée par un cyberincident; des données d’employés auraient été volées",
    "summary": "Tennis Canada said it saw no evidence personal data was compromised; media reported that employee data was stolen.",
    "summary_fr": "Tennis Canada a dit n’avoir vu aucune preuve que des données personnelles avaient été compromises; des médias ont rapporté que des données d’employés avaient été volées.",
    "sector": "Non-profit",
@@ -10325,44 +10363,6 @@
    }
   },
   {
-   "date": "2023-06-01",
-   "org": "Beneva (via EY)",
-   "title": "Beneva clients exposed through EY MOVEit compromise",
-   "title_fr": "Des clients de Beneva exposés par la compromission de MOVEit chez EY",
-   "summary": "Files held by EY, Beneva's auditor, were stolen; under 1% of clients were affected.",
-   "summary_fr": "Des fichiers détenus par EY, l’auditeur de Beneva, ont été volés; moins de 1 % des clients sont touchés.",
-   "sector": "Insurance",
-   "province": "QC",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "Noovo Info",
-     "url": "https://www.noovo.info/nouvelle/des-clients-de-beneva-touches-par-une-fuite-de-donnees-personnelles.html"
-    },
-    {
-     "name": "Packetlabs",
-     "url": "https://www.packetlabs.net/posts/the-biggest-cyberattacks-in-canada/"
-    },
-    {
-     "name": "La Presse",
-     "url": "https://www.lapresse.ca/actualites/2023-11-06/250-000-travailleurs-de-la-construction-victimes-d-une-fuite-de-donnees.php"
-    }
-   ],
-   "approx": 1,
-   "facts": {
-    "people": "Under 1% of clients",
-    "people_fr": "Moins de 1 % des clients",
-    "data": [
-     "dob",
-     "bank",
-     "health"
-    ],
-    "other": "names",
-    "other_fr": "noms",
-    "attack": "supplier"
-   }
-  },
-  {
    "date": "2023-05-31",
    "org": "Region of Queens Municipality",
    "title": "Region of Queens affected by Nova Scotia's MOVEit breach",
@@ -10407,8 +10407,8 @@
   {
    "date": "2023-05-31",
    "org": "WSP",
-   "title": "Engineering group WSP affected by data leak hitting construction workers",
-   "title_fr": "La firme de génie WSP touchée par une fuite de données visant des travailleurs de la construction",
+   "title": "WSP subsidiary has data stolen in MOVEit breach",
+   "title_fr": "Des données volées à une filiale de WSP dans la fuite de MOVEit",
    "summary": "A subsidiary lost a small amount of information in the MOVEit breach; WSP said it included no personal data.",
    "summary_fr": "Une filiale a perdu une petite quantité d’information dans la fuite de MOVEit; WSP a dit qu’elle ne comprenait aucune donnée personnelle.",
    "sector": "Professional services",
@@ -10522,8 +10522,8 @@
   {
    "date": "2023-05-31",
    "org": "Elections Nova Scotia",
-   "title": "MOVEit breach affects Elections Nova Scotia",
-   "title_fr": "La fuite de MOVEit touche Élections Nouvelle-Écosse",
+   "title": "Student records shared with Elections Nova Scotia stolen in MOVEit breach",
+   "title_fr": "Des dossiers d’élèves transmis à Élections Nouvelle-Écosse volés dans la fuite de MOVEit",
    "summary": "Student records shared with Elections Nova Scotia were stolen; the province says the voters list was not compromised.",
    "summary_fr": "Des dossiers d’élèves transmis à Élections Nouvelle-Écosse ont été volés; la province dit que la liste électorale n’a pas été compromise.",
    "sector": "Government",
@@ -10957,8 +10957,8 @@
   {
    "date": "2023-05-31",
    "org": "Canada Revenue Agency",
-   "title": "CRA affected by data leak hitting construction workers' information",
-   "title_fr": "L’ARC touchée par la fuite de données visant des renseignements de travailleurs de la construction",
+   "title": "Canada Revenue Agency affected by MOVEit breach",
+   "title_fr": "L’Agence du revenu du Canada touchée par la fuite de MOVEit",
    "summary": "The agency was touched by the MOVEit breach; media reports say it described the stolen data as already public or encrypted.",
    "summary_fr": "L’agence a été touchée par la fuite de MOVEit; selon les médias, elle a dit que les données volées étaient déjà publiques ou chiffrées.",
    "sector": "Government",
@@ -11158,6 +11158,36 @@
    }
   },
   {
+   "date": "2023-04-24",
+   "id": "yellow-pages-canada-2023-04",
+   "org": "Yellow Pages Canada",
+   "title": "Yellow Pages Canada confirms cyberattack as Black Basta leaks data",
+   "title_fr": "Pages Jaunes confirme une cyberattaque pendant que Black Basta divulgue des données",
+   "summary": "The company said an intruder stole personal information from servers holding employee data.",
+   "summary_fr": "L’entreprise a dit qu’un intrus avait volé des renseignements personnels sur des serveurs contenant des données d’employés.",
+   "sector": "Media",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/yellow-pages-canada-confirms-cyber-attack-as-black-basta-leaks-data/"
+    },
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/black-basta-hits-yellow-pages/"
+    }
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "other": "limited business customer data",
+    "other_fr": "données limitées sur des clients d’affaires",
+    "attack": "unauthorized"
+   }
+  },
+  {
    "date": "2023-04-23",
    "org": "National Gallery of Canada",
    "title": "Ransomware incident hits National Gallery of Canada",
@@ -11226,70 +11256,10 @@
    }
   },
   {
-   "date": "2023-04-15",
-   "org": "Yellow Pages Canada",
-   "title": "Yellow Pages Canada confirms cyberattack as Black Basta leaks data",
-   "title_fr": "Pages Jaunes confirme une cyberattaque pendant que Black Basta divulgue des données",
-   "summary": "The company said an intruder stole personal information from servers holding employee data.",
-   "summary_fr": "L’entreprise a dit qu’un intrus avait volé des renseignements personnels sur des serveurs contenant des données d’employés.",
-   "sector": "Media",
-   "province": "QC",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/yellow-pages-canada-confirms-cyber-attack-as-black-basta-leaks-data/"
-    },
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://www.infosecurity-magazine.com/news/black-basta-hits-yellow-pages/"
-    }
-   ],
-   "approx": 1,
-   "facts": {
-    "data": [
-     "unspecified"
-    ],
-    "other": "limited business customer data",
-    "other_fr": "données limitées sur des clients d’affaires",
-    "attack": "unauthorized"
-   }
-  },
-  {
-   "date": "2023-04-15",
-   "org": "Alma Mater Society of Queen's University",
-   "title": "Queen's University student society email addresses accessed",
-   "title_fr": "Des adresses courriel d’une association étudiante de l’Université Queen’s consultées",
-   "summary": "The data came from a breach at Twitter; the society said its own systems were not breached.",
-   "summary_fr": "Les données venaient d’une fuite chez Twitter; l’association a dit que ses propres systèmes n’avaient pas été infiltrés.",
-   "sector": "Education",
-   "province": "ON",
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "Global News",
-     "url": "https://globalnews.ca/news/9583948/queens-ams-cyber-attack-twitter/"
-    },
-    {
-     "name": "Queen's Journal",
-     "url": "https://www.queensjournal.ca/twitter-exposes-ams-information-to-dark-web/"
-    }
-   ],
-   "approx": 1,
-   "facts": {
-    "data": [
-     "contact"
-    ],
-    "other": "Twitter screen names",
-    "other_fr": "noms d’utilisateur Twitter",
-    "attack": "supplier"
-   }
-  },
-  {
    "date": "2023-04-13",
    "org": "Hydro-Québec",
-   "title": "Pro-Russian DDoS knocks Hydro-Québec website and app offline",
-   "title_fr": "Une attaque DDoS prorusse met hors ligne le site Web et l’application d’Hydro-Québec",
+   "title": "DDoS attack knocks Hydro-Québec website and app offline",
+   "title_fr": "Une attaque DDoS met hors ligne le site Web et l’application d’Hydro-Québec",
    "summary": "NoName057(16) claimed the attack; no grid impact reported.",
    "summary_fr": "NoName057(16) a revendiqué l’attaque; aucun effet signalé sur le réseau électrique.",
    "sector": "Utilities",
@@ -11514,6 +11484,36 @@
    ],
    "approx": 1,
    "same_as": "2023-04-10 Government of Canada"
+  },
+  {
+   "date": "2023-03-24",
+   "id": "alma-mater-society-of-queen-s-university-2023-04",
+   "org": "Alma Mater Society of Queen's University",
+   "title": "Twitter leak exposes Queen's student society email addresses",
+   "title_fr": "Une fuite chez Twitter expose des adresses courriel d’une association étudiante de l’Université Queen’s",
+   "summary": "The data came from a breach at Twitter; the society said its own systems were not breached.",
+   "summary_fr": "Les données venaient d’une fuite chez Twitter; l’association a dit que ses propres systèmes n’avaient pas été infiltrés.",
+   "sector": "Education",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/9583948/queens-ams-cyber-attack-twitter/"
+    },
+    {
+     "name": "Queen's Journal",
+     "url": "https://www.queensjournal.ca/twitter-exposes-ams-information-to-dark-web/"
+    }
+   ],
+   "facts": {
+    "data": [
+     "contact"
+    ],
+    "other": "Twitter screen names",
+    "other_fr": "noms d’utilisateur Twitter",
+    "attack": "supplier"
+   }
   },
   {
    "date": "2023-03-15",
@@ -33612,7 +33612,7 @@
      "url": "https://www.ransomware.live/id/QWlyIENhbmFkYUBiaWFubGlhbg"
     }
    ],
-   "related": "2023-09-15 Air Canada"
+   "related": "2023-09-20 Air Canada"
   },
   {
    "date": "2023-10-09",
@@ -34025,7 +34025,7 @@
      "url": "https://www.ransomware.live/id/Y3NlbS5xYy5jYUBsb2NrYml0Mw"
     }
    ],
-   "related": "2023-08-01 Commission des services électriques de Montréal"
+   "related": "2023-08-03 Commission des services électriques de Montréal"
   },
   {
    "date": "2023-08-03",
@@ -34785,7 +34785,7 @@
      "url": "https://www.ransomware.live/id/WWVsbG93IFBhZ2VzQGJsYWNrYmFzdGE"
     }
    ],
-   "related": "2023-04-15 Yellow Pages Canada"
+   "related": "2023-04-24 Yellow Pages Canada"
   },
   {
    "date": "2023-04-19",
