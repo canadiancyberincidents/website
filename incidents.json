@@ -4252,29 +4252,6 @@
    "same_as": "2025-08-11 Canadian Investment Regulatory Organization (CIRO)"
   },
   {
-   "date": "2026-01-13",
-   "org": "Staples Canada",
-   "title": "Staples Canada resold returned laptops without fully erasing personal information",
-   "title_fr": "Bureau en gros a revendu des ordinateurs portables retournés sans effacer complètement les renseignements personnels",
-   "summary": "An improper disclosure, not a hack: the Privacy Commissioner found some of the same problems as in a 2011 audit, and the retailer says it will follow the recommendations.",
-   "summary_fr": "Une divulgation inappropriée, et non un piratage : le commissaire à la protection de la vie privée a relevé certains des mêmes problèmes que lors d’une vérification de 2011, et le détaillant dit qu’il suivra les recommandations.",
-   "sector": "Retail",
-   "province": "ON",
-   "status": "accidental",
-   "sources": [
-    {
-     "name": "Office of the Privacy Commissioner of Canada",
-     "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_260113/"
-    }
-   ],
-   "facts": {
-    "data": [
-     "unspecified"
-    ],
-    "attack": "exposed"
-   }
-  },
-  {
    "date": "2026-01-12",
    "org": "Freedom Mobile",
    "title": "Freedom Mobile customer platform accessed with subcontractor credentials",
