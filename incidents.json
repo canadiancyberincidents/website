@@ -5453,15 +5453,15 @@
    "org": "Canada Goose Holdings Inc.",
    "title": "Canada Goose customer data obtained via external service provider",
    "title_fr": "Des données de clients de Canada Goose obtenues par l’entremise d’un fournisseur de services externe",
-   "summary": "Contact, purchase and some payment data affected.",
-   "summary_fr": "Des coordonnées, des achats et certaines données de paiement sont touchés.",
+   "summary": "The company later said contact and purchase data, and in some cases payment information, appeared to have been obtained through an external service provider, and that its own systems were not compromised.",
+   "summary_fr": "L’entreprise a dit par la suite que des coordonnées et des données d’achat, et dans certains cas des renseignements de paiement, semblaient avoir été obtenues par l’entremise d’un fournisseur de services externe, et que ses propres systèmes n’avaient pas été compromis.",
    "sector": "Retail",
    "province": "ON",
    "status": "confirmed",
    "sources": [
     {
-     "name": "Canada Goose",
-     "url": "https://monitor.canadagoose.com/"
+     "name": "KonBriefing",
+     "url": "https://konbriefing.com/en-topics/cyber-attacks-canada.html"
     }
    ],
    "same_as": "2026-02-15 Canada Goose"
