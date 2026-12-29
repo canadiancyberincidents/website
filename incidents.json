@@ -4107,8 +4107,8 @@
    "org": "Canada Goose",
    "title": "ShinyHunters leaks ~582,000 Canada Goose customer records",
    "title_fr": "ShinyHunters publie environ 582 000 dossiers de clients de Canada Goose",
-   "summary": "The company said the data relates to past transactions and came from a breach at a third party in August 2025, not from its own systems.",
-   "summary_fr": "L’entreprise a dit que les données concernent d’anciennes transactions et proviennent d’une fuite survenue chez un tiers en août 2025, et non de ses propres systèmes.",
+   "summary": "The company said the data relates to past transactions and that it saw no sign of a breach of its own systems; ShinyHunters says it came from a third-party payment processor.",
+   "summary_fr": "L’entreprise a dit que les données concernent d’anciennes transactions et qu’elle n’a vu aucun signe d’intrusion dans ses propres systèmes; ShinyHunters dit qu’elles proviennent d’un processeur de paiement externe.",
    "sector": "Retail",
    "province": "ON",
    "status": "confirmed",
@@ -4124,6 +4124,10 @@
     {
      "name": "TechRadar",
      "url": "https://www.techradar.com/pro/security/canada-goose-confirms-data-leak-around-600-000-customers-thought-to-be-affected"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/canada-goose-investigating-as-hackers-leak-600k-customer-records/"
     }
    ],
    "facts": {
