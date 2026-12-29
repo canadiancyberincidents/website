@@ -13255,19 +13255,20 @@
    "org": "IMP Group",
    "title": "Cyberattack on Halifax aerospace firm IMP Group",
    "title_fr": "Cyberattaque contre l’entreprise aérospatiale IMP Group, de Halifax",
-   "summary": "",
+   "summary": "A virus got into the company's servers through an email. IMP said it kept operating while it scanned its systems, had found no major damage and did not pay a ransom.",
+   "summary_fr": "Un virus s’est introduit dans les serveurs de l’entreprise par courriel. IMP a dit avoir poursuivi ses activités pendant l’analyse de ses systèmes, n’avoir constaté aucun dommage important et ne pas avoir payé de rançon.",
    "sector": "Manufacturing",
    "province": "NS",
    "status": "confirmed",
    "sources": [
     {
-     "name": "SaltWire",
-     "url": "https://www.saltwire.com/atlantic-canada/news/halifax-company-that-wants-to-assemble-fighter-jets-comes-under-cyber-attack-100699645/"
+     "name": "Halifax Herald",
+     "url": "https://halifaxherald.com/news/halifax-company-that-wants-to-assemble-fighter-jets-comes-under-cyber-attack-100699645/"
     }
    ],
    "approx": 1,
    "facts": {
-    "unread": true
+    "attack": "unauthorized"
    }
   },
   {
