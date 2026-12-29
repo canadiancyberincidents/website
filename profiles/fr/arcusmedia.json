@@ -1,0 +1,173 @@
+{
+ "group": "Arcusmedia",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "thin": true,
+ "kind": "Groupe de location de rançongiciel, aussi écrit Arcus Media",
+ "lede": "Arcus Media est un groupe de rançongiciel observé pour la première fois en mai 2024. Il vole des données, chiffre des fichiers et menace de publier ce qu’il a pris.[[hal]] Nous n’avons trouvé aucune déclaration de gouvernement ou de police à son sujet.",
+ "facts": [
+  [
+   "Première apparition",
+   "Mai 2024[[hal]][[rlive]]"
+  ],
+  [
+   "Autres noms",
+   "Arcus Media[[rlive]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Hameçonnage, ou identifiants achetés à des courtiers d’accès[[hal]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "part",
+   "Un programme de partenaires fermé qui partage les rançons versées[[hal]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Que fait-il?",
+   "Double extorsion",
+   "Il prend des données, chiffre des fichiers et utilise un site de fuite pour faire pression sur les victimes.[[hal]]",
+   3
+  ],
+  [
+   "Loue-t-il ses outils?",
+   "Oui, à des partenaires triés",
+   "Halcyon dit qu’il faut une recommandation et une vérification pour s’y joindre, et que les partenaires gardent environ 70 % des paiements.[[hal]]",
+   3
+  ],
+  [
+   "Comment entre-t-il?",
+   "Par hameçonnage ou avec des identifiants achetés",
+   "[[hal]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Halcyon ne donne aucun pays d’origine et dit qu’il n’est lié à aucune marque de rançongiciel plus ancienne.[[hal]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Des entreprises de nombreux pays",
+   "Les services professionnels et la technologie arrivent en tête de ses inscriptions; le Brésil et les États-Unis sont les pays les plus souvent inscrits.[[rlive]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "technote": "D’après l’analyse par Halcyon des logiciels et des méthodes du groupe.[[hal]][[sa]]",
+ "tech": [
+  [
+   "Accès initial",
+   "T1566",
+   "Phishing",
+   "Messages d’hameçonnage, ou identifiants achetés à des courtiers.[[hal]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1003",
+   "Credential dumping",
+   "Recueille des mots de passe avec l’outil Mimikatz.[[hal]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1548",
+   "Raising privileges",
+   "Se relance en demandant des droits d’administrateur s’il ne les a pas.[[sa]]"
+  ],
+  [
+   "Contournement des défenses",
+   "T1562",
+   "Impairing defences",
+   "Désactive la protection des postes de travail.[[hal]]"
+  ],
+  [
+   "Maintien de l’accès",
+   "T1547",
+   "Autostart entries",
+   "Ajoute des entrées au registre pour s’exécuter de nouveau.[[sa]]"
+  ],
+  [
+   "Dommages",
+   "T1490",
+   "Blocking recovery",
+   "Supprime les clichés instantanés de Windows et désactive la récupération avant le chiffrement.[[sa]]"
+  ],
+  [
+   "Dommages",
+   "T1486",
+   "Encryption",
+   "Chiffre les fichiers, en partie seulement s’ils sont volumineux, et protège les clés avec RSA.[[sa]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Le chiffrement qu’il utilise.</b> Un compte rendu de janvier 2025 des recherches de Halcyon nomme ChaCha20; le billet de Halcyon de juillet 2025 parle d’AES. Les deux disent que RSA protège les clés.[[sa]][[hal]] Le groupe a peut-être changé de logiciel.",
+  "<b>Si chaque inscription est réelle.</b> Une inscription sur un site de suivi est une affirmation du groupe, pas une attaque confirmée.[[rlive]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "hal": [
+   "Halcyon",
+   "Emerging Threat Actor: Arcus Media Ransomware",
+   "14 juillet 2025",
+   "Recherches d’une entreprise de sécurité",
+   "https://halcyon.ai/blog/emerging-threat-actor-arcus-media-ransomware"
+  ],
+  "sa": [
+   "SiliconANGLE",
+   "Report warns of techniques used by ransomware group Arcus Media (reporting Halcyon research)",
+   "28 janvier 2025",
+   "Presse spécialisée",
+   "https://siliconangle.com/2025/01/28/new-report-warns-sophisticated-techniques-used-ransomware-group-arcus-media"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Arcus Media: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/arcusmedia"
+  ]
+ }
+}

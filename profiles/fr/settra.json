@@ -1,0 +1,127 @@
+{
+ "group": "Settra",
+ "reviewed": "2026-12-27",
+ "level": "Nouveau, en partie documenté",
+ "thin": true,
+ "kind": "Groupe de rançongiciel et d’extorsion de données",
+ "lede": "Un groupe criminel signalé pour la première fois en juin 2026. Il vole des données, verrouille des fichiers et menace de publier ce qu’il a pris.[[sc]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Juin 2026[[sc]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Identifiants compromis, y compris de VPN, et logiciels non corrigés[[sc]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Double extorsion avec négociation de rançon[[sc]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Verrouille-t-il des systèmes?",
+   "Oui",
+   "Dans deux cas étudiés par Huntress, des fichiers ont été chiffrés et une note appelée RESTORE_FILES.txt a été laissée. Les attaquants ont aussi désactivé la récupération de Windows et effacé les journaux d’événements.[[huntress]]",
+   3
+  ],
+  [
+   "Comment entre-t-il?",
+   "Identifiants et logiciels non corrigés",
+   "SC Media les présente comme les voies habituelles.[[sc]] Huntress n’a pas pu confirmer comment on était entré chez ses deux victimes, et cite le rapport de MoxFive, qui parle de VPN compromis et d’identifiants déjà obtenus.[[huntress]]",
+   3
+  ],
+  [
+   "Quels outils utilise-t-il?",
+   "Des logiciels de gestion à distance",
+   "Huntress a vu MeshAgent, un outil légitime de gestion à distance, servir à maintenir l’accès. Dans un cas, des signes montraient qu’un pilote vulnérable avait été utilisé pour contourner les logiciels de sécurité.[[huntress]][[sc]]",
+   3
+  ],
+  [
+   "Loue-t-il ses outils?",
+   "Rien ne le montre",
+   "MoxFive n’a trouvé aucune preuve d’un modèle de location de rançongiciel.[[sc]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Des cibles d’occasion",
+   "MoxFive, cité par SC Media, relève parmi les victimes revendiquées des entreprises du commerce de détail, de l’hôtellerie et de la restauration, de la fabrication, de la construction, des services professionnels et de l’alimentation, et dit que le groupe semble viser celles dont les systèmes ne sont pas corrigés ou dont les identifiants sont exposés.[[sc]]",
+   2
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Aucune source consultée ne donne de lieu.",
+   0
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>S’il a une histoire antérieure.</b> Huntress a vu un nom d’ordinateur d’un des cas de Settra dans des incidents remontant jusqu’à décembre 2024.[[huntress]] L’entreprise ne dit pas qu’il s’agissait d’attaques de Settra, et un nom d’ordinateur en commun ne suffit pas à identifier un groupe.",
+  "<b>Combien de victimes sont réelles.</b> Les totaux publics de victimes proviennent des affirmations du groupe.[[sc]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "huntress": [
+   "Huntress",
+   "Ready, Settra, go: new Settra ransomware variant deploys MeshAgent RMM",
+   "Septembre 2026",
+   "Entreprise de recherche",
+   "https://www.huntress.com/blog/new-settra-ransomware-variant"
+  ],
+  "sc": [
+   "SC Media",
+   "Settra ransomware group uses MeshAgent RMM in recent attacks",
+   "18 septembre 2026",
+   "Article de presse",
+   "https://www.scworld.com/news/settra-ransomware-group-uses-meshagent-rmm-in-recent-attacks"
+  ]
+ }
+}

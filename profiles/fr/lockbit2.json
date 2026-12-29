@@ -1,0 +1,373 @@
+{
+ "group": "Lockbit2",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Version de LockBit de 2021 à 2022",
+ "lede": "LockBit 2.0 n’est pas un gang distinct. C’est la version de 2021 à 2022 de LockBit, qui loue un rançongiciel à d’autres criminels.[[cisa]] Unit 42, de Palo Alto Networks, a classé le Canada au quatrième rang des pays des victimes figurant sur son site de fuite.[[u42]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Juin 2021. LockBit même remonte à septembre 2019[[cisa]]"
+  ],
+  [
+   "Autres noms",
+   "LockBit Red[[cisa]]"
+  ],
+  [
+   "Base probable",
+   "Russie, selon le Trésor américain, à propos de LockBit dans son ensemble[[tre]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Accès achetés, mots de passe volés, systèmes non corrigés, complices à l’interne[[fbi]][[u42]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Services professionnels et juridiques[[u42]]"
+  ],
+  [
+   "État actuel",
+   "Remplacé par LockBit 3.0 en juin 2022[[bc3]][[rl2]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : les États-Unis disent que LockBit agit librement depuis la Russie",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "part",
+   "Le Trésor américain dit que la Russie offre un « safe harbor » (refuge) aux cybercriminels, et que des groupes comme LockBit sont libres d’attaquer depuis ce pays. Il l’a dit en 2024, après le remplacement de la version 2.0[[tre]]"
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   "Un membre d’Evil Corp, un gang qui aurait des liens avec l’État russe, était un affilié[[tc]]"
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Les partenaires gardaient habituellement 80 % de chaque rançon et le développeur 20 %, allèguent des procureurs américains[[doj]]"
+  ]
+ ],
+ "statep": [
+  "En 2024, la National Crime Agency du Royaume-Uni a dit qu’un membre d’Evil Corp, un gang criminel russe, était devenu un affilié de LockBit en 2022. Elle a dit qu’Evil Corp était souvent chargé de mener des cyberattaques pour le gouvernement russe.[[tc]] Sophos a noté que ce travail datait d’avant 2019. L’entreprise a dit que ces révélations ne montrent pas de façon définitive que l’État dirige des groupes criminels.[[sophos]] Nous n’avons trouvé aucune source disant qu’une attaque de LockBit a été ordonnée par un État.",
+  "En juin 2022, Mandiant avait déjà rapporté, avec une confiance élevée, que des pirates ayant des recoupements avec Evil Corp étaient passés à LockBit. L’entreprise a dit que la raison probable était de cacher leur identité et d’échapper aux sanctions.[[mand]]"
+ ],
+ "findings": [
+  [
+   "Est-ce un groupe distinct?",
+   "Non, une version de LockBit",
+   "L’opération a commencé sous le nom d’ABCD en 2019. La version 2.0 est arrivée en juin 2021 et la 3.0 a suivi en 2022.[[cisa]] Les sites de suivi listent le site de fuite de chaque version comme un groupe à part; cette fiche ne couvre donc que la période 2.0.",
+   4
+  ],
+  [
+   "Où est-il basé?",
+   "En Russie, selon des autorités américaines",
+   "Le Trésor américain dit que LockBit est « Russia-based » (basé en Russie).[[tre]] Le FBI a constaté que la version 2.0 s’arrête si l’ordinateur est réglé dans l’une de plusieurs langues d’Europe de l’Est.[[fbi]]",
+   4
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Des procureurs américains allèguent que LockBit a touché au moins 500 millions de dollars américains en rançons, toutes versions confondues.[[doj]] Dans une entrevue de 2021, un présumé porte-parole a dit que les cibles étaient choisies selon leurs finances.[[u42]]",
+   4
+  ],
+  [
+   "Comment gagne-t-il de l’argent?",
+   "Il loue un rançongiciel",
+   "Des partenaires, appelés affiliés, s’introduisent dans les réseaux, volent des données et verrouillent des systèmes.[[fbi]] BleepingComputer a rapporté en 2021 qu’ils gardaient de 70 % à 80 % de chaque paiement.[[bcgpo]]",
+   4
+  ],
+  [
+   "Qui vise-t-il?",
+   "De nombreux secteurs, surtout les services professionnels",
+   "Selon le décompte d’Unit 42, les pays comptant le plus de victimes sur son site de fuite étaient, dans l’ordre, les États-Unis, l’Italie, l’Allemagne et le Canada.[[u42]] Le gang disait éviter le secteur de la santé, mais les propres dossiers d’Unit 42 montraient que ce secteur était parfois visé.[[u42]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Oui, y compris un homme de l’Ontario",
+   "Mikhail Vasiliev, de Bradford, en Ontario, a été condamné au Canada en mars 2024 à près de quatre ans de prison. L’affaire portait sur des attaques contre trois entreprises canadiennes en 2021 et 2022.[[recv]] Il a ensuite plaidé coupable aux États-Unis.[[plea]] L’article ne dit pas quelle version de LockBit il a utilisée.",
+   4
+  ]
+ ],
+ "checks": [
+  [
+   "Le personnel et les sous-traitants savent-ils comment signaler une offre d’achat de leur accès?",
+   "LockBit 2.0 changeait le fond d’écran des ordinateurs verrouillés pour offrir aux gens de l’interne « millions of dollars » (des millions de dollars) en échange d’un accès.[[bcins]]"
+  ],
+  [
+   "Remarquerions-nous une modification inattendue des stratégies de groupe de Windows?",
+   "La version 2.0 pouvait créer des stratégies qui désactivaient Microsoft Defender et se propager dans tout un réseau Windows.[[bcgpo]]"
+  ],
+  [
+   "Chaque connexion au VPN, au courriel et aux systèmes critiques exige-t-elle un deuxième facteur?",
+   "C’est une recommandation du FBI dans son alerte sur LockBit 2.0.[[fbi]] Unit 42 a vu des mots de passe réutilisés ou exposés, y compris pour des comptes VPN, servir à entrer.[[u42]]"
+  ],
+  [
+   "Avons-nous des sauvegardes hors ligne qui ne peuvent pas être modifiées, et avons-nous testé leur restauration?",
+   "Le logiciel malveillant supprimait les copies que Windows garde pour la récupération. Le FBI recommande des sauvegardes hors ligne, chiffrées et non modifiables.[[fbi]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Accès initial",
+   "T1078",
+   "Valid Accounts",
+   "Mots de passe réutilisés ou exposés, y compris pour des comptes VPN.[[u42]]"
+  ],
+  [
+   "Accès initial",
+   "T1133",
+   "External Remote Services",
+   "Tentatives de deviner des mots de passe sur des services de bureau à distance exposés.[[u42]]"
+  ],
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Failles comme ProxyShell dans Microsoft Exchange.[[u42]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1003",
+   "OS Credential Dumping",
+   "Mots de passe volés dans la mémoire avec Mimikatz.[[u42]]"
+  ],
+  [
+   "Propagation",
+   "T1484.001",
+   "Group Policy Modification",
+   "Rançongiciel distribué par des stratégies de groupe aux ordinateurs d’un domaine Windows.[[fbi]][[u42]]"
+  ],
+  [
+   "Dissimulation",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Antivirus et outils de surveillance désactivés.[[u42]]"
+  ],
+  [
+   "Dissimulation",
+   "T1070",
+   "Indicator Removal",
+   "Journaux de sécurité, du système et des applications de Windows effacés.[[fbi]][[u42]]"
+  ],
+  [
+   "Vol de données",
+   "T1041",
+   "Exfiltration Over C2 Channel",
+   "Unit 42 cite ici MEGAsync et parfois Rclone.[[u42]] Le FBI décrit aussi StealBit, l’outil de vol propre à LockBit.[[fbi]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Fichiers Windows verrouillés. Une version Linux visait les serveurs VMware ESXi.[[fbi]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK cités dans le rapport d’Unit 42 sur LockBit 2.0. Des détails du FBI ont été ajoutés lorsqu’ils décrivent le même comportement. Les affiliés ne travaillent pas tous de la même façon; aucune attaque ne comportera donc toutes ces lignes.",
+ "events": [
+  [
+   "Septembre 2019",
+   "L’opération est observée pour la première fois sous le nom d’ABCD.[[cisa]]"
+  ],
+  [
+   "Juin 2021",
+   "LockBit 2.0 est lancé, avec un outil de vol de données intégré appelé StealBit.[[cisa]]"
+  ],
+  [
+   "Juillet 2021",
+   "Une mise à jour lui permet de verrouiller automatiquement tout un domaine Windows au moyen des stratégies de groupe.[[fbi]]"
+  ],
+  [
+   "Août 2021",
+   "Il commence à publier des annonces pour recruter des complices à l’intérieur d’entreprises.[[fbi]] Il inscrit aussi la société de conseil Accenture parmi ses victimes.[[acc1]]"
+  ],
+  [
+   "Octobre 2021",
+   "Une version pour les serveurs Linux et VMware ESXi apparaît.[[cisa]]"
+  ],
+  [
+   "Février 2022",
+   "Le FBI publie des indices techniques permettant de repérer LockBit 2.0.[[fbi]]"
+  ],
+  [
+   "Juin 2022",
+   "LockBit 3.0 le remplace.[[bc3]] Un an plus tard, la version 2.0 était encore offerte aux affiliés.[[cisa]]"
+  ],
+  [
+   "Mars 2024",
+   "Vasiliev, l’homme de l’Ontario, est condamné au Canada et doit verser 860 000 $ aux victimes.[[recv]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Top Aces, Québec",
+   "Mai 2022",
+   "A confirmé qu’elle enquêtait sur un incident de rançongiciel. L’entreprise fournit des avions de chasse pour l’entraînement. Le vol de données n’a pas été confirmé.[[ace]]",
+   "Le groupe a publié son nom sur son site de fuite et a affirmé détenir 44 Go de données.[[ace]]"
+  ],
+  [
+   "Accenture",
+   "Août 2021",
+   "Confirmé. Des informations de l’entreprise ont été prises et une partie a été publiée. Elle a nié que des mots de passe de clients aient été volés.[[acc2]]",
+   "Le groupe a affirmé détenir six téraoctets de données et a exigé 50 millions de dollars américains.[[acc2]]"
+  ],
+  [
+   "Bridgestone Americas",
+   "Février 2022",
+   "Confirmé comme rançongiciel. Des données ont été prises dans un nombre limité de systèmes, et de nombreuses usines ont été déconnectées par précaution.[[bridge]]",
+   "Le groupe a publié son nom sur son site de fuite.[[bridge]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Le nombre d’organisations touchées.</b> Unit 42 en a compté plus de 850 sur son site de fuite dans un rapport de juin 2022. LockBit a affirmé avoir exigé une rançon d’au moins 12 125 entreprises.[[u42]] Les sites de fuite ne montrent que celles que le gang a choisi de nommer.",
+  "<b>Le secteur le plus touché.</b> Unit 42 place les services professionnels et juridiques loin devant.[[u42]] Ransomware.live met la fabrication et les services professionnels à peu près à égalité.[[rl2]]",
+  "<b>Si quelqu’un de l’interne a aidé chez Accenture.</b> Le gang a affirmé que oui.[[acc1]] Nous n’avons trouvé aucune confirmation de l’entreprise.",
+  "<b>Quelle peine Vasiliev a reçue aux États-Unis.</b> En mars 2025, des procureurs américains ont dit qu’il était détenu en attendant le prononcé de sa peine.[[panev]] Nous n’avons trouvé aucun document public indiquant le résultat."
+ ],
+ "sources": {
+  "cisa": [
+   "CISA, FBI, Centre canadien pour la cybersécurité et partenaires",
+   "Understanding Ransomware Threat Actors: LockBit (PDF)",
+   "14 juin 2023",
+   "Gouvernement",
+   "https://www.ic3.gov/CSA/2023/230614.pdf"
+  ],
+  "u42": [
+   "Palo Alto Networks Unit 42",
+   "LockBit 2.0: How This RaaS Operates and How to Protect Against It",
+   "9 juin 2022",
+   "Entreprise de recherche",
+   "https://unit42.paloaltonetworks.com/lockbit-2-ransomware/"
+  ],
+  "tre": [
+   "Département du Trésor des États-Unis",
+   "United States Sanctions Senior Leader of the LockBit Ransomware Group",
+   "7 mai 2024",
+   "Gouvernement",
+   "https://home.treasury.gov/news/press-releases/jy2326"
+  ],
+  "fbi": [
+   "FBI",
+   "Indicators of Compromise Associated with LockBit 2.0 Ransomware (PDF)",
+   "4 février 2022",
+   "Gouvernement",
+   "https://www.ic3.gov/CSA/2022/220204.pdf"
+  ],
+  "bc3": [
+   "BleepingComputer",
+   "LockBit 3.0 introduces the first ransomware bug bounty program",
+   "27 juin 2022",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/lockbit-30-introduces-the-first-ransomware-bug-bounty-program/"
+  ],
+  "rl2": [
+   "Ransomware.live",
+   "Lockbit2: statistics",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/lockbit2"
+  ],
+  "tc": [
+   "TechCrunch, citant la National Crime Agency du Royaume-Uni",
+   "UK unmasks LockBit ransomware affiliate as high-ranking hacker in Russia state-backed cybercrime gang",
+   "1er octobre 2024",
+   "Article de presse",
+   "https://techcrunch.com/2024/10/01/uk-unmasks-lockbit-ransomware-affiliate-evil-corp-cybercrime-gang/"
+  ],
+  "doj": [
+   "Département de la Justice des États-Unis",
+   "U.S. Charges Russian National with Developing and Operating LockBit Ransomware",
+   "7 mai 2024",
+   "Gouvernement",
+   "https://www.justice.gov/opa/pr/us-charges-russian-national-developing-and-operating-lockbit-ransomware"
+  ],
+  "sophos": [
+   "Sophos",
+   "LockBit links to Evil Corp: Operation Cronos continues",
+   "Sans date, porte sur des événements du 1er octobre 2024",
+   "Entreprise de recherche",
+   "https://www.sophos.com/en-us/blog/lockbit-links-to-evil-corp"
+  ],
+  "mand": [
+   "Mandiant, qui fait maintenant partie de Google",
+   "To HADES and Back: UNC2165 Shifts to LOCKBIT to Evade Sanctions",
+   "2 juin 2022",
+   "Entreprise de recherche",
+   "https://cloud.google.com/blog/topics/threat-intelligence/unc2165-shifts-to-evade-sanctions"
+  ],
+  "bcgpo": [
+   "BleepingComputer",
+   "LockBit ransomware now encrypts Windows domains using group policies",
+   "27 juillet 2021",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/lockbit-ransomware-now-encrypts-windows-domains-using-group-policies/"
+  ],
+  "recv": [
+   "The Record",
+   "LockBit administrator sentenced to almost four years in prison after guilty plea",
+   "13 mars 2024",
+   "Article de presse",
+   "https://therecord.media/lockbit-administrator-mikhail-vasiliev-sentenced-canada"
+  ],
+  "plea": [
+   "Bureau du procureur des États-Unis, New Jersey",
+   "Two Foreign Nationals Plead Guilty to Participation in LockBit Ransomware Group",
+   "18 juillet 2024",
+   "Gouvernement",
+   "https://www.justice.gov/usao-nj/pr/two-foreign-nationals-plead-guilty-participation-lockbit-ransomware-group"
+  ],
+  "bcins": [
+   "BleepingComputer",
+   "LockBit ransomware recruiting insiders to breach corporate networks",
+   "4 août 2021",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/lockbit-ransomware-recruiting-insiders-to-breach-corporate-networks/"
+  ],
+  "acc1": [
+   "BleepingComputer",
+   "Accenture confirms hack after LockBit ransomware data leak threats",
+   "11 août 2021",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/accenture-confirms-hack-after-lockbit-ransomware-data-leak-threats/"
+  ],
+  "ace": [
+   "The Record",
+   "Canadian fighter jet training company investigating ransomware attack",
+   "11 mai 2022",
+   "Article de presse",
+   "https://therecord.media/top-aces-ransomware-attack-lockbit/"
+  ],
+  "acc2": [
+   "BleepingComputer",
+   "Accenture confirms data breach after August ransomware attack",
+   "15 octobre 2021",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/accenture-confirms-data-breach-after-august-ransomware-attack/"
+  ],
+  "bridge": [
+   "BleepingComputer",
+   "Bridgestone Americas confirms ransomware attack, LockBit leaks data",
+   "11 mars 2022",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/bridgestone-americas-confirms-ransomware-attack-lockbit-leaks-data/"
+  ],
+  "panev": [
+   "Bureau du procureur des États-Unis, New Jersey",
+   "Dual Russian and Israeli National Extradited to the United States for His Role in the LockBit Ransomware Conspiracy",
+   "13 mars 2025",
+   "Gouvernement",
+   "https://www.justice.gov/usao-nj/pr/dual-russian-and-israeli-national-extradited-united-states-his-role-lockbit-ransomware"
+  ]
+ }
+}

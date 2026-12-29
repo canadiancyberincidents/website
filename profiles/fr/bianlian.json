@@ -1,0 +1,287 @@
+{
+ "group": "Bianlian",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de vol de données et d’extorsion",
+ "lede": "Un groupe criminel qui s’introduit dans des réseaux, vole des fichiers et exige un paiement pour ne pas les divulguer. À ses débuts, il verrouillait aussi des fichiers avec un rançongiciel, puis il est passé au vol seul.[[cisa]] En septembre 2025, un chercheur a dit qu’il n’avait inscrit aucune nouvelle victime depuis le 31 mars de cette année-là.[[bis]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Attaque depuis juin 2022[[cisa]]"
+  ],
+  [
+   "Autre graphie",
+   "BianLian[[cisa]]"
+  ],
+  [
+   "Base probable",
+   "Russie, avec des affiliés (partenaires) basés en Russie[[cisa]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Identifiants de bureau à distance volés, hameçonnage, failles de systèmes exposés à Internet[[cisa]]"
+  ],
+  [
+   "Méthode actuelle",
+   "Vole des données sans les verrouiller[[cisa]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : nous n’en avons trouvé aucun",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   "Des organismes américains et australiens disent qu’il est probablement basé en Russie, mais l’avis ne dit pas que l’État le protège[[cisa]]"
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il vole des données et exige de l’argent, selon le FBI et des organismes partenaires[[cisa]]"
+  ]
+ ],
+ "statep": [
+  "Une base probable en Russie ne signifie pas qu’il travaille pour l’État russe. L’avis conjoint décrit un groupe d’extorsion criminel et ne signale aucun lien avec un gouvernement.[[cisa]]"
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Probablement en Russie",
+   "Le FBI, la CISA et l’agence australienne de cybersécurité disent qu’il est probablement basé en Russie, avec plusieurs affiliés basés en Russie.[[cisa]]",
+   4
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il menace de publier les fichiers volés si la victime ne paie pas.[[cisa]]",
+   4
+  ],
+  [
+   "Comment gagne-t-il de l’argent?",
+   "L’extorsion au moyen de données volées",
+   "Auparavant, il verrouillait aussi des fichiers. Il est passé surtout au vol seul vers janvier 2023, et entièrement en janvier 2024 au plus tard.[[cisa]]",
+   4
+  ],
+  [
+   "Qui vise-t-il?",
+   "Des infrastructures essentielles et des entreprises",
+   "Des infrastructures essentielles américaines de plusieurs secteurs, ainsi que des infrastructures essentielles, des services professionnels et la promotion immobilière en Australie.[[cisa]]",
+   4
+  ],
+  [
+   "Est-il encore actif?",
+   "Silencieux depuis 2025",
+   "Un chercheur de GuidePoint a dit qu’aucune nouvelle victime ou attaque n’était apparue depuis le 31 mars 2025, et soupçonnait un changement de nom, sans preuve concluante.[[bis]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucune arrestation trouvée",
+   "Nous n’avons trouvé aucun signalement de personne arrêtée ou accusée.",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Le bureau à distance est-il fermé ou strictement limité?",
+   "Le groupe entre souvent avec des identifiants volés du protocole de bureau à distance. L’avis dit de vérifier et de limiter son utilisation.[[cisa]]"
+  ],
+  [
+   "Les connexions au courriel et au VPN exigent-elles une authentification multifacteur résistante à l’hameçonnage?",
+   "Les organismes la recommandent, surtout pour le courriel Web et les VPN.[[cisa]]"
+  ],
+  [
+   "Nos serveurs Windows et nos hôtes VMware ESXi sont-ils corrigés?",
+   "Le groupe a exploité des systèmes Windows et ESXi exposés à Internet.[[cisa]]"
+  ],
+  [
+   "Remarquerions-nous de gros téléversements de nos fichiers?",
+   "Des données volées ont été sorties avec Rclone, FTP et le service de fichiers Mega.[[cisa]]"
+  ],
+  [
+   "Le personnel sait-il quoi faire si un inconnu appelle ou si une demande de rançon s’imprime?",
+   "Le groupe a imprimé des demandes de rançon sur les imprimantes de victimes et téléphoné à des employés pour accroître la pression.[[cisa]]"
+  ],
+  [
+   "Une lettre de rançon reçue par la poste tromperait-elle nos dirigeants?",
+   "En 2025, le FBI a mis en garde contre des lettres utilisant le nom du groupe. Il a estimé qu’il s’agissait d’une arnaque et n’a trouvé aucun lien avec le vrai groupe.[[fbipsa]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Accès initial",
+   "T1078, T1133",
+   "Valid Accounts, External Remote Services",
+   "Identifiants volés du protocole de bureau à distance, probablement achetés à d’autres criminels.[[cisa]]"
+  ],
+  [
+   "Accès initial",
+   "T1566",
+   "Phishing",
+   "Hameçonnage pour obtenir des identifiants valides.[[cisa]]"
+  ],
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Failles de systèmes Windows et ESXi, dont peut-être la chaîne ProxyShell.[[cisa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Désactivation de Windows Defender et d’autres outils de sécurité.[[cisa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1003.001, T1003.003",
+   "LSASS Memory, NTDS",
+   "Collecte de mots de passe dans la mémoire de Windows et la base de données Active Directory.[[cisa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1219",
+   "Remote Access Software",
+   "Outils de gestion à distance utilisés pour conserver l’accès, et porte dérobée sur mesure.[[cisa]]"
+  ],
+  [
+   "Vol de données",
+   "T1537, T1048, T1567.002",
+   "Transfer to Cloud Account, Alternative Protocol, Cloud Storage",
+   "Rclone, FTP et Mega.[[cisa]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Utilisé avant janvier 2024. Les fichiers verrouillés se terminaient par .bianlian.[[cisa]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK tirés de l’avis conjoint du FBI, de la CISA et de l’Australie. Aucune attaque ne comportera toutes ces lignes.",
+ "events": [
+  [
+   "Juin 2022",
+   "Les attaques contre des infrastructures essentielles américaines commencent.[[cisa]]"
+  ],
+  [
+   "Janvier 2023",
+   "Avast publie un outil gratuit pour déverrouiller les fichiers touchés par des versions connues de BianLian.[[register]] Vers cette période, le groupe passe surtout au vol de données.[[cisa]]"
+  ],
+  [
+   "Mai 2023",
+   "Le FBI, la CISA et l’Australie publient un avertissement conjoint. Il est mis à jour en novembre 2024.[[cisa]]"
+  ],
+  [
+   "Mars 2025",
+   "Le FBI avertit que des lettres d’extorsion envoyées par la poste au nom du groupe sont une arnaque.[[fbipsa]] Les dernières nouvelles victimes apparaissent sur son site de fuite le 31 mars.[[bis]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Harry Rosen, Canada",
+   "Octobre 2022",
+   "Confirmé. Le détaillant de vêtements pour hommes a signalé une cyberattaque.[[harry]]",
+   "Le groupe a publié son nom sur son site de fuite.[[harry]]"
+  ],
+  [
+   "Air Canada",
+   "Septembre 2023",
+   "Confirmé. Certains renseignements d’employés et certains dossiers ont été consultés.[[aircan]]",
+   "Le groupe l’a revendiqué en octobre 2023, disant avoir pris 210 Go. Air Canada n’a pas confirmé qui était derrière l’intrusion.[[bcair]]"
+  ],
+  [
+   "Boston Children’s Health Physicians, États-Unis",
+   "Septembre 2024",
+   "Confirmé. Des fichiers contenant des renseignements sur des patients ont été pris.[[bchp]]",
+   "Le groupe l’a revendiqué en octobre 2024.[[bchp]]"
+  ],
+  [
+   "Medical Associates of Brevard, États-Unis",
+   "Signalé en septembre 2025",
+   "Confirmé. Environ 247 000 personnes touchées.[[bis]]",
+   "Le groupe a publié son nom sur son site de fuite en janvier 2025.[[bis]]"
+  ]
+ ],
+ "unknown": [
+  "<b>S’il a cessé ses activités.</b> Un chercheur a soupçonné un changement de nom après la fin des inscriptions en mars 2025, mais a dit qu’il n’y avait aucune preuve concluante de ce que le groupe était devenu.[[bis]]",
+  "<b>Qui le dirige.</b> L’avis donne un pays probable, mais ne nomme personne.[[cisa]]",
+  "<b>Ce qui a été pris à Air Canada.</b> Le transporteur aérien a décrit un accès limité. Le groupe a affirmé avoir pris 210 Go, ce qui n’a pas été confirmé.[[bcair]]"
+ ],
+ "looked": [
+  "Arrestations ou accusations",
+  "Liens avec un État",
+  "Nouvelles victimes ou nouveau nom après mars 2025"
+ ],
+ "sources": {
+  "cisa": [
+   "FBI, CISA et Centre australien de cybersécurité",
+   "#StopRansomware: BianLian Data Extortion Group (PDF)",
+   "Mis à jour le 20 novembre 2024",
+   "Gouvernement",
+   "https://www.ic3.gov/CSA/2024/241120.pdf"
+  ],
+  "fbipsa": [
+   "FBI Internet Crime Complaint Center",
+   "Mail Scam Targeting Corporate Executives Claims Ties to Ransomware",
+   "6 mars 2025",
+   "Gouvernement",
+   "https://www.ic3.gov/PSA/2025/PSA250306-2"
+  ],
+  "bis": [
+   "BankInfoSecurity, citant GuidePoint",
+   "2 Clinics Notify 700,000 Patients of Alleged BianLian Hacks",
+   "22 septembre 2025",
+   "Article de presse",
+   "https://www.bankinfosecurity.com/2-clinics-notify-700000-patients-alleged-bianlian-hacks-a-29499"
+  ],
+  "register": [
+   "The Register",
+   "Avast releases free BianLian ransomware decryptor",
+   "18 janvier 2023",
+   "Article de presse",
+   "https://www.theregister.com/2023/01/18/bianlian_decryptor_avast/"
+  ],
+  "harry": [
+   "Tech News Day, article d’IT World Canada",
+   "Canadian menswear chain Harry Rosen confirms cyber attack",
+   "25 novembre 2022",
+   "Article de presse",
+   "https://technewsday.com/canadian-menswear-chain-harry-rosen-confirms-cyber-attack/"
+  ],
+  "aircan": [
+   "SecurityWeek",
+   "Air Canada Says Employee Information Accessed in Cyberattack",
+   "22 septembre 2023",
+   "Article de presse",
+   "https://www.securityweek.com/air-canada-says-employee-information-accessed-in-cyberattack/"
+  ],
+  "bcair": [
+   "BleepingComputer",
+   "BianLian extortion group claims recent Air Canada breach",
+   "11 octobre 2023",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/bianlian-extortion-group-claims-recent-air-canada-breach/"
+  ],
+  "bchp": [
+   "The Record",
+   "Boston Children’s Health Physicians data breach",
+   "18 octobre 2024",
+   "Article de presse",
+   "https://therecord.media/boston-childrens-health-physicians-data-breach"
+  ]
+ }
+}

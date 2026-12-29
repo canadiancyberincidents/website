@@ -1,0 +1,298 @@
+{
+ "group": "Lynx",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de location de rançongiciel",
+ "lede": "Un service criminel qui loue un rançongiciel à d’autres attaquants. Il est apparu en 2024, et son code est étroitement apparenté à une souche plus ancienne appelée INC.[[unit42]] Les attaquants volent des données, verrouillent des systèmes et exigent un paiement.[[groupib]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Juillet 2024[[unit42]]"
+  ],
+  [
+   "Autres noms",
+   "Storm-2113 (nom donné par Microsoft), Water Lalawag (nom donné par Trend Micro)[[blackpoint]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue. Il a recruté en russe[[groupib]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Mots de passe valides sur des accès à distance, systèmes publics non corrigés, hameçonnage[[dfir]][[blackpoint]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Fabrication[[blackpoint]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   "Son annonce de recrutement excluait les cibles dans les pays de l’ex-Union soviétique et quelques autres. Cela seul ne démontre pas une protection[[groupib]]"
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Décrit par Blackpoint Cyber comme motivé par l’argent[[blackpoint]]"
+  ]
+ ],
+ "statep": [
+  "Group-IB rapporte que l’annonce de recrutement du groupe, rédigée en russe, disait qu’il ne travaille pas dans la Communauté des États indépendants (un groupe d’anciens pays soviétiques), en Ukraine, en Chine, en Iran ni en Corée du Nord.[[groupib]] Nous n’avons trouvé aucune déclaration de gouvernement liant Lynx à un État."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Il a fait sa publicité en russe sur un forum criminel.[[groupib]] Une langue n’est pas un lieu.",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il pratique la double extorsion : les données sont volées avant le verrouillage des fichiers et peuvent être publiées si la victime ne paie pas.[[unit42]]",
+   3
+  ],
+  [
+   "Comment gagne-t-il de l’argent?",
+   "Il loue ses outils à d’autres attaquants",
+   "Ces attaquants, appelés affiliés, se voyaient offrir 80 % de chaque rançon. Un service d’appels pour faire pression sur les victimes coûtait une part supplémentaire.[[groupib]]",
+   3
+  ],
+  [
+   "Est-il lié à un groupe plus ancien?",
+   "Son code provient en grande partie d’INC",
+   "Palo Alto Networks décrit Lynx comme un changement de nom d’INC et note que le code source d’INC avait été mis en vente.[[unit42]] Group-IB dit que Lynx a peut-être acheté ou adapté le code.[[groupib]] Un code commun ne montre pas que les mêmes personnes dirigent les deux.",
+   3
+  ],
+  [
+   "Respecte-t-il ses propres règles?",
+   "Pas toujours",
+   "Il dit éviter la santé et les gouvernements.[[groupib]] Il a pourtant inscrit un bureau de santé publique de Peterborough, en Ontario.[[comparitech]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Y a-t-il une connexion par bureau à distance ouverte à Internet?",
+   "Dans un cas étudié par The DFIR Report, l’attaquant s’est connecté à un bureau à distance exposé avec un mot de passe qui fonctionnait déjà. Aucune tentative de deviner un mot de passe n’a été observée.[[dfir]]"
+  ],
+  [
+   "Remarquerions-nous un nouveau compte d’administrateur?",
+   "Le même attaquant a créé des comptes ressemblant à de vrais comptes et les a ajoutés à de puissants groupes d’administrateurs dès le premier jour.[[dfir]]"
+  ],
+  [
+   "Un seul compte d’administrateur volé permet-il de supprimer nos sauvegardes?",
+   "L’attaquant a supprimé des tâches de sauvegarde sur un serveur Veeam avant de lancer le rançongiciel.[[dfir]]"
+  ],
+  [
+   "Remarquerions-nous un gros téléversement vers un site de partage de fichiers?",
+   "Le contenu de serveurs de fichiers a été compressé et téléversé vers temp.sh, un site public de partage de fichiers, des jours avant tout verrouillage.[[dfir]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK tirés du compte rendu de The DFIR Report sur une intrusion de mars 2025. Les attaquants travaillent différemment; une autre attaque pourrait donc ne pas ressembler à celle-ci.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1133, T1078",
+   "External Remote Services, Valid Accounts",
+   "Un bureau à distance ouvert à Internet, où l’attaquant est entré avec un mot de passe valide.[[dfir]]"
+  ],
+  [
+   "Exploration",
+   "T1046, T1135",
+   "Network Service Discovery, Network Share Discovery",
+   "Un outil de balayage de réseau utilisé pour trouver des ordinateurs et des dossiers partagés.[[dfir]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1136.002, T1098.007",
+   "Create Account: Domain Account, Additional Local or Domain Groups",
+   "Nouveaux comptes ressemblant à de vrais comptes, ajoutés à des groupes d’administrateurs.[[dfir]]"
+  ],
+  [
+   "Déplacement",
+   "T1021.001",
+   "Remote Desktop Protocol",
+   "Le principal moyen de passer d’un système à l’autre.[[dfir]]"
+  ],
+  [
+   "Vol de données",
+   "T1560.001, T1567",
+   "Archive via Utility, Exfiltration Over Web Service",
+   "Dossiers compressés avec 7-Zip et téléversés vers temp.sh.[[dfir]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Tâches de sauvegarde supprimées.[[dfir]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Serveurs de sauvegarde et de fichiers chiffrés, environ neuf jours après l’entrée.[[dfir]] Des versions existent pour Windows, Linux et VMware ESXi.[[groupib]]"
+  ]
+ ],
+ "events": [
+  [
+   "Mars 2024",
+   "Le code source d’INC, la souche plus ancienne avec laquelle Lynx a du code en commun, est alors en vente sur des marchés criminels.[[unit42]]"
+  ],
+  [
+   "Juillet 2024",
+   "Palo Alto Networks repère Lynx.[[unit42]]"
+  ],
+  [
+   "Août 2024",
+   "Le groupe commence à recruter des affiliés sur un forum criminel.[[groupib]]"
+  ],
+  [
+   "Décembre 2024",
+   "L’agence roumaine de cybersécurité lie à Lynx une attaque contre la compagnie d’électricité Electrica.[[scworld]]"
+  ],
+  [
+   "Mars 2025",
+   "The DFIR Report observe une intrusion qui se termine par le déploiement du rançongiciel Lynx.[[dfir]]"
+  ],
+  [
+   "Janvier 2026",
+   "Un bureau de santé publique de Peterborough, en Ontario, est attaqué. Lynx l’inscrit plus tard.[[comparitech]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Lakelands Public Health, Ontario",
+   "Janvier 2026",
+   "Confirmé. Une personne de l’extérieur a consulté, pris et chiffré des fichiers. Environ 60 000 personnes pourraient être touchées, et des renseignements sur la santé pourraient être en cause. Les fichiers ont été restaurés à partir de sauvegardes.[[kawartha]]",
+   "Lynx a revendiqué l’attaque sur son site de fuite.[[comparitech]] L’article sur l’avis publié en juin par le bureau de santé ne nomme aucun attaquant.[[kawartha]]"
+  ],
+  [
+   "Electrica, Roumanie",
+   "Décembre 2024",
+   "Confirmé. L’entreprise a signalé une attaque. Les systèmes essentiels d’alimentation électrique ont continué de fonctionner.[[cyble]]",
+   "La Direction nationale de la cybersécurité de la Roumanie a confirmé un lien avec le rançongiciel Lynx, a rapporté SC Media.[[scworld]]"
+  ],
+  [
+   "iBUYPOWER, États-Unis",
+   "Juin 2025",
+   "Confirmé. Le fabricant d’ordinateurs a signalé un incident de sécurité réseau qui a perturbé les téléphones, la production et le service à la clientèle.[[ibp]]",
+   "Lynx a revendiqué l’attaque. L’entreprise n’avait pas vérifié cette affirmation.[[ibp]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Qui le dirige.</b> Le code lie Lynx à INC, mais les sources que nous avons lues ne montrent pas que les mêmes personnes dirigent les deux.[[unit42]][[groupib]]",
+  "<b>S’il est encore actif.</b> Des sites de suivi le disaient inactif ou dormant lors de notre consultation.[[rlive]][[rnews]] Un site de fuite silencieux ne montre pas que les personnes ont cessé leurs activités.",
+  "<b>Quelles revendications canadiennes sont vraies.</b> Une inscription est une affirmation du groupe. Le tableau des incidents vérifiés de Ransomnews montrait une seule entrée canadienne, celle de Peterborough.[[rnews]] Cela n’en exclut pas d’autres."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Déclarations des victimes",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "unit42": [
+   "Palo Alto Networks Unit 42",
+   "Lynx Ransomware: A Rebranding of INC Ransomware",
+   "10 octobre 2024",
+   "Entreprise de recherche",
+   "https://unit42.paloaltonetworks.com/inc-ransomware-rebrand-to-lynx/"
+  ],
+  "groupib": [
+   "Group-IB",
+   "Cat’s out of the bag: Lynx Ransomware-as-a-Service",
+   "28 janvier 2025",
+   "Entreprise de recherche",
+   "https://www.group-ib.com/blog/cat-s-out-of-the-bag-lynx-ransomware/"
+  ],
+  "blackpoint": [
+   "Blackpoint Cyber",
+   "Lynx threat profile (PDF)",
+   "Février 2026",
+   "Entreprise de recherche",
+   "https://blackpointcyber.com/wp-content/uploads/2026/02/Lynx.pdf"
+  ],
+  "dfir": [
+   "The DFIR Report",
+   "Cat’s Got Your Files: Lynx Ransomware",
+   "17 décembre 2025",
+   "Entreprise de recherche",
+   "https://thedfirreport.com/2025/12/17/cats-got-your-files-lynx-ransomware/"
+  ],
+  "comparitech": [
+   "Comparitech",
+   "Cybercriminals say they hacked a local Ontario government health department",
+   "4 février 2026",
+   "Article de presse",
+   "https://www.comparitech.com/news/cybercriminals-say-they-hacked-a-local-ontario-government-health-department/"
+  ],
+  "kawartha": [
+   "kawarthaNOW",
+   "Lakelands Public Health says 60,000 Peterborough-area residents may be affected",
+   "30 juin 2026",
+   "Article de presse",
+   "https://kawarthanow.com/2026/06/30/lakelands-public-health-says-60000-peterborough-area-residents-may-be-affected-by-january-cybersecurity-incident/"
+  ],
+  "scworld": [
+   "SC Media",
+   "Electrica Group compromise pinned on Lynx ransomware gang",
+   "12 décembre 2024",
+   "Article de presse",
+   "https://www.scworld.com/brief/electrica-group-compromise-pinned-on-lynx-ransomware-gang"
+  ],
+  "cyble": [
+   "Cyble",
+   "Romanian energy sector hit by Lynx ransomware",
+   "13 décembre 2024",
+   "Entreprise de recherche",
+   "https://cyble.com/blog/romania-energy-sector-lynx-ransomware/"
+  ],
+  "ibp": [
+   "Comparitech",
+   "Ransomware gang says it hacked PC maker iBUYPOWER",
+   "22 juillet 2025",
+   "Article de presse",
+   "https://www.comparitech.com/news/ransomware-gang-says-it-hacked-pc-maker-ibuypower/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Lynx: statistics",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/lynx"
+  ],
+  "rnews": [
+   "Ransomnews",
+   "Lynx: victims, status, activity",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://ransomnews.com/ransomtracker/group/lynx/"
+  ]
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "group": "Aurora",
+ "reviewed": "2026-12-27",
+ "level": "Nouveau, en partie documenté",
+ "thin": true,
+ "kind": "Groupe de rançongiciel avec des affiliés",
+ "lede": "Une opération criminelle de rançongiciel signalée en 2026, aussi écrite Aur0ra. Des chercheurs ont constaté qu’un opérateur utilisait un outil de programmation par IA pour l’aider à s’introduire chez des victimes.[[cloudsek]][[gambit]] Il ne faut pas la confondre avec d’anciens logiciels malveillants du même nom, comme le rançongiciel Aurora de 2018 ou le voleur de mots de passe Aurora Stealer.[[old]][[stealer]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Vers avril 2026[[gambit]]"
+  ],
+  [
+   "Autres noms",
+   "Aur0ra[[thn]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue; russophone[[cloudsek]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Variables : identifiants volés ou fournis, et faux appels du centre d’assistance des TI[[gambit]][[thn]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "CloudSEK a retracé le paiement d’une rançon et constaté que des affiliés se partageaient les gains[[cloudsek]]"
+  ]
+ ],
+ "statep": [
+  "CloudSEK a estimé, avec une confiance élevée, que l’opérateur étudié était russophone et évitait les cibles de la Communauté des États indépendants, un groupe d’anciens pays soviétiques.[[cloudsek]] Aucun de ces deux faits ne montre qu’un gouvernement dirige, paie ou protège le groupe. Nous n’avons trouvé aucune source qui dise qu’un gouvernement le fait."
+ ],
+ "findings": [
+  [
+   "Verrouille-t-il des systèmes?",
+   "Oui",
+   "Il a des versions pour Windows ainsi que pour Linux et VMware ESXi. Celle pour Windows supprime les sauvegardes intégrées; l’autre arrête les machines virtuelles.[[cloudsek]][[thn]]",
+   3
+  ],
+  [
+   "Comment utilise-t-il l’IA?",
+   "Pour planifier et mener des intrusions",
+   "CloudSEK a constaté que l’opérateur utilisait l’assistant de programmation Cursor pour planifier des attaques.[[cloudsek]] Gambit Security a rapporté que l’opérateur utilisait Cursor Agent, avec Claude Sonnet, pour mener l’exploitation à l’intérieur des réseaux des victimes.[[gambit]] The Hacker News décrit le modèle comme étant Claude Sonnet, d’Anthropic.[[thn]]",
+   3
+  ],
+  [
+   "Comment entre-t-il?",
+   "De plusieurs façons",
+   "Dans un cas, Black Hills Information Security a vu un déluge de courriels suivi d’appels de personnes se faisant passer pour le centre d’assistance des TI.[[thn]] Gambit a vu des cas où l’opérateur avait déjà des identifiants ou un moyen d’entrer.[[gambit]]",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "CloudSEK a vu une négociation se conclure par un paiement. La part des affiliés variait d’une victime à l’autre.[[cloudsek]]",
+   3
+  ],
+  [
+   "Quelle est son ampleur?",
+   "Plus de 20 organisations dans un seul ensemble de fichiers",
+   "CloudSEK a vu des activités contre plus de 20 organisations dans neuf pays, d’avril à juillet 2026, les États-Unis représentant la plus grande part. La fabrication venait en tête.[[cloudsek]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "L’opérateur écrivait en russe,[[gambit]] mais une langue ne montre pas où se trouve une personne.",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>L’ampleur de toute l’opération.</b> Les recherches portent sur les fichiers et les activités de certains opérateurs, pas nécessairement de tous ceux qui utilisent le nom.[[cloudsek]][[gambit]]",
+  "<b>Le nombre d’attaques rendues publiques.</b> CloudSEK a dit que seulement environ une victime confirmée sur cinq s’est rendue au stade de l’extorsion publique.[[cloudsek]] Les inscriptions sur le site de fuite sont donc un décompte incomplet."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "cloudsek": [
+   "CloudSEK",
+   "Inside an Aurora ransomware affiliate: AI attack planning and crypto payments",
+   "27 août 2026",
+   "Entreprise de recherche",
+   "https://www.cloudsek.com/blog/aurora-ransomware-affiliate-ai-attack-planning-crypto-payments"
+  ],
+  "gambit": [
+   "Gambit Security",
+   "Aurora ransomware targets ESXi, abuses Cursor Agent for exploitation",
+   "27 août 2026",
+   "Entreprise de recherche",
+   "https://gambit.security/blog-posts/aurora-ransomware-targets-esxi-abuses-cursor-agent-for-exploitation"
+  ],
+  "thn": [
+   "The Hacker News",
+   "Aurora ransomware operators use Cursor AI in attacks",
+   "31 août 2026",
+   "Article de presse",
+   "https://thehackernews.com/2026/08/aurora-ransomware-operators-use-cursor.html"
+  ],
+  "old": [
+   "BleepingComputer",
+   "Aurora / Zorro ransomware actively being distributed",
+   "22 novembre 2018",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/aurora-zorro-ransomware-actively-being-distributed/"
+  ],
+  "stealer": [
+   "Cyble",
+   "Aurora: a stealer using shapeshifting tactics",
+   "18 janvier 2023",
+   "Entreprise de recherche",
+   "https://cyble.com/blog/aurora-a-stealer-using-shapeshifting-tactics/"
+  ]
+ }
+}

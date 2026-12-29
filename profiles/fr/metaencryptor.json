@@ -1,0 +1,140 @@
+{
+ "group": "Metaencryptor",
+ "reviewed": "2026-12-27",
+ "level": "Très peu connu",
+ "thin": true,
+ "kind": "Groupe de rançongiciel et d’extorsion de données",
+ "lede": "Peu de choses ont été publiées sur ceux qui dirigent Metaencryptor. En 2023, il semblait être réapparu sous le nom de LostTrust. Des sites de suivi le disent actif en 2026, mais nous n’avons rien trouvé qui explique le lien entre l’activité actuelle et le groupe antérieur.[[bleep]][[rlive]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Août 2022, croit-on[[bleep]]"
+  ],
+  [
+   "Autres noms",
+   "LostTrust, un changement de nom probable en 2023[[bleep]]"
+  ],
+  [
+   "Base probable",
+   "Non établie"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Non établis"
+  ],
+  [
+   "Secteur le plus souvent inscrit",
+   "Fabrication[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Décrit comme volant et chiffrant des données pour extorquer des victimes[[soc]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Est-ce le même groupe que LostTrust?",
+   "Probablement lié",
+   "Le site de fuite de LostTrust reprenait le modèle et la description de celui de Metaencryptor, et BleepingComputer a constaté que les deux outils de chiffrement étaient presque identiques.[[bleep]]",
+   2
+  ],
+  [
+   "D’où venait son outil de chiffrement?",
+   "D’un rançongiciel plus ancien, SFile2",
+   "Une équipe de chercheurs, MalwareHunterTeam, a dit que les deux outils de chiffrement sont fondés sur celui-ci.[[bleep]]",
+   2
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Une entreprise de sécurité décrit une double extorsion : des données sont volées, des fichiers sont chiffrés et une publication est brandie comme menace.[[soc]]",
+   2
+  ],
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "",
+   0
+  ],
+  [
+   "Qui vise-t-il?",
+   "La fabrication et la technologie en tête",
+   "Les États-Unis sont le pays le plus fréquent sur sa liste.[[rlive]] Ce sont les propres inscriptions du groupe, pas des attaques confirmées.",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Si le groupe actuel est celui d’origine.</b> BleepingComputer a rapporté en octobre 2023 qu’aucune victime n’avait été ajoutée après juillet 2023.[[bleep]] Des inscriptions ont continué depuis à paraître sur les sites de suivi, y compris en 2026.[[rlive]]",
+  "<b>Son emplacement.</b> Le profil de SOCRadar donne l’Ukraine comme pays d’origine sans dire pourquoi; nous ne considérons donc pas cela comme établi.[[soc]]",
+  "<b>Si les revendications canadiennes sont vraies.</b> Ce sont les propres inscriptions du groupe. SOCRadar a décrit l’inscription d’EllisDon comme non confirmée.[[ellis]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "bleep": [
+   "BleepingComputer",
+   "Meet LostTrust ransomware, a likely rebrand of the MetaEncryptor gang",
+   "1er octobre 2023",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/meet-losttrust-ransomware-a-likely-rebrand-of-the-metaencryptor-gang/amp/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Metaencryptor: group profile",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/metaencryptor"
+  ],
+  "soc": [
+   "SOCRadar",
+   "Metaencryptor: threat actor profile",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’une entreprise de sécurité",
+   "https://ransomware.socradar.io/groups/metaencryptor"
+  ],
+  "ellis": [
+   "SOCRadar",
+   "EllisDon Corporation data breach listing",
+   "Septembre 2026",
+   "Site de suivi d’une entreprise de sécurité",
+   "https://socradar.io/blog/data-breach/ellisdon-corporation-metaencryptor-ransomware-2026/"
+  ]
+ }
+}

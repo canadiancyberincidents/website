@@ -1,0 +1,219 @@
+{
+ "group": "Avoslocker",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de location de rançongiciel, qui n’est plus observé",
+ "lede": "Une opération criminelle qui louait son rançongiciel à des partenaires, lesquels volaient des données, verrouillaient des systèmes et exigeaient des paiements.[[csa]] Une entreprise de sécurité rapporte qu’elle a été active jusqu’en mai 2023 et que ses sites sont depuis hors ligne.[[zscaler]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Milieu de 2021[[zscaler]]"
+  ],
+  [
+   "Autres noms",
+   "Avos, AvosLocker[[rlive]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Failles de serveurs exposés à Internet et identifiants d’accès à distance volés[[zscaler]]"
+  ],
+  [
+   "État actuel",
+   "Site de fuite hors ligne depuis juillet 2023[[zscaler]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun trouvé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Le FBI et la CISA décrivent une extorsion contre rançon fondée sur le vol de données[[csa]]"
+  ]
+ ],
+ "statep": [
+  "Nous n’avons trouvé aucune déclaration de gouvernement ou de chercheurs liant AvosLocker à un État."
+ ],
+ "findings": [
+  [
+   "Que voulait-il?",
+   "De l’argent",
+   "Il volait des données et menaçait de les publier, en plus de chiffrer des fichiers.[[csa]]",
+   4
+  ],
+  [
+   "Comment gagnait-il de l’argent?",
+   "En louant son rançongiciel",
+   "Le FBI et la CISA le décrivent comme un rançongiciel-service exploité par l’entremise d’affiliés.[[csa]]",
+   4
+  ],
+  [
+   "A-t-il visé le Canada?",
+   "Des victimes canadiennes ont été inscrites",
+   "Un article sur un avis du FBI et du Trésor américain de mars 2022 dit que le Canada figurait parmi les pays des victimes nommées sur le site de fuite.[[bis]] Zscaler a compté le Canada au deuxième rang après les États-Unis, avec environ 9 %.[[zscaler]]",
+   3
+  ],
+  [
+   "Comment faisait-il pression sur les victimes?",
+   "Des appels et des attaques contre des sites Web",
+   "Le même article sur l’avis dit que des membres de l’équipe téléphonaient parfois aux victimes et que, dans certains cas, ils menaçaient de lancer ou lançaient des attaques par déni de service.[[bis]]",
+   2
+  ],
+  [
+   "Est-il encore actif?",
+   "Plus observé depuis 2023",
+   "Zscaler n’a vu aucun nouvel échantillon d’un de ses outils de porte dérobée après août 2023.[[zscaler]] Nous n’avons trouvé aucune déclaration expliquant pourquoi il a cessé.",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Connaissons-nous tous les outils d’accès à distance utilisés sur notre réseau?",
+   "Les affiliés utilisaient des outils ordinaires comme AnyDesk, Splashtop et Atera en guise de portes dérobées.[[csa]]"
+  ],
+  [
+   "Les serveurs accessibles au public sont-ils corrigés rapidement?",
+   "Les intrusions ont exploité des failles, dont ProxyShell dans Microsoft Exchange et une autre dans Zoho ManageEngine.[[zscaler]]"
+  ],
+  [
+   "Remarquerions-nous le redémarrage d’un serveur en mode sans échec?",
+   "Trend Micro a vu un script activer le mode sans échec pour empêcher le chargement des produits de sécurité.[[trend]]"
+  ],
+  [
+   "Les copies volumineuses de fichiers vers l’extérieur sont-elles surveillées?",
+   "Les affiliés utilisaient FileZilla et Rclone pour prendre des données.[[csa]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK figurant dans l’avis du FBI et de la CISA mis à jour en octobre 2023. Les détails sur le mode sans échec et le pilote proviennent de Trend Micro. Les affiliés ne travaillaient pas tous de la même façon.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1133",
+   "External Remote Services",
+   "Outils d’administration à distance utilisés comme portes dérobées.[[csa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1059.001, T1047",
+   "PowerShell, Windows Management Instrumentation",
+   "Scripts et outils intégrés à Windows utilisés pour se propager et désactiver l’antivirus.[[csa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1505.003, T1555",
+   "Web Shell, Credentials from Password Stores",
+   "Web shells pour l’accès; LaZagne et Mimikatz pour les mots de passe.[[csa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1572",
+   "Protocol Tunneling",
+   "Ligolo et Chisel utilisés pour des connexions cachées.[[csa]]"
+  ],
+  [
+   "Contournement de la détection",
+   "Not listed",
+   "Safe Mode and a vulnerable driver",
+   "Un pilote légitime d’Avast a été détourné pour arrêter les logiciels de sécurité, et le mode sans échec a été utilisé.[[trend]]"
+  ]
+ ],
+ "events": [
+  [
+   "Milieu de 2021",
+   "AvosLocker se fait connaître.[[zscaler]]"
+  ],
+  [
+   "Mars 2022",
+   "Des organismes américains publient un premier avis.[[bis]]"
+  ],
+  [
+   "Mai 2022",
+   "Trend Micro signale une variante qui désactive l’antivirus au moyen d’un pilote.[[trend]]"
+  ],
+  [
+   "Octobre 2023",
+   "Le FBI et la CISA mettent à jour leur avis.[[csa]]"
+  ],
+  [
+   "2023",
+   "L’activité prend fin et les sites du groupe sont mis hors ligne.[[zscaler]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Pourquoi il a cessé.</b> Zscaler note que les sites sont passés hors ligne en juillet et en août 2023, mais nous n’avons trouvé aucune annonce ni opération policière.[[zscaler]]",
+  "<b>Quelles inscriptions canadiennes étaient de vraies attaques.</b> Nous n’avons trouvé aucun avis de victime liant un incident à AvosLocker."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications",
+  "Avis des victimes elles-mêmes"
+ ],
+ "sources": {
+  "csa": [
+   "FBI et CISA",
+   "#StopRansomware: AvosLocker Ransomware (Update) (PDF)",
+   "11 octobre 2023",
+   "Gouvernement",
+   "https://ic3.gov/CSA/2023/231011.pdf"
+  ],
+  "bis": [
+   "BankInfoSecurity",
+   "Ransomware alert: AvosLocker hits critical infrastructure",
+   "21 mars 2022",
+   "Article de presse",
+   "https://www.bankinfosecurity.com/ransomware-alert-avoslocker-hits-critical-infrastructure-a-18763"
+  ],
+  "zscaler": [
+   "Zscaler",
+   "Retrospective: AvosLocker",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://www.zscaler.com/blogs/security-research/retrospective-avoslocker"
+  ],
+  "trend": [
+   "Trend Micro",
+   "AvosLocker variant abuses driver file to disable antivirus, scans for Log4Shell",
+   "2 mai 2022",
+   "Entreprise de recherche",
+   "https://www.trendmicro.com/en_us/research/22/e/avoslocker-ransomware-variant-abuses-driver-file-to-disable-anti-Virus-scans-log4shell.html"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "AvosLocker: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/avoslocker"
+  ]
+ }
+}

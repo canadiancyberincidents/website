@@ -1,0 +1,116 @@
+{
+ "group": "Securotrop",
+ "reviewed": "2026-12-27",
+ "level": "Peu connu",
+ "thin": true,
+ "kind": "Groupe d’extorsion qui utiliserait le rançongiciel Qilin",
+ "lede": "On sait peu de choses sur Securotrop. Une entreprise de sécurité rapporte qu’il travaille au sein du réseau de location de rançongiciel Qilin tout en ayant son propre site de fuite.[[rp]] Nous n’avons trouvé aucune déclaration d’un gouvernement ou de la police à son sujet.",
+ "facts": [
+  [
+   "Première apparition",
+   "Début de 2025[[rp]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Non établis pour Securotrop même"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Une entreprise de sécurité décrit un groupe de rançongiciel ayant un site de fuite servant à l’extorsion[[rp]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Fait-il partie de Qilin?",
+   "Signalé comme affilié de Qilin",
+   "Red Piranha dit qu’il opère au sein du réseau d’affiliés de Qilin, et que le groupe dit lui-même utiliser le logiciel de Qilin sans modification.[[rp]]",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent, par l’extorsion",
+   "Il a un site de fuite public.[[rp]] Nous n’avons trouvé aucun montant de rançon publié.",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Surtout des fabricants et des entreprises de services",
+   "Dans les inscriptions relevées par un site de suivi, la fabrication et les services professionnels arrivent en tête, surtout aux États-Unis, le Canada étant deuxième.[[rlive]] Ce sont les revendications du groupe.",
+   2
+  ],
+  [
+   "Comment entre-t-il?",
+   "Non établi",
+   "La liste de techniques de Red Piranha s’appuie en partie sur l’analyse de Qilin en général; nous ne l’attribuons donc pas à ce groupe.[[rp]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Si les revendications canadiennes sont vraies.</b> Nous n’avons trouvé aucun avis de victime liant un incident à Securotrop.",
+  "<b>Qui est derrière.</b> Nous n’avons trouvé aucune source qui donne un lieu ou une identité."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications",
+  "Avis des victimes elles-mêmes"
+ ],
+ "sources": {
+  "rp": [
+   "Red Piranha",
+   "Threat Intelligence Report, June 2 to 8, 2026",
+   "Juin 2026",
+   "Entreprise de recherche",
+   "https://redpiranha.net/news/threat-intelligence-report-jun-2-jun-8-2026"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Securotrop: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/securotrop"
+  ]
+ }
+}

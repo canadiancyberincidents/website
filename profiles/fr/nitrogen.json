@@ -1,0 +1,284 @@
+{
+ "group": "Nitrogen",
+ "reviewed": "2026-12-27",
+ "level": "Assez bien documenté",
+ "kind": "Groupe de rançongiciel et d’extorsion de données",
+ "lede": "Un groupe qui a commencé en 2023 par diffuser des maliciels au moyen de fausses publicités de logiciels, puis est passé à son propre rançongiciel. Il vole des données et verrouille des systèmes. Une entreprise de sécurité dit que les États-Unis comptent la plus grande part de ses victimes, suivis du Canada.[[halcyon]]",
+ "facts": [
+  [
+   "Première apparition",
+   "2023 comme chargeur de maliciels; extorsion depuis environ septembre 2024[[barracuda]]"
+  ],
+  [
+   "Aussi suivi sous les noms",
+   "UNC4696, Azote Group[[halcyon]]"
+  ],
+  [
+   "Base probable",
+   "Non établie[[barracuda]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Publicités dans les moteurs de recherche menant à de faux téléchargements d’outils de TI[[halcyon]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Fabrication[[halcyon]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé dans ce que nous avons lu",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Des entreprises de sécurité le décrivent comme motivé par l’argent[[barracuda]][[alert]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien. Barracuda dit que l’emplacement du groupe, ses membres et ses liens avec d’autres sont mal documentés.[[barracuda]]"
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "Barracuda dit que la plupart de ses serveurs de contrôle se trouveraient en Bulgarie et aux Pays-Bas.[[barracuda]] L’emplacement des serveurs ne montre pas où sont les personnes.",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il vole des données, verrouille des systèmes et menace de publier les données.[[halcyon]]",
+   3
+  ],
+  [
+   "Comment fonctionne-t-il?",
+   "En groupe fermé",
+   "Halcyon dit que les rapports publics décrivent une équipe autonome sans programme ouvert de partenaires, mais que les chercheurs ne s’entendent pas sur la question de savoir s’il loue son rançongiciel.[[halcyon]]",
+   3
+  ],
+  [
+   "Payer permet-il de récupérer les fichiers verrouillés?",
+   "Pas toujours",
+   "Coveware a trouvé une erreur de programmation dans la version qui attaque les serveurs VMware ESXi. Les fichiers sont verrouillés avec une clé que personne ne peut inverser; même le groupe ne peut donc pas les déverrouiller.[[databreaches]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Des fabricants et d’autres organisations",
+   "Barracuda mentionne la finance, la fabrication, les services professionnels et des entreprises régionales, surtout aux États-Unis, au Royaume-Uni et au Canada.[[barracuda]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "Nous n’avons trouvé aucun signalement d’arrestation ou d’accusation.",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Le personnel peut-il installer un logiciel trouvé dans une publicité d’un moteur de recherche?",
+   "Halcyon conseille de bloquer les téléchargements provenant de publicités de moteurs de recherche et de n’autoriser les installations qu’à partir de sources internes approuvées.[[alert]]"
+  ],
+  [
+   "Remarquerions-nous la désactivation d’outils de sécurité?",
+   "Le groupe utilise un pilote légitime mais défectueux pour arrêter les logiciels de sécurité.[[halcyon]][[streamscan]]"
+  ],
+  [
+   "Pouvons-nous reconstruire nos serveurs virtuels à partir de sauvegardes, sans la clé de l’attaquant?",
+   "Une erreur de programmation peut rendre irrécupérables les fichiers ESXi verrouillés, même après un paiement.[[databreaches]] Halcyon conseille des sauvegardes testées et conservées à l’écart du réseau.[[alert]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Accès initial",
+   "T1189",
+   "Drive-by Compromise",
+   "Des publicités dans les moteurs de recherche mènent à des programmes d’installation piégés d’outils comme WinSCP, AnyDesk, PuTTY et Advanced IP Scanner.[[halcyon]]"
+  ],
+  [
+   "Accès initial",
+   "T1574.002",
+   "DLL Side-Loading",
+   "Un programme légitime est amené à charger un fichier malveillant.[[halcyon]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1547.001, T1053.005",
+   "Registry Run Keys, Scheduled Task",
+   "Utilisé pour se maintenir dans un système.[[halcyon]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1548.002",
+   "Bypass User Account Control",
+   "Utilisé pour obtenir des droits plus élevés.[[halcyon]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Un pilote vulnérable, truesight.sys, arrête les logiciels de sécurité.[[halcyon]][[streamscan]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1046, T1082",
+   "Network Service Discovery, System Information Discovery",
+   "Exploration du réseau, avec Cobalt Strike et Sliver pour contrôler les machines et passer de l’une à l’autre.[[halcyon]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Les fichiers reçoivent l’extension .nba et une note nommée readme.txt est laissée.[[barracuda]] Il existe aussi une version pour VMware ESXi.[[alert]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK cités par Halcyon. Toutes les attaques ne comporteront pas toutes ces lignes.",
+ "events": [
+  [
+   "Été 2023",
+   "Des entreprises de sécurité signalent un chargeur, nommé Nitrogen, diffusé par des publicités Google et Bing. Il pouvait ouvrir la voie au rançongiciel BlackCat.[[bleep2023]]"
+  ],
+  [
+   "Septembre 2024",
+   "Date habituellement donnée pour le début de ses propres activités d’extorsion, avec un site de fuite.[[barracuda]]"
+  ],
+  [
+   "Octobre 2024",
+   "Le studio de jeux montréalais Red Barrels signale un cyberincident, et Nitrogen inscrit son nom.[[cybernews]]"
+  ],
+  [
+   "Février 2026",
+   "La découverte par Coveware de l’erreur de programmation touchant ESXi est rapportée.[[databreaches]]"
+  ],
+  [
+   "Mai 2026",
+   "Foxconn confirme une attaque contre des usines nord-américaines après la revendication de Nitrogen.[[bleepfox]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Red Barrels, Montréal",
+   "Octobre 2024",
+   "Confirmé. Le studio a signalé un événement de cybersécurité touchant ses systèmes informatiques internes et a dit que certains travaux seraient retardés. Cybernews a rapporté que des attaquants avaient apparemment consulté certaines données.[[cybernews]]",
+   "Le groupe a publié son nom sur son site de fuite et affirmé détenir 1,8 To de données.[[cybernews]]"
+  ],
+  [
+   "SRP Federal Credit Union, États-Unis",
+   "Septembre à novembre 2024",
+   "Confirmé. 240 742 personnes avisées d’une fuite.[[srp]]",
+   "Le groupe a revendiqué l’attaque. La coopérative de crédit n’a pas vérifié cette affirmation.[[srp]]"
+  ],
+  [
+   "Foxconn, usines nord-américaines",
+   "Mai 2026",
+   "Confirmé. Certaines usines ont subi une cyberattaque.[[bleepfox]]",
+   "Le groupe a revendiqué l’attaque et dit avoir pris 8 To de données. La déclaration de Foxconn ne l’a pas confirmé.[[bleepfox]][[alert]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Qui le dirige.</b> Barracuda dit que certains chercheurs soupçonnent d’anciens membres de BlackCat, mais qu’il n’y a aucune preuve directe.[[barracuda]]",
+  "<b>Ses liens avec d’autres rançongiciels.</b> Le média français LeMagIT a signalé de fortes ressemblances avec LukaLocker et du code commun avec Cactus. Une firme d’analyse a avancé que les mêmes personnes ou une base commune pourraient être derrière. Ce n’est pas prouvé.[[lemagit]]",
+  "<b>Si l’erreur touchant ESXi a été corrigée.</b> Rien de ce que nous avons lu ne le dit, dans un sens ou dans l’autre.",
+  "<b>Si chaque revendication canadienne est réelle.</b> Parmi les victimes canadiennes, nous n’avons trouvé de confirmation publique d’un incident que pour Red Barrels.[[cybernews]] Une inscription sur un site de fuite ne prouve pas à elle seule une attaque."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Déclarations des victimes",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "halcyon": [
+   "Halcyon",
+   "Nitrogen threat profile",
+   "Mis à jour le 26 août 2026",
+   "Entreprise de recherche",
+   "https://www.halcyon.ai/threat-group/nitrogen"
+  ],
+  "alert": [
+   "Halcyon",
+   "Nitrogen Ransomware on a Manufacturer Attack Spree",
+   "18 mai 2026",
+   "Entreprise de recherche",
+   "https://www.halcyon.ai/ransomware-alerts/nitrogen-ransomware-on-a-manufacturer-attack-spree"
+  ],
+  "barracuda": [
+   "Barracuda",
+   "Nitrogen ransomware: From staged loader to full-scale extortion",
+   "7 novembre 2025",
+   "Entreprise de recherche",
+   "https://blog.barracuda.com/2025/11/07/nitrogen-ransomware--from-staged-loader-to-full-scale-extortion"
+  ],
+  "streamscan": [
+   "StreamScan",
+   "Analysis of the Ransomware Nitrogen",
+   "11 octobre 2024",
+   "Entreprise de recherche",
+   "https://streamscan.ai/en/blog/analyse-du-rancongiciel-nitrogen/"
+  ],
+  "databreaches": [
+   "DataBreaches.net, citant Coveware",
+   "Nitrogen’s ransomware can’t be decrypted, even by Nitrogen",
+   "6 février 2026",
+   "Article de presse",
+   "https://databreaches.net/2026/02/06/nitrogens-ransomware-cant-be-decrypted-even-by-nitrogen/"
+  ],
+  "bleep2023": [
+   "BleepingComputer",
+   "New Nitrogen malware pushed via Google Ads for ransomware attacks",
+   "26 juillet 2023",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/new-nitrogen-malware-pushed-via-google-ads-for-ransomware-attacks/"
+  ],
+  "bleepfox": [
+   "BleepingComputer",
+   "Foxconn confirms cyberattack claimed by Nitrogen ransomware gang",
+   "13 mai 2026",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/electronics-giant-foxconn-confirms-cyberattack-on-north-american-factories/"
+  ],
+  "cybernews": [
+   "Cybernews",
+   "Outlast developer Red Barrels data breach will result in delays",
+   "3 octobre 2024",
+   "Article de presse",
+   "https://cybernews.com/security/red-barrel-major-data-breach-delays/"
+  ],
+  "srp": [
+   "Comparitech",
+   "South Carolina bank notifies 240K people about data breach claimed by ransomware gang",
+   "13 décembre 2024",
+   "Article de presse",
+   "https://www.comparitech.com/news/south-carolina-bank-notifies-240k-people-about-data-breach-claimed-by-ransomware-gang/"
+  ],
+  "lemagit": [
+   "LeMagIT",
+   "Ransomware: on the trail of LukaLocker, Nitrogen and Cactus (in French)",
+   "29 avril 2025",
+   "Article de presse",
+   "https://www.lemagit.fr/actualites/366623372/Ransomware-sur-la-trace-de-LukaLocker-Nitrogen-et-Cactus"
+  ]
+ }
+}

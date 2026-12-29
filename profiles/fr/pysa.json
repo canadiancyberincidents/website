@@ -1,0 +1,331 @@
+{
+ "group": "Pysa",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de rançongiciel, aussi appelé Mespinoza",
+ "lede": "Un groupe criminel qui volait des données, verrouillait des systèmes et menaçait de publier ce qu’il avait pris. Le FBI a averti en 2021 qu’il frappait des écoles et des universités.[[fbi]] Les autorités sanitaires américaines ont inclus le Canada parmi les cinq pays qu’il visait le plus.[[hhs]] Un site de suivi n’a vu aucune nouvelle inscription de sa part depuis décembre 2021.[[rnews]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Sous le nom de Mespinoza au plus tard en octobre 2018; la version Pysa à partir de décembre 2019[[certfr]]"
+  ],
+  [
+   "Autres noms",
+   "Mespinoza, Fruity Scorpius[[unit42]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue[[certfr]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Connexions de bureau à distance volées ou devinées, hameçonnage[[fbi]][[certfr]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Éducation, selon les inscriptions sur son site de fuite[[rlive]]"
+  ],
+  [
+   "État actuel",
+   "Semble inactif : aucune nouvelle inscription sur un site de suivi depuis décembre 2021[[rnews]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Les autorités sanitaires américaines décrivent un groupe criminel motivé par l’argent[[hhs]]"
+  ]
+ ],
+ "statep": [
+  "L’agence française de cybersécurité a dit en 2020 que l’origine des attaques était inconnue.[[certfr]] Nous n’avons trouvé aucune déclaration officielle ultérieure liant le groupe à un pays ou à un gouvernement. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "L’agence française de cybersécurité a dit en 2020 que l’origine était inconnue.[[certfr]]",
+   4
+  ],
+  [
+   "Que voulait-il?",
+   "De l’argent",
+   "Il volait des données avant de chiffrer les fichiers et menaçait de les publier s’il n’était pas payé.[[fbi]] Unit 42 a vu des demandes allant jusqu’à 1,6 million de dollars américains et des paiements allant jusqu’à 470 000 dollars américains.[[unit42]]",
+   4
+  ],
+  [
+   "Louait-il ses outils?",
+   "Les sources ne s’entendent pas",
+   "Kroll et Emsisoft le décrivent comme un rançongiciel à louer.[[kroll]][[emsi]] Les autorités sanitaires américaines ont dit qu’il n’était pas connu pour fonctionner ainsi,[[hhs]] et Unit 42 ne l’avait pas constaté dans ses propres dossiers.[[unit42]]",
+   4
+  ],
+  [
+   "Qui visait-il?",
+   "Des écoles, le secteur de la santé, des gouvernements et des entreprises",
+   "Les autorités sanitaires américaines ont mentionné l’éducation, les services publics, le transport, la construction, les services aux entreprises et surtout la santé.[[hhs]] Le FBI a mis l’accent sur les écoles, les collèges et les séminaires.[[fbi]]",
+   4
+  ],
+  [
+   "Existe-t-il encore?",
+   "Aucune activité récente trouvée",
+   "Un site de suivi ne montre aucune inscription depuis le 29 décembre 2021.[[rnews]] Selon ce qui a été rapporté des recherches de PRODAFT, ses serveurs ont été mis hors ligne en janvier 2022.[[thn]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Le bureau à distance est-il accessible depuis Internet?",
+   "Unit 42 a constaté que le groupe était entré par des serveurs de bureau à distance exposés à Internet dans les cas qu’elle a étudiés.[[unit42]]"
+  ],
+  [
+   "Remarquerions-nous des tentatives répétées de deviner les mots de passe de comptes d’administrateur?",
+   "L’agence française de cybersécurité a constaté des tentatives par force brute contre une console de gestion et des comptes d’annuaire avant le chiffrement.[[certfr]]"
+  ],
+  [
+   "Les connexions à distance et d’administrateur exigent-elles un deuxième facteur?",
+   "Le FBI a recommandé l’authentification multifacteur dans son avertissement au sujet de Pysa.[[fbi]]"
+  ],
+  [
+   "Remarquerions-nous de gros téléversements vers un stockage infonuagique?",
+   "Le FBI a dit que les données volées étaient parfois téléversées vers le service de partage de fichiers MEGA.[[fbi]]"
+  ],
+  [
+   "Conservons-nous des sauvegardes hors ligne à plus d’un endroit?",
+   "Le FBI a recommandé des sauvegardes hors ligne et des copies distinctes des données critiques.[[fbi]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK tirés de la fiche de MITRE sur le logiciel Pysa. Ils décrivent ce qui a été observé d’environ 2018 à 2021.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1110",
+   "Brute Force",
+   "Tentatives répétées de deviner les mots de passe d’une console de gestion et de comptes d’annuaire.[[mitre]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1003.001, T1552.001",
+   "LSASS Memory, Credentials In Files",
+   "Mots de passe extraits de la mémoire avec Mimikatz, et d’une base de données de mots de passe.[[mitre]]"
+  ],
+  [
+   "Exploration",
+   "T1046, T1016",
+   "Network Service Discovery, System Network Configuration Discovery",
+   "Réseau cartographié avec des outils de balayage gratuits.[[mitre]]"
+  ],
+  [
+   "Propagation",
+   "T1021.001, T1569.002",
+   "Remote Desktop Protocol, Service Execution",
+   "Déplacement par bureau à distance, et PsExec utilisé pour copier et exécuter le rançongiciel.[[mitre]]"
+  ],
+  [
+   "Contournement de la détection",
+   "T1685, T1036.005",
+   "Disable or Modify Tools, Masquerading",
+   "Antivirus et Windows Defender désactivés, et fichier malveillant nommé de façon à ressembler à un fichier de Windows.[[mitre]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490, T1486",
+   "Inhibit System Recovery, Data Encrypted for Impact",
+   "Copies de sauvegarde de Windows supprimées, puis fichiers chiffrés.[[mitre]]"
+  ]
+ ],
+ "events": [
+  [
+   "Octobre 2018",
+   "Le rançongiciel Mespinoza est déjà utilisé à cette date.[[certfr]]"
+  ],
+  [
+   "Décembre 2019",
+   "Une version qui ajoute « .pysa » au nom des fichiers apparaît.[[certfr]]"
+  ],
+  [
+   "Mars 2020",
+   "L’agence française de cybersécurité met en garde contre des attaques visant des collectivités territoriales.[[certsa]]"
+  ],
+  [
+   "Mars 2021",
+   "Le FBI avertit d’une hausse des attaques contre des écoles et des universités.[[fbi]]"
+  ],
+  [
+   "Juillet 2021",
+   "Unit 42 signale sur le site de fuite du groupe des victimes dans plus de 20 pays, dont le Canada.[[unit42]]"
+  ],
+  [
+   "Janvier 2022",
+   "Les serveurs du groupe passent hors ligne, selon ce qui a été rapporté des recherches de PRODAFT.[[thn]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Conseil de Hackney, Londres, Royaume-Uni",
+   "Octobre 2020",
+   "Confirmé. L’autorité britannique de protection de la vie privée a dit que des attaquants avaient chiffré des fichiers et pris des dossiers, et a adressé un blâme au conseil.[[ico]] Le conseil conteste les conclusions de l’autorité.[[hackres]]",
+   "Pysa a revendiqué l’attaque et publié des données en janvier 2021.[[cw]] L’article de The Record sur le blâme nomme Pysa.[[record]] L’annonce de l’autorité ne nomme aucun groupe.[[ico]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Si Durham Radio a été touchée par ce groupe.</b> L’attaque de 2020 contre le radiodiffuseur ontarien figure dans la liste de revendications de ce site. Un article de presse à ce sujet parle du rançongiciel « Pyse » et ne nomme aucun groupe.[[durham]] Nous n’avons pas pu confirmer le lien.",
+  "<b>Quand les victimes canadiennes ont été attaquées.</b> Plusieurs inscriptions portent la date du 9 septembre 2021.[[ransomlook]] La première inscription de Pysa enregistrée par un autre site de suivi date du même jour,[[rnews]] de sorte que la date peut indiquer quand les inscriptions ont été recueillies, et non quand les attaques ont eu lieu.",
+  "<b>Son organisation.</b> PRODAFT, selon ce qui a été rapporté, a trouvé au moins 11 comptes d’exploitants et une équipe organisée plutôt que des affiliés sans lien étroit.[[thn]] D’autres entreprises décrivent un rançongiciel à louer.[[kroll]][[emsi]]",
+  "<b>Pourquoi il a cessé.</b> Nous n’avons trouvé aucune action policière ni déclaration d’un gouvernement qui l’explique, et aucun successeur confirmé."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Avis des victimes",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "fbi": [
+   "FBI",
+   "Increase in PYSA Ransomware Targeting Education Institutions, FLASH CP-000142-MW (PDF)",
+   "16 mars 2021",
+   "Gouvernement",
+   "https://www.ic3.gov/Media/News/2021/210316.pdf"
+  ],
+  "certfr": [
+   "CERT-FR (French government cyber agency)",
+   "The Mespinoza/Pysa ransomware, CERTFR-2020-CTI-003 (PDF)",
+   "2020",
+   "Gouvernement",
+   "https://cert.cyber.gouv.fr/uploads/CERTFR-2020-CTI-003.pdf"
+  ],
+  "certsa": [
+   "Security Affairs",
+   "CERT France – Pysa ransomware is targeting local governments",
+   "19 mars 2020",
+   "Article de presse",
+   "https://securityaffairs.com/wordpress/99996/malware/cert-france-pysa-ransomware.html"
+  ],
+  "hhs": [
+   "Département de la Santé et des Services sociaux des États-Unis",
+   "Mespinoza/GoldBurlap/CYBORG SPIDER, analyst note (PDF)",
+   "6 janvier 2022",
+   "Gouvernement",
+   "https://www.hhs.gov/sites/default/files/mespinoza-goldburlap-cyborgspider-analystnote-tlpwhite.pdf"
+  ],
+  "unit42": [
+   "Palo Alto Networks Unit 42",
+   "Mespinoza Ransomware Gang Calls Victims “Partners,” Attacks with Gasket, “MagicSocks” Tools",
+   "15 juillet 2021",
+   "Entreprise de recherche",
+   "https://unit42.paloaltonetworks.com/gasket-and-magicsocks-tools-install-mespinoza-ransomware/"
+  ],
+  "kroll": [
+   "Kroll",
+   "Deep dive into PYSA ransomware",
+   "2021",
+   "Entreprise de recherche",
+   "https://kroll.com/en/insights/publications/cyber/monitor/deep-dive-into-pysa-ransomware"
+  ],
+  "emsi": [
+   "Emsisoft",
+   "Ransomware Profile: Mespinoza / PYSA",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://www.emsisoft.com/en/blog/38840/ransomware-profile-mespinoza-pysa/"
+  ],
+  "mitre": [
+   "MITRE ATT&CK",
+   "Pysa (S0583)",
+   "Consulté le 27 décembre 2026",
+   "Base de données de recherche",
+   "https://attack.mitre.org/software/S0583"
+  ],
+  "thn": [
+   "The Hacker News",
+   "Researchers Share In-Depth Analysis of PYSA Ransomware Group",
+   "18 avril 2022",
+   "Article de presse",
+   "https://thehackernews.com/2022/04/researchers-share-in-depth-analysis-of.html"
+  ],
+  "rnews": [
+   "Ransomnews",
+   "Pysa ransomware group: victims, status, activity",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://ransomnews.com/ransomtracker/group/pysa/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Pysa: group profile",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/pysa"
+  ],
+  "ransomlook": [
+   "RansomLook",
+   "Pysa",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomlook.io/group/pysa"
+  ],
+  "ico": [
+   "UK Information Commissioner’s Office",
+   "London Borough of Hackney reprimanded following cyber-attack",
+   "17 juillet 2024",
+   "Gouvernement",
+   "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2024/07/london-borough-of-hackney-reprimanded-following-cyber-attack"
+  ],
+  "hackres": [
+   "Hackney Council",
+   "Response to Information Commissioner’s Office cyberattack investigation",
+   "17 juillet 2024",
+   "Avis de la victime",
+   "https://news.hackney.gov.uk/response-to-information-commissioners-office-cyberattack-investigation/"
+  ],
+  "cw": [
+   "Computer Weekly",
+   "Hackney Council data leaked by Pysa ransomware gang",
+   "7 janvier 2021",
+   "Article de presse",
+   "https://www.computerweekly.com/news/252494466/Hackney-Council-data-leaked-by-Pysa-ransomware-gang"
+  ],
+  "record": [
+   "The Record",
+   "Hackney Council in London reprimanded for failing to prevent ransomware attack",
+   "17 juillet 2024",
+   "Article de presse",
+   "https://therecord.media/hackney-council-london-ico-reprimand-ransomware-attack"
+  ],
+  "durham": [
+   "Billboard Canada (FYI)",
+   "Durham Radio Beats Back Ransomware Attack",
+   "19 juillet 2020",
+   "Article de presse",
+   "https://ca.billboard.com/fyi/durham-radio-beats-back-ransomware-attack"
+  ]
+ }
+}

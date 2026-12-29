@@ -1,0 +1,234 @@
+{
+ "group": "Ransomhouse",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Groupe d’extorsion de données et de location de rançongiciel",
+ "lede": "Un groupe criminel qui vole des données et menace de les publier. Il s’est d’abord présenté comme n’utilisant pas de rançongiciel, mais des chercheurs de Palo Alto Networks décrivent maintenant une opération offerte en location qui chiffre aussi les systèmes des victimes.[[amd]][[u42]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Décembre 2021[[tdown]]"
+  ],
+  [
+   "Autres noms",
+   "Jolly Scorpius, le nom qu’utilise Palo Alto Networks[[u42]]"
+  ],
+  [
+   "Base probable",
+   "Non établie"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Hameçonnage et systèmes non corrigés ou vulnérables[[u42]]"
+  ],
+  [
+   "Connu pour",
+   "Ses attaques contre VMware ESXi, qui fait fonctionner des serveurs virtuels[[u42]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : des pirates iraniens ont travaillé avec lui, ce qui n’équivaut pas à un contrôle étatique",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il vole des données et fait pression sur les victimes pour qu’elles paient[[u42]]"
+  ]
+ ],
+ "statep": [
+  "Un avis du gouvernement américain de 2024 dit qu’un groupe de pirates basé en Iran, que le FBI associe au gouvernement iranien, a collaboré avec RansomHouse et d’autres affiliés de rançongiciel, en fournissant un accès à des réseaux de victimes contre une part des rançons.[[cisa]] Le FBI a aussi estimé que les activités de rançongiciel de ces pirates n’étaient probablement pas approuvées par le gouvernement iranien.[[cisa]]",
+  "C’est pourquoi les lignes ci-dessus n’indiquent pas que RansomHouse est dirigé, payé, protégé ou utilisé par un État. Nous n’avons trouvé aucune source disant qu’un gouvernement le dirige."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "Nous n’avons trouvé aucune déclaration fiable d’un gouvernement ou d’une entreprise de sécurité qui situe le groupe dans un pays.",
+   0
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il vole des données et menace de les divulguer, et peut aussi chiffrer des systèmes.[[u42]] En 2022, il a dit que vendre les données d’AMD valait plus pour lui que d’exiger une rançon.[[amd]]",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Oui, malgré ses premiers démentis",
+   "En 2022, il a dit qu’il ne chiffrait pas d’appareils.[[amd]] Palo Alto Networks décrit ses propres outils de chiffrement, soit un outil de gestion appelé MrAgent et un outil de chiffrement appelé Mario, et dit que ce dernier a été amélioré.[[u42]]",
+   3
+  ],
+  [
+   "Comment est-il organisé?",
+   "Des exploitants et des affiliés",
+   "Les exploitants créent les outils, gèrent le site de fuite et s’occupent des négociations. Les affiliés mènent les intrusions.[[u42]]",
+   3
+  ],
+  [
+   "Est-il lié à d’autres groupes?",
+   "Des liens signalés avec White Rabbit",
+   "RansomHouse était mentionné dans une demande de rançon de White Rabbit, et un analyste soupçonnait que les mêmes personnes dirigent les deux.[[tdown]] Nous n’avons trouvé aucune confirmation officielle.",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Nos hôtes de serveurs virtuels et leurs outils de gestion sont-ils bien verrouillés et surveillés?",
+   "Son outil MrAgent est conçu pour gérer des attaques contre des hôtes VMware ESXi, et peut désactiver leur pare-feu.[[u42]]"
+  ],
+  [
+   "Corrigeons-nous rapidement les systèmes exposés à Internet et apprenons-nous au personnel à repérer l’hameçonnage?",
+   "Les deux sont des moyens d’accès décrits par des chercheurs.[[u42]]"
+  ],
+  [
+   "Remarquerions-nous la sortie de grandes quantités de données, même si rien ne cesse de fonctionner?",
+   "Le vol de données suffit à ce groupe pour extorquer une victime.[[amd]]"
+  ],
+  [
+   "Supprimons-nous les renseignements personnels dont nous n’avons plus besoin?",
+   "Après la fuite à la régie des alcools de la Saskatchewan, le commissariat à la protection de la vie privée a conclu que beaucoup moins de personnes auraient pu être touchées si d’anciens dossiers n’avaient pas été conservés.[[slga]]"
+  ]
+ ],
+ "events": [
+  [
+   "Décembre 2021",
+   "Le groupe serait apparu à ce moment. Une fuite à la Saskatchewan Liquor and Gaming Authority était parmi ses premières inscriptions.[[tdown]]"
+  ],
+  [
+   "Juin 2022",
+   "Il inscrit AMD et Shoprite.[[amd]][[shoprite]]"
+  ],
+  [
+   "Août 2024",
+   "Des organismes américains le nomment parmi les affiliés de rançongiciel avec lesquels des pirates basés en Iran ont travaillé.[[cisa]]"
+  ],
+  [
+   "Octobre 2025",
+   "Il revendique une attaque contre le détaillant japonais Askul.[[record]]"
+  ],
+  [
+   "Décembre 2025",
+   "Palo Alto Networks signale un outil de chiffrement amélioré.[[u42]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Saskatchewan Liquor and Gaming Authority, Saskatchewan",
+   "Décembre 2021",
+   "Confirmé. Les renseignements personnels d’environ 40 000 personnes ont été compromis. Le commissariat à la protection de la vie privée a conclu qu’une faille critique non corrigée avait ouvert la voie.[[slga]]",
+   "Le groupe a inscrit son nom.[[tdown]] L’article de presse sur les conclusions du commissariat ne nomme aucun groupe.[[slga]]"
+  ],
+  [
+   "Askul, Japon",
+   "Octobre 2025",
+   "Confirmé. Des données ont été volées et des fichiers chiffrés, et plus de 700 000 dossiers ont été compromis. Les attaquants ont utilisé des identifiants volés.[[secweek]]",
+   "RansomHouse a revendiqué l’attaque et a plus tard publié des données qui, selon lui, en provenaient.[[secweek]]"
+  ],
+  [
+   "Shoprite Group, Afrique australe",
+   "Juin 2022",
+   "Confirmé. Le détaillant a signalé une compromission soupçonnée de données, dont les noms et numéros d’identité de certains clients de transferts d’argent.[[shoprite]]",
+   "RansomHouse a revendiqué l’attaque et publié un échantillon.[[shoprite]]"
+  ],
+  [
+   "AMD, États-Unis",
+   "Juin 2022",
+   "Revendiqué. AMD a dit enquêter sur une affirmation selon laquelle quelqu’un détenait ses données.[[amd]]",
+   "Le groupe a dit avoir 450 Go, pris par ses « partners » (partenaires).[[amd]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Qui est derrière.</b> Nous n’avons trouvé aucune accusation, aucune arrestation ni aucune déclaration gouvernementale identifiant ses exploitants.",
+  "<b>S’il mène lui-même les intrusions.</b> En 2022, il parlait de « partners » (partenaires) qui avaient piraté AMD.[[amd]] Un analyste a dit à l’époque qu’il menait probablement lui-même les attaques.[[shoprite]] Palo Alto Networks décrit maintenant des exploitants et des affiliés distincts.[[u42]]",
+  "<b>Ses débuts.</b> Certains récits parlent de décembre 2021[[tdown]] et d’autres de mars 2022.[[record]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "u42": [
+   "Palo Alto Networks Unit 42",
+   "From linear to complex: An upgrade in RansomHouse encryption",
+   "17 décembre 2025",
+   "Entreprise de recherche",
+   "https://unit42.paloaltonetworks.com/ransomhouse-encryption-upgrade/"
+  ],
+  "tdown": [
+   "ThreatDown by Malwarebytes",
+   "Threat profile: RansomHouse makes extortion work without ransomware",
+   "31 mai 2022",
+   "Entreprise de recherche",
+   "https://www.threatdown.com/blog/threat-profile-ransomhouse-makes-extortion-work-without-ransomware/"
+  ],
+  "cisa": [
+   "CISA, FBI et DC3",
+   "Iran-based Cyber Actors Enabling Ransomware Attacks on US Organizations",
+   "28 août 2024",
+   "Gouvernement",
+   "https://cisa.gov/news-events/cybersecurity-advisories/aa24-241a"
+  ],
+  "amd": [
+   "BleepingComputer",
+   "AMD investigates claims of network hack and theft of 450GB data",
+   "28 juin 2022",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/amd-investigates-claims-of-network-hack-and-theft-of-450gb-data/"
+  ],
+  "shoprite": [
+   "The Record",
+   "Large supermarket chain in southern Africa hit with ransomware",
+   "14 juin 2022",
+   "Article de presse",
+   "https://therecord.media/large-supermarket-chain-in-southern-africa-hit-with-ransomware"
+  ],
+  "record": [
+   "The Record",
+   "Askul confirms data breach ransomware incident",
+   "3 novembre 2025",
+   "Article de presse",
+   "https://therecord.media/askul-confirms-data-breach-ransomware-incident"
+  ],
+  "secweek": [
+   "SecurityWeek",
+   "700,000 records compromised in Askul ransomware attack",
+   "16 décembre 2025",
+   "Article de presse",
+   "https://www.securityweek.com/700000-records-compromised-in-askul-ransomware-attack/amp/"
+  ],
+  "slga": [
+   "Global News",
+   "SLGA cyberattack investigation report and recommendations",
+   "Novembre 2022",
+   "Article de presse",
+   "https://globalnews.ca/news/9302790/slga-cyberattack-investigation-report-recommendations"
+  ]
+ }
+}

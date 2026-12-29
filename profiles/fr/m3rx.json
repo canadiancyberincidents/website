@@ -1,0 +1,133 @@
+{
+ "group": "M3rx",
+ "reviewed": "2026-12-27",
+ "level": "Nouveau, en partie documenté",
+ "thin": true,
+ "kind": "Groupe de rançongiciel",
+ "lede": "Un groupe de rançongiciel apparu à la fin d’avril 2026. Il chiffre des fichiers et menace de publier des données volées. Des chercheurs ont examiné son rançongiciel, mais nous n’avons rien trouvé de fiable sur ceux qui le dirigent.[[broadcom]][[rlook]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Fin avril 2026[[broadcom]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Non établie"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Inconnus"
+  ],
+  [
+   "Secteur le plus souvent inscrit",
+   "Services professionnels[[soc]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "La demande de rançon exige un paiement en bitcoins[[rlook]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Sa demande de rançon menace de publier les fichiers volés et de les transmettre aux concurrents de la victime, et réclame des bitcoins.[[rlook]]",
+   3
+  ],
+  [
+   "Que fait-il aux fichiers?",
+   "Il les chiffre",
+   "L’analyse de RansomLook a révélé un programme Windows qui, par défaut, ne chiffre qu’une partie de chaque fichier, supprime les clichés de sauvegarde de Windows, puis s’efface lui-même.[[rlook]]",
+   3
+  ],
+  [
+   "Comment entre-t-il?",
+   "Inconnu",
+   "Le programme de chiffrement suppose que l’attaquant possède déjà des droits élevés. L’analyse ne dit pas comment l’accès est obtenu.[[rlook]]",
+   3
+  ],
+  [
+   "Épargne-t-il certains pays?",
+   "Aucune vérification trouvée",
+   "RansomLook n’a trouvé aucune vérification de la langue ou du pays dans l’échantillon examiné.[[rlook]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "",
+   0
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Son emplacement.</b> Le profil de SOCRadar donne la Russie comme pays d’origine sans dire pourquoi.[[soc]] L’analyse de RansomLook n’indique aucune origine.[[rlook]] Nous ne considérons pas cela comme établi.",
+  "<b>Comment les données sont prises.</b> Le programme de chiffrement examiné par RansomLook ne copie pas de données vers l’extérieur; le vol reposerait donc sur un outil distinct que RansomLook n’a pas identifié.[[rlook]]",
+  "<b>Si les revendications canadiennes sont vraies.</b> Ce sont les inscriptions du groupe lui-même, recueillies par des sites de suivi.[[soc]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "broadcom": [
+   "Broadcom (Symantec)",
+   "M3rx ransomware protection bulletin",
+   "2026",
+   "Entreprise de recherche",
+   "https://www.broadcom.com/support/security-center/protection-bulletin/m3rx-ransomware"
+  ],
+  "rlook": [
+   "RansomLook",
+   "M3rx: technical analysis",
+   "Consulté le 27 décembre 2026",
+   "Projet de recherche",
+   "https://www.ransomlook.io/group/m3rx/analysis/v1"
+  ],
+  "soc": [
+   "SOCRadar",
+   "M3rx: threat actor profile",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’une entreprise de sécurité",
+   "https://ransomware.socradar.io/groups/m3rx"
+  ]
+ }
+}

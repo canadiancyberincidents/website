@@ -1,0 +1,250 @@
+{
+ "group": "Sinobi",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de rançongiciel et de vol de données",
+ "lede": "Une opération criminelle de rançongiciel apparue au milieu de 2025. Elle vole des données, verrouille des fichiers et menace de publier ce qu’elle a pris.[[blackpoint]][[barracuda]] Les chercheurs y voient largement un successeur du rançongiciel Lynx, apparenté à une souche plus ancienne appelée INC.[[barracuda]][[esentire]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Juin 2025[[blackpoint]][[halcyon]]"
+  ],
+  [
+   "Noms liés",
+   "Rançongiciels Lynx et INC[[barracuda]][[esentire]]"
+  ],
+  [
+   "Base probable",
+   "Russie ou Europe de l’Est, estime une entreprise[[barracuda]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Mots de passe de VPN volés et failles de VPN SonicWall[[esentire]][[blackpoint]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Fabrication[[blackpoint]][[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il chiffre et vole des données pour exiger un paiement[[blackpoint]][[halcyon]]"
+  ]
+ ],
+ "statep": [
+  "Barracuda estime que les exploitants sont probablement russes ou est-européens et dit qu’il n’y a aucune preuve d’affiliation à un État.[[barracuda]] Un emplacement probable ne montre pas qu’un gouvernement protège ou dirige un groupe."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Peut-être la Russie ou l’Europe de l’Est",
+   "C’est l’évaluation de Barracuda, malgré le nom à consonance japonaise.[[barracuda]] Nous n’avons trouvé aucune déclaration de gouvernement ou de police.",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il exige un paiement pour déverrouiller les fichiers et pour ne pas divulguer les données volées.[[blackpoint]][[halcyon]]",
+   3
+  ],
+  [
+   "Comment fonctionne-t-il?",
+   "Avec un cercle fermé de partenaires",
+   "Une équipe centrale garde le contrôle, et des partenaires triés sur le volet, appelés affiliés, mènent les attaques.[[barracuda]][[blackpoint]] Halcyon parle d’un service de location de rançongiciel présumé.[[halcyon]]",
+   3
+  ],
+  [
+   "Est-ce Lynx sous un nouveau nom?",
+   "Soupçonné",
+   "eSentire relève du code en commun et des sites de fuite semblables.[[esentire]] Halcyon note que les deux ont fonctionné côte à côte pendant un certain temps.[[halcyon]] Du code en commun ne montre pas que les mêmes personnes dirigent les deux.",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Surtout des organisations américaines de taille moyenne",
+   "La fabrication arrive en tête; la construction, la santé et les services professionnels sont aussi souvent touchés.[[blackpoint]] Halcyon situe la plupart des cibles entre environ 10 millions et 50 millions de dollars américains de revenus annuels.[[halcyon]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "Nous n’avons trouvé aucun signalement de personne arrêtée ou accusée en lien avec ce groupe.",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Notre VPN SonicWall est-il corrigé contre la faille CVE-2024-53704, et exige-t-il une deuxième étape de connexion?",
+   "La faille permet à un attaquant de contourner la connexion et de prendre le contrôle de sessions VPN actives. Sinobi a été lié à son utilisation.[[blackpoint]][[halcyon]]"
+  ],
+  [
+   "Les fournisseurs de TI externes ont-ils plus d’accès qu’il ne leur en faut?",
+   "Dans une attaque sur laquelle eSentire a enquêté, le point d’entrée était le compte VPN d’un fournisseur de services, qui avait tous les droits d’administrateur de domaine.[[esentire]]"
+  ],
+  [
+   "Serions-nous alertés si notre logiciel de sécurité était supprimé?",
+   "Dans cette attaque, l’intrus a désinstallé l’outil de sécurité Carbon Black.[[esentire]]"
+  ],
+  [
+   "Remarquerions-nous un nouveau compte d’administrateur ou un gros téléversement?",
+   "Le même intrus a créé un compte d’administrateur et copié des données à l’extérieur avec l’outil Rclone.[[esentire]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK cités par SOCRadar. Les descriptions s’appuient sur les autres rapports cités. Les affiliés ne travaillent pas tous de la même façon; aucune attaque ne comportera donc toutes ces lignes.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1078",
+   "Valid Accounts",
+   "Mots de passe de VPN volés, dont ceux d’un fournisseur de services.[[socradar]][[esentire]]"
+  ],
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Failles de VPN SonicWall, comme CVE-2024-53704.[[socradar]][[blackpoint]]"
+  ],
+  [
+   "Accès initial",
+   "T1566",
+   "Phishing",
+   "L’hameçonnage est aussi cité comme moyen d’accès.[[socradar]][[barracuda]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Logiciels de sécurité désinstallés.[[socradar]][[esentire]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1083",
+   "File and Directory Discovery",
+   "Recherche de fichiers et de disques, y compris cachés.[[socradar]][[esentire]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1489",
+   "Service Stop",
+   "Programmes de sauvegarde, de bases de données et de courriel arrêtés.[[socradar]][[esentire]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Les fichiers sont chiffrés et une demande de rançon appelée README.txt est laissée.[[socradar]][[esentire]]"
+  ]
+ ],
+ "events": [
+  [
+   "Juin 2025",
+   "Sinobi est repéré pour la première fois.[[blackpoint]]"
+  ],
+  [
+   "Août 2025",
+   "eSentire enquête sur une attaque passée par le compte VPN d’un fournisseur de services.[[esentire]] Halcyon situe ce mois-là le sommet d’activité du groupe, derrière seulement Qilin et Akira.[[halcyon]]"
+  ],
+  [
+   "Septembre 2025",
+   "L’activité commence à diminuer, selon le décompte de Halcyon.[[halcyon]]"
+  ],
+  [
+   "Printemps 2026",
+   "Le groupe devient en grande partie silencieux, selon Halcyon.[[halcyon]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Central Jersey Medical Center, États-Unis",
+   "Août 2025",
+   "Confirmé. Un serveur de soins dentaires a été consulté et des fichiers ont été chiffrés. Le fournisseur de soins a déclaré 88 000 personnes touchées.[[cjmc]]",
+   "Le groupe a revendiqué l’attaque et publié le nom du fournisseur de soins sur son site de fuite.[[cjmc]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Sa relation avec Lynx et INC.</b> Blackpoint dit qu’on ne sait pas clairement si les trois travaillent ensemble ou séparément à partir d’un code commun.[[blackpoint]]",
+  "<b>S’il est encore en activité.</b> Halcyon décrit une activité tombée en dormance au deuxième trimestre de 2026, tout en recensant certaines attaques de mai.[[halcyon]] Une période de silence ne signifie pas qu’un groupe a pris fin.",
+  "<b>D’où il est dirigé.</b> L’emplacement repose sur le jugement d’une entreprise de recherche, et non sur un constat de la police.[[barracuda]]",
+  "<b>Si les inscriptions sont exactes.</b> Les publications de Sinobi sont ses propres affirmations. Nous n’avons trouvé aucune confirmation publique de ses attaques contre les organisations canadiennes qu’il a nommées."
+ ],
+ "looked": [
+  "Arrestations ou accusations",
+  "Avis de gouvernements",
+  "Liens avec un État",
+  "Attaques confirmées au Canada"
+ ],
+ "sources": {
+  "blackpoint": [
+   "Blackpoint Cyber",
+   "Sinobi ransomware: threat profile",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://blackpointcyber.com/threat-profile/sinobi-ransomware/"
+  ],
+  "barracuda": [
+   "Barracuda",
+   "Sinobi: the bougie-exclusive ransomware group that wants to be a ninja",
+   "17 novembre 2025, mis à jour le 3 septembre 2026",
+   "Entreprise de recherche",
+   "https://blog.barracuda.com/2025/11/17/sinobi--the-bougie-exclusive-ransomware-group-that-wants-to-be-a"
+  ],
+  "esentire": [
+   "eSentire",
+   "Threat actors deploy Sinobi ransomware via compromised SonicWall SSL VPN credentials",
+   "27 août 2025",
+   "Entreprise de recherche",
+   "https://www.esentire.com/blog/threat-actors-deploy-sinobi-ransomware-via-compromised-sonicwall-ssl-vpn-credentials"
+  ],
+  "halcyon": [
+   "Halcyon",
+   "Sinobi threat profile",
+   "Mis à jour le 27 juillet 2026",
+   "Entreprise de recherche",
+   "https://www.halcyon.ai/threat-group/sinobi"
+  ],
+  "socradar": [
+   "SOCRadar",
+   "Dark web profile: Sinobi ransomware",
+   "17 février 2026",
+   "Entreprise de recherche",
+   "https://socradar.io/blog/dark-web-profile-sinobi-ransomware/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Sinobi: group profile",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://ransomware.live/group/sinobi"
+  ],
+  "cjmc": [
+   "HIPAA Journal",
+   "New Jersey medical center suffers ransomware attack",
+   "5 novembre 2025",
+   "Article de presse",
+   "https://www.hipaajournal.com/central-jersey-medical-center-ransomware/"
+  ]
+ }
+}

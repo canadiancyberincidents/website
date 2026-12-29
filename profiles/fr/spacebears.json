@@ -1,0 +1,153 @@
+{
+ "group": "Spacebears",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Site de fuite servant à l’extorsion de données, lié au rançongiciel Phobos",
+ "lede": "Space Bears est un site de fuite utilisé pour pousser les victimes à payer. L’entreprise de sécurité S-RM a constaté en avril 2024 qu’il était utilisé par une équipe affiliée à Phobos, une opération de rançongiciel à louer.[[srm]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Avril 2024[[srm]]"
+  ],
+  [
+   "Autres noms",
+   "SpaceBears[[srm]]"
+  ],
+  [
+   "Base probable",
+   "Non établie"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Inconnus pour Space Bears lui-même"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Utilisé pour extorquer une rançon aux victimes[[srm]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "Aucune source que nous avons lue ne donne de lieu confirmé.",
+   0
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "S-RM a vu le site servir à extorquer le paiement d’une rançon.[[srm]]",
+   3
+  ],
+  [
+   "Qui le dirige?",
+   "Lié à des affiliés de Phobos",
+   "S-RM a vu une équipe appelée Faust l’utiliser, et a dit qu’il n’était pas encore clair s’il serait réservé aux équipes de Phobos.[[srm]] Ransomware.live le décrit aussi comme utilisant Phobos.[[rl]]",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Phobos le fait; ce n’est pas démontré pour chaque inscription",
+   "Phobos est un rançongiciel qui verrouille des fichiers et qui s’est aussi tourné vers le vol de données.[[srm]] SOCRadar n’a trouvé aucune trace de rançongiciel liée au site lui-même.[[soc]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Services professionnels, fabrication, technologie",
+   "Ces secteurs arrivent en tête de ses inscriptions sur un site de suivi, et les États-Unis sont au premier rang des pays.[[rl]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé qui nomme Space Bears",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "Avril 2024",
+   "S-RM découvre le nouveau site de fuite.[[srm]]"
+  ],
+  [
+   "Décembre 2024",
+   "Le site inscrit l’entreprise technologique française Atos, qui nie toute intrusion dans ses systèmes.[[atos]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Atos, France",
+   "Décembre 2024 à janvier 2025",
+   "Non confirmé. Atos a dit qu’aucune infrastructure qu’elle gère n’avait subi d’intrusion. Elle a dit que des systèmes externes non gérés par Atos, contenant des données qui mentionnaient son nom, avaient été consultés.[[atos]]",
+   "Space Bears a affirmé avoir compromis une base de données d’Atos.[[atos]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Si ses inscriptions sont exactes.</b> Dans un cas, Atos a dit que l’inscription se trompait sur l’organisation dont les systèmes avaient subi l’intrusion.[[atos]]",
+  "<b>Qui exploite le site aujourd’hui.</b> Le lien avec Phobos provient des premières recherches et de descriptions de sites de suivi.[[srm]][[rl]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Avis des victimes",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "srm": [
+   "S-RM",
+   "Phobos ransomware launches new leak site and pivots towards extortion",
+   "21 mai 2024",
+   "Entreprise de recherche",
+   "https://www.s-rminform.com/latest-insights/cyber-threat-advisory-phobos-ransomware-launches-new-leak-site-and-pivots-towards-extortion"
+  ],
+  "soc": [
+   "SOCRadar",
+   "Dark Web Profile: SpaceBears",
+   "Mis à jour le 17 avril 2025",
+   "Entreprise de recherche",
+   "https://socradar.io/blog/dark-web-profile-spacebears/"
+  ],
+  "rl": [
+   "Ransomware.live",
+   "Space Bears: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/spacebears"
+  ],
+  "atos": [
+   "TechRadar",
+   "Atos now says its systems weren’t hit by a ransomware attack after all",
+   "6 janvier 2025",
+   "Article de presse",
+   "https://www.techradar.com/pro/security/atos-now-says-its-systems-werent-hit-by-a-ransomware-attack-after-all"
+  ]
+ }
+}

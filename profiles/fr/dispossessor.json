@@ -1,0 +1,194 @@
+{
+ "group": "Dispossessor",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe d’extorsion et de rançongiciel, perturbé en 2024",
+ "lede": "Aussi connu sous le nom de Radar. Il a d’abord attiré l’attention en réannonçant des données volées par d’autres groupes, et le FBI dit qu’il volait aussi des données et verrouillait des systèmes lui-même. La police des États-Unis, du Royaume-Uni et de l’Allemagne l’a perturbé en août 2024.[[s1]][[fbi]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Actif depuis août 2023, selon le FBI[[fbi]]"
+  ],
+  [
+   "Autres noms",
+   "Radar[[fbi]]"
+  ],
+  [
+   "Base probable",
+   "Non établie. Des membres présumés ont été signalés dans plusieurs pays[[register]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Failles logicielles, mots de passe faibles, comptes sans deuxième facteur de connexion[[fbi]]"
+  ],
+  [
+   "État actuel",
+   "Perturbé par la police en août 2024[[fbi]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il volait des données et exigeait un paiement, selon le FBI[[fbi]]"
+  ]
+ ],
+ "statep": [
+  "L’annonce du FBI décrit un groupe criminel de rançongiciel et ne mentionne aucun lien avec un gouvernement.[[fbi]] Nous n’en avons trouvé aucun dans les autres sources que nous avons lues. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Qu’était-ce?",
+   "Un groupe d’extorsion de données et de rançongiciel",
+   "Le FBI dit qu’une personne utilisant le nom de « Brain » (cerveau) le dirigeait, et qu’il volait des données et chiffrait des systèmes.[[fbi]]",
+   4
+  ],
+  [
+   "A-t-il vraiment attaqué tous ceux qu’il a inscrits?",
+   "Non, beaucoup d’inscriptions étaient réutilisées",
+   "SentinelOne a constaté qu’il offrait des données d’environ 330 victimes antérieures de LockBit et republiait des données liées à d’autres groupes.[[s1]] Un site de suivi des revendications le qualifie de courtier en données, et non de groupe de rançongiciel.[[rlive]]",
+   3
+  ],
+  [
+   "Verrouillait-il des systèmes?",
+   "Oui, selon le FBI",
+   "Le FBI décrit un vol de données combiné au chiffrement.[[fbi]] BleepingComputer a rapporté qu’à partir de juin 2024, il utilisait une copie divulguée de l’outil de chiffrement de LockBit.[[bleep]]",
+   4
+  ],
+  [
+   "Qui visait-il?",
+   "Des organisations de petite et de moyenne taille",
+   "Le FBI a nommé la production, le développement, l’éducation, la santé, les services financiers et le transport. Il a recensé 43 entreprises victimes, dans des pays dont le Canada.[[fbi]]",
+   4
+  ],
+  [
+   "Faisait-il partie de LockBit?",
+   "Non établi",
+   "Il s’est décrit comme composé d’affiliés de LockBit, ou comme un ancien affilié.[[bleep]][[register]] SentinelOne a documenté la réutilisation des données de LockBit.[[s1]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucune arrestation signalée",
+   "La police allemande a dit qu’un mandat d’arrêt avait été délivré contre un membre présumé, a rapporté The Register. Le FBI n’a mentionné aucune arrestation.[[register]]",
+   2
+  ]
+ ],
+ "checks": [
+  [
+   "Chaque connexion à distance exige-t-elle un deuxième facteur?",
+   "Le FBI dit que le groupe entrait là où l’authentification multifacteur était absente, et au moyen de mots de passe faibles.[[fbi]]"
+  ],
+  [
+   "Nos systèmes accessibles par Internet sont-ils corrigés?",
+   "Le FBI mentionne aussi les systèmes informatiques vulnérables comme moyen d’accès.[[fbi]]"
+  ],
+  [
+   "Le personnel sait-il qu’un extorqueur peut communiquer directement avec lui?",
+   "Le groupe envoyait des courriels et téléphonait à d’autres employés des entreprises victimes, et envoyait des liens vers des vidéos de fichiers volés.[[fbi]]"
+  ],
+  [
+   "Si un groupe nous inscrit, vérifions-nous si les données proviennent d’une ancienne fuite?",
+   "Beaucoup des inscriptions de ce groupe réutilisaient des données que d’autres groupes avaient déjà prises.[[s1]] D’anciennes données peuvent encore nuire aux personnes concernées."
+  ]
+ ],
+ "events": [
+  [
+   "Août 2023",
+   "Le groupe est actif à partir de ce mois, selon le FBI.[[fbi]]"
+  ],
+  [
+   "Février 2024",
+   "Il apparaît publiquement et annonce des données déjà divulguées, à télécharger et peut-être à vendre.[[s1]]"
+  ],
+  [
+   "Avril 2024",
+   "Un site de suivi des revendications enregistre sa page le 19 avril, avec de nombreuses inscriptions d’un coup.[[rlive]] SentinelOne fait état des données réutilisées.[[s1]]"
+  ],
+  [
+   "Juin 2024",
+   "Il commence à utiliser un outil de chiffrement LockBit divulgué dans ses propres attaques, a rapporté BleepingComputer.[[bleep]]"
+  ],
+  [
+   "Août 2024",
+   "La police démantèle 3 serveurs aux États-Unis, 3 au Royaume-Uni et 18 en Allemagne, et saisit neuf domaines Web.[[fbi]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Si les inscriptions canadiennes étaient ses propres attaques.</b> Les inscriptions canadiennes sur ce site datent du 19 avril 2024, jour où le site de suivi a enregistré pour la première fois la page du groupe.[[rlive]] Certaines portent des dates d’attaque estimées bien antérieures, comme celle de chs.ca, que le site de suivi signale aussi comme un doublon possible.[[chs]] Il faut les considérer comme des revendications, portant peut-être sur des incidents plus anciens.",
+  "<b>Quels Canadiens étaient parmi les victimes recensées par le FBI.</b> Le FBI dit que le Canada était un des pays touchés, mais ne nomme aucune organisation.[[fbi]]",
+  "<b>Quand il a commencé.</b> Le FBI situe ses débuts en août 2023.[[fbi]] SentinelOne dit qu’il est apparu en février 2024.[[s1]]",
+  "<b>Si ses membres sont encore actifs.</b> Nous n’avons trouvé aucun signalement d’un retour du groupe après août 2024, ni d’une condamnation de qui que ce soit."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "fbi": [
+   "FBI Cleveland",
+   "International Investigation Leads to Shutdown of Ransomware Group",
+   "12 août 2024",
+   "Gouvernement",
+   "https://www.fbi.gov/contact-us/field-offices/cleveland/news/international-investigation-leads-to-shutdown-of-ransomware-group"
+  ],
+  "s1": [
+   "SentinelOne",
+   "Ransomware Evolution: How Cheated Affiliates Are Recycling Victim Data for Profit",
+   "24 avril 2024",
+   "Entreprise de recherche",
+   "https://www.sentinelone.com/blog/ransomware-evolution-how-cheated-affiliates-are-recycling-victim-data-for-profit/"
+  ],
+  "bleep": [
+   "BleepingComputer",
+   "FBI disrupts the Dispossessor ransomware operation, seizes servers",
+   "12 août 2024",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/fbi-disrupts-the-dispossessor-ransomware-operation-seizes-servers/"
+  ],
+  "register": [
+   "The Register",
+   "Report on the Radar/Dispossessor takedown",
+   "13 août 2024",
+   "Article de presse",
+   "https://www.theregister.com/2024/08/13/feds_bust_minor_league_radardispossessor/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Dispossessor: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/dispossessor"
+  ],
+  "chs": [
+   "Ransomware.live",
+   "Listing for chs.ca",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/Y2hzLmNhQGRpc3Bvc3Nlc3Nvcg"
+  ]
+ }
+}

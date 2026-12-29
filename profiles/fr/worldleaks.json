@@ -1,0 +1,338 @@
+{
+ "group": "Worldleaks",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de vol de données et d’extorsion",
+ "lede": "S’écrit généralement World Leaks. Les personnes derrière le rançongiciel-service Hunters International l’ont lancé en janvier 2025 comme un projet qui vole des données sans verrouiller de fichiers.[[groupib]][[secweek]] Certaines attaques ultérieures ont aussi comporté le verrouillage de fichiers.[[darktrace]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Janvier 2025[[groupib]]"
+  ],
+  [
+   "Autres noms",
+   "World Leaks; successeur de Hunters International[[secweek]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "VPN sans deuxième étape de connexion, mots de passe volés, hameçonnage[[halcyon]][[blackpoint]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Fabrication[[blackpoint]][[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : nous n’en avons trouvé aucun",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Un groupe d’extorsion : il vole des données et menace de les publier s’il n’est pas payé[[blackpoint]][[halcyon]]"
+  ]
+ ],
+ "statep": [
+  "Nous n’avons trouvé aucune déclaration de gouvernement ni aucun rapport de recherche liant World Leaks à un État. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Halcyon dit que les principaux exploitants n’ont pas été identifiés.[[halcyon]]",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il vole des données, puis menace de les publier sur un site de fuite si la victime ne paie pas.[[blackpoint]]",
+   3
+  ],
+  [
+   "Est-ce Hunters International sous un nouveau nom?",
+   "Il en est issu",
+   "Group-IB a rapporté que les exploitants de Hunters avaient lancé World Leaks le 1er janvier 2025.[[groupib]] Hunters a annoncé sa propre fermeture en juillet 2025.[[secweek]]",
+   3
+  ],
+  [
+   "Verrouille-t-il des fichiers?",
+   "Parfois",
+   "Il a été créé uniquement pour le vol.[[groupib]] Darktrace a toutefois enquêté sur un cas, dans une organisation de santé, où des données ont été volées et des fichiers ensuite verrouillés en janvier 2026.[[darktrace]]",
+   3
+  ],
+  [
+   "Comment travaille-t-il avec d’autres?",
+   "Il a des affiliés",
+   "Group-IB a constaté que les partenaires recevaient un outil de vol de données et leur propre panneau de contrôle.[[groupib]] Nous n’avons trouvé aucun chiffre fiable sur leur part des paiements.",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "Nous n’avons trouvé aucun signalement de personne arrêtée ou accusée en lien avec ce groupe.",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Chaque connexion par VPN ou à distance exige-t-elle une deuxième étape?",
+   "Halcyon désigne les mots de passe VPN sans authentification multifacteur comme le principal moyen d’accès du groupe.[[halcyon]]"
+  ],
+  [
+   "Les anciens appareils SonicWall SMA 100 ont-ils été remplacés, et leurs mots de passe changés?",
+   "Les chercheurs de Google ont vu un groupe de pirates réutiliser des identifiants d’administrateur volés pour revenir dans des appareils entièrement corrigés. Un lien avec World Leaks est possible, mais non prouvé.[[mandiant]]"
+  ],
+  [
+   "Remarquerions-nous la sortie de grandes quantités de données, même si aucun fichier n’est verrouillé?",
+   "Dans le cas étudié par Darktrace, plus de 80 Go ont été envoyés au service de partage de fichiers MEGA avant tout chiffrement.[[darktrace]]"
+  ],
+  [
+   "Les systèmes d’essai et de démonstration sont-ils sécurisés comme les autres?",
+   "Dell a dit qu’un intrus avait atteint sa plateforme de démonstration de produits, qui est tenue séparée des systèmes des clients.[[dell]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK cités par Darktrace, Halcyon ou Blackpoint Cyber. Les affiliés travaillent différemment; aucune attaque ne comportera donc toutes ces lignes.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1078, T1133",
+   "Valid Accounts, External Remote Services",
+   "Mots de passe volés ou faibles utilisés sur des VPN et d’autres accès à distance.[[halcyon]][[blackpoint]]"
+  ],
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Failles d’appareils exposés à Internet. Dans le cas étudié par Darktrace, le point d’entrée était probablement un appareil FortiGate.[[darktrace]]"
+  ],
+  [
+   "Accès initial",
+   "T1566",
+   "Phishing",
+   "Courriels d’hameçonnage ciblé.[[halcyon]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1110",
+   "Brute Force",
+   "Tentatives de deviner le mot de passe d’un compte d’administrateur.[[darktrace]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1021, T1570",
+   "Remote Services, Lateral Tool Transfer",
+   "Déplacement entre ordinateurs et copie d’outils de l’un à l’autre.[[darktrace]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1572, T1219",
+   "Protocol Tunneling, Remote Access Tools",
+   "Un tunnel Cloudflare et un logiciel de bureau à distance utilisés pour garder le contrôle.[[darktrace]]"
+  ],
+  [
+   "Vol de données",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "Données envoyées à MEGA.[[darktrace]]"
+  ],
+  [
+   "Vol de données",
+   "T1048",
+   "Exfiltration Over Alternative Protocol",
+   "L’outil du groupe, qui envoie les données par le réseau Tor.[[halcyon]]"
+  ]
+ ],
+ "events": [
+  [
+   "Novembre 2024",
+   "Les exploitants de Hunters International auraient dit à l’interne que le rançongiciel ordinaire est devenu trop risqué et rapporte trop peu.[[halcyon]]"
+  ],
+  [
+   "Janvier 2025",
+   "World Leaks est lancé. Il est bientôt mis en pause pour régler des problèmes techniques.[[groupib]][[swapr]]"
+  ],
+  [
+   "Juin 2025",
+   "Une organisation piratée en mai par un appareil SonicWall apparaît sur le site de World Leaks. Les chercheurs de Google n’ont pas pu exclure une coïncidence.[[mandiant]]"
+  ],
+  [
+   "Juillet 2025",
+   "Hunters International annonce sa fermeture. World Leaks avait alors nommé 20 victimes, selon SecurityWeek.[[secweek]]"
+  ],
+  [
+   "Janvier 2026",
+   "Le groupe dit avoir volé 1,4 téraoctet à Nike. Nike dit enquêter sur un incident potentiel et ne confirme pas l’affirmation.[[nike]]"
+  ],
+  [
+   "Juin 2026",
+   "Tata Electronics confirme un cyberincident après que le groupe a publié son nom sur son site de fuite.[[tata]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Eastern Platinum, Colombie-Britannique",
+   "Mai 2025",
+   "Confirmé. La société minière a signalé un incident et dit que certains fichiers internes avaient été publiés sans autorisation.[[eastplats]]",
+   "Le groupe a inscrit son nom en juin 2025; la date d’attaque estimée par le site de suivi correspond à celle de l’entreprise.[[rlep]] L’entreprise n’a nommé aucun groupe.[[eastplats]]"
+  ],
+  [
+   "Dell, États-Unis",
+   "Juillet 2025",
+   "Confirmé. Un intrus a atteint une plateforme de démonstration de produits. Dell a dit que les données étaient surtout synthétiques, publiques ou d’essai.[[dell]]",
+   "Le groupe a revendiqué l’intrusion. La déclaration de Dell ne nommait pas le groupe.[[dell]]"
+  ],
+  [
+   "Municipalité de North Perth, Ontario",
+   "Novembre 2025",
+   "Confirmé. La municipalité a signalé un cyberincident et dit qu’elle vérifiait si des renseignements personnels étaient touchés.[[perth]]",
+   "Le groupe a inscrit son nom en décembre 2025. L’article sur la déclaration de la municipalité ne nomme aucun groupe.[[perth]][[rlnp]]"
+  ],
+  [
+   "Tata Electronics, Inde",
+   "Signalé en juin 2026",
+   "Confirmé. L’entreprise a dit qu’un incident avait touché certains systèmes et que ses activités n’avaient pas été perturbées.[[tata]]",
+   "Le groupe a publié son nom sur son site de fuite. Tata n’a pas nommé le groupe.[[tata]]"
+  ]
+ ],
+ "unknown": [
+  "<b>D’où il est dirigé et par qui.</b> Nous n’avons trouvé aucune source fiable qui nomme un pays ou une personne.",
+  "<b>Si ses affirmations sont exactes.</b> Dell a contesté la valeur de ce qui a été pris,[[dell]] et Ransomware.live dit que les inscriptions sont des affirmations qu’il n’a pas vérifiées.[[rlnp]]",
+  "<b>Son lien avec les attaques visant SonicWall.</b> Halcyon note que le lien avec le groupe de pirates que Google appelle UNC6148 repose sur la chronologie, et non sur une preuve technique.[[halcyon]]",
+  "<b>Pourquoi il verrouille des fichiers dans certains cas.</b> Darktrace a observé du chiffrement alors que le groupe se présente comme voleur de données seulement.[[darktrace]] Un seul cas ne montre pas à quelle fréquence cela se produit."
+ ],
+ "looked": [
+  "Arrestations ou accusations",
+  "Avis de gouvernements",
+  "Liens avec un État",
+  "Lieu où se trouvent les exploitants"
+ ],
+ "sources": {
+  "groupib": [
+   "Group-IB",
+   "The beginning of the end: the story of Hunters International",
+   "2 avril 2025",
+   "Entreprise de recherche",
+   "https://www.group-ib.com/blog/hunters-international-ransomware-group/"
+  ],
+  "secweek": [
+   "SecurityWeek",
+   "Hunters International Shuts Down, Offers Free Decryptors as It Morphs Into World Leaks",
+   "7 juillet 2025",
+   "Article de presse",
+   "https://www.securityweek.com/hunters-international-shuts-down-offers-free-decryptors-as-it-morphs-into-world-leaks/"
+  ],
+  "swapr": [
+   "SecurityWeek, citant Group-IB",
+   "Hunters International Ransomware Gang Rebranding, Shifting Focus",
+   "3 avril 2025",
+   "Article de presse",
+   "https://www.securityweek.com/hunters-international-ransomware-gang-rebranding-shifting-focus/"
+  ],
+  "darktrace": [
+   "Darktrace",
+   "Darktrace identifies encryption in a World Leaks ransomware attack",
+   "17 mars 2026",
+   "Entreprise de recherche",
+   "https://www.darktrace.com/blog/when-reality-diverges-from-the-playbook-darktrace-identifies-encryption-in-a-world-leaks-ransomware-attack"
+  ],
+  "halcyon": [
+   "Halcyon",
+   "World Leaks threat profile",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://www.halcyon.ai/threat-group/worldleaks"
+  ],
+  "blackpoint": [
+   "Blackpoint Cyber",
+   "World Leaks ransomware: threat profile",
+   "Mis à jour le 12 janvier 2026",
+   "Entreprise de recherche",
+   "https://blackpointcyber.com/threat-profile/world-leaks-ransomware/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Worldleaks: group profile",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://ransomware.live/group/worldleaks"
+  ],
+  "mandiant": [
+   "Google Threat Intelligence Group",
+   "Ongoing SonicWall Secure Mobile Access exploitation campaign using the OVERSTEP backdoor",
+   "16 juillet 2025",
+   "Entreprise de recherche",
+   "https://cloud.google.com/blog/topics/threat-intelligence/sonicwall-secure-mobile-access-exploitation-overstep-backdoor"
+  ],
+  "dell": [
+   "BleepingComputer",
+   "Dell confirms breach of test lab platform by World Leaks extortion group",
+   "21 juillet 2025",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/dell-confirms-breach-of-test-lab-platform-by-world-leaks-extortion-group/"
+  ],
+  "nike": [
+   "BleepingComputer",
+   "Nike investigates data breach after extortion gang leaks files",
+   "27 janvier 2026",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/nike-investigates-data-breach-after-extortion-gang-leaks-files/"
+  ],
+  "tata": [
+   "CyberInsider",
+   "Tata Electronics confirms cybersecurity incident after World Leaks dumps Apple data",
+   "23 juin 2026",
+   "Article de presse",
+   "https://cyberinsider.com/tata-electronics-confirms-cybersecurity-incident-after-world-leaks-dumps-apple-data/"
+  ],
+  "eastplats": [
+   "Eastern Platinum",
+   "Eastern Platinum Limited announces cybersecurity incident",
+   "16 juin 2025",
+   "Avis de la victime",
+   "https://www.eastplats.com/investors/news-releases/2025/eastern-platinum-limited-announces-cybersecurity-incident/"
+  ],
+  "rlep": [
+   "Ransomware.live",
+   "Leak-site listing: Eastern Platinum",
+   "11 juin 2025",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/RWFzdGVybiBQbGF0aW51bSBMaW1pdGVkQHdvcmxkbGVha3M"
+  ],
+  "perth": [
+   "CTV News",
+   "Municipality of North Perth confirms cyber-security incident",
+   "27 novembre 2025",
+   "Article de presse",
+   "https://www.ctvnews.ca/london/article/municipality-of-north-perth-confirms-cyber-security-incident-no-details-of-potential-compromised-information/"
+  ],
+  "rlnp": [
+   "Ransomware.live",
+   "Leak-site listing: Municipality of North Perth",
+   "9 décembre 2025",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/TXVuaWNpcGFsaXR5IG9mIE5vcnRoIFBlcnRoIChDYW5hZGEpQHdvcmxkbGVha3M"
+  ]
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "group": "Abyss",
+ "reviewed": "2026-12-27",
+ "level": "Assez bien documenté",
+ "kind": "Groupe de rançongiciel et d’extorsion de données",
+ "lede": "Un groupe criminel, aussi appelé Abyss Locker, qui vole des données, verrouille des systèmes et menace de publier ce qu’il a pris. Il est apparu en 2023 et vise souvent les serveurs qui exécutent des machines virtuelles.[[sygnia]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Mars 2023[[bleepc]]"
+  ],
+  [
+   "Autres noms",
+   "Abyss Locker[[blackpoint]]"
+  ],
+  [
+   "Base probable",
+   "Non établie"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Appareils VPN non corrigés[[sygnia]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé dans ce que nous avons lu",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il chiffre des fichiers et menace de publier les données volées contre rançon[[bleepc]][[sygnia]]"
+  ]
+ ],
+ "statep": [
+  "Les recherches que nous avons lues ne donnent aucune origine au groupe et ne signalent aucun lien avec un État.[[blackpoint]][[sygnia]]"
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "Blackpoint ne donne aucune origine et le décrit comme étant probablement une opération privée, ce qui n’est pas vérifié.[[blackpoint]]",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Les victimes reçoivent une demande de rançon avec un lien vers un clavardage privé, et les données volées sont publiées sur un site de fuite.[[bleepc]]",
+   2
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Oui",
+   "Il a des outils pour Windows et pour VMware ESXi.[[sygnia]] La version Linux est dérivée du code source d’un rançongiciel plus ancien, Babuk, et son chiffrement ressemble à celui d’un autre, HelloKitty.[[blackpoint]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Surtout des organisations d’Amérique du Nord, avant tout des États-Unis",
+   "Au cours de l’année terminée en mars 2025, Blackpoint a compté 30 incidents en Amérique du Nord, contre quatre en Europe.[[blackpoint]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "Nous n’avons trouvé aucun signalement d’arrestation ou d’accusation.",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Nos appareils VPN sont-ils corrigés, y compris les plus anciens?",
+   "Sygnia dit que les intrusions commencent habituellement par des appareils VPN non corrigés.[[sygnia]]"
+  ],
+  [
+   "Remarquerions-nous l’activation de SSH sur un hôte VMware ou un appareil de stockage?",
+   "Le groupe active SSH sur ces systèmes pour créer des tunnels vers l’extérieur.[[sygnia]]"
+  ],
+  [
+   "Les mots de passe des serveurs de sauvegarde sont-ils protégés?",
+   "Le groupe utilise un script modifié pour recueillir des identifiants dans les systèmes de sauvegarde Veeam.[[sygnia]]"
+  ],
+  [
+   "Remarquerions-nous de gros téléversements vers un stockage infonuagique?",
+   "Il a utilisé une copie renommée de Rclone pour envoyer des données vers des services comme AWS et Backblaze.[[sygnia]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Failles d’appareils VPN non corrigés, comme CVE-2021-20038 dans SonicWall.[[sygnia]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1003.002",
+   "Security Account Manager",
+   "Mots de passe et secrets copiés à partir de fichiers du registre de Windows.[[sygnia]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1572",
+   "Protocol Tunneling",
+   "Chisel et tunnels SSH à partir de Windows, d’ESXi et d’appareils de stockage.[[sygnia]]"
+  ],
+  [
+   "Contournement de la détection",
+   "T1562.001",
+   "Impair Defenses: Disable or Modify Tools",
+   "Pilotes vulnérables et autres outils utilisés pour désactiver les logiciels de sécurité.[[sygnia]]"
+  ],
+  [
+   "Vol de données",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "Rclone, renommé pour paraître ordinaire.[[sygnia]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Les fichiers chiffrés se terminent par .Abyss sur Windows et par .crypt sur ESXi.[[sygnia]]"
+  ]
+ ],
+ "technote": "Les comportements décrits proviennent de l’analyse de Sygnia. Les numéros de techniques MITRE ATT&CK sont notre propre correspondance.",
+ "events": [
+  [
+   "Mars 2023",
+   "Le groupe aurait commencé à attaquer des entreprises.[[bleepc]]"
+  ],
+  [
+   "Juillet 2023",
+   "Une version qui vise VMware ESXi est signalée.[[bleepc]]"
+  ],
+  [
+   "Février 2025",
+   "Sygnia publie une analyse de ses intrusions, y compris son utilisation d’appareils réseau pour rester caché.[[sygnia]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Qui le dirige.</b> Nous n’avons trouvé aucune identification publique de ses exploitants, ni aucun avis de police ou de gouvernement à son sujet.",
+  "<b>Son organisation.</b> Il n’est pas établi si des partenaires externes mènent des attaques; Blackpoint le décrit comme étant probablement une opération privée.[[blackpoint]]"
+ ],
+ "sources": {
+  "sygnia": [
+   "Sygnia",
+   "Abyss Locker ransomware: attack flow and defense strategies",
+   "4 février 2025",
+   "Entreprise de recherche",
+   "https://www.sygnia.co/blog/abyss-locker-ransomware-attack-analysis/"
+  ],
+  "blackpoint": [
+   "Blackpoint Cyber",
+   "Abyss threat profile (PDF)",
+   "Avril 2025",
+   "Entreprise de recherche",
+   "https://blackpointcyber.com/wp-content/uploads/2025/04/Abyss.pdf"
+  ],
+  "bleepc": [
+   "BleepingComputer",
+   "Linux version of Abyss Locker ransomware targets VMware ESXi servers",
+   "29 juillet 2023",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/linux-version-of-abyss-locker-ransomware-targets-vmware-esxi-servers/?web_view=true"
+  ]
+ },
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ]
+}

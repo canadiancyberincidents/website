@@ -1,0 +1,217 @@
+{
+ "group": "Snatch",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de rançongiciel et d’extorsion de données",
+ "lede": "Un groupe criminel qui volait des données, verrouillait des systèmes et exigeait un paiement, connu pour redémarrer des ordinateurs en mode sans échec afin de contourner les logiciels de sécurité.[[csa]] Un site de fuite utilisant le nom « Snatch Team » a plus tard dit n’avoir rien à voir avec le rançongiciel, bien qu’il utilise les mêmes adresses Web.[[krebs]]",
+ "facts": [
+  [
+   "Première apparition",
+   "2018[[csa]]"
+  ],
+  [
+   "Autres noms",
+   "D’abord connu sous le nom de Team Truniger[[csa]]"
+  ],
+  [
+   "Base probable",
+   "Non précisée officiellement"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Mots de passe devinés sur des bureaux à distance exposés, et identifiants achetés[[csa]]"
+  ],
+  [
+   "État actuel",
+   "Un site de suivi le dit inactif[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun trouvé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Le FBI et la CISA décrivent une extorsion contre rançon[[csa]]"
+  ]
+ ],
+ "statep": [
+  "Le FBI et la CISA disent que les serveurs de commande du groupe se trouvaient chez un service russe d’hébergement « bulletproof » (à toute épreuve), un fournisseur qui tolère les usages criminels.[[csa]] Cela ne montre pas que la Russie dirige ou protège le groupe."
+ ],
+ "findings": [
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il prend des données avant de chiffrer et menace de les publier si la rançon n’est pas payée.[[csa]]",
+   4
+  ],
+  [
+   "Comment gagne-t-il de l’argent?",
+   "Des rançons, avec des affiliés",
+   "Le FBI et la CISA le décrivent comme un rançongiciel-service. Ils disent aussi qu’il a acheté des données volées par d’autres groupes pour faire pression sur des victimes.[[csa]]",
+   4
+  ],
+  [
+   "Où est-il basé?",
+   "Non établi officiellement",
+   "L’avis signale des serveurs chez un service d’hébergement russe, mais n’indique aucune base pour le groupe.[[csa]]",
+   4
+  ],
+  [
+   "« Snatch Team » est-il le même groupe?",
+   "Pas clair",
+   "Les exploitants du site de fuite le nient.[[krebs]] The Record a rapporté que les deux utilisent la même adresse de site de fuite et que le lien n’est pas clair.[[cna]]",
+   2
+  ],
+  [
+   "Verrouille-t-il encore des systèmes?",
+   "Le site de fuite dit que non",
+   "Snatch a dit à des journalistes qu’il vole des données et pratique l’extorsion sans rançongiciel.[[cna]] C’est la version du groupe.",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Le bureau à distance est-il fermé à Internet, ou protégé par un deuxième facteur de connexion?",
+   "Le groupe entrait surtout en devinant des mots de passe sur des bureaux à distance exposés.[[csa]]"
+  ],
+  [
+   "Remarquerions-nous un ordinateur qui redémarre en mode sans échec?",
+   "Le rançongiciel le faisait pour que l’antivirus soit moins susceptible de fonctionner.[[csa]]"
+  ],
+  [
+   "Combien de temps un intrus pourrait-il passer inaperçu?",
+   "Certains intrus ont passé jusqu’à trois mois dans des réseaux.[[csa]]"
+  ],
+  [
+   "Conservons-nous des sauvegardes hors ligne?",
+   "L’avis recommande des copies hors ligne et chiffrées; le groupe supprime les clichés instantanés de Windows.[[csa]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK cités dans l’avis du FBI et de la CISA de septembre 2023. Celui-ci décrit l’activité de rançongiciel, pas le site de fuite ultérieur.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1133, T1110.001, T1078",
+   "External Remote Services, Password Guessing, Valid Accounts",
+   "Bureau à distance exposé et identifiants achetés sur des forums criminels.[[csa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1021.001, T1569.002",
+   "Remote Desktop Protocol, Service Execution",
+   "Déplacement dans le réseau, avec aussi l’utilisation de Metasploit et de Cobalt Strike.[[csa]]"
+  ],
+  [
+   "Contournement de la détection",
+   "T1562.001, T1562.009",
+   "Disable or Modify Tools, Safe Mode Boot",
+   "Antivirus désactivé, ou machine redémarrée en mode sans échec.[[csa]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486, T1490",
+   "Data Encrypted for Impact, Inhibit System Recovery",
+   "Fichiers chiffrés et clichés instantanés supprimés.[[csa]]"
+  ]
+ ],
+ "events": [
+  [
+   "2018",
+   "Le groupe apparaît.[[csa]]"
+  ],
+  [
+   "2019",
+   "Première victime américaine revendiquée.[[csa]]"
+  ],
+  [
+   "Septembre 2023",
+   "Le FBI et la CISA publient un avis conjoint.[[csa]]"
+  ],
+  [
+   "Septembre 2023",
+   "KrebsOnSecurity examine le site de fuite de Snatch Team et son démenti.[[krebs]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Association des infirmières et infirmiers du Canada",
+   "Avril 2023",
+   "Confirmé. L’association a signalé un incident de sécurité qui a touché certains systèmes sans perturber ses activités.[[cna]]",
+   "Snatch et un autre groupe, Nokoyawa, ont tous deux revendiqué l’attaque. Snatch a publié 37 Go en septembre 2023.[[cna]] Snatch a dit à un site d’information qu’il n’y avait eu aucun chiffrement.[[db]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Quand l’équipe du rançongiciel et le site de fuite se sont séparés, si c’est le cas.</b> DataBreaches.net n’a pu trouver ni date ni annonce.[[db]]",
+  "<b>Qui a mené les intrusions derrière les publications du site de fuite.</b> Certaines données du site provenaient d’attaques d’autres groupes.[[csa]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications",
+  "Avis des victimes elles-mêmes"
+ ],
+ "sources": {
+  "csa": [
+   "FBI et CISA",
+   "#StopRansomware: Snatch Ransomware (PDF)",
+   "20 septembre 2023",
+   "Gouvernement",
+   "https://ic3.gov/CSA/2023/230920.pdf"
+  ],
+  "krebs": [
+   "KrebsOnSecurity",
+   "A closer look at the Snatch data ransom group",
+   "30 septembre 2023",
+   "Article de presse",
+   "https://krebsonsecurity.com/2023/09/a-closer-look-at-the-snatch-data-ransom-group/"
+  ],
+  "cna": [
+   "The Record",
+   "Canadian Nurses Association confirms data theft after group dumps stolen info",
+   "Septembre 2023",
+   "Article de presse",
+   "https://therecord.media/cna-confirms-data-incident"
+  ],
+  "db": [
+   "DataBreaches.net",
+   "At some point, SNAtch Team stopped being the Snatch ransomware gang",
+   "1er septembre 2023",
+   "Article de presse",
+   "https://databreaches.net/2023/09/01/at-some-point-snatch-team-stopped-being-the-snatch-ransomware-gang-were-journalists-the-last-to-know/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Snatch: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/snatch"
+  ]
+ }
+}

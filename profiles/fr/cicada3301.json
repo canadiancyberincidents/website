@@ -1,0 +1,146 @@
+{
+ "group": "Cicada3301",
+ "reviewed": "2026-12-27",
+ "level": "Assez bien documenté",
+ "kind": "Groupe de location de rançongiciel",
+ "lede": "Une opération criminelle, observée pour la première fois en 2024, qui loue un rançongiciel à des affiliés qui volent des données et verrouillent des systèmes.[[tru]] Elle a emprunté son nom à une énigme en ligne, Cicada 3301, dont les organisateurs disent n’avoir aucun lien avec elle.[[bc]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Juin 2024[[tru]]"
+  ],
+  [
+   "Base probable",
+   "Non établie. Ses annonces de recrutement étaient en russe[[gib]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Mots de passe volés ou devinés pour des outils d’accès à distance[[tru]][[sw]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Un programme d’affiliés fondé sur des parts des rançons payées[[gib]]"
+  ]
+ ],
+ "statep": [
+  "Il est interdit aux affiliés d’attaquer les pays de la Communauté des États indépendants, un groupe d’anciens États soviétiques.[[gib]] Une telle règle ne montre pas à elle seule qu’un État dirige ou protège un groupe.",
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "Group-IB fait état d’annonces en russe et d’une interdiction d’attaquer d’anciens États soviétiques, mais ne nomme aucun lieu.[[gib]]",
+   0
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Des données sont volées et des systèmes verrouillés pour forcer un paiement.[[tru]]",
+   3
+  ],
+  [
+   "Comment gagne-t-il de l’argent?",
+   "Programme d’affiliés",
+   "Son offre aux affiliés fait état d’une commission de 20 % sur chaque paiement.[[gib]]",
+   3
+  ],
+  [
+   "Est-ce BlackCat renommé?",
+   "Semblable, mais non prouvé",
+   "Truesec a trouvé des caractéristiques de conception communes avec le défunt rançongiciel ALPHV/BlackCat et a dit que Cicada3301 semble moins perfectionné.[[tru]] Des chercheurs avancent qu’il pourrait s’agir d’un changement de nom, ou qu’il pourrait utiliser le même code ou les mêmes développeurs.[[sw]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Des petites et moyennes entreprises",
+   "La santé, l’hôtellerie et la restauration, la fabrication et le commerce de détail en Amérique du Nord et au Royaume-Uni figuraient parmi les premières cibles.[[sw]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "Juin 2024",
+   "Premières attaques et appel à des affiliés.[[bc]][[tru]]"
+  ],
+  [
+   "Août 2024",
+   "Truesec publie une analyse de la version qui vise les serveurs VMware ESXi.[[tru]]"
+  ],
+  [
+   "Octobre 2024",
+   "Group-IB publie un rapport sur le panneau des affiliés.[[gib]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Le lien avec BlackCat.</b> Les recoupements sont techniques et ne montrent pas qui est derrière.[[tru]][[sw]]",
+  "<b>Le lien avec le réseau de zombies Brutus.</b> Une connexion provenait d’une adresse qui y est liée, ce qui pourrait être une coïncidence, selon Truesec.[[tru]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Avis des victimes",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "tru": [
+   "Truesec",
+   "Dissecting the Cicada",
+   "30 août 2024",
+   "Entreprise de recherche",
+   "https://www.truesec.com/hub/blog/dissecting-the-cicada"
+  ],
+  "gib": [
+   "Group-IB",
+   "Encrypted Symphony: Infiltrating the Cicada3301 Ransomware-as-a-Service Group",
+   "17 octobre 2024",
+   "Entreprise de recherche",
+   "https://www.group-ib.com/blog/cicada3301/"
+  ],
+  "sw": [
+   "SecurityWeek",
+   "BlackCat Ransomware Successor Cicada3301 Emerges",
+   "22 octobre 2024",
+   "Article de presse",
+   "https://www.securityweek.com/blackcat-ransomware-successor-cicada3301-emerges/"
+  ],
+  "bc": [
+   "BleepingComputer",
+   "Linux version of new Cicada ransomware targets VMware ESXi servers",
+   "1er septembre 2024",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/linux-version-of-new-cicada-ransomware-targets-vmware-esxi-servers/"
+  ]
+ }
+}

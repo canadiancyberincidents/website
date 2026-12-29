@@ -1,0 +1,165 @@
+{
+ "group": "Avaddon",
+ "reviewed": "2026-12-27",
+ "level": "Assez bien documenté",
+ "kind": "Groupe de location de rançongiciel, fermé en 2021",
+ "lede": "Une opération criminelle qui louait son rançongiciel à d’autres, volait des données et exigeait un paiement. L’agence de cybersécurité de l’Australie a publié une mise en garde à son sujet en mai 2021, citant le Canada parmi les pays visés.[[acsc]] L’opération a fermé le mois suivant et a remis des clés de déchiffrement.[[sa]]",
+ "facts": [
+  [
+   "Première détection",
+   "Février 2019, selon le Centre australien de cybersécurité[[acsc]]"
+  ],
+  [
+   "Base probable",
+   "Non établie"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Pièces jointes malveillantes et connexions avec des comptes valides[[acsc]]"
+  ],
+  [
+   "État actuel",
+   "Fermé en juin 2021[[sa]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Rançongiciel et extorsion contre paiement[[acsc]]"
+  ]
+ ],
+ "statep": [
+  "L’avis australien dit que le logiciel malveillant vérifiait la langue et l’emplacement d’un ordinateur avant de décider d’attaquer, mais ne nomme aucun pays exclu.[[acsc]] Ce n’est pas la preuve d’un lien avec un État.",
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "Les sources que nous avons lues n’indiquent aucun lieu.",
+   0
+  ],
+  [
+   "Que voulait-il?",
+   "De l’argent",
+   "Le Centre australien de cybersécurité situait la demande moyenne à environ 40 000 dollars américains.[[acsc]] Le chef d’une entreprise de négociation de rançons, cité dans la presse, la situait à environ 600 000 dollars américains.[[sa]]",
+   4
+  ],
+  [
+   "Comment gagnait-il de l’argent?",
+   "En louant son rançongiciel à des affiliés",
+   "Les affiliés versaient aux développeurs une part des profits. Les victimes étaient menacées de fuites de données et, à partir de février 2021, d’attaques visant à mettre leurs sites Web hors ligne.[[acsc]]",
+   4
+  ],
+  [
+   "Qui visait-il?",
+   "De nombreux secteurs et pays",
+   "L’avis cite notamment les gouvernements, la santé, les finances, la fabrication et le commerce de détail, dans des pays dont le Canada.[[acsc]]",
+   4
+  ],
+  [
+   "Est-il revenu?",
+   "Peut-être, sous le nom de NoEscape",
+   "Une note du département américain de la Santé dit que NoEscape serait un changement de nom. Leurs programmes de chiffrement sont presque identiques.[[hhs]]",
+   4
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "Juin 2020",
+   "L’opération est lancée, selon des articles de presse. C’est plus tard que la première détection signalée par l’Australie.[[sa]][[acsc]]"
+  ],
+  [
+   "Mai 2021",
+   "L’agence de cybersécurité de l’Australie publie un avis.[[acsc]] Le FBI publie aussi une mise en garde.[[sa]]"
+  ],
+  [
+   "Juin 2021",
+   "Le groupe ferme et 2 934 clés de déchiffrement de victimes sont remises. Emsisoft publie un outil de déchiffrement gratuit.[[sa]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "AXA, division d’assistance en Asie",
+   "Mai 2021",
+   "Confirmé. AXA a signalé une attaque ciblée par rançongiciel contre ses activités en Thaïlande, en Malaisie, à Hong Kong et aux Philippines, et a dit que des données avaient peut-être été volées.[[axa]]",
+   "Avaddon a revendiqué l’attaque et affirmé détenir 3 To de données.[[axa]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Pourquoi il a fermé.</b> La fermeture est survenue environ un mois après les mises en garde, et certains experts ont avancé qu’il pourrait s’agir d’un changement de nom.[[sa]] Nous n’avons trouvé aucune raison confirmée.",
+  "<b>Si NoEscape était composé des mêmes personnes.</b> Le code commun pourrait aussi vouloir dire que le code a changé de mains.[[meet]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Avis des victimes",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "acsc": [
+   "Centre australien de cybersécurité",
+   "Ongoing campaign using Avaddon ransomware (2021-003)",
+   "8 mai 2021",
+   "Gouvernement",
+   "https://www.cyber.gov.au/acsc/view-all-content/advisories/2021-003-ongoing-campaign-using-avaddon-ransomware"
+  ],
+  "sa": [
+   "Security Affairs",
+   "Avaddon ransomware gang shuts down their operations and releases decryption keys",
+   "11 juin 2021",
+   "Article de presse",
+   "https://securityaffairs.com/118872/cyber-crime/avaddon-ransomware-shuts-down-operations.html"
+  ],
+  "hhs": [
+   "Département de la Santé et des Services sociaux des États-Unis (HC3)",
+   "NoEscape Ransomware analyst note (PDF)",
+   "12 octobre 2023",
+   "Gouvernement",
+   "https://www.hhs.gov/sites/default/files/noescape-ransomware-analyst-note-tlpclear.pdf"
+  ],
+  "meet": [
+   "BleepingComputer",
+   "Meet NoEscape: Avaddon ransomware gang’s likely successor",
+   "17 juillet 2023",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/meet-noescape-avaddon-ransomware-gangs-likely-successor/amp/"
+  ],
+  "axa": [
+   "SecurityWeek",
+   "AXA Confirms Ransomware Attack Impacted Operations in Asia",
+   "Mai 2021",
+   "Article de presse",
+   "https://www.securityweek.com/axa-confirms-ransomware-attack-impacted-operations-asia/amp/"
+  ]
+ }
+}

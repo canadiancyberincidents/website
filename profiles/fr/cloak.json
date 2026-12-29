@@ -1,0 +1,206 @@
+{
+ "group": "Cloak",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Groupe de rançongiciel et d’extorsion de données",
+ "lede": "Un groupe criminel qui verrouille des systèmes, vole des données et exige un paiement. Il est apparu à la fin de 2022 et a surtout visé de petites et moyennes organisations en Europe, en particulier en Allemagne.[[halblog]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Fin de 2022[[halblog]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé; lié à l’opération Good Day[[halblog]]"
+  ],
+  [
+   "Base probable",
+   "Non établie[[halpage]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Accès achetés à d’autres criminels, hameçonnage, fausses mises à jour[[halblog]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé dans ce que nous avons lu",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il utilise le vol de données et le chiffrement pour pousser les victimes à payer[[comparitech]]"
+  ]
+ ],
+ "statep": [
+  "Halcyon qualifie d’incertain le lieu où se trouve l’exploitant, tout en notant de possibles éléments russophones.[[halpage]] L’entreprise ne signale aucun lien avec un État."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "Halcyon note certains signes de russophones et qualifie le lieu d’incertain.[[halpage]]",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Les données volées et les fichiers chiffrés servent à faire pression pour obtenir un paiement.[[comparitech]]",
+   2
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Oui",
+   "Son rançongiciel semble être bâti à partir du code divulgué de Babuk, un groupe plus ancien.[[halblog]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Surtout de plus petites organisations en Europe",
+   "L’Allemagne est une cible principale.[[halblog]] Halcyon signale une expansion en Amérique du Nord et en Asie.[[halpage]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "Nous n’avons trouvé aucun signalement d’arrestation ou d’accusation.",
+   0
+  ]
+ ],
+ "tech": [
+  [
+   "Accès initial",
+   "T1078, T1566",
+   "Valid Accounts, Phishing",
+   "Accès achetés à des courtiers, ou hameçonnage, publicités malveillantes et faux programmes d’installation de mises à jour Windows.[[halblog]]"
+  ],
+  [
+   "Contournement de la détection",
+   "T1562.001",
+   "Impair Defenses: Disable or Modify Tools",
+   "Services de sécurité, de sauvegarde et de bases de données arrêtés. Le rançongiciel s’exécute à partir d’un disque virtuel pour aider à échapper aux antivirus.[[halblog]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Les fichiers chiffrés reçoivent l’extension .crYpt.[[halblog]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Les clichés instantanés de Windows sont supprimés.[[halblog]]"
+  ]
+ ],
+ "technote": "Les comportements décrits proviennent de l’analyse de Halcyon. Les numéros de techniques MITRE ATT&CK sont notre propre correspondance.",
+ "events": [
+  [
+   "Fin de 2022",
+   "Cloak apparaît.[[halblog]]"
+  ],
+  [
+   "Août 2023",
+   "Il revendique publiquement des attaques pour la première fois.[[comparitech]]"
+  ],
+  [
+   "Mars 2024",
+   "La Ville de Ponoka, en Alberta, apprend que son réseau a été compromis.[[ponokanews]]"
+  ],
+  [
+   "Décembre 2024",
+   "Halcyon publie une analyse de son rançongiciel.[[halblog]]"
+  ],
+  [
+   "Mars 2025",
+   "Il revendique une attaque contre le bureau du procureur général de la Virginie.[[secaff]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Ville de Ponoka, Alberta",
+   "Mars 2024",
+   "Confirmé. Plusieurs systèmes ont été chiffrés. La Ville a dit que certains renseignements personnels et bancaires ont peut-être été consultés ou copiés, sans preuve d’utilisation abusive.[[ponoka]]",
+   "Cloak a revendiqué l’attaque.[[comparitech]] L’avis de la Ville ne parle que d’un tiers non autorisé.[[ponoka]]"
+  ],
+  [
+   "Bureau du procureur général de la Virginie, États-Unis",
+   "Février 2025",
+   "Cyberattaque confirmée. Le bureau a arrêté le courriel, le VPN et d’autres systèmes.[[secaff]]",
+   "Cloak a revendiqué l’attaque et affirmé détenir 134 Go de données.[[secaff]] Le bureau n’avait pas vérifié cette affirmation au moment de l’article de Comparitech.[[comparitech]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Qui le dirige.</b> Nous n’avons trouvé aucune identification publique de ses exploitants, ni aucun avis de police ou de gouvernement à son sujet.",
+  "<b>À quelle fréquence les victimes paient.</b> Halcyon fait état d’un taux de paiement très élevé,[[halpage]] mais nous n’avons pas pu vérifier comment il a été mesuré."
+ ],
+ "sources": {
+  "halblog": [
+   "Halcyon",
+   "Cloak ransomware variant exhibits advanced persistence, evasion and VHD extraction capabilities",
+   "12 décembre 2024",
+   "Entreprise de recherche",
+   "https://halcyon.ai/blog/cloak-ransomware-variant-exhibits-advanced-persistence-evasion-and-vhd-extraction-capabilities"
+  ],
+  "halpage": [
+   "Halcyon",
+   "Threat group profile: Cloak",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://halcyon.ai/threat-group/cloak"
+  ],
+  "comparitech": [
+   "Comparitech",
+   "Ransomware gang says it hacked the Virginia Attorney General",
+   "Mars 2025",
+   "Article de presse",
+   "https://comparitech.com/news/ransomware-gang-says-it-hacked-the-virginia-attorney-general"
+  ],
+  "secaff": [
+   "Security Affairs",
+   "Cloak ransomware group hacked the Virginia Attorney General’s Office",
+   "24 mars 2025",
+   "Article de presse",
+   "https://securityaffairs.com/175751/data-breach/cloak-group-hacked-virginia-attorney-generals-office.html"
+  ],
+  "ponoka": [
+   "Ville de Ponoka",
+   "Update on Cybersecurity Incident",
+   "25 février 2025",
+   "Avis de la victime",
+   "https://ponoka.ca/index.asp?DE=1A0F9775-CFEF-453D-9599-31BEA9FC98D7&SEC=29E711CA-B31F-49A1-9E92-668B0FEF67F6"
+  ],
+  "ponokanews": [
+   "Ponoka News",
+   "Town of Ponoka update on cyber breach last year",
+   "5 mars 2025",
+   "Article de presse",
+   "https://ponokanews.com/2025/03/05/town-of-ponoka-update-on-cyber-breach-last-year/"
+  ]
+ },
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Déclarations des victimes",
+  "Sites de suivi des revendications"
+ ]
+}

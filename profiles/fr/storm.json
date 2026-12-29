@@ -1,0 +1,267 @@
+{
+ "group": "Storm",
+ "reviewed": "2026-12-27",
+ "level": "Nouveau, en partie documenté",
+ "thin": true,
+ "kind": "Groupe de rançongiciel et d’extorsion de données apparu en août 2026",
+ "lede": "Un nouveau groupe qui vole des données, verrouille des systèmes et exige un paiement.[[surefire]][[halcyon]] On n’a pas établi qui le dirige. Il s’agit du site de fuite portant le nom « Storm », et non de tous les acteurs que Microsoft désigne par « Storm- » suivi d’un numéro.[[intruvent]]",
+ "facts": [
+  [
+   "Premières inscriptions",
+   "7 août 2026[[intruvent]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom confirmé[[intruvent]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Failles de logiciels de gestion à distance exposés à Internet[[halcyon]][[surefire]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun établi",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il vole des données et fait pression sur les victimes pour qu’elles paient[[surefire]][[halcyon]]"
+  ]
+ ],
+ "statep": [
+  "Un article de presse a dit que le site de fuite semble appartenir à l’acteur que Microsoft appelle Storm-1175, en se fondant sur le nom et la chronologie, et a noté que la publication de Microsoft ne mentionne pas le site.[[amban]] The Record a décrit cet acteur comme motivé par l’argent et lié à la Chine.[[record]] Un lien avec la Chine n’est pas un lien avec un État, et le lien entre Storm-1175 et ce site de fuite n’est pas confirmé.",
+  "Nous n’avons trouvé aucune déclaration de gouvernement ou de police au sujet du groupe. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Qui est derrière?",
+   "Non établi",
+   "Halcyon dit que le programme de chiffrement du groupe correspond à un programme attribué à Storm-1175, mais qu’aucune attribution formelle ne lie les deux.[[halcyon]]",
+   3
+  ],
+  [
+   "Comment gagne-t-il de l’argent?",
+   "Vol de données et chiffrement, loués à d’autres",
+   "Des entreprises de sécurité le décrivent comme un rançongiciel-service qui pratique la double extorsion : payer pour déverrouiller les fichiers et pour que les données volées restent privées.[[surefire]][[halcyon]]",
+   3
+  ],
+  [
+   "Comment entre-t-il?",
+   "Par des outils de gestion à distance",
+   "Surefire Cyber décrit des attaques qui exploitent une faille de contournement de la connexion dans N-able N-central, CVE-2026-18556.[[surefire]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Surtout des organisations américaines",
+   "Halcyon dit qu’environ trois victimes inscrites sur quatre se trouvent aux États-Unis, le Canada, l’Australie et l’Allemagne formant la majeure partie du reste. La fabrication et les services financiers arrivent en tête.[[halcyon]]",
+   3
+  ],
+  [
+   "Ses revendications sont-elles réelles?",
+   "Certaines le sont",
+   "Sawyer Savings Bank et Insight Credit Union ont confirmé des fuites après avoir été inscrites. Quatre autres banques inscrites par le groupe n’avaient rien confirmé en novembre 2026.[[amban]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Notre logiciel de gestion à distance, ou celui de notre fournisseur de TI, est-il entièrement à jour?",
+   "Des attaques ont exploité une faille de N-able N-central, un outil servant à gérer des ordinateurs à distance.[[surefire]]"
+  ],
+  [
+   "Remarquerions-nous l’installation d’un deuxième programme d’accès à distance?",
+   "Surefire Cyber a vu SimpleHelp et AnyDesk utilisés pour conserver l’accès.[[surefire]]"
+  ],
+  [
+   "Si la base de données des mots de passe de notre domaine était volée, pourrions-nous réinitialiser tous les identifiants?",
+   "Les attaquants la prennent. Surefire Cyber conseille de changer tous les identifiants du domaine si cela se produit.[[surefire]]"
+  ],
+  [
+   "Avons-nous des sauvegardes qu’un intrus ne peut ni modifier ni supprimer?",
+   "Les clichés instantanés de Windows sont supprimés avant le chiffrement des fichiers. Surefire Cyber conseille des sauvegardes qui ne peuvent pas être modifiées.[[surefire]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK cités par Surefire Cyber en septembre 2026. Ils proviennent du compte rendu d’une seule entreprise, et une attaque donnée ne comportera pas forcément toutes ces lignes.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1190, T1133",
+   "Exploit Public-Facing Application, External Remote Services",
+   "Un contournement de la connexion dans N-able N-central, CVE-2026-18556.[[surefire]]"
+  ],
+  [
+   "Maintien de l’accès",
+   "T1219",
+   "Remote Access Software",
+   "SimpleHelp et AnyDesk.[[surefire]]"
+  ],
+  [
+   "Exploration",
+   "T1046",
+   "Network Service Discovery",
+   "Outils de balayage de réseau et de ports.[[surefire]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1003.003",
+   "OS Credential Dumping: NTDS",
+   "La base de données des mots de passe du domaine Windows est copiée.[[surefire]]"
+  ],
+  [
+   "Vol de données",
+   "T1048",
+   "Exfiltration Over Alternative Protocol",
+   "WinSCP et PuTTY.[[surefire]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Un programme appelé StormEncryptor. Les fichiers renommés se terminent par .encrypted.[[surefire]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Les clichés instantanés de Windows, une forme de sauvegarde intégrée, sont supprimés.[[surefire]]"
+  ]
+ ],
+ "events": [
+  [
+   "Août 2026",
+   "Les premières inscriptions apparaissent le 7 août.[[intruvent]]"
+  ],
+  [
+   "Septembre 2026",
+   "Le Nipigon District Memorial Hospital, en Ontario, signale un incident de cybersécurité. La mairie dit qu’un rançongiciel est en cause.[[canhealth]] Aucun groupe n’est nommé à ce moment."
+  ],
+  [
+   "Octobre 2026",
+   "Storm inscrit l’hôpital.[[nipiclaim]]"
+  ],
+  [
+   "Début novembre 2026",
+   "Halcyon ne signale aucune nouvelle inscription depuis plus de deux semaines, mais le site de fuite est toujours en ligne.[[halcyon]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Nipigon District Memorial Hospital, Ontario",
+   "Septembre 2026",
+   "Confirmé. L’hôpital a signalé un incident de cybersécurité, fermé son laboratoire et son service d’imagerie diagnostique pour patients externes, et eu recours à des procédures manuelles. La mairie a dit que des fichiers pouvant contenir des renseignements personnels sur la santé avaient été chiffrés.[[canhealth]]",
+   "Storm a inscrit l’hôpital le 4 octobre.[[nipiclaim]] L’article sur les déclarations de l’hôpital ne nomme aucun groupe.[[canhealth]]"
+  ],
+  [
+   "Sawyer Savings Bank, États-Unis",
+   "Août 2026",
+   "Confirmé. Les noms et les numéros de sécurité sociale de 16 069 personnes ont été pris lors d’une intrusion chez l’entreprise qui gère ses TI.[[amban]]",
+   "Storm a inscrit la banque le 7 août. Les documents déposés par la banque, tels que rapportés, ne nomment pas N-central.[[amban]]"
+  ],
+  [
+   "Insight Credit Union, États-Unis",
+   "Inscrite en septembre 2026",
+   "Confirmé. Elle a signalé une fuite exposant des numéros de sécurité sociale, de compte et de carte.[[amban]]",
+   "Storm l’a inscrite le 15 septembre.[[amban]]"
+  ]
+ ],
+ "unknown": [
+  "<b>S’il s’agit de Storm-1175 sous un autre nom.</b> Le programme de chiffrement correspond, mais Halcyon ne relève aucune attribution formelle.[[halcyon]] Intruvent considère le site de fuite comme sans lien avec Storm-1175.[[intruvent]]",
+  "<b>S’il s’agit d’un ancien groupe renommé.</b> Un article de presse a noté que la première publication de Storm est survenue environ cinq semaines après la dernière d’un groupe appelé Stormous; un changement de nom est donc possible, mais non confirmé.[[cryptika]] Intruvent considère les deux comme sans lien.[[intruvent]]",
+  "<b>Si les revendications canadiennes sont réelles.</b> Nous n’avons trouvé aucune déclaration de victime, de police ou de gouvernement liant un incident canadien à Storm, y compris celui de l’hôpital de Nipigon. Une inscription est une affirmation du groupe.",
+  "<b>S’il est encore actif.</b> Halcyon a signalé une pause dans les nouvelles inscriptions au début de novembre 2026.[[halcyon]] Cela seul ne montre pas que le groupe a cessé ses activités."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "surefire": [
+   "Surefire Cyber",
+   "Threat Actor Deep Dive: Storm",
+   "29 septembre 2026",
+   "Entreprise de recherche",
+   "https://www.surefirecyber.com/threat-actor-deep-dive-storm/"
+  ],
+  "halcyon": [
+   "Halcyon",
+   "Storm: threat group profile",
+   "Mis à jour le 4 novembre 2026",
+   "Entreprise de recherche",
+   "https://www.halcyon.ai/threat-group/storm"
+  ],
+  "intruvent": [
+   "Intruvent",
+   "Storm: threat actor profile",
+   "24 septembre 2026",
+   "Entreprise de recherche",
+   "https://intruvent.com/threat-intelligence/threat-actors/storm/"
+  ],
+  "amban": [
+   "American Banker, sur Yahoo News",
+   "Ransomware crew claims 5 banks and a CU; 2 confirm breaches",
+   "11 novembre 2026",
+   "Article de presse",
+   "https://www.yahoo.com/news/us/articles/ransomware-crew-claims-5-banks-120000876.html"
+  ],
+  "record": [
+   "The Record",
+   "Report on Microsoft’s warning about Storm-1175 and StormEncryptor",
+   "10 août 2026",
+   "Article de presse",
+   "https://therecord.media/china-hackers-ransomware-microsoft"
+  ],
+  "canhealth": [
+   "Canadian Healthcare Technology",
+   "Cyber attack at Nipigon District Hospital",
+   "23 septembre 2026",
+   "Article de presse",
+   "https://www.canhealth.com/2026/09/23/cyber-attack-at-nipigon-district-hospital/"
+  ],
+  "nipiclaim": [
+   "Ransomware.live",
+   "Listing for Nipigon District Memorial Hospital",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://ransomware.live/id/TmlwaWdvbiBEaXN0cmljdCBNZW1vcmlhbCBIb3NwaXRhbEBTdG9ybQ=="
+  ],
+  "cryptika": [
+   "Cryptika",
+   "Ransomware Gangs Claim 30% More Victims, but Researchers Warn Some Breaches May Be Fake",
+   "4 novembre 2026",
+   "Article de presse",
+   "https://www.cryptika.com/ransomware-gangs-claim-30-more-victims-but-researchers-warn-some-breaches-may-be-fake/"
+  ]
+ }
+}

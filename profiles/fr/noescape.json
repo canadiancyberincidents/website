@@ -1,0 +1,151 @@
+{
+ "group": "Noescape",
+ "reviewed": "2026-12-27",
+ "level": "Assez bien documenté",
+ "kind": "Groupe de location de rançongiciel, hors ligne depuis la fin de 2023",
+ "lede": "NoEscape louait un rançongiciel à des affiliés, qui volaient des données et verrouillaient des systèmes. Selon une note du département américain de la Santé, on croit qu’il s’agit d’un changement de nom de l’ancienne opération Avaddon.[[hhs]] Ses sites sont passés hors ligne en décembre 2023, et des affiliés ont accusé ses exploitants de s’être enfuis avec l’argent des rançons.[[poach]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Mai 2023[[hhs]]"
+  ],
+  [
+   "Base probable",
+   "Non établie"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Services d’accès à distance et identifiants de comptes valides[[hhs]]"
+  ],
+  [
+   "État actuel",
+   "Sites passés hors ligne en décembre 2023[[poach]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Rançongiciel et extorsion contre paiement[[hhs]]"
+  ]
+ ],
+ "statep": [
+  "Il était interdit aux affiliés d’attaquer des pays de l’ex-Union soviétique, et le logiciel malveillant comportait des vérifications pour éviter de s’y exécuter.[[hhs]] À elle seule, une telle règle ne montre pas qu’un État dirige ou protège un groupe.",
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "Il évitait les pays de l’ex-Union soviétique, mais la note ne donne aucune base.[[hhs]]",
+   0
+  ],
+  [
+   "Que voulait-il?",
+   "De l’argent",
+   "Les demandes allaient de centaines de milliers de dollars à plus de 10 millions de dollars américains.[[hhs]]",
+   4
+  ],
+  [
+   "Comment gagnait-il de l’argent?",
+   "En louant un rançongiciel et par l’extorsion",
+   "Les victimes faisaient face à des fichiers verrouillés et à des menaces de fuite des données volées. Un module complémentaire servant à mettre des sites Web hors ligne était vendu aux affiliés.[[hhs]]",
+   4
+  ],
+  [
+   "Qui visait-il?",
+   "Services professionnels, fabrication, information",
+   "Il visait surtout les États-Unis et plusieurs pays européens, et a aussi touché la santé.[[hhs]]",
+   4
+  ],
+  [
+   "Est-ce Avaddon sous un autre nom?",
+   "On le croit, mais ce n’est pas prouvé",
+   "Les programmes de chiffrement sont presque identiques. On n’a pas confirmé si d’anciens membres d’Avaddon s’y sont joints.[[hhs]]",
+   4
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "Mai 2023",
+   "Le programme d’affiliés est annoncé.[[hhs]]"
+  ],
+  [
+   "Octobre 2023",
+   "Le centre de cybersécurité du département américain de la Santé publie une mise en garde.[[hhs]]"
+  ],
+  [
+   "Décembre 2023",
+   "Les sites passent hors ligne. Des affiliés allèguent une escroquerie de sortie, et le groupe LockBit tente de les recruter.[[poach]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Commission mixte internationale, Canada et États-Unis",
+   "Septembre 2023",
+   "Confirmé. La commission des eaux a dit avoir subi un incident de cybersécurité.[[ijc]]",
+   "NoEscape a revendiqué l’attaque et 80 Go de données. La déclaration de la commission, telle que rapportée, ne nomme aucun groupe.[[ijc]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Ce qui s’est passé à la fin.</b> L’escroquerie de sortie est une allégation des affiliés.[[poach]] Nous n’avons trouvé aucun compte rendu officiel.",
+  "<b>Où sont allés les affiliés.</b> On ne savait pas clairement si certains étaient passés à LockBit.[[poach]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Avis des victimes",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "hhs": [
+   "Département de la Santé et des Services sociaux des États-Unis (HC3)",
+   "NoEscape Ransomware analyst note (PDF)",
+   "12 octobre 2023",
+   "Gouvernement",
+   "https://www.hhs.gov/sites/default/files/noescape-ransomware-analyst-note-tlpclear.pdf"
+  ],
+  "poach": [
+   "BleepingComputer",
+   "LockBit ransomware now poaching BlackCat, NoEscape affiliates",
+   "13 décembre 2023",
+   "Article de presse",
+   "https://bleepingcomputer.com/news/security/lockbit-ransomware-now-poaching-blackcat-noescape-affiliates/?web_view=true"
+  ],
+  "ijc": [
+   "The Record",
+   "US-Canada water commission investigating cyberattack",
+   "13 septembre 2023",
+   "Article de presse",
+   "https://therecord.media/us-canada-water-commission-investigating-cyberattack"
+  ]
+ }
+}

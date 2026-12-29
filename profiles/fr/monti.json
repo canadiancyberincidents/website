@@ -1,0 +1,260 @@
+{
+ "group": "Monti",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Groupe de rançongiciel fondé sur le code divulgué de Conti",
+ "lede": "Un groupe criminel apparu en juin 2022, peu après la fermeture de Conti, et qui a copié son nom, ses méthodes et son code divulgué.[[trend]][[record23]] Des chercheurs n’ont pas démontré que les deux sont dirigés par les mêmes personnes.[[aut]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Juin 2022[[trend]]"
+  ],
+  [
+   "Lié à",
+   "Utilise du code divulgué de Conti[[trend]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Logiciels non corrigés exposés à Internet, y compris la faille Log4Shell[[hive]][[secweek]]"
+  ],
+  [
+   "État actuel",
+   "Semble inactif depuis mai 2025[[secweek]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il exige une rançon et inscrit ceux qui ne paient pas sur son site de fuite[[record23]]"
+  ]
+ ],
+ "statep": [
+  "Nous n’avons trouvé aucun rapport de gouvernement ou de recherche liant Monti à un État. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien. Il ne faut pas présumer que les liens de Conti avec un État s’étendent à un groupe qui a réutilisé son code divulgué."
+ ],
+ "findings": [
+  [
+   "Est-ce Conti sous un nouveau nom?",
+   "Non établi",
+   "Il utilise le code source divulgué de Conti et beaucoup de ses outils.[[trend]] Les experts ne s’entendent pas sur la question de savoir s’il s’agit d’un imitateur ou d’un successeur.[[aut]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Aucune source consultée ne donne de lieu.",
+   0
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il demande une rançon, mais il a aussi dit que ses attaques révèlent des problèmes de sécurité.[[record23]] C’est sa propre affirmation.",
+   2
+  ],
+  [
+   "Comment fonctionne-t-il?",
+   "Il vole des données et verrouille des systèmes",
+   "Les victimes font face à la fois à des systèmes chiffrés et à des menaces de publication de données.[[comparitech]] Son rançongiciel existe en versions Windows et Linux.[[hive]][[trend]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Des cibles variées, dont la santé, le droit et les gouvernements",
+   "En 2023, Trend Micro a noté que l’accent était mis sur les organisations juridiques et gouvernementales.[[trend]] Les services professionnels, la santé et la fabrication arrivent en tête de ses inscriptions sur un site de suivi.[[rlive]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Avons-nous corrigé Log4Shell partout, y compris dans VMware Horizon?",
+   "Dans une des premières attaques signalées, Monti est entré par un système VMware Horizon exposé à Internet en utilisant Log4Shell.[[hive]]"
+  ],
+  [
+   "Remarquerions-nous un outil de gestion à distance que nous n’avons pas installé?",
+   "Cette attaque a utilisé Action1, un service commercial de gestion à distance.[[hive]][[dark]]"
+  ],
+  [
+   "Nos hôtes de machines virtuelles sont-ils protégés et sauvegardés séparément?",
+   "Le rançongiciel Linux de Monti peut arrêter des machines virtuelles VMware et chiffrer des fichiers.[[trend]]"
+  ],
+  [
+   "Conservons-nous une sauvegarde hors ligne ou hors site?",
+   "Trend Micro recommande trois copies des données, sur deux types de stockage, dont une conservée hors site.[[trend]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK. Ceux qui concernent l’accès et le verrouillage des systèmes sont cités dans le résumé que Hive Pro a fait du cas de BlackBerry; nous avons associé les deux autres aux outils signalés. La plupart des détails proviennent de ce seul cas de 2022.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Log4Shell (CVE-2021-44228) dans VMware Horizon.[[hive]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1219",
+   "Remote Access Software",
+   "L’agent de gestion à distance Action1.[[hive]]"
+  ],
+  [
+   "Vol de données",
+   "T1567",
+   "Exfiltration Over Web Service",
+   "Sites Web de partage de fichiers utilisés pour faire entrer des outils et sortir des données.[[hive]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Un outil de verrouillage pour Windows en 2022.[[hive]] Une version Linux remaniée pour les serveurs VMware en 2023.[[trend]]"
+  ]
+ ],
+ "events": [
+  [
+   "Juin 2022",
+   "Monti est découvert pour la première fois.[[trend]]"
+  ],
+  [
+   "Juillet 2022",
+   "Pendant la fin de semaine de la fête de l’Indépendance des États-Unis, il chiffre 20 ordinateurs d’utilisateurs et 20 serveurs dans un cas étudié par BlackBerry.[[dark]]"
+  ],
+  [
+   "Août 2023",
+   "Après une pause de deux mois, il revient avec une nouvelle version Linux qui a beaucoup moins de code en commun avec Conti.[[trend]][[record23]]"
+  ],
+  [
+   "Septembre 2023",
+   "Il revendique une attaque contre l’Auckland University of Technology, en Nouvelle-Zélande.[[aut]]"
+  ],
+  [
+   "Mai et juin 2024",
+   "Des attaques qu’il revendiquera plus tard touchent un hôpital et une clinique d’orthopédie aux États-Unis.[[secweek]][[excelsior]]"
+  ],
+  [
+   "Mai 2025",
+   "Monti semble cesser ses activités.[[secweek]][[rlive]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Wayne Memorial Hospital, États-Unis",
+   "Mai 2024",
+   "Confirmé. Plus de 160 000 personnes avisées d’un vol de données.[[secweek]]",
+   "Monti a inscrit son nom en juin 2024, le confondant apparemment avec un hôpital du même nom en Pennsylvanie. L’hôpital n’a nommé aucun attaquant.[[secweek]]"
+  ],
+  [
+   "Excelsior Orthopaedics, États-Unis",
+   "Juin 2024",
+   "Confirmé. Une fuite de données; environ 357 000 patients et employés avisés. L’entreprise n’a pas précisé le type d’attaque; SecurityWeek a jugé que son récit laissait entendre un rançongiciel.[[excelsior]]",
+   "Monti a affirmé avoir pris 300 Go et a publié des données.[[excelsior]]"
+  ],
+  [
+   "Auckland University of Technology, Nouvelle-Zélande",
+   "Septembre 2023",
+   "Confirmé. L’université a signalé un accès non autorisé à ses systèmes de TI et a isolé des serveurs potentiellement touchés.[[aut]]",
+   "Monti a affirmé avoir pris 60 Go de données.[[aut]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Qui le dirige.</b> Nous n’avons trouvé aucun rapport qui nomme ses exploitants, le lieu où ils se trouvent ou leur langue.",
+  "<b>Les revendications canadiennes.</b> Nous n’avons trouvé aucune déclaration publique d’une organisation canadienne de la liste de ce site confirmant une attaque de Monti. Il faut traiter ces inscriptions comme des affirmations.",
+  "<b>S’il a disparu.</b> Il semble inactif depuis mai 2025.[[secweek]] Les groupes de rançongiciel peuvent revenir ou changer de nom.",
+  "<b>Son organisation.</b> Un site de suivi des sites de fuite dit qu’il a fait l’essai de recruter des partenaires (affiliés).[[rlive]] Nous avons trouvé peu d’autres renseignements à ce sujet."
+ ],
+ "sources": {
+  "trend": [
+   "Trend Micro",
+   "Monti Ransomware Unleashes a New Encryptor for Linux",
+   "14 août 2023",
+   "Entreprise de recherche",
+   "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/monti-ransomware-unleashes-a-new-encryptor-for-linux"
+  ],
+  "record23": [
+   "The Record",
+   "Monti ransomware targets government entities",
+   "16 août 2023",
+   "Article de presse",
+   "https://therecord.media/monti-ransomware-targets-govt-entities"
+  ],
+  "aut": [
+   "The Record",
+   "Auckland university operating despite cyberattack",
+   "22 septembre 2023",
+   "Article de presse",
+   "https://therecord.media/auckland-university-operating-cyberattack"
+  ],
+  "hive": [
+   "Hive Pro",
+   "Monti ransomware infiltrates networks via the well-known Log4Shell vulnerability (PDF)",
+   "14 septembre 2022",
+   "Entreprise de recherche",
+   "https://hivepro.com/wp-content/uploads/2022/09/Monti-ransomware-infiltrates-networks-via-the-well-known-Log4Shell_TA2022202.pdf"
+  ],
+  "dark": [
+   "Dark Reading",
+   "Monti, the New Conti: Ransomware Gang Uses Recycled Code",
+   "9 septembre 2022",
+   "Article de presse",
+   "https://darkreading.com/vulnerabilities-threats/monti-conti-ransomware-recycled-code"
+  ],
+  "secweek": [
+   "SecurityWeek",
+   "160,000 Impacted by Wayne Memorial Hospital Data Breach",
+   "2025",
+   "Article de presse",
+   "https://www.securityweek.com/160000-impacted-by-wayne-memorial-hospital-data-breach/"
+  ],
+  "comparitech": [
+   "Comparitech",
+   "Georgia hospital notifies 160,000+ people of year-old data breach",
+   "8 septembre 2025",
+   "Article de presse",
+   "https://www.comparitech.com/news/georgia-hospital-notifies-160000-people-of-year-old-data-breach-that-leaked-ssns-credit-cards-and-medical-records/"
+  ],
+  "excelsior": [
+   "SecurityWeek",
+   "Excelsior Orthopaedics Data Breach Impacts 357,000 People",
+   "2025",
+   "Article de presse",
+   "https://www.securityweek.com/excelsior-orthopaedics-data-breach-impacts-357000-people/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Monti leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/monti"
+  ]
+ }
+}

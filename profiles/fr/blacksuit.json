@@ -1,0 +1,338 @@
+{
+ "group": "Blacksuit",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de rançongiciel, auparavant Royal, plus tard Chaos",
+ "lede": "Un groupe criminel qui volait des données, verrouillait des systèmes et exigeait un paiement. Le FBI et la CISA le décrivent comme l’évolution du rançongiciel Royal.[[csa24]] La police a saisi ses serveurs et ses sites Web en juillet 2025.[[doj]] Des enquêteurs allemands croient que le même groupe a ensuite exploité le rançongiciel Chaos.[[polde]] Une des premières mises en garde des autorités sanitaires américaines plaçait le Canada parmi les pays où il avait fait des victimes.[[hhs]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Début mai 2023[[hhs]]"
+  ],
+  [
+   "Autres noms",
+   "Royal avant lui, Chaos après lui[[csa24]][[polde]]"
+  ],
+  [
+   "Base probable",
+   "Décrit comme un groupe cybercriminel russe[[scoop]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Hameçonnage, puis bureau à distance exposé[[csa24]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Services professionnels, selon les inscriptions sur les sites de fuite[[rlive]]"
+  ],
+  [
+   "État actuel",
+   "Perturbé par la police en juillet 2025; des sites de Chaos que des enquêteurs allemands lient au même groupe ont été saisis en 2026[[doj]][[polde]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Le FBI et la CISA décrivent de l’extorsion de données et des demandes de rançon[[csa24]]"
+  ]
+ ],
+ "statep": [
+  "Un article de presse qualifie le groupe de russe.[[scoop]] Nous n’avons trouvé aucune déclaration officielle selon laquelle le gouvernement russe le dirige, le paie ou le protège. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "D’où vient-il?",
+   "C’est Royal sous un nouveau nom",
+   "Le FBI et la CISA décrivent BlackSuit comme l’évolution de Royal, utilisé d’environ septembre 2022 à juin 2023.[[csa24]] CyberScoop fait remonter la filiation à Conti, un groupe de rançongiciel disparu.[[scoop]]",
+   4
+  ],
+  [
+   "Que voulait-il?",
+   "De l’argent",
+   "Le FBI et la CISA ont dit que les demandes allaient généralement d’environ 1 million à 10 millions de dollars américains en bitcoins. Ensemble, Royal et BlackSuit avaient exigé plus de 500 millions de dollars américains, la plus forte demande étant de 60 millions de dollars américains.[[csa24]]",
+   4
+  ],
+  [
+   "Louait-il ses outils?",
+   "Pas d’après ce qui avait été observé en 2023",
+   "Des responsables américains de la santé ont dit en novembre 2023 qu’il s’agissait d’une opération privée sans affilié connu.[[hhs]]",
+   4
+  ],
+  [
+   "Qui visait-il?",
+   "La fabrication, les gouvernements, la santé et d’autres",
+   "Le département américain de la Justice nomme la fabrication essentielle, les installations gouvernementales, la santé et les installations commerciales.[[doj]]",
+   4
+  ],
+  [
+   "Existe-t-il encore?",
+   "Pas sous ce nom",
+   "Des enquêteurs allemands disent que le groupe derrière Royal et BlackSuit a ensuite exploité Chaos. Ils ont saisi des sites de Chaos en 2026 et ont dit qu’au moins trois autres suspects étaient encore hors de leur portée.[[polde]]",
+   4
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Quatre suspects arrêtés en Ukraine",
+   "La police et le parquet allemands ont annoncé les arrestations dans l’enquête sur Chaos en décembre 2026.[[polde]] The Record rapporte qu’elles ont eu lieu en novembre et que les suspects n’ont pas été identifiés.[[chaosrec]] Une arrestation n’est pas une condamnation.",
+   4
+  ]
+ ],
+ "checks": [
+  [
+   "Le personnel sait-il qu’il doit signaler les courriels contenant des fichiers PDF ou des liens inattendus?",
+   "L’hameçonnage était le moyen d’accès le plus courant de BlackSuit, y compris par des fichiers PDF et des publicités malveillants.[[csa24]]"
+  ],
+  [
+   "Le bureau à distance est-il inaccessible depuis Internet?",
+   "La compromission du bureau à distance était le deuxième moyen d’accès le plus courant.[[csa24]]"
+  ],
+  [
+   "Saurions-nous si des mots de passe du personnel avaient été volés par un logiciel malveillant?",
+   "L’avis dit que le groupe utilisait des identifiants VPN tirés des journaux de logiciels malveillants voleurs de mots de passe.[[csa24]]"
+  ],
+  [
+   "Les administrateurs utilisent-ils un deuxième facteur de connexion qui résiste à l’hameçonnage?",
+   "Le FBI et la CISA le recommandent dans leur avis sur BlackSuit.[[csa24]]"
+  ],
+  [
+   "Conservons-nous des sauvegardes hors ligne qui ne peuvent pas être modifiées?",
+   "Le même avis recommande des sauvegardes hors ligne, chiffrées et impossibles à modifier.[[csa24]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK cités par l’avis conjoint du FBI et de la CISA, mis à jour en août 2024. Des parties de l’avis s’appuient sur la période antérieure de Royal.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1566.001, T1566.002",
+   "Spearphishing Attachment, Spearphishing Link",
+   "Fichiers PDF malveillants et liens vers des publicités malveillantes. L’hameçonnage était le moyen d’accès le plus courant.[[csa24]]"
+  ],
+  [
+   "Accès initial",
+   "T1190, T1133",
+   "Exploit Public-Facing Application, External Remote Services",
+   "Failles dans des logiciels exposés à Internet, et logiciels de gestion à distance.[[csa24]]"
+  ],
+  [
+   "Accès initial",
+   "T1650",
+   "Acquire Access",
+   "Accès peut-être achetés à des courtiers qui s’étaient déjà introduits dans le réseau.[[csa24]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1078, T1078.002",
+   "Valid Accounts, Domain Accounts",
+   "Utilisation de vrais comptes d’administrateur et création de nouveaux comptes.[[csa24]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1021.001, T1572",
+   "Remote Desktop Protocol, Protocol Tunneling",
+   "Déplacement entre ordinateurs par bureau à distance, et tunnels SSH cachés vers les attaquants.[[csa24]]"
+  ],
+  [
+   "Contournement de la détection",
+   "T1562.001, T1484.001",
+   "Disable or Modify Tools, Group Policy Modification",
+   "Antivirus affaibli ou désactivé, y compris au moyen des stratégies de groupe de Windows.[[csa24]]"
+  ],
+  [
+   "Contournement de la détection",
+   "T1070.001",
+   "Clear Windows Event Logs",
+   "Journaux et copies de sauvegarde de Windows supprimés.[[csa24]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Les données sont d’abord prises, puis les fichiers sont chiffrés. Il arrive qu’une partie seulement d’un fichier soit chiffrée, ce qui est plus rapide et plus difficile à repérer.[[csa24]]"
+  ]
+ ],
+ "events": [
+  [
+   "Début mai 2023",
+   "BlackSuit est découvert.[[hhs]]"
+  ],
+  [
+   "Mai 2023",
+   "Trend Micro constate que son code est presque identique par endroits à celui de Royal, y compris une version qui vise les serveurs VMware ESXi, fondés sur Linux.[[trend]]"
+  ],
+  [
+   "Juin 2024",
+   "BlackSuit serait à l’origine de la panne de CDK Global, qui touche des concessionnaires automobiles au Canada et aux États-Unis.[[axios]][[global]]"
+  ],
+  [
+   "Août 2024",
+   "Le FBI et la CISA mettent à jour leur avis sur Royal pour y inclure BlackSuit.[[csa24]]"
+  ],
+  [
+   "Juillet 2025",
+   "Des policiers de plusieurs pays, dont la GRC et la police de Delta, participent à la saisie de serveurs et de domaines.[[doj]]"
+  ],
+  [
+   "Août 2025",
+   "Des enquêteurs américains disent que Royal et BlackSuit avaient plus de 450 victimes connues aux États-Unis et ont reçu plus de 370 millions de dollars américains, à la valeur actuelle des cryptomonnaies.[[ice]]"
+  ],
+  [
+   "Décembre 2026",
+   "La police allemande annonce le démantèlement de Chaos, qui est selon elle le même groupe.[[polde]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "CDK Global, États-Unis et Canada",
+   "Juin 2024",
+   "Cyberattaque confirmée. Le fournisseur de logiciels pour concessionnaires automobiles a dit avoir arrêté des systèmes et que des concessionnaires au Canada et aux États-Unis étaient touchés. La Corporation des associations de détaillants d’automobiles a évalué à plusieurs centaines le nombre de concessionnaires canadiens touchés.[[global]]",
+   "Rapporté, non confirmé. Un chercheur en sécurité et des médias l’ont attribuée à BlackSuit; à ce moment, CDK n’avait ni reconnu un rançongiciel ni commenté cette attribution.[[axios]]"
+  ],
+  [
+   "Ville d’Orangeville, Ontario",
+   "Février 2025",
+   "Confirmé. Une cyberattaque a perturbé les services municipaux, la bibliothèque et le théâtre.[[orange1]] Des renseignements personnels d’anciens membres du personnel de la police et de la Ville ont été compromis.[[orange2]]",
+   "Revendication seulement. Des sites de suivi inscrivent la Ville sous BlackSuit. La Ville a dit être au courant de la revendication, mais n’a pas confirmé qui était responsable.[[orange2]]"
+  ],
+  [
+   "Kadokawa, Japon",
+   "Juin 2024",
+   "Confirmé. L’entreprise d’édition et de médias a dit que des données avaient fui lors d’une attaque par rançongiciel, dont des renseignements sur des partenaires d’affaires et sur le personnel d’une filiale.[[kadokawa]]",
+   "Revendication seulement. BlackSuit a revendiqué l’attaque; la déclaration de l’entreprise, telle que rapportée, ne nomme aucun groupe.[[kadokawa]][[chaosrec]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Combien de Canadiens ont été touchés.</b> Nous n’avons trouvé aucun décompte officiel. Les inscriptions sur le site de fuite sont des affirmations du groupe, pas des attaques confirmées.",
+  "<b>Où sont allés ses membres.</b> Un chercheur a dit à CyberScoop en 2025 que d’anciens membres avaient surtout utilisé cette année-là le rançongiciel d’un autre groupe, INC.[[scoop]] Des enquêteurs allemands pointent vers Chaos.[[polde]]",
+  "<b>Si Chaos regroupe les mêmes personnes.</b> Des enquêteurs allemands le croient, mais rien n’a été mis à l’épreuve devant un tribunal.[[polde]]",
+  "<b>S’il a accepté des affiliés plus tard.</b> L’affirmation selon laquelle il n’en avait aucun date de novembre 2023.[[hhs]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Avis des victimes",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "csa24": [
+   "FBI et CISA",
+   "#StopRansomware: BlackSuit (Royal) Ransomware (PDF)",
+   "Mis à jour en août 2024",
+   "Gouvernement",
+   "https://ic3.gov/CSA/2024/240807.pdf"
+  ],
+  "doj": [
+   "Département de la Justice des États-Unis",
+   "Justice Department Announces Coordinated Disruption Actions Against BlackSuit (Royal) Ransomware Operations",
+   "11 août 2025",
+   "Gouvernement",
+   "https://justice.gov/opa/pr/justice-department-announces-coordinated-disruption-actions-against-blacksuit-royal"
+  ],
+  "ice": [
+   "Immigration and Customs Enforcement des États-Unis",
+   "ICE Washington, D.C. leads international takedown of BlackSuit ransomware infrastructure",
+   "Août 2025",
+   "Gouvernement",
+   "https://www.ice.gov/news/releases/ice-washington-dc-leads-international-takedown-blacksuit-ransomware-infrastructure"
+  ],
+  "hhs": [
+   "Département de la Santé et des Services sociaux des États-Unis",
+   "BlackSuit Ransomware, analyst note (PDF)",
+   "6 novembre 2023",
+   "Gouvernement",
+   "https://www.hhs.gov/sites/default/files/blacksuit-ransomware-analyst-note-tlpclear.pdf"
+  ],
+  "polde": [
+   "Police et parquet de Basse-Saxe",
+   "Joint press release on Operation Checkmate, in German (copy on meinestadt.de)",
+   "8 décembre 2026",
+   "Gouvernement",
+   "https://aktuell.meinestadt.de/niedersachsen/polizeimeldungen/851722879"
+  ],
+  "chaosrec": [
+   "The Record",
+   "German police dismantle Chaos ransomware network, four arrested in Ukraine",
+   "10 décembre 2026",
+   "Article de presse",
+   "https://therecord.media/germany-ransomware-blacksuit-chaos"
+  ],
+  "trend": [
+   "Trend Micro",
+   "Investigating BlackSuit Ransomware’s Similarities to Royal",
+   "31 mai 2023",
+   "Entreprise de recherche",
+   "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/investigating-blacksuit-ransomwares-similarities-to-royal"
+  ],
+  "scoop": [
+   "CyberScoop",
+   "BlackSuit, Royal ransomware group hit over 450 US victims before last month’s takedown",
+   "7 août 2025",
+   "Article de presse",
+   "https://cyberscoop.com/blacksuit-royal-ransomware-450-us-victims/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Blacksuit: group profile",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/blacksuit"
+  ],
+  "axios": [
+   "Axios",
+   "BlackSuit ransomware linked to auto dealers’ outages",
+   "24 juin 2024",
+   "Article de presse",
+   "https://www.axios.com/2024/06/24/blacksuit-ransomware-cdk-global"
+  ],
+  "global": [
+   "Global News",
+   "Cyberattacks force ‘hundreds’ of car dealers offline in Canada as thousands hit in U.S.",
+   "25 juin 2024",
+   "Article de presse",
+   "https://globalnews.ca/news/10584899/car-dealerships-problems-cdk-global-cyberattacks"
+  ],
+  "orange1": [
+   "Orangeville Citizen",
+   "Town of Orangeville continues to address fallout from cyber-attack",
+   "6 mars 2025",
+   "Article de presse",
+   "https://citizen.on.ca/town-of-orangeville-continues-to-address-fallout-from-cyber-attack/"
+  ],
+  "orange2": [
+   "Orangeville Citizen",
+   "Former Town of Orangeville employees’ personal information impacted by cyber-attack",
+   "3 avril 2025",
+   "Article de presse",
+   "https://citizen.on.ca/former-town-of-orangeville-employees-personal-information-impacted-by-cyber-attack/"
+  ],
+  "kadokawa": [
+   "The Record",
+   "Japanese anime and gaming giant admits data leak following ransomware attack",
+   "1er juillet 2024",
+   "Article de presse",
+   "https://therecord.media/japan-anime-giant-data-leak-ransomware"
+  ]
+ }
+}

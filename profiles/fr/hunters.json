@@ -1,0 +1,299 @@
+{
+ "group": "Hunters",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de location de rançongiciel",
+ "lede": "Forme abrégée de Hunters International, un service criminel apparu à la fin de 2023 qui louait un rançongiciel à d’autres pirates.[[groupib]] Il a annoncé en juillet 2025 qu’il fermait.[[record]] Des chercheurs avaient déjà signalé un passage à une opération de vol de données appelée World Leaks.[[groupib]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Octobre 2023[[groupib]]"
+  ],
+  [
+   "Nom complet",
+   "Hunters International[[groupib]]"
+  ],
+  [
+   "Noms liés",
+   "Peut-être un changement de nom de Hive; plus tard World Leaks[[groupib]]"
+  ],
+  [
+   "État actuel",
+   "A dit en juillet 2025 qu’il fermait[[record]]"
+  ],
+  [
+   "Secteurs les plus touchés",
+   "Immobilier, santé, services professionnels[[groupib]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : nous n’en avons trouvé aucun",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Un service de location de rançongiciel dont les partenaires gardaient 80 % des rançons, selon Group-IB[[groupib]]"
+  ]
+ ],
+ "statep": [
+  "Le groupe a dit qu’il interdisait les attaques contre les pays de la Communauté des États indépendants (d’anciens pays soviétiques), Israël, la Turquie et l’Extrême-Orient. Group-IB a tout de même vu des entreprises de Chine, de Turquie, de Singapour et du Japon sur son site de fuite.[[groupib]] Une telle règle ne montre pas qui, le cas échéant, se trouve derrière un groupe."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Nous n’avons trouvé aucune source fiable situant les exploitants dans un pays. Group-IB note que ses sites utilisaient le russe et l’anglais, ce qui n’indique pas un lieu.[[groupib]]",
+   0
+  ],
+  [
+   "Que voulait-il?",
+   "De l’argent",
+   "Il exigeait un paiement pour déverrouiller les fichiers et garder privées les données volées. Group-IB juge que le vol de données était le but principal.[[groupib]]",
+   3
+  ],
+  [
+   "Comment gagnait-il de l’argent?",
+   "Il louait un rançongiciel",
+   "Des partenaires, appelés affiliés, menaient les attaques et gardaient 80 % de chaque rançon.[[groupib]]",
+   3
+  ],
+  [
+   "Est-ce le même groupe que Hive?",
+   "Peut-être",
+   "Group-IB dit, avec une confiance modérée, qu’il s’agit peut-être d’un changement de nom de Hive, un groupe que la police a perturbé en 2023. Hunters a dit avoir seulement acheté le code de Hive.[[record]]",
+   3
+  ],
+  [
+   "Est-il encore actif?",
+   "Il dit avoir fermé",
+   "Il a annoncé sa fermeture en juillet 2025 et offert des outils de déverrouillage gratuits.[[record]] Des entreprises de sécurité et des journalistes le lient à World Leaks.[[secweek]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucune arrestation trouvée",
+   "Nous n’avons trouvé aucun signalement de personne arrêtée ou accusée en lien avec ce groupe.",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Le personnel des TI télécharge-t-il les outils d’administration uniquement depuis le site officiel?",
+   "Un site imitant celui d’Angry IP Scanner a servi à diffuser SharpRhino, le logiciel malveillant d’accès à distance du groupe.[[quorum]]"
+  ],
+  [
+   "Remarquerions-nous une sortie de données même si aucun fichier n’était verrouillé?",
+   "Son projet World Leaks a été mis sur pied pour voler sans verrouiller de fichiers.[[groupib]]"
+  ],
+  [
+   "Les hôtes de machines virtuelles et les serveurs Linux sont-ils protégés, et pas seulement Windows?",
+   "Son rançongiciel existait en versions pour Windows, Linux, FreeBSD, SunOS et VMware ESXi.[[groupib]]"
+  ],
+  [
+   "Avons-nous un plan si des dirigeants ou des employés sont contactés directement?",
+   "À partir d’août 2024, il a contacté les chefs de la direction et des employés clés des victimes.[[swapr]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Accès initial",
+   "T1078.002",
+   "Domain Accounts",
+   "Utilisation de comptes du réseau de l’entreprise. Group-IB classe cela dans l’obtention d’un accès plus élevé.[[groupib]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Outils de sécurité désactivés ou modifiés.[[groupib]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1135, T1083",
+   "Network Share and File Discovery",
+   "Recherche de dossiers partagés et de fichiers.[[groupib]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1021.002",
+   "SMB/Windows Admin Shares",
+   "Déplacement d’un ordinateur à l’autre par le partage de fichiers Windows.[[groupib]]"
+  ],
+  [
+   "Vol de données",
+   "T1020",
+   "Automated Exfiltration",
+   "Un outil tenait une liste de détails sur les fichiers volés.[[groupib]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490, T1489",
+   "Inhibit System Recovery, Service Stop",
+   "Arrêt de services et blocage de la récupération.[[groupib]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Rançongiciel écrit en Rust. Une version ultérieure ne laissait aucune demande de rançon et ne renommait pas les fichiers.[[groupib]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK cités par Group-IB. Les affiliés ne travaillent pas tous de la même façon; aucune attaque ne comportera donc toutes ces lignes.",
+ "events": [
+  [
+   "Octobre 2023",
+   "La première victime apparaît sur son site de fuite.[[groupib]]"
+  ],
+  [
+   "Août 2024",
+   "On apprend que Quorum Cyber a découvert le logiciel malveillant SharpRhino, qui vise les employés des TI.[[bcrhino]]"
+  ],
+  [
+   "Novembre 2024",
+   "Les exploitants disent à leurs partenaires, dans une note interne, que le projet prend fin, mais continuent ensuite.[[groupib]]"
+  ],
+  [
+   "Janvier 2025",
+   "World Leaks, un projet consacré uniquement au vol, commence.[[groupib]]"
+  ],
+  [
+   "Juillet 2025",
+   "Hunters dit qu’il ferme, retire ses inscriptions de victimes et offre des outils de déverrouillage gratuits.[[record]][[secweek]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Fred Hutchinson Cancer Center, États-Unis",
+   "Fin de 2023",
+   "Confirmé. Des serveurs et le réseau clinique ont été mis hors ligne.[[hutch]]",
+   "Le groupe a revendiqué l’attaque et dit avoir pris 533 Go.[[hutch]]"
+  ],
+  [
+   "Ville de Greater Napanee, Ontario",
+   "Janvier 2024",
+   "Confirmé. Un cyberincident a temporairement touché le réseau de la ville.[[napanee]] La déclaration de la ville ne nommait aucun groupe et ne disait pas quelles données ont été consultées.",
+   "Le groupe a publié son nom sur son site de fuite en février 2024.[[rlnap]]"
+  ],
+  [
+   "AutoCanada",
+   "Août 2024",
+   "Confirmé. Des systèmes ont été mis hors ligne, et des renseignements sur les employés ont peut-être été touchés.[[autoc]]",
+   "Le groupe a revendiqué l’attaque en septembre 2024.[[autoc]]"
+  ],
+  [
+   "Tata Technologies, Inde",
+   "Janvier 2025",
+   "Confirmé. L’entreprise a signalé une attaque par rançongiciel contre certains de ses actifs de TI.[[tata]]",
+   "Le groupe a plus tard publié des données qu’il disait être celles de Tata. TechCrunch a dit qu’il n’était pas clair si elles venaient de cette attaque.[[tata]]"
+  ]
+ ],
+ "unknown": [
+  "<b>D’où il était dirigé.</b> Nous n’avons trouvé aucune source fiable qui nomme un pays.",
+  "<b>S’il s’agit de Hive sous un autre nom.</b> L’évaluation de Group-IB n’a qu’une confiance modérée, et le groupe a dit avoir acheté le code de Hive.[[record]]",
+  "<b>Le nombre de victimes.</b> SecurityWeek en a signalé plus de 300, surtout en Amérique du Nord, au moment où le groupe a annoncé sa fermeture.[[secweek]]",
+  "<b>Pourquoi il a fermé.</b> Sa déclaration invoquait des « recent developments » (développements récents) sans les expliquer.[[record]] Les outils de déverrouillage gratuits ne changent peut-être pas grand-chose, puisque la plupart des victimes s’étaient probablement rétablies, a dit un analyste.[[secweek]]"
+ ],
+ "looked": [
+  "Arrestations ou accusations",
+  "Liens avec un État",
+  "Lieu où se trouvent les exploitants"
+ ],
+ "sources": {
+  "groupib": [
+   "Group-IB",
+   "The beginning of the end: the story of Hunters International",
+   "2 avril 2025",
+   "Entreprise de recherche",
+   "https://www.group-ib.com/blog/hunters-international-ransomware-group/"
+  ],
+  "record": [
+   "The Record",
+   "Hunters International ransomware group claims to be shutting down",
+   "3 juillet 2025",
+   "Article de presse",
+   "https://therecord.media/hunters-international-ransomware-extortion-group-claims-shutdown"
+  ],
+  "secweek": [
+   "SecurityWeek",
+   "Hunters International Shuts Down, Offers Free Decryptors as It Morphs Into World Leaks",
+   "7 juillet 2025",
+   "Article de presse",
+   "https://www.securityweek.com/hunters-international-shuts-down-offers-free-decryptors-as-it-morphs-into-world-leaks/"
+  ],
+  "swapr": [
+   "SecurityWeek, citant Group-IB",
+   "Hunters International Ransomware Gang Rebranding, Shifting Focus",
+   "3 avril 2025",
+   "Article de presse",
+   "https://www.securityweek.com/hunters-international-ransomware-gang-rebranding-shifting-focus/"
+  ],
+  "quorum": [
+   "Quorum Cyber",
+   "SharpRhino: new Hunters International RAT identified",
+   "Mis à jour le 17 janvier 2025",
+   "Entreprise de recherche",
+   "https://www.quorumcyber.com/insights/sharprhino-new-hunters-international-rat-identified-by-quorum-cyber/"
+  ],
+  "bcrhino": [
+   "BleepingComputer",
+   "Hunters International ransomware gang targets IT workers with new SharpRhino malware",
+   "5 août 2024",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/hunters-international-ransomware-gang-targets-it-workers-with-new-sharprhino-malware/"
+  ],
+  "napanee": [
+   "Ville de Greater Napanee",
+   "Media release: cyber security incident update",
+   "23 février 2024",
+   "Avis de la victime",
+   "https://www.greaternapanee.com/news/posts/media-release-cyber-security-incident-update/"
+  ],
+  "rlnap": [
+   "Ransomware.live",
+   "Leak-site listing: Greater Napanee",
+   "17 février 2024",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/R3JlYXRlciBOYXBhbmVlQGh1bnRlcnM"
+  ],
+  "hutch": [
+   "SC Media",
+   "Fred Hutch Cancer Center impacted by Hunters International",
+   "18 décembre 2023",
+   "Article de presse",
+   "https://scworld.com/brief/fred-hutch-cancer-center-impacted-by-hunters-international"
+  ],
+  "autoc": [
+   "BleepingComputer",
+   "AutoCanada says ransomware attack may impact employee data",
+   "24 septembre 2024",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/autocanada-says-ransomware-attack-may-impact-employee-data"
+  ],
+  "tata": [
+   "TechCrunch",
+   "Tata Technologies data leaked by ransomware gang",
+   "11 mars 2025",
+   "Article de presse",
+   "https://techcrunch.com/2025/03/11/tata-technologies-data-leaked-by-ransomware-gang"
+  ]
+ }
+}

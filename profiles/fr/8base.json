@@ -1,0 +1,314 @@
+{
+ "group": "8base",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Ancien groupe d’extorsion qui utilisait le rançongiciel Phobos",
+ "lede": "Un groupe criminel qui volait des données, verrouillait des systèmes et menaçait de publier ce qu’il avait pris. La police a saisi ses sites Web et arrêté des suspects en février 2025.[[secweek]] Au Canada, le président d’une société qui administre des programmes dentaires du gouvernement de l’Alberta a dit que 8Base avait revendiqué la responsabilité d’une attaque contre elle.[[govinfo]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Mars 2022[[hhs]]"
+  ],
+  [
+   "Autres noms",
+   "Des procureurs américains allèguent que deux hommes utilisaient les noms 8Base et Affiliate 2803[[doj]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Courriels d’hameçonnage;[[hhs]] les attaquants de Phobos s’introduisent aussi par des services de bureau à distance exposés[[cisa]]"
+  ],
+  [
+   "Secteurs touchés",
+   "Les services professionnels, la fabrication et la construction étaient parmi ses cibles[[hhs]]"
+  ],
+  [
+   "État actuel",
+   "Perturbé par la police en février 2025[[secweek]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Des procureurs américains et suisses allèguent une extorsion contre rançon[[doj]][[swiss]]"
+  ]
+ ],
+ "statep": [
+  "Selon les articles de presse, les suspects arrêtés en 2025 étaient des citoyens russes.[[secweek]] La nationalité seule ne montre pas de lien avec l’État russe, et aucune des sources que nous avons lues n’en allègue un."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Des responsables américains de la santé ont écrit en 2023 que son origine était inconnue.[[hhs]] Selon les articles de presse, les personnes arrêtées en Thaïlande en 2025 étaient des citoyens russes.[[secweek]]",
+   4
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Le parquet suisse allègue qu’il exigeait des rançons en cryptomonnaie et menaçait de divulguer les données volées.[[swiss]]",
+   4
+  ],
+  [
+   "Quel rançongiciel utilisait-il?",
+   "Une version de Phobos",
+   "Phobos est un rançongiciel-service loué à d’autres.[[talos]] Des procureurs américains allèguent que deux hommes dirigeaient, sous le nom de 8Base, un groupe affilié qui l’utilisait.[[doj]]",
+   4
+  ],
+  [
+   "Est-ce un changement de nom de RansomHouse?",
+   "Non prouvé",
+   "Sa demande de rançon et le texte de son site Web ressemblaient beaucoup à ceux de RansomHouse, mais des chercheurs n’ont pas pu confirmer de lien.[[vmware]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Surtout des petites et moyennes entreprises",
+   "Des responsables américains de la santé ont indiqué que les États-Unis, le Brésil et le Royaume-Uni étaient les plus visés, et n’ont vu aucune victime dans les pays de l’ex-Union soviétique.[[hhs]]",
+   4
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Oui, plusieurs suspects",
+   "Quatre personnes ont été arrêtées en Thaïlande en février 2025.[[secweek]] La Suisse a mis deux Russes en accusation en décembre 2026; aucun verdict n’a été rendu.[[swiss]]",
+   4
+  ]
+ ],
+ "checks": [
+  [
+   "Le bureau à distance est-il inaccessible depuis Internet?",
+   "Les attaquants de Phobos cherchent des services de bureau à distance exposés et devinent des mots de passe.[[cisa]]"
+  ],
+  [
+   "L’accès à distance exige-t-il une authentification multifacteur résistante à l’hameçonnage?",
+   "La CISA la recommande, surtout pour les VPN et le courriel Web.[[cisa]]"
+  ],
+  [
+   "Le personnel sait-il reconnaître et signaler l’hameçonnage?",
+   "Des responsables américains de la santé citent l’hameçonnage parmi les moyens d’accès de 8Base.[[hhs]]"
+  ],
+  [
+   "Avons-nous encore des fichiers verrouillés par 8Base?",
+   "La police japonaise a publié un outil de déchiffrement gratuit pour les victimes de Phobos et de 8Base en juillet 2025.[[record]]"
+  ],
+  [
+   "Avons-nous des sauvegardes testées et conservées hors ligne?",
+   "L’administrateur dentaire de l’Alberta a restauré ses systèmes à partir de sauvegardes.[[govinfo]] La CISA recommande des copies hors ligne et testées.[[cisa]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Accès initial",
+   "T1566.001",
+   "Spearphishing Attachment",
+   "Courriels d’hameçonnage avec pièces jointes.[[hhs]]"
+  ],
+  [
+   "Maintien de l’accès",
+   "T1547.001",
+   "Registry Run Keys / Startup Folder",
+   "Se configurait pour s’exécuter de nouveau au moyen des dossiers de démarrage et d’entrées de registre.[[hhs]]"
+  ],
+  [
+   "Contournement des défenses",
+   "T1562.004",
+   "Disable or Modify System Firewall",
+   "Désactivait le pare-feu Windows.[[hhs]]"
+  ],
+  [
+   "Vol de données",
+   "T1041",
+   "Exfiltration Over C2 Channel",
+   "Mentionné par les autorités sanitaires américaines.[[hhs]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Une version de Phobos, chargée par le maliciel SmokeLoader, ajoute des extensions comme .8base.[[talos]][[hhs]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Supprimait les copies de sauvegarde de Windows.[[hhs]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK cités par le département américain de la Santé en 2023. Les méthodes varient d’un utilisateur de Phobos à l’autre.",
+ "events": [
+  [
+   "Mars 2022",
+   "Première activité connue.[[hhs]]"
+  ],
+  [
+   "Juin 2023",
+   "L’activité bondit, peu après l’apparition de son site de fuite en mai.[[bleep]]"
+  ],
+  [
+   "Juillet 2023",
+   "L’Alberta Dental Service Corporation découvre l’attaque qui la vise.[[govinfo]]"
+  ],
+  [
+   "Décembre 2023",
+   "Le parquet fédéral suisse ouvre un dossier.[[swiss]]"
+  ],
+  [
+   "Février 2025",
+   "La police saisit le site de fuite et des serveurs, et arrête en Thaïlande quatre personnes, des citoyens russes selon les articles de presse.[[secweek]] Des accusations américaines contre deux hommes russes sont rendues publiques.[[doj]]"
+  ],
+  [
+   "Juillet 2025",
+   "La police japonaise publie un outil de déchiffrement gratuit.[[record]]"
+  ],
+  [
+   "Décembre 2025",
+   "Deux suspects sont extradés de la Thaïlande vers la Suisse.[[swiss]]"
+  ],
+  [
+   "Décembre 2026",
+   "La Suisse met les deux en accusation. Elle dit qu’ils ont admis les faits; le tribunal ne s’est pas encore prononcé. Un troisième suspect est toujours détenu en Thaïlande.[[swiss]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Alberta Dental Service Corporation",
+   "Mai à juillet 2023",
+   "Confirmé. Environ 1,47 million de personnes touchées, et une rançon a été payée.[[govinfo]]",
+   "Le président de l’organisation a dit que 8Base avait revendiqué la responsabilité de l’attaque.[[govinfo]]"
+  ],
+  [
+   "Programme des Nations Unies pour le développement, Danemark",
+   "Mars 2024",
+   "Confirmé. Données du personnel et de fournisseurs volées. L’organisme a dit qu’il ne paierait aucune rançon.[[undp]]",
+   "Le groupe a revendiqué l’attaque sur son site de fuite.[[undp]]"
+  ],
+  [
+   "Atlantic States Marine Fisheries Commission, États-Unis",
+   "Avril 2024",
+   "La commission a confirmé un cyberincident qui a mis son courriel hors service.[[asmfc]]",
+   "Le groupe a inscrit son nom. La commission n’a pas confirmé qui en était l’auteur.[[asmfc]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Comment les arrestations se recoupent.</b> Quatre personnes ont été arrêtées en Thaïlande, les États-Unis ont annoncé des accusations contre deux hommes, et la Suisse en a mis deux en accusation.[[secweek]][[doj]][[swiss]] Nous n’avons pas confirmé lesquelles sont les mêmes personnes.",
+  "<b>La suite.</b> Nous n’avons trouvé aucune condamnation. Les accusations sont des allégations, et les accusés sont présumés innocents.[[swiss]]",
+  "<b>Ses liens avec d’autres groupes.</b> Des responsables américains de la santé ont écrit qu’on ignorait si 8Base était une émanation ou un imitateur d’un autre groupe, RansomHouse, et l’ont décrit comme un affilié de rançongiciels-services loués.[[hhs]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "hhs": [
+   "Département de la Santé et des Services sociaux des États-Unis",
+   "8Base ransomware: analyst note (PDF)",
+   "1er novembre 2023",
+   "Gouvernement",
+   "https://www.hhs.gov/sites/default/files/8base-ransomware-analyst-note.pdf"
+  ],
+  "cisa": [
+   "CISA, FBI et MS-ISAC",
+   "#StopRansomware: Phobos Ransomware",
+   "29 février 2024",
+   "Gouvernement",
+   "https://cisa.gov/news-events/cybersecurity-advisories/aa24-060a"
+  ],
+  "doj": [
+   "Bureau du procureur des États-Unis, district du Maryland",
+   "Phobos ransomware affiliates arrested in coordinated international disruption",
+   "10 février 2025",
+   "Gouvernement",
+   "https://www.justice.gov/usao-md/pr/phobos-ransomware-affiliates-arrested-coordinated-international-disruption"
+  ],
+  "swiss": [
+   "Ministère public de la Confédération (Suisse)",
+   "Indictment of two suspected members of 8Base (in German)",
+   "17 décembre 2026",
+   "Gouvernement",
+   "https://www.admin.ch/de/newnsb/VaLWfFh2UncK"
+  ],
+  "secweek": [
+   "SecurityWeek",
+   "Authorities disrupt 8Base ransomware, arrest four Russian operators",
+   "11 février 2025",
+   "Article de presse",
+   "https://www.securityweek.com/authorities-disrupt-8base-ransomware-arrest-four-russian-operators/"
+  ],
+  "vmware": [
+   "VMware",
+   "8Base ransomware: a heavy hitting player",
+   "Juin 2023",
+   "Entreprise de recherche",
+   "https://blogs.vmware.com/security/2023/06/8base-ransomware-a-heavy-hitting-player.html"
+  ],
+  "bleep": [
+   "BleepingComputer",
+   "8Base ransomware gang escalates double extortion attacks in June",
+   "28 juin 2023",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/8base-ransomware-gang-escalates-double-extortion-attacks-in-june/"
+  ],
+  "talos": [
+   "The Hacker News, citant Cisco Talos",
+   "8Base group deploying new Phobos ransomware variant",
+   "18 novembre 2023",
+   "Article de presse",
+   "https://thehackernews.com/2023/11/8base-group-deploying-new-phobos.html"
+  ],
+  "govinfo": [
+   "GovInfoSecurity",
+   "Honor among cybercriminals? Why a Canadian firm paid ransom",
+   "11 août 2023",
+   "Article de presse",
+   "https://www.govinfosecurity.com/honor-among-cybercriminals-canadian-firm-paid-ransom-a-22798"
+  ],
+  "record": [
+   "The Record",
+   "Japanese police release decryptor for Phobos ransomware after February takedown",
+   "18 juillet 2025",
+   "Article de presse",
+   "https://therecord.media/decryptor-phobos-8base-ransomware-japan-national-police"
+  ],
+  "undp": [
+   "The Record",
+   "UN agency says data stolen in ransomware attack",
+   "17 avril 2024",
+   "Article de presse",
+   "https://therecord.media/un-agency-data-stolen-ransomware-attack"
+  ],
+  "asmfc": [
+   "The Record",
+   "Atlantic fisheries body confirms cyber incident after 8Base ransomware gang claims breach",
+   "16 avril 2024",
+   "Article de presse",
+   "https://therecord.media/atlantic-fisheries-commission-confirms-cyber-incident"
+  ]
+ }
+}

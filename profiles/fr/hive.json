@@ -1,0 +1,177 @@
+{
+ "group": "Hive",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de rançongiciel à louer, perturbé en 2023",
+ "lede": "Un rançongiciel-service qui, selon le département américain de la Justice, a touché plus de 1 500 victimes dans plus de 80 pays avant que la police saisisse ses serveurs et ses sites Web en janvier 2023.[[doj]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Juin 2021[[doj]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé dans les sources officielles que nous avons lues"
+  ],
+  [
+   "Base probable",
+   "Non établie"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Connexions à distance sans deuxième facteur, failles de FortiOS et de Microsoft Exchange, hameçonnage[[csa]]"
+  ],
+  [
+   "État actuel",
+   "Serveurs et sites Web saisis en janvier 2023[[doj]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun trouvé dans ce que nous avons lu",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Rançons partagées entre les affiliés et les administrateurs[[doj]]"
+  ]
+ ],
+ "statep": [
+  "L’annonce américaine et l’avis conjoint que nous avons lus décrivent un service criminel à but lucratif et ne le lient à aucun gouvernement.[[doj]][[csa]]"
+ ],
+ "findings": [
+  [
+   "Comment fonctionnait-il?",
+   "Loué, avec partage des profits",
+   "Les administrateurs créaient le logiciel et recrutaient des affiliés, qui menaient les attaques. Les rançons étaient partagées 80/20.[[doj]]",
+   4
+  ],
+  [
+   "Que faisait-il aux victimes?",
+   "Il volait des données, puis chiffrait des systèmes",
+   "Les affiliés menaçaient de publier les données volées.[[doj]] Certaines victimes qui avaient restauré leurs systèmes sans payer ont été infectées de nouveau.[[csa]]",
+   4
+  ],
+  [
+   "Combien a-t-il obtenu?",
+   "Plus de 100 millions de dollars américains",
+   "Paiements reçus depuis juin 2021.[[doj]]",
+   4
+  ],
+  [
+   "Qu’a fait la police?",
+   "Elle s’est infiltrée, puis l’a mis hors ligne",
+   "Le FBI était dans le réseau de Hive depuis juillet 2022 et a distribué des clés de déchiffrement. Les polices allemande et néerlandaise ont aidé à saisir des serveurs; la police canadienne était parmi celles qui ont prêté assistance.[[doj]]",
+   4
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Des arrestations dans une enquête connexe",
+   "En novembre 2023, la police a détenu un meneur présumé et quatre autres personnes en Ukraine, dans une affaire visant un réseau qui utilisait plusieurs souches de rançongiciel, dont Hive.[[eurojust]]",
+   4
+  ],
+  [
+   "Est-il revenu sous un nouveau nom?",
+   "Son code a refait surface",
+   "Bitdefender a constaté que le logiciel de Hunters International avait du code en commun avec celui de Hive. Hunters a dit avoir acheté le code et être un groupe distinct.[[bitdefender]]",
+   3
+  ]
+ ],
+ "events": [
+  [
+   "Juin 2021",
+   "Hive commence ses activités.[[doj]]"
+  ],
+  [
+   "Septembre 2022",
+   "Hive inscrit Bell Solutions techniques, une filiale de Bell.[[record]]"
+  ],
+  [
+   "Novembre 2022",
+   "Des organismes américains préviennent que Hive a touché plus de 1 300 organisations.[[csa]]"
+  ],
+  [
+   "Janvier 2023",
+   "Les autorités américaines, allemandes et néerlandaises annoncent le démantèlement.[[doj]]"
+  ],
+  [
+   "Octobre et novembre 2023",
+   "Hunters International apparaît avec un code semblable; des arrestations connexes ont lieu en Ukraine.[[bitdefender]][[eurojust]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Bell Solutions techniques, Canada",
+   "Août 2022",
+   "Confirmé. Bell a dit que des serveurs contenant des renseignements sur l’entreprise et ses employés avaient été consultés et que les noms, adresses et numéros de téléphone de certains clients avaient été exposés. La GRC a été contactée.[[record]]",
+   "Hive a revendiqué l’attaque et a donné le 20 août comme date. Bell n’a pas voulu dire s’il s’agissait d’un rançongiciel.[[record]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Qui le dirigeait.</b> L’annonce du démantèlement ne nomme aucun administrateur.[[doj]]",
+  "<b>Le nombre de victimes.</b> Des organismes américains ont fait état de plus de 1 300 victimes en novembre 2022[[csa]] et de plus de 1 500 en janvier 2023.[[doj]]",
+  "<b>Hunters International.</b> Un code commun ne montre pas que les mêmes personnes étaient en cause.[[bitdefender]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Avis des victimes",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "doj": [
+   "Département de la Justice des États-Unis",
+   "U.S. Department of Justice Disrupts Hive Ransomware Variant",
+   "26 janvier 2023",
+   "Gouvernement",
+   "https://www.justice.gov/archives/opa/pr/us-department-justice-disrupts-hive-ransomware-variant"
+  ],
+  "csa": [
+   "FBI, CISA et département de la Santé et des Services sociaux des États-Unis",
+   "#StopRansomware: Hive Ransomware (PDF)",
+   "17 novembre 2022",
+   "Gouvernement",
+   "https://www.ic3.gov/CSA/2022/221117.pdf"
+  ],
+  "eurojust": [
+   "Eurojust",
+   "Ransomware group dismantled in Ukraine in major operation",
+   "28 novembre 2023",
+   "Gouvernement",
+   "https://www.eurojust.europa.eu/news/ransomware-group-dismantled-ukraine-major-operation-supported-eurojust-europol"
+  ],
+  "bitdefender": [
+   "Bitdefender",
+   "Hive Ransomware’s Offspring: Hunters International Takes the Stage",
+   "9 novembre 2023",
+   "Entreprise de recherche",
+   "https://www.bitdefender.com/en-gb/blog/businessinsights/hive-ransomwares-offspring-hunters-international-takes-the-stage"
+  ],
+  "record": [
+   "The Record",
+   "Canadian police investigating ransomware attack on Bell subsidiary",
+   "16 septembre 2022",
+   "Article de presse",
+   "https://therecord.media/canadian-police-investigating-ransomware-attack-on-bell-subsidiary-after-employee-data-stolen/"
+  ]
+ }
+}

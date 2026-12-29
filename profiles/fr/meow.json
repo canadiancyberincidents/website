@@ -1,0 +1,158 @@
+{
+ "group": "Meow",
+ "reviewed": "2026-12-27",
+ "level": "Quelques recherches publiques",
+ "kind": "Rançongiciel, puis site de vente de données; peut-être deux groupes",
+ "lede": "Ce nom désigne un rançongiciel de 2022 fondé sur le code divulgué de Conti et un site ultérieur, « Meow Leaks », qui vendait des données volées. On débat de la question de savoir si un même groupe a dirigé les deux.[[bitdefender]] Il ne faut confondre ni l’un ni l’autre avec l’attaque « meow » de 2020, qui effaçait des bases de données exposées et n’exigeait aucune rançon.[[meow2020]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Fin de 2022[[cyberint]]"
+  ],
+  [
+   "Autres noms",
+   "Meow Corp, Meow2022, Meow Leaks[[bitdefender]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Hameçonnage et bureau à distance exposé, selon une entreprise[[cyberint]]"
+  ],
+  [
+   "État actuel",
+   "Un site de suivi le dit inactif[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun trouvé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il vendait des données volées pour de l’argent[[cyberint]]"
+  ]
+ ],
+ "statep": [
+  "Nous n’avons trouvé aucune déclaration de gouvernement ou de chercheurs liant Meow à un État."
+ ],
+ "findings": [
+  [
+   "Meow Leaks est-il le même groupe que le rançongiciel?",
+   "La question est débattue",
+   "Bitdefender dit que ce n’est pas tranché. Meow Leaks a lui-même nié tout lien avec Meow Corp ou Conti.[[bitdefender]]",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "La souche de 2022, oui",
+   "Son code provenait de la fuite de Conti. Un outil de déchiffrement gratuit a été publié en mars 2023.[[record]][[cyberint]]",
+   3
+  ],
+  [
+   "Que voulait-il?",
+   "Tirer de l’argent des données volées",
+   "En 2024, le site offrait des données volées à vendre, à des prix qui allaient, selon ce qui a été rapporté, d’environ 3 000 à 60 000 dollars américains.[[cyberint]]",
+   3
+  ],
+  [
+   "S’est-il vraiment introduit dans chaque organisation qu’il a inscrite?",
+   "Non établi",
+   "Bitdefender dit qu’on ne sait pas clairement quelle part provenait de ses propres attaques et quelle part était achetée ou obtenue ailleurs.[[bitdefender]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "Décembre 2022",
+   "Une souche fondée sur Conti, que des experts identifient comme Meow, touche des dizaines d’organisations.[[record]]"
+  ],
+  [
+   "Mars 2023",
+   "Kaspersky publie un outil de déchiffrement gratuit.[[record]]"
+  ],
+  [
+   "Août 2023",
+   "Meow Leaks apparaît.[[bitdefender]]"
+  ],
+  [
+   "Juillet à septembre 2024",
+   "Les inscriptions bondissent, avec 68 victimes publiées en trois mois.[[cyberint]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Un groupe ou deux.</b> Les chercheurs n’ont pas tranché.[[bitdefender]]",
+  "<b>Si les inscriptions canadiennes correspondent à de vraies intrusions.</b> Elles datent de 2024, quand le site vendait des données. Nous n’avons trouvé aucun avis de victime liant un incident à Meow."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications",
+  "Avis des victimes elles-mêmes"
+ ],
+ "sources": {
+  "bitdefender": [
+   "Bitdefender",
+   "Meow, Meow Leaks, and the chaos of ransomware attribution",
+   "29 septembre 2024",
+   "Entreprise de recherche",
+   "https://www.bitdefender.com/en-us/blog/businessinsights/meow-meow-leaks-and-the-chaos-of-ransomware-attribution"
+  ],
+  "cyberint": [
+   "Cyberint",
+   "Is MEOW ransomware getting its claws out?",
+   "2 octobre 2024",
+   "Entreprise de recherche",
+   "https://cyberint.com/blog/research/meow-ransomware/"
+  ],
+  "record": [
+   "The Record",
+   "Kaspersky releases decryptor for Conti-based ransomware",
+   "Mars 2023",
+   "Article de presse",
+   "https://therecord.media/kaspersky-decryptor-meow-ransomware-conti"
+  ],
+  "meow2020": [
+   "BleepingComputer",
+   "New Meow attack has wiped over 1,800 unsecured databases",
+   "Juillet 2020",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/new-meow-attack-has-wiped-over-1-800-unsecured-databases/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Meow: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/meow"
+  ]
+ }
+}

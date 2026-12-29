@@ -1,0 +1,311 @@
+{
+ "group": "Everest",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe d’extorsion de données et de rançongiciel",
+ "lede": "Un groupe actif depuis au moins décembre 2020 qui vole des données et menace de les publier. Il a aussi utilisé un rançongiciel et vendu des accès à des réseaux piratés.[[hhs]][[ncc]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Décembre 2020[[hhs]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Décrit comme russophone et lié à la Russie[[ncc]][[tc]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Connexions à distance avec des mots de passe volés ou achetés[[hhs]]"
+  ],
+  [
+   "Une cible notable",
+   "Santé[[hhs]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun trouvé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   "Le Centre pour la cybersécurité dit que certains États protègent des cybercriminels, mais ne nomme pas Everest[[outlook]]"
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il exige des rançons et menace de publier les données volées, rapportent les autorités sanitaires américaines[[hhs]]"
+  ]
+ ],
+ "statep": [
+  "Les rapports qui disent Everest lié à la Russie parlent de langue et d’origine; ils ne prouvent pas que le gouvernement russe est en cause.[[tc]][[ncc]] Nous n’avons trouvé aucune source qui dise qu’un État l’est."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Probablement russophone",
+   "NCC Group le dit russophone.[[ncc]] Les autorités sanitaires américaines rapportent qu’une analyse ultérieure le lie à BlackByte, un groupe basé en Russie.[[hhs]]",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il envoie des demandes de rançon et menace de publier les données volées, qu’il vend parfois.[[hhs]]",
+   4
+  ],
+  [
+   "Verrouille-t-il toujours des fichiers?",
+   "Non",
+   "Il a utilisé un rançongiciel,[[hhs]] mais Halcyon dit qu’il s’est tourné vers le seul vol de données en 2024.[[halcyon]] ZeroFox dit que beaucoup de ses publications n’indiquent pas quel type d’attaque a eu lieu.[[zerofox]]",
+   3
+  ],
+  [
+   "Que fait-il d’autre?",
+   "Le commerce d’accès à des réseaux",
+   "Il a offert un accès payant aux réseaux de victimes en 2021.[[ncc]] Les autorités sanitaires américaines disent qu’il agit de plus en plus comme courtier d’accès depuis 2023, et font état d’une annonce cherchant à obtenir une entrée dans des réseaux aux États-Unis, au Canada et en Europe.[[hhs]]",
+   4
+  ],
+  [
+   "Peut-on se fier à ses revendications?",
+   "Pas à elles seules",
+   "ZeroFox estime qu’Everest a probablement exagéré ce qu’il avait pris par le passé, et que dans certains cas il l’a entièrement inventé.[[zerofox]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Chaque connexion par VPN et par bureau à distance exige-t-elle un deuxième facteur?",
+   "Les autorités sanitaires américaines disent qu’Everest entre surtout par des services d’accès à distance, avec des identifiants volés ou achetés.[[hhs]]"
+  ],
+  [
+   "Le saurions-nous si quelqu’un offrait de l’argent à notre personnel en échange d’un accès?",
+   "Depuis octobre 2023, il annonce qu’il paiera les employés qui lui donnent un accès à distance.[[picus]]"
+  ],
+  [
+   "Savons-nous quels services externes de transfert de fichiers et de partage de données détiennent nos données?",
+   "Nissan a dit qu’une attaque revendiquée par Everest avait touché un fournisseur, et n’a trouvé aucun signe que ses propres systèmes aient été touchés.[[nissan]] Stadler a dit qu’une plateforme partagée avec un fournisseur était en cause.[[stadler]]"
+  ],
+  [
+   "Les identifiants anciens ou inutilisés des sites de partage de fichiers sont-ils désactivés?",
+   "Iron Mountain a retracé une revendication d’Everest jusqu’à un seul identifiant compromis, qu’elle a ensuite désactivé.[[iron]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Accès initial",
+   "T1133",
+   "External Remote Services",
+   "Bureau à distance, VPN et outils d’accès à distance, avec des identifiants volés ou achetés.[[hhs]]"
+  ],
+  [
+   "Exécution de commandes",
+   "T1059.001, T1059.003",
+   "PowerShell, Windows Command Shell",
+   "Outils de commande intégrés à Windows.[[hhs]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1003.001, T1003.003",
+   "LSASS Memory, NTDS",
+   "Mots de passe pris dans la mémoire des ordinateurs et la base de données du domaine Windows.[[hhs]]"
+  ],
+  [
+   "Déplacement",
+   "T1046, T1021.001",
+   "Network Service Discovery, Remote Desktop Protocol",
+   "Analyse le réseau, puis se déplace par bureau à distance.[[hhs]]"
+  ],
+  [
+   "Maintien du contrôle",
+   "T1219, T1071.001",
+   "Remote Access Software, Web Protocols",
+   "Programmes d’accès à distance et Cobalt Strike par du trafic Web ordinaire.[[hhs]]"
+  ],
+  [
+   "Vol de données",
+   "T1560.001, T1041",
+   "Archive via Utility, Exfiltration Over C2 Channel",
+   "Les fichiers sont regroupés dans des archives et envoyés à l’extérieur.[[hhs]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Rançongiciel, dans certaines attaques.[[hhs]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK figurant dans un profil publié en 2024 par le département américain de la Santé. Les méthodes peuvent avoir changé depuis, et les attaques ne verrouillent pas toutes des fichiers.",
+ "events": [
+  [
+   "Décembre 2020",
+   "Actif à cette date, il vole des données.[[hhs]] Help Net Security dit que ses premières activités visaient surtout des organisations canadiennes.[[stadler]]"
+  ],
+  [
+   "Mai 2021",
+   "Son site de fuite est hors ligne pendant un certain temps.[[hhs]]"
+  ],
+  [
+   "Novembre 2021",
+   "Il commence à offrir un accès payant aux réseaux de victimes.[[ncc]]"
+  ],
+  [
+   "Octobre 2023",
+   "Il commence à publier des annonces pour recruter des complices au sein d’entreprises.[[picus]]"
+  ],
+  [
+   "Août 2024",
+   "Les autorités sanitaires américaines publient une mise en garde au sujet du groupe.[[hhs]]"
+  ],
+  [
+   "Avril 2025",
+   "Son site de fuite est défiguré par un inconnu.[[tc]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Money Mart",
+   "Novembre 2025",
+   "Confirmé. L’entreprise a dit que des renseignements personnels avaient été consultés et pris. Son avis vise des résidents des États-Unis.[[money]]",
+   "Le groupe a revendiqué l’attaque et dit que des personnes au Canada étaient aussi touchées. L’entreprise ne l’a pas confirmé.[[money]]"
+  ],
+  [
+   "Stadler Rail, Suisse",
+   "Juillet 2026",
+   "Confirmé. Une plateforme d’échange de données partagée avec un fournisseur a été piratée. Stadler a refusé de payer.[[stadler]]",
+   "Stadler a reçu une lettre d’extorsion au nom d’Everest.[[stadler]]"
+  ],
+  [
+   "Svenska kraftnät, Suède",
+   "Octobre 2025",
+   "Confirmé. L’exploitant du réseau électrique a signalé une intrusion dans un service de transfert de fichiers, sans effet sur l’approvisionnement en électricité.[[svk]]",
+   "Le groupe a revendiqué l’attaque.[[svk]]"
+  ],
+  [
+   "Nissan, Amérique du Nord",
+   "Signalé en avril 2026",
+   "Confirmé en partie. Nissan a dit que ses données avaient été compromises dans une attaque contre un fournisseur, mais n’a trouvé aucun signe d’accès à ses propres systèmes ou à des renseignements sur des clients.[[nissan]]",
+   "Le groupe a revendiqué l’attaque, disant s’être introduit en janvier 2026.[[nissan]]"
+  ],
+  [
+   "Iron Mountain, États-Unis",
+   "Signalé en février 2026",
+   "Confirmé en partie : un seul dossier contenant surtout du matériel de marketing, bien moins que ce qui était revendiqué.[[zerofox]][[iron]]",
+   "Le groupe a revendiqué l’attaque.[[zerofox]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Où se trouvent ses membres.</b> Les descriptions reposent sur la langue et sur des liens avec d’autres logiciels malveillants. Nous n’avons trouvé aucune déclaration gouvernementale situant ses membres dans un pays.",
+  "<b>Son lien avec BlackByte et des rançongiciels plus anciens.</b> Les autorités sanitaires américaines font état de liens avec BlackByte et la famille EverBe 2.0.[[hhs]] Nous n’avons rien trouvé qui dise que les mêmes personnes les dirigent.",
+  "<b>Qui a défiguré son site de fuite.</b> Une note signée « from Prague » (de Prague) l’a remplacé en 2025. L’auteur n’a pas été établi.[[tc]]",
+  "<b>Les revendications canadiennes.</b> Une inscription est une affirmation du groupe. Nous n’avons trouvé aucune confirmation d’une organisation canadienne qui nomme Everest."
+ ],
+ "sources": {
+  "hhs": [
+   "Département de la Santé et des Services sociaux des États-Unis",
+   "Threat actor profile: Everest ransomware group (PDF, copy hosted by HIPAA Journal)",
+   "20 août 2024",
+   "Gouvernement",
+   "https://www.hipaajournal.com/wp-content/uploads/2024/08/hhs-hc3-everest-ransomware-group-threat-profile-aug-2024.pdf"
+  ],
+  "outlook": [
+   "Centre canadien pour la cybersécurité",
+   "Ransomware Threat Outlook 2025 to 2027",
+   "Mis à jour le 28 janvier 2026",
+   "Gouvernement",
+   "https://www.cyber.gc.ca/en/guidance/ransomware-threat-outlook-2025-2027"
+  ],
+  "ncc": [
+   "NCC Group",
+   "Monthly Threat Pulse, November 2021",
+   "2021",
+   "Entreprise de recherche",
+   "https://www.nccgroup.com/newsroom/ncc-group-monthly-threat-pulse-november-2021/"
+  ],
+  "tc": [
+   "TechCrunch",
+   "Someone hacked the Everest ransomware gang’s dark web leak site",
+   "7 avril 2025",
+   "Article de presse",
+   "https://techcrunch.com/2025/04/07/someone-hacked-everest-ransomware-gang-dark-web-leak-site/"
+  ],
+  "halcyon": [
+   "Halcyon",
+   "Everest threat profile",
+   "Mis à jour le 5 novembre 2026",
+   "Entreprise de recherche",
+   "https://www.halcyon.ai/threat-group/everest"
+  ],
+  "zerofox": [
+   "ZeroFox",
+   "Flash report: Everest continues to tout prominent brands in latest disclosures",
+   "6 février 2026",
+   "Entreprise de recherche",
+   "https://www.zerofox.com/intelligence/flash-report-everest-continues-to-tout-prominent-brands-in-latest-disclosures/"
+  ],
+  "picus": [
+   "Picus Security",
+   "Everest ransomware: triple threat of encryption, access and insiders",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://www.picussecurity.com/resource/blog/everest-ransomware-triple-threat-of-encryption-access-and-insiders"
+  ],
+  "nissan": [
+   "SC Media",
+   "Third-party hack affirmed by Nissan after Everest ransomware assertions",
+   "2 avril 2026",
+   "Article de presse",
+   "https://www.scworld.com/brief/third-party-hack-affirmed-by-nissan-after-everest-ransomware-assertions"
+  ],
+  "stadler": [
+   "Help Net Security",
+   "Swiss rail manufacturer Stadler refuses to pay $12.3 million ransom after cyberattack",
+   "23 juillet 2026",
+   "Article de presse",
+   "https://www.helpnetsecurity.com/2026/07/23/stadler-everest-ransom-demand/"
+  ],
+  "iron": [
+   "teiss",
+   "Iron Mountain confirms data security incident following Everest ransomware claims",
+   "2026",
+   "Article de presse",
+   "https://www.teiss.co.uk/news/iron-mountain-confirms-data-security-incident-following-everest-ransomware-claims-17045"
+  ],
+  "money": [
+   "Comparitech",
+   "Money Mart warns data breach leaked SSNs. Cybercriminals take credit",
+   "Mis à jour le 3 février 2026",
+   "Article de presse",
+   "https://www.comparitech.com/news/money-mart-warns-data-breach-leaked-ssns-cybercriminals-take-credit/"
+  ],
+  "svk": [
+   "Cybernews",
+   "Swedish power grid operator confirms it was hit by hacker attack",
+   "28 octobre 2025",
+   "Article de presse",
+   "https://cybernews.com/security/swedish-power-grid-data-breach/"
+  ]
+ }
+}

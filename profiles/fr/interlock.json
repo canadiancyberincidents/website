@@ -1,0 +1,332 @@
+{
+ "group": "Interlock",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de rançongiciel",
+ "lede": "Un groupe de rançongiciel observé depuis septembre 2024 qui vole des données, puis verrouille des systèmes. Des organismes américains disent qu’il cherche l’argent et choisit ses victimes au gré des occasions.[[cisa]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Septembre 2024[[cisa]]"
+  ],
+  [
+   "Autres noms",
+   "Gold Embrace (nom donné par Sophos à ceux qui le dirigent)[[sophos]]"
+  ],
+  [
+   "Base probable",
+   "Non établie"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Fausses mises à jour logicielles, fausses pages « verify you are human » (vérifiez que vous êtes humain), mots de passe achetés[[cisa]][[sophos]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Éducation, selon Amazon[[aws]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun trouvé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   "Le Centre pour la cybersécurité dit que certains États protègent des cybercriminels, mais ne nomme pas Interlock[[outlook]]"
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Le FBI décrit son activité comme motivée par l’argent[[cisa]]"
+  ]
+ ],
+ "statep": [
+  "L’avis conjoint américain sur Interlock ne décrit aucun lien avec un gouvernement.[[cisa]] Ce n’est pas une preuve qu’il n’y en a pas."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "Amazon a estimé, avec une confiance de 75 % à 80 %, que l’exploitant étudié travaille dans le fuseau horaire UTC+3.[[aws]] Un fuseau horaire ne désigne pas un pays.",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il vole des données, verrouille des systèmes et menace de publier les données s’il n’est pas payé en bitcoins.[[cisa]]",
+   4
+  ],
+  [
+   "Loue-t-il son rançongiciel?",
+   "Les sources ne s’entendent pas",
+   "Un groupe d’échange d’information du secteur de la santé parle d’un groupe fermé, et non d’un service de location.[[hisac]] Forescout dit qu’il a adopté un modèle de location en février 2025.[[forescout]]",
+   3
+  ],
+  [
+   "Est-il lié à Rhysida, un autre groupe de rançongiciel?",
+   "Un certain lien, de nature incertaine",
+   "Cisco Talos a estimé, avec une faible confiance, qu’il est issu des exploitants ou des développeurs de Rhysida.[[talos]] IBM a trouvé du code et des outils communs, mais dit que la relation exacte est inconnue.[[ibmrel]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Des organisations d’Amérique du Nord et d’Europe",
+   "Des organismes américains mentionnent des entreprises, des infrastructures essentielles et d’autres organisations, choisies au gré des occasions.[[cisa]]",
+   4
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Le personnel sait-il qu’il ne faut jamais coller une commande parce qu’une page Web le demande?",
+   "Une fausse page de vérification humaine demande d’ouvrir la fenêtre Exécuter de Windows et d’y coller une commande. IBM conseille de désactiver ce raccourci ou d’en surveiller l’utilisation.[[ibmslop]]"
+  ],
+  [
+   "Les mises à jour logicielles sont-elles installées uniquement à partir de sources fiables?",
+   "Interlock a déguisé ses maliciels en mises à jour de navigateurs et de logiciels de sécurité.[[cisa]]"
+  ],
+  [
+   "Notre logiciel de gestion de pare-feu Cisco est-il corrigé, et avons-nous vérifié s’il y a eu des intrusions antérieures?",
+   "Interlock en a exploité une faille, CVE-2026-20131, plus d’un mois avant qu’elle soit rendue publique.[[aws]]"
+  ],
+  [
+   "Les sauvegardes sont-elles conservées hors ligne, et leur restauration est-elle testée?",
+   "Des organismes américains le conseillent, tout comme l’authentification multifacteur et la séparation des réseaux. En juillet 2025, ces organismes l’avaient vu verrouiller des machines virtuelles.[[cisa]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Accès initial",
+   "T1189",
+   "Drive-by Compromise",
+   "Fausses mises à jour de navigateur ou de logiciel téléchargées depuis des sites Web légitimes piratés.[[cisa]]"
+  ],
+  [
+   "Accès initial",
+   "T1204.004",
+   "Malicious Copy and Paste",
+   "Une fausse vérification humaine amène la personne à coller et à exécuter une commande.[[cisa]]"
+  ],
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Faille CVE-2026-20131 du logiciel de gestion de pare-feu Cisco, utilisée dès janvier 2026.[[aws]]"
+  ],
+  [
+   "Maintien de l’accès",
+   "T1547.001",
+   "Registry Run Keys / Startup Folder",
+   "Entrées de démarrage imitant un outil de mise à jour de Chrome.[[cisa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1555.003, T1056.001, T1558.003",
+   "Passwords from browsers, keylogging, Kerberoasting",
+   "Voleurs de mots de passe et enregistreurs de frappe, et peut-être Kerberoasting pour obtenir des comptes d’administrateur.[[cisa]]"
+  ],
+  [
+   "Déplacement",
+   "T1021.001, T1219",
+   "Remote Desktop Protocol, Remote Access Tools",
+   "Comptes volés utilisés avec le bureau à distance, AnyDesk et PuTTY.[[cisa]]"
+  ],
+  [
+   "Vol de données",
+   "T1530, T1567.002",
+   "Data from Cloud Storage, Exfiltration to Cloud Storage",
+   "Le stockage Azure des victimes est parcouru, et des données sont copiées vers un stockage infonuagique avec AzCopy.[[cisa]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Versions pour Windows, Linux et FreeBSD.[[cisa]] Sophos mentionne aussi VMware ESXi et Nutanix.[[sophos]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK. Ils proviennent de l’avis conjoint américain, sauf T1190, que nous avons associé au récit d’Amazon sur la faille du pare-feu. Aucune attaque ne comportera toutes ces lignes.",
+ "events": [
+  [
+   "Septembre 2024",
+   "Première observation.[[cisa]]"
+  ],
+  [
+   "Novembre 2024",
+   "Cisco Talos publie une des premières études et note un lien possible avec Rhysida.[[talos]]"
+  ],
+  [
+   "Mai 2025",
+   "Attaque contre Kettering Health, en Ohio. Des interventions non urgentes sont annulées et certaines ambulances sont redirigées.[[kettering]]"
+  ],
+  [
+   "Juillet 2025",
+   "Le FBI, les organismes américains de cybersécurité et de santé et un groupe de sécurité des États et des administrations locales publient un avertissement conjoint.[[cisa]]"
+  ],
+  [
+   "Janvier à mars 2026",
+   "Il utilise une faille de pare-feu Cisco avant que quiconque en ait été informé. Amazon signale la campagne en mars.[[aws]]"
+  ],
+  [
+   "Mars 2026",
+   "IBM signale un programme, probablement écrit à l’aide d’un modèle d’IA, utilisé pour conserver l’accès lors d’une intrusion liée à Interlock.[[ibmslop]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Ville de Saint Paul, États-Unis",
+   "Juillet 2025",
+   "Confirmé. La ville a fermé son réseau et refusé de payer, et des données ont ensuite été publiées.[[stpaul]]",
+   "Le maire a nommé Interlock, et le groupe a revendiqué l’attaque.[[kstp]]"
+  ],
+  [
+   "Kettering Health, États-Unis",
+   "Mai 2025",
+   "Confirmé. Systèmes, téléphones et dossiers de patients mis hors service.[[kettering]]",
+   "Kettering a attribué l’attaque à Interlock.[[kettering]]"
+  ],
+  [
+   "DaVita, États-Unis",
+   "Mars à avril 2025",
+   "Confirmé. Données d’environ 2,4 millions de personnes volées.[[davita]]",
+   "Le groupe a revendiqué l’attaque. DaVita n’a nommé aucun groupe.[[davita]]"
+  ],
+  [
+   "Garden Valley School Division, Manitoba",
+   "Octobre 2026",
+   "Confirmé comme un incident de cybersécurité, avec des perturbations à partir du 25 octobre. Des systèmes ont été mis hors ligne pendant que la division vérifiait si des renseignements avaient été compromis.[[gvsd]]",
+   "Le groupe a inscrit son nom en novembre 2026.[[gvlist]] Nous n’avons trouvé aucune déclaration de la division nommant Interlock."
+  ]
+ ],
+ "unknown": [
+  "<b>Qui le dirige et d’où.</b> Nous n’avons trouvé aucune déclaration gouvernementale nommant un pays.",
+  "<b>Comment il est organisé.</b> Les récits divergent : équipe fermée ou location de ses outils.[[hisac]][[forescout]]",
+  "<b>Son lien avec Rhysida.</b> Des chercheurs voient du code et des outils communs, mais pas la nature de la relation.[[ibmrel]]",
+  "<b>Les revendications canadiennes.</b> Nous n’avons trouvé aucune organisation canadienne ayant publiquement nommé Interlock comme son attaquant. Une inscription par le groupe est sa propre affirmation."
+ ],
+ "sources": {
+  "cisa": [
+   "CISA, FBI, HHS et MS-ISAC",
+   "#StopRansomware: Interlock (AA25-203A)",
+   "22 juillet 2025",
+   "Gouvernement",
+   "https://cisa.gov/news-events/cybersecurity-advisories/aa25-203a"
+  ],
+  "outlook": [
+   "Centre canadien pour la cybersécurité",
+   "Ransomware Threat Outlook 2025 to 2027",
+   "Mis à jour le 28 janvier 2026",
+   "Gouvernement",
+   "https://www.cyber.gc.ca/en/guidance/ransomware-threat-outlook-2025-2027"
+  ],
+  "aws": [
+   "Amazon Web Services",
+   "Amazon threat intelligence teams identify Interlock ransomware campaign targeting enterprise firewalls",
+   "18 mars 2026",
+   "Entreprise de recherche",
+   "https://aws.amazon.com/blogs/security/amazon-threat-intelligence-teams-identify-interlock-ransomware-campaign-targeting-enterprise-firewalls"
+  ],
+  "sophos": [
+   "Sophos",
+   "Gold Embrace: threat profile",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://www.sophos.com/en-us/threat-profiles/gold-embrace"
+  ],
+  "talos": [
+   "Cisco Talos",
+   "Unwrapping the emerging Interlock ransomware attack",
+   "7 novembre 2024",
+   "Entreprise de recherche",
+   "https://blog.talosintelligence.com/emerging-interlock-ransomware/"
+  ],
+  "ibmrel": [
+   "IBM X-Force",
+   "Interlock and Rhysida within the ransomware ecosystem",
+   "12 juin 2026",
+   "Entreprise de recherche",
+   "https://www.ibm.com/think/x-force/interlock-and-rhysida-within-the-ransonware-ecosystem"
+  ],
+  "ibmslop": [
+   "IBM X-Force",
+   "A Slopoly start to AI-enhanced ransomware attacks",
+   "12 mars 2026",
+   "Entreprise de recherche",
+   "https://www.ibm.com/think/x-force/slopoly-start-ai-enhanced-ransomware-attacks"
+  ],
+  "hisac": [
+   "Health-ISAC, par l’entremise de l’American Hospital Association",
+   "Threat actor profile: Interlock ransomware (PDF)",
+   "10 août 2026",
+   "Groupe sectoriel",
+   "https://www.aha.org/system/files/media/file/2026/08/h-isac-tlp-white-threat-actor-profile-interlock-ransomware-8-10-2026.pdf"
+  ],
+  "forescout": [
+   "Forescout",
+   "A year later: Interlock ransomware keeps leveling up",
+   "16 octobre 2025",
+   "Entreprise de recherche",
+   "https://www.forescout.com/blog/a-year-later-interlock-ransomware-keeps-leveling-up/"
+  ],
+  "kettering": [
+   "The Record",
+   "Kettering Health confirms attack by Interlock ransomware group as health record system is restored",
+   "6 juin 2025",
+   "Article de presse",
+   "https://therecord.media/kettering-health-ohio-interlock-ransomware"
+  ],
+  "stpaul": [
+   "Infosecurity Magazine",
+   "Report on the St. Paul mayor’s Interlock data leak briefing",
+   "Août 2025",
+   "Article de presse",
+   "https://www.infosecurity-magazine.com/news/st-paul-mayor-interlock-data-leak/"
+  ],
+  "kstp": [
+   "KSTP",
+   "St. Paul cyberattack: organization takes credit, releases some data",
+   "11 août 2025",
+   "Article de presse",
+   "https://kstp.com/kstp-news/top-news/st-paul-mayor-carter-to-give-update-on-ransomware-attack-on-city/"
+  ],
+  "davita": [
+   "The Register",
+   "Kidney dialysis giant DaVita tells 2.4M people they were snared in ransomware data theft nightmare",
+   "22 août 2025",
+   "Article de presse",
+   "https://www.theregister.com/2025/08/22/davita_ransomware_infection/"
+  ],
+  "gvsd": [
+   "PembinaValleyOnline",
+   "Garden Valley School Division confirms cybersecurity incident",
+   "30 octobre 2026",
+   "Article de presse",
+   "https://pembinavalleyonline.com/articles/garden-valley-school-division-confirms-cybersecurity-incident"
+  ],
+  "gvlist": [
+   "Ransomware.live",
+   "Listing for Garden Valley School Division",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/R2FyZGVuIFZhbGxleSBTY2hvb2wgRGl2aXNpb25AaW50ZXJsb2Nr"
+  ]
+ }
+}

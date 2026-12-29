@@ -1,0 +1,142 @@
+{
+ "group": "Blacknevas",
+ "reviewed": "2026-12-27",
+ "level": "Information limitée",
+ "kind": "Groupe de rançongiciel",
+ "lede": "Un groupe criminel, dont le nom s’écrit aussi BlackNevas, qui chiffre des fichiers et menace de divulguer des données volées.[[asec]] Il est décrit comme une variante du rançongiciel plus ancien Trigona.[[s1]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Novembre 2024[[asec]][[s1]]"
+  ],
+  [
+   "Autres noms",
+   "« Trial Recovery » (récupération d’essai), d’après ses noms de fichiers[[s1]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Non confirmés; l’hameçonnage et des failles connues sont mentionnés[[s1]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun trouvé dans les sources que nous avons lues",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Exige un paiement sous la menace de divulguer des données[[asec]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Les recherches que nous avons lues ne donnent aucun lieu.[[asec]][[s1]]",
+   0
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Sa demande de rançon donne sept jours et menace de divulguer ou de mettre aux enchères des données.[[asec]]",
+   3
+  ],
+  [
+   "Est-il lié à un groupe plus ancien?",
+   "À Trigona, par sa famille de code",
+   "SentinelOne le qualifie de dérivé du rançongiciel Trigona.[[s1]] Cela concerne le logiciel et ne montre pas que les mêmes personnes dirigent les deux.",
+   3
+  ],
+  [
+   "Loue-t-il ses outils?",
+   "Pas officiellement",
+   "AhnLab dit qu’il n’exploite pas ouvertement de programme de rançongiciel à louer.[[asec]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Des entreprises et des infrastructures essentielles",
+   "AhnLab a vu des cibles en Asie, en Amérique du Nord et en Europe, dont environ la moitié en Asie-Pacifique.[[asec]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "Novembre 2024",
+   "Première observation.[[s1]]"
+  ],
+  [
+   "Avril 2025",
+   "SentinelOne signale des versions pour Windows, Linux, le stockage en réseau et VMware ESXi.[[s1]]"
+  ],
+  [
+   "Septembre 2025",
+   "AhnLab publie une analyse de son chiffrement et de sa demande de rançon.[[asec]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Ses partenaires.</b> Le groupe a affirmé avoir des partenariats avec plusieurs autres sites de fuite pour publier des données.[[s1]] Nous n’en avons trouvé aucune confirmation indépendante.",
+  "<b>Comment il entre.</b> SentinelOne mentionne l’hameçonnage ciblé et des failles logicielles connues,[[s1]] mais nous n’avons trouvé aucune enquête sur un incident qui confirme comment il entre dans les réseaux.",
+  "<b>Quand il a commencé.</b> Des chercheurs situent ses débuts en novembre 2024,[[asec]] tandis qu’un site de suivi lui attribue une victime à une date antérieure.[[rlive]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "asec": [
+   "AhnLab (ASEC)",
+   "Trigona Rebranding Suspicions and Global Threats, and BlackNevas Ransomware Analysis",
+   "10 septembre 2025",
+   "Entreprise de recherche",
+   "https://asec.ahnlab.com/en/90080/"
+  ],
+  "s1": [
+   "SentinelOne",
+   "BlackNevas Ransomware: analysis, detection and mitigation",
+   "30 avril 2025",
+   "Entreprise de recherche",
+   "https://www.sentinelone.com/anthology/blacknevas/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "BlackNevas: group profile",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/blacknevas"
+  ]
+ }
+}

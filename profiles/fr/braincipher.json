@@ -1,0 +1,361 @@
+{
+ "group": "Braincipher",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Groupe de rançongiciel et de vol de données",
+ "lede": "S’écrit aussi Brain Cipher. Il a attiré l’attention mondiale en 2024 en verrouillant le centre de données national de l’Indonésie.[[dark]] En décembre 2026, il a revendiqué des attaques contre plusieurs organisations canadiennes. Certaines avaient confirmé une fuite, mais ceux de leurs avis que nous avons lus ne nommaient pas le groupe.[[pa]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Juin 2024, et actif depuis au moins avril 2024[[gib]]"
+  ],
+  [
+   "Noms liés",
+   "SenSayQ, EstateRansomware, Reborn[[dark]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Dans le cas le mieux documenté, un compte VPN valide[[ri]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il exige une rançon et menace de publier les données volées[[bleep]]"
+  ]
+ ],
+ "statep": [
+  "Lorsqu’il a renoncé à sa demande de rançon à l’Indonésie en 2024, le groupe a dit avoir agi de lui-même, sans y être poussé par un gouvernement, et n’avoir aucun motif politique. C’est sa propre affirmation.[[toms]] Nous n’avons trouvé aucune déclaration gouvernementale sur l’identité de ceux qui sont derrière."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Aucune source consultée ne donne de lieu.",
+   0
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il a exigé 8 millions de dollars américains de l’Indonésie.[[dark]] Les demandes signalées commencent à environ 20 000 dollars américains.[[bleep]]",
+   2
+  ],
+  [
+   "Vole-t-il vraiment des données?",
+   "Parfois, mais certaines revendications sont douteuses",
+   "En 2024, Group-IB a constaté que les données de la plupart des victimes qu’elle suivait n’avaient pas été publiées, et a présumé que le groupe ne prenait pas de données comme il l’affirmait.[[gib]] Dans l’affaire du Rhode Island, plus tard la même année, les enquêteurs ont bel et bien constaté d’importants transferts de données hors du système.[[ri]]",
+   4
+  ],
+  [
+   "Verrouille-t-il toujours les systèmes?",
+   "Non",
+   "Les enquêteurs n’ont trouvé aucun signe qu’un rançongiciel ait été exécuté dans le système de prestations du Rhode Island.[[ri]]",
+   4
+  ],
+  [
+   "Est-il lié à d’autres groupes?",
+   "Probablement",
+   "Group-IB a conclu que les mêmes personnes dirigent Brain Cipher, SenSayQ et EstateRansomware, et a vu des signes que le rançongiciel Reborn pourrait aussi être le leur.[[gib]][[dark]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "De nombreux types d’organisations",
+   "SentinelOne mentionne la santé, l’éducation, la fabrication, les gouvernements et la police parmi ses cibles.[[s1]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Chaque connexion au VPN, y compris avec les comptes de test et de partenaires, exige-t-elle un deuxième facteur, et conservons-nous les journaux?",
+   "L’intrus du Rhode Island s’est connecté au VPN d’un environnement de test avec le compte d’une organisation externe. Les enquêteurs n’ont pas pu établir comment le mot de passe avait été obtenu ni si un deuxième facteur avait été contourné, parce que ces journaux n’avaient pas été conservés.[[ri]]"
+  ],
+  [
+   "Quelqu’un donne-t-il suite aux alertes de gros téléversements?",
+   "Dans l’affaire du Rhode Island, les journaux du pare-feu ont enregistré 397 alertes de transferts volumineux vers un stockage infonuagique en environ deux semaines et demie.[[ri]]"
+  ],
+  [
+   "Remarquerions-nous de nouveaux outils de contrôle à distance sur un serveur essentiel?",
+   "L’intrus a installé un proxy inverse et des outils de gestion à distance sur un contrôleur de domaine, un serveur qui gère les connexions.[[ri]]"
+  ],
+  [
+   "Le personnel sait-il comment vérifier qu’une demande du soutien informatique est réelle?",
+   "La Nouvelle-Écosse a dit que l’intrus s’était fait passer pour le soutien informatique et avait amené quelqu’un à cliquer sur un lien. Le groupe a revendiqué cette attaque; les autorités ne l’ont pas nommé.[[global]][[cjme]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK attribués par Proven Data, une entreprise de récupération de données. Les détails proviennent surtout de l’enquête officielle sur l’intrusion au Rhode Island, où aucun rançongiciel n’a été exécuté. L’étape du verrouillage provient d’autres rapports.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1133, T1078",
+   "External Remote Services, Valid Accounts",
+   "Une connexion au VPN avec un compte valide.[[ri]][[proven]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1546.012",
+   "Image File Execution Options Injection",
+   "Un paramètre Windows détourné pour obtenir des droits plus élevés.[[ri]][[proven]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1053.005",
+   "Scheduled Task",
+   "Une tâche planifiée utilisée pour exécuter un proxy inverse, une voie de retour cachée.[[ri]][[proven]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1219",
+   "Remote Access Tools",
+   "Un logiciel de gestion à distance installé sur un contrôleur de domaine.[[ri]][[proven]]"
+  ],
+  [
+   "Déplacement",
+   "T1021.001",
+   "Remote Desktop Protocol",
+   "Le bureau à distance utilisé pour atteindre d’autres systèmes.[[ri]][[proven]]"
+  ],
+  [
+   "Vol de données",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "Des transferts volumineux vers un service externe de stockage infonuagique.[[ri]][[proven]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Son outil de chiffrement est créé avec un générateur LockBit 3.0 divulgué et brouille aussi les noms de fichiers.[[bleep]] Une version du rançongiciel Babuk a aussi été utilisée.[[dark]]"
+  ]
+ ],
+ "events": [
+  [
+   "Juin 2024",
+   "Les premières traces apparaissent. Une attaque contre le centre de données national de l’Indonésie perturbe environ 210 services gouvernementaux.[[gib]]"
+  ],
+  [
+   "Juillet 2024",
+   "Le groupe s’excuse et publie gratuitement une clé de déchiffrement.[[toms]]"
+  ],
+  [
+   "Août 2024",
+   "Group-IB le relie à d’autres noms de rançongiciels.[[dark]]"
+  ],
+  [
+   "Décembre 2024",
+   "Il affirme avoir pris des données de Deloitte. Deloitte dit que le système d’un client, hors de son propre réseau, était en cause.[[secweek]] Ce système était la plateforme de prestations du Rhode Island.[[ri]]"
+  ],
+  [
+   "Octobre 2025",
+   "Il inscrit le comté d’Oxford, en Ontario.[[oxlist]]"
+  ],
+  [
+   "Décembre 2026",
+   "Il publie de nombreuses nouvelles revendications, visant notamment des organismes canadiens de santé, de services à l’enfance et de gouvernement.[[pa]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Gouvernement de la Nouvelle-Écosse",
+   "Novembre 2026",
+   "Confirmé. Une personne se faisant passer pour le soutien informatique est entrée, et 17 007 fichiers ont été pris. La province a dit qu’ils ne contenaient aucun renseignement personnel, et elle poursuivait leur examen.[[global]][[cjme]]",
+   "Le groupe a revendiqué l’attaque et dit détenir notamment environ un million de dossiers de patients. Les autorités n’ont pas vérifié cette affirmation ni nommé le groupe.[[cjme]]"
+  ],
+  [
+   "Commission des accidents du travail de la Nouvelle-Écosse",
+   "Décembre 2026",
+   "Confirmé. Des données ont été prises, dont certaines étaient des renseignements personnels.[[wcb]]",
+   "Le groupe a inscrit son nom.[[wcblist]] L’avis de la commission ne nomme aucun attaquant.[[wcb]]"
+  ],
+  [
+   "Collingwood General and Marine Hospital, Ontario",
+   "Novembre 2026",
+   "Confirmé. De l’information a été copiée, y compris des détails sur certains membres du personnel. L’hôpital a dit n’y avoir trouvé aucun renseignement sur la santé de patients.[[cgmh]]",
+   "Le groupe a inscrit son nom.[[pa]] L’avis de l’hôpital ne nomme aucun attaquant.[[cgmh]]"
+  ],
+  [
+   "Comté d’Oxford, Ontario",
+   "Septembre 2025",
+   "Confirmé. Le comté a dit que des renseignements personnels et privés de certains programmes et services avaient été compromis.[[oxnotice]]",
+   "Le groupe a inscrit son nom en octobre 2025.[[oxlist]] L’avis du comté ne nomme aucun attaquant.[[oxnotice]]"
+  ],
+  [
+   "Système de prestations du Rhode Island, États-Unis",
+   "Juillet à novembre 2024",
+   "Confirmé. Un intrus a passé des mois dans le système, exploité par Deloitte, et a envoyé des données à l’extérieur.[[ri]] Environ 644 000 personnes ont été touchées.[[hipaa]]",
+   "L’enquête officielle indique que l’intrus a publié la revendication sur le site de fuite de Brain Cipher.[[ri]]"
+  ],
+  [
+   "Centre de données national, Indonésie",
+   "Juin 2024",
+   "Confirmé. Plus de 200 organismes gouvernementaux nationaux et locaux ont été touchés.[[dark]] Le gouvernement a dit qu’il ne paierait pas.[[toms]]",
+   "Signalée comme une attaque par rançongiciel de Brain Cipher, et le groupe a publié la clé.[[dark]][[toms]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Quelles revendications de décembre 2026 sont vraies.</b> Plusieurs organisations nommées n’avaient publié aucune déclaration lorsque Privacy Affairs a vérifié.[[pa]] Les nombres de fichiers et les descriptions du groupe ne viennent que de lui.",
+  "<b>Si chaque inscription est une nouvelle attaque.</b> Privacy Affairs a noté qu’une organisation canadienne inscrite en décembre 2026, à l’adresse chs.ca, avait aussi été inscrite par LockBit en 2023.[[pa]] Cela ne montre pas que la nouvelle revendication est fausse.",
+  "<b>Comment il entre habituellement.</b> Des rapports mentionnent l’hameçonnage, des failles logicielles et des accès achetés, mais Proven Data n’a trouvé aucune preuve vérifiable pour l’hameçonnage ni pour la faille souvent nommée.[[s1]][[proven]]",
+  "<b>Qui est derrière.</b> Nous n’avons trouvé aucun lieu, aucune accusation et aucune arrestation."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Déclarations des victimes",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "gib": [
+   "Group-IB",
+   "Deciphering the Brain Cipher Ransomware",
+   "14 août 2024",
+   "Entreprise de recherche",
+   "https://www.group-ib.com/blog/brain-cipher-ransomware/"
+  ],
+  "dark": [
+   "Dark Reading",
+   "Ransomware Group Behind Major Indonesian Attack Wears Many Masks",
+   "15 août 2024",
+   "Article de presse",
+   "https://www.darkreading.com/threat-intelligence/ransomware-group-behind-major-indonesian-attack-wears-many-masks"
+  ],
+  "bleep": [
+   "BleepingComputer",
+   "Meet Brain Cipher, the new ransomware behind Indonesia’s data center attack",
+   "2024",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/meet-brain-cipher-the-new-ransomware-behind-indonesia-data-center-attack/"
+  ],
+  "toms": [
+   "Tom’s Hardware",
+   "Indonesia gov ransomware chaos may be over after hack group apologizes",
+   "4 juillet 2024",
+   "Article de presse",
+   "https://www.tomshardware.com/tech-industry/cyber-security/indonesia-gov-ransomware-chaos-may-be-over-after-hack-group-apologizes-and-says-it-has-shared-decrypt-keys"
+  ],
+  "s1": [
+   "SentinelOne",
+   "Brain Cipher Ransomware: Analysis, Detection, and Mitigation",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://www.sentinelone.com/anthology/brain-cipher/"
+  ],
+  "ri": [
+   "État du Rhode Island",
+   "RIBridges Investigation Summary (PDF)",
+   "Mai 2025",
+   "Gouvernement",
+   "https://admin.ri.gov/sites/g/files/xkgbur536/files/2025-05/RIBridges%20Investigation%20Summary%20FINAL%20-%20External%20Release.pdf"
+  ],
+  "proven": [
+   "Proven Data",
+   "Brain Cipher Ransomware: Attack Chain, ESXi Recovery, and IOCs",
+   "19 novembre 2026",
+   "Blogue d’un fournisseur de sécurité",
+   "https://www.provendata.com/blog/brain-cipher-ransomware"
+  ],
+  "secweek": [
+   "SecurityWeek",
+   "Deloitte Responds After Ransomware Group Claims Data Theft",
+   "9 décembre 2024",
+   "Article de presse",
+   "https://www.securityweek.com/deloitte-responds-after-ransomware-groups-claims-data-theft/"
+  ],
+  "hipaa": [
+   "HIPAA Journal",
+   "Rhode Island and the RIBridges cyberattack",
+   "Mis à jour en 2026",
+   "Article de presse",
+   "https://www.hipaajournal.com/rhode-island-ri-bridges-system-hack/"
+  ],
+  "pa": [
+   "Privacy Affairs",
+   "Grandview Kids, Collingwood Hospital data breach claim",
+   "Mis à jour le 26 décembre 2026",
+   "Article de presse",
+   "https://www.privacyaffairs.com/grandview-kids-collingwood-hospital-data-breach-claim/"
+  ],
+  "global": [
+   "Global News",
+   "Nova Scotia says alleged ransomware group behind cyberattack has made contact",
+   "17 décembre 2026",
+   "Article de presse",
+   "https://globalnews.ca/news/12196743/nova-scotia-health-cyberattack/"
+  ],
+  "cjme": [
+   "CJME",
+   "Nova Scotia officials say no personal information accessed in government cyberattack",
+   "17 décembre 2026",
+   "Article de presse",
+   "https://www.cjme.com/2026/12/17/nova-scotia-officials-say-no-personal-information-accessed-in-government-cyberattack/"
+  ],
+  "wcb": [
+   "Commission des accidents du travail de la Nouvelle-Écosse",
+   "WCB Nova Scotia advises of data breach",
+   "15 décembre 2026",
+   "Avis de la victime",
+   "https://www.wcb.ns.ca/news/2026/wcb-nova-scotia-advises-data-breach"
+  ],
+  "wcblist": [
+   "Ransomware.live",
+   "Listing for wcb.ns.ca",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/d2NiLm5zLmNhQEJyYWluQ2lwaGVy"
+  ],
+  "cgmh": [
+   "Collingwood General and Marine Hospital",
+   "Cybersecurity incident",
+   "8 décembre 2026",
+   "Avis de la victime",
+   "https://cgmh.on.ca/news-article/cybersecurity-incident"
+  ],
+  "oxnotice": [
+   "Comté d’Oxford",
+   "Notice of compromised personal and private information",
+   "12 décembre 2025",
+   "Avis de la victime",
+   "https://www.oxfordcounty.ca/notices/posts/public-notice-notice-of-compromised-personal-and-private-information-for-some-oxford-county-services/"
+  ],
+  "oxlist": [
+   "Ransomware.live",
+   "Listing for oxfordcounty.ca",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/b3hmb3JkY291bnR5LmNhQEJyYWluQ2lwaGVy"
+  ]
+ }
+}

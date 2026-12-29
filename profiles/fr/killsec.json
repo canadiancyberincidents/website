@@ -1,0 +1,169 @@
+{
+ "group": "Killsec",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de rançongiciel et d’extorsion de données, visé par une opération policière en 2026",
+ "lede": "Un groupe criminel qui volait des données et menaçait de les publier s’il n’était pas payé.[[ej]] Il louait aussi un rançongiciel à des affiliés.[[gib]] La police a saisi son site de fuite et ses serveurs le 30 septembre 2026.[[europol]]",
+ "facts": [
+  [
+   "Première apparition",
+   "La police le fait remonter à 2024[[ej]]; Rapid7 en retrace l’existence jusqu’à au moins 2021, comme groupe hacktiviste[[r7]]"
+  ],
+  [
+   "Autres noms",
+   "KillSecurity, Kill Security[[r7]]"
+  ],
+  [
+   "Base probable",
+   "Non établie"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Points d’accès mal sécurisés, surtout le stockage infonuagique[[ej]]"
+  ],
+  [
+   "État actuel",
+   "Perturbé par la police en septembre 2026[[ej]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun démontré; une entreprise le dit aligné sur la Russie",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Demandes de rançon et vente de données volées[[ej]][[gib]]"
+  ]
+ ],
+ "statep": [
+  "En 2025, Rapid7 a décrit KillSec comme aligné sur la Russie. L’entreprise n’a pas rapporté qu’un État le dirige, le paie ou lui donne des directives.[[r7]]"
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "La police a perquisitionné des domiciles en Grèce, en Roumanie, en Espagne et au Royaume-Uni.[[ej]] Cela montre où les perquisitions ont eu lieu, pas où le groupe était basé.",
+   0
+  ],
+  [
+   "Que voulait-il?",
+   "De l’argent",
+   "La police dit qu’il a reçu des paiements importants dans certains cas.[[ej]]",
+   4
+  ],
+  [
+   "Comment gagnait-il de l’argent?",
+   "Extorsion, affiliés et vente de données",
+   "Les fichiers volés étaient offerts en téléchargement si les victimes ne payaient pas.[[ej]] Les affiliés partageaient les rançons avec le groupe, et des données étaient aussi vendues directement.[[gib]]",
+   4
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Sa trousse pour affiliés le pouvait",
+   "Group-IB décrit des outils de chiffrement pour Windows et VMware ESXi. De nombreuses victimes se sont fait prendre des données dans un stockage infonuagique exposé, sans intrusion dans leur réseau.[[gib]]",
+   3
+  ],
+  [
+   "Qui visait-il?",
+   "Surtout la finance et la santé",
+   "Les États-Unis représentaient environ 35 % des victimes recensées et l’Inde, environ 17 %.[[gib]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Oui, des arrestations en 2026",
+   "La police a arrêté trois suspects, dont un adolescent soupçonné d’être l’exploitant principal.[[ej]] Les États-Unis ont mis en accusation une personne de nationalité néerlandaise qui a été arrêtée au Royaume-Uni.[[doj]] Ce sont des allégations, pas des condamnations.",
+   4
+  ]
+ ],
+ "events": [
+  [
+   "Octobre 2023",
+   "Il passe des attaques contre des sites Web et de leur défiguration au rançongiciel, selon Rapid7.[[r7]]"
+  ],
+  [
+   "Juin 2024",
+   "Un programme d’affiliés est lancé.[[r7]]"
+  ],
+  [
+   "Novembre 2024",
+   "Une version visant les serveurs VMware ESXi est ajoutée.[[gib]]"
+  ],
+  [
+   "30 septembre 2026",
+   "La police saisit cinq serveurs et les domaines du groupe, et met en sûreté au moins 110 To de données volées.[[ej]][[europol]]"
+  ],
+  [
+   "1er octobre 2026",
+   "Le département américain de la Justice annonce une mise en accusation.[[doj]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Quand il a commencé.</b> La police dit 2024.[[ej]] Rapid7 dit qu’il était actif depuis au moins 2021, avant de passer au rançongiciel.[[r7]]",
+  "<b>Le nombre de victimes.</b> La police soupçonne environ 1 000 attaques, dont environ 500 sont confirmées comme réussies à ce jour.[[doj]]",
+  "<b>Qui d’autre est en cause.</b> La police a relevé d’autres rôles présumés, dont ceux de négociateur et d’affilié.[[ej]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Avis des victimes",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "ej": [
+   "Eurojust",
+   "Teenagers suspected of leading ransomware group arrested during international operation",
+   "1er octobre 2026",
+   "Gouvernement",
+   "https://www.eurojust.europa.eu/news/teenagers-suspected-leading-ransomware-group-arrested-during-international-operation"
+  ],
+  "europol": [
+   "Europol",
+   "Teenager suspected of leading KillSec ransomware group as law enforcement seizes servers and leak site",
+   "Octobre 2026",
+   "Gouvernement",
+   "https://www.europol.europa.eu/media-press/newsroom/news/teenager-suspected-of-leading-killsec-ransomware-group-law-enforcement-seizes-servers-and-leak-site"
+  ],
+  "doj": [
+   "Bureau du procureur des États-Unis, district de Porto Rico",
+   "Dutch National Indicted and Arrested for Unauthorized Computer Access Conspiracy",
+   "1er octobre 2026",
+   "Gouvernement",
+   "https://www.justice.gov/usao-pr/pr/dutch-national-indicted-and-arrested-unauthorized-computer-access-conspiracy"
+  ],
+  "gib": [
+   "Group-IB",
+   "Group-IB supports international Operation KillSwitch targeting the KillSec ransomware-as-a-service group",
+   "1er octobre 2026",
+   "Entreprise de recherche",
+   "https://www.group-ib.com/media-center/press-releases/operation-killswitch-killsec/"
+  ],
+  "r7": [
+   "Rapid7",
+   "From Ideology to Financial Gain: Exploring the Convergence from Hacktivism to Cybercrime",
+   "3 juin 2025",
+   "Entreprise de recherche",
+   "https://rapid7.com/blog/post/2025/06/03/from-ideology-to-financial-gain-exploring-the-convergence-from-hacktivism-to-cybercrime/"
+  ]
+ }
+}

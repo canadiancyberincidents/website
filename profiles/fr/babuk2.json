@@ -1,0 +1,152 @@
+{
+ "group": "Babuk2",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Groupe de fuite utilisant le nom d’un gang plus ancien",
+ "lede": "Un site de fuite apparu en janvier 2025 sous le nom de Babuk, un groupe de rançongiciel de 2021. Des chercheurs ont constaté que beaucoup des victimes qu’il revendique avaient déjà été inscrites par d’autres groupes.[[guidepoint]] Il ne faut pas le confondre avec le Babuk d’origine.",
+ "facts": [
+  [
+   "Première apparition",
+   "27 janvier 2025[[guidepoint]]"
+  ],
+  [
+   "Autres noms",
+   "Babuk 2.0, Babuk Locker 2.0[[rapid7]]"
+  ],
+  [
+   "Base probable",
+   "Non établie[[spider]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Inconnus"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé dans ce que nous avons lu",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Une demande de rançon et des données mises en vente indiquent une motivation financière[[guidepoint]][[spider]]"
+  ]
+ ],
+ "statep": [
+  "Les recherches que nous avons lues décrivent des revendications recyclées et des ventes de données, et ne signalent aucun lien avec un État.[[rapid7]][[spider]]"
+ ],
+ "findings": [
+  [
+   "Est-ce le Babuk d’origine?",
+   "Non, selon des chercheurs",
+   "Rapid7 a conclu qu’il ne s’agit pas d’un retour. Un échantillon diffusé sous son nom était le rançongiciel LockBit 3.0 portant une nouvelle étiquette.[[rapid7]]",
+   3
+  ],
+  [
+   "Ses revendications sont-elles réelles?",
+   "Beaucoup sont recyclées",
+   "GuidePoint a constaté qu’au moins 90 % de ses premières victimes avaient déjà été revendiquées par d’autres groupes, et a estimé qu’il gonflait presque certainement son historique.[[guidepoint]]",
+   3
+  ],
+  [
+   "Qui est derrière?",
+   "Des acteurs utilisant les noms Bjorka et Skywave, avancent des chercheurs",
+   "Rapid7 dit que son analyse laisse croire qu’ils jouent un rôle majeur, mais ne le confirme pas.[[rapid7]] SpiderLabs le lie aussi à Bjorka.[[spider]]",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "SpiderLabs a fait état d’une première demande d’environ 500 000 dollars américains, les données étant offertes à d’autres acheteurs pour environ 50 000 dollars américains.[[spider]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "SpiderLabs a noté une activité pendant les heures de bureau en Asie, ce qui, selon l’entreprise, peut indiquer un exploitant en Asie.[[spider]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "Nous n’avons trouvé aucun signalement d’arrestation ou d’accusation de quiconque pour l’exploitation de ce site.",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "2021",
+   "Le Babuk d’origine est actif au début de l’année. Son générateur de rançongiciel est divulgué en juin.[[guidepoint]]"
+  ],
+  [
+   "Janvier 2025",
+   "Le nouveau site apparaît, copiant l’ancienne présentation de Babuk, et inscrit rapidement des dizaines de victimes présumées.[[guidepoint]][[spider]]"
+  ],
+  [
+   "Mars 2025",
+   "Des chercheurs de Halcyon signalent des demandes d’extorsion fondées sur des affirmations non vérifiées et des données de fuites antérieures.[[csn]]"
+  ],
+  [
+   "Avril 2025",
+   "Rapid7 compte au moins 100 victimes présumées depuis janvier.[[rapid7]]"
+  ]
+ ],
+ "unknown": [
+  "<b>S’il a lui-même piraté qui que ce soit.</b> Une inscription peut répéter la revendication d’un autre groupe.[[guidepoint]] Elle ne prouve pas qu’une organisation a été attaquée par Babuk2.",
+  "<b>Qui le dirige.</b> Rien de ce que nous avons lu ne lie les noms utilisés en ligne à des personnes identifiées.[[rapid7]]"
+ ],
+ "sources": {
+  "guidepoint": [
+   "GuidePoint Security",
+   "Ongoing report: Babuk2 (Babuk-Bjorka)",
+   "29 janvier 2025",
+   "Entreprise de recherche",
+   "https://www.guidepointsecurity.com/blog/ongoing-report-babuk2-babuk-bjorka/"
+  ],
+  "rapid7": [
+   "Rapid7",
+   "A Rebirth of a Cursed Existence? The Babuk Locker 2.0",
+   "2 avril 2025",
+   "Entreprise de recherche",
+   "https://www.rapid7.com/blog/post/2025/04/02/a-rebirth-of-a-cursed-existence-the-babuk-locker-2-0/"
+  ],
+  "spider": [
+   "LevelBlue SpiderLabs",
+   "Babuk2 (Bjorka): the evolution of ransomware for data commoditization",
+   "1er avril 2025",
+   "Entreprise de recherche",
+   "https://www.levelblue.com/blogs/spiderlabs-blog/babuk2-bjorka-the-evolution-of-ransomware-for-data-commoditization"
+  ],
+  "csn": [
+   "Cyber Security News, citant Halcyon",
+   "Babuk2 ransomware issuing fake extortion demands",
+   "20 mars 2025",
+   "Article de presse",
+   "https://cybersecuritynews.com/babuk2-ransomware-issuing-fake-extortion/"
+  ]
+ },
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ]
+}

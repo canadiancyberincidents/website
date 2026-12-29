@@ -1,0 +1,140 @@
+{
+ "group": "Beast",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "thin": true,
+ "kind": "Groupe de location de rançongiciel",
+ "lede": "Une organisation de rançongiciel qui loue ses outils à d’autres criminels. Des chercheurs la décrivent comme le successeur d’une souche plus ancienne appelée Monster.[[cymru]][[asec]] Ce profil porte sur ce rançongiciel, et non sur d’autres choses nommées Beast.",
+ "facts": [
+  [
+   "Première apparition",
+   "Annoncé aux criminels à partir de juin 2024[[cymru]]"
+  ],
+  [
+   "Issu de",
+   "Rançongiciel Monster, observé pour la première fois en mars 2022[[socb]]"
+  ],
+  [
+   "Base probable",
+   "Non confirmée"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Hameçonnage, bureau à distance exposé et mots de passe achetés[[socb]]"
+  ],
+  [
+   "Fonctionne sur",
+   "Windows, Linux, VMware ESXi et appareils de stockage en réseau[[cymru]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun publié",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Une entreprise de rançongiciel à louer qui vole et chiffre des données[[cymru]]"
+  ]
+ ],
+ "statep": [
+  "Son code évite de s’exécuter sur les ordinateurs configurés pour la Russie et plusieurs autres pays, surtout d’anciens États soviétiques.[[asec]] C’est courant dans les rançongiciels criminels et cela ne prouve ni où il est basé ni un lien avec un gouvernement."
+ ],
+ "findings": [
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il fonctionne comme un rançongiciel-service : d’autres criminels utilisent ses outils pour attaquer des victimes.[[cymru]]",
+   3
+  ],
+  [
+   "Comment entre-t-il?",
+   "De plusieurs façons",
+   "Des chercheurs signalent des courriels d’hameçonnage imitant des avertissements de droit d’auteur ou des candidatures à un emploi, des connexions de bureau à distance exposées et des mots de passe achetés.[[asec]][[socb]]",
+   3
+  ],
+  [
+   "Que se passe-t-il à l’intérieur?",
+   "Vol, puis chiffrement",
+   "Un serveur trouvé par Team Cymru contenait des outils pour voler des mots de passe, passer d’un ordinateur à l’autre, copier des données vers des services comme MEGA et supprimer des sauvegardes.[[cymru]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Peut-être en Europe de l’Est ou en Russie",
+   "SOCRadar dit que des chercheurs le croient. Nous n’avons trouvé aucune déclaration officielle.[[socb]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Le bureau à distance est-il fermé à Internet, ou protégé par un deuxième facteur de connexion?",
+   "Le bureau à distance exposé est un des moyens d’accès signalés.[[socb]]"
+  ],
+  [
+   "Les sauvegardes sont-elles conservées là où un intrus dans le réseau ne peut pas les supprimer?",
+   "La trousse d’outils trouvée comprenait un script qui supprime les copies de sauvegarde de Windows.[[cymru]]"
+  ],
+  [
+   "Remarquerions-nous des téléversements vers des services de partage de fichiers?",
+   "Le serveur des attaquants contenait des outils pour envoyer des données vers MEGA.[[cymru]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Quand il est devenu un service de location.</b> Le résumé que fait Team Cymru de recherches antérieures dit qu’il a été annoncé à partir de juin 2024.[[cymru]] AhnLab situe son service de location en février 2025 et son site de fuite en juillet 2025.[[asec]]",
+  "<b>Qui le dirige.</b> Aucun exploitant n’a été identifié publiquement dans les sources que nous avons lues."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "cymru": [
+   "Team Cymru",
+   "The Beast Returns: analysis of a Beast ransomware server",
+   "18 mars 2026",
+   "Entreprise de recherche",
+   "https://www.team-cymru.com/post/beast-ransomware-server-toolkit-analysis"
+  ],
+  "asec": [
+   "AhnLab ASEC",
+   "The Beast ransomware hidden in the GUI",
+   "Octobre 2025",
+   "Entreprise de recherche",
+   "https://asec.ahnlab.com/en/90792/"
+  ],
+  "socb": [
+   "SOCRadar",
+   "Dark Web Profile: Beast ransomware",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://socradar.io/dark-web-profile-beast-ransomware/"
+  ]
+ }
+}

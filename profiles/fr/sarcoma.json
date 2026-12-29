@@ -1,0 +1,313 @@
+{
+ "group": "Sarcoma",
+ "reviewed": "2026-12-27",
+ "level": "Nouveau, en partie documenté",
+ "kind": "Groupe de rançongiciel",
+ "lede": "Un groupe de rançongiciel apparu à la fin de 2024 qui vole des données, verrouille des systèmes et menace de publier ce qu’il a pris. Beaucoup de choses sur ceux qui le dirigent ne sont pas confirmées. Le Canada est parmi les pays où il a inscrit le plus de victimes.[[halcyon]][[socradar]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Octobre 2024[[halcyon]][[tinexta]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Non confirmée. Des chercheurs évoquent l’Europe de l’Est ou une région voisine[[record]][[socradar]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Serveurs exposés à Internet non corrigés, hameçonnage, bureau à distance exposé[[halcyon]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Services professionnels et fabrication, selon les inscriptions sur son site de fuite[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il vole et verrouille des données, puis exige un paiement[[record]]"
+  ]
+ ],
+ "statep": [
+  "Nous n’avons trouvé aucune déclaration d’un gouvernement ou de la police sur l’origine de Sarcoma ou sur ceux qui le soutiendraient. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien.",
+  "Une analyse a constaté que la version Windows se supprime elle-même si l’ordinateur utilise une disposition de clavier ouzbèke. Ses auteurs disent que cela laisse penser à une origine possible dans ce pays, ce qui n’est pas une preuve.[[tinexta]]"
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Non confirmé",
+   "Comme le logiciel malveillant évite les ordinateurs ouzbeks, TRM Labs dit que le groupe se trouve peut-être en Ouzbékistan ou ailleurs en Europe de l’Est ou en Asie centrale russophones.[[trm]] C’est une déduction tirée du code, pas une identification.",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il a donné à une victime suisse une semaine pour payer afin de récupérer ses fichiers, puis a publié des données volées.[[record]]",
+   2
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Oui",
+   "Une analyse d’échantillons a trouvé des versions pour Windows et Linux qui chiffrent des fichiers et laissent une demande de rançon. Celle pour Linux supprime aussi les instantanés de machines virtuelles.[[tinexta]]",
+   3
+  ],
+  [
+   "Loue-t-il ses outils?",
+   "En partie, selon certains",
+   "Halcyon décrit un recrutement sélectif d’affiliés, qui reçoivent 70 % des paiements.[[halcyon]] SOCRadar dit qu’il travaille avec un petit nombre de partenaires de confiance, et que certains chercheurs contestent qu’il s’agisse d’un véritable service de location de rançongiciel.[[socradar]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "De nombreux secteurs, souvent des entreprises de taille moyenne",
+   "TRM Labs dit qu’il vise surtout des entreprises de taille intermédiaire, et place les États-Unis au premier rang, suivis de l’Italie, du Canada et de l’Australie.[[trm]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Nos serveurs exposés à Internet sont-ils corrigés, y compris ceux de l’accès à distance et du courriel?",
+   "Halcyon rapporte que le groupe a exploité des serveurs Citrix, Fortinet et Microsoft Exchange.[[halcyon]]"
+  ],
+  [
+   "Le bureau à distance est-il inaccessible depuis Internet?",
+   "Les services de bureau à distance exposés sont l’un des moyens d’accès signalés.[[halcyon]]"
+  ],
+  [
+   "Un seul ordinateur infecté peut-il atteindre tous les autres?",
+   "La version Windows cherche d’autres machines sur le réseau et se copie sur celles qu’elle peut atteindre par le partage de fichiers.[[tinexta]]"
+  ],
+  [
+   "Avons-nous des sauvegardes qui ne peuvent pas être modifiées ou supprimées depuis le réseau?",
+   "La version Linux supprime les instantanés de machines virtuelles, ce qui enlève un moyen facile de revenir en arrière.[[tinexta]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK cités par les entreprises de sécurité Halcyon et SOCRadar. Certains détails viennent d’une analyse d’échantillons par Tinexta Cyber. Ce ne sont pas des conclusions gouvernementales, et aucune attaque ne comportera toutes ces lignes.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Failles de serveurs Citrix, Fortinet et Exchange.[[halcyon]]"
+  ],
+  [
+   "Accès initial",
+   "T1566",
+   "Phishing",
+   "Courriel d’hameçonnage.[[halcyon]]"
+  ],
+  [
+   "Accès initial",
+   "T1133",
+   "External Remote Services",
+   "Bureau à distance laissé ouvert sur Internet.[[halcyon]]"
+  ],
+  [
+   "Propagation",
+   "T1021",
+   "Remote Services",
+   "Se copie sur d’autres ordinateurs par le partage de fichiers Windows et s’y exécute comme tâche planifiée unique.[[tinexta]][[halcyon]]"
+  ],
+  [
+   "Contournement de la détection",
+   "T1614.001",
+   "System Language Discovery",
+   "La version Windows vérifie s’il y a une disposition de clavier ouzbèke et se supprime si elle en trouve une.[[tinexta]][[socradar]]"
+  ],
+  [
+   "Vol de données",
+   "T1560, T1567",
+   "Archive Collected Data, Exfiltration Over Web Service",
+   "Fichiers compressés avec 7-Zip et envoyés vers un stockage en ligne avec des outils comme Rclone et WinSCP.[[halcyon]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1489",
+   "Service Stop",
+   "Les services et processus de bases de données sont d’abord arrêtés.[[tinexta]][[halcyon]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Les clichés instantanés de Windows et les instantanés de machines virtuelles sont supprimés.[[halcyon]][[tinexta]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Fichiers chiffrés sur des systèmes Windows, Linux et VMware ESXi.[[halcyon]]"
+  ]
+ ],
+ "events": [
+  [
+   "Octobre 2024",
+   "Le groupe apparaît et inscrit environ 30 victimes d’un coup.[[perfection]]"
+  ],
+  [
+   "Février 2025",
+   "Il revendique une attaque contre Unimicron, un grand fabricant taïwanais de circuits imprimés.[[secweek]]"
+  ],
+  [
+   "Juin 2025",
+   "Une attaque contre Radix, une fondation suisse du domaine de la santé qui compte des clients au gouvernement fédéral, mène à la publication de données volées.[[record]][[bacs]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Radix, Suisse",
+   "Juin 2025",
+   "Confirmé. Données volées, chiffrées et publiées. Des offices fédéraux sont parmi ses clients, mais les attaquants ne sont pas entrés dans les systèmes fédéraux.[[bacs]]",
+   "Sarcoma a revendiqué l’attaque et inscrit environ 2 To.[[record]] L’avis du gouvernement ne nomme aucun groupe.[[bacs]]"
+  ],
+  [
+   "Unimicron, Taïwan",
+   "Janvier 2025",
+   "Confirmé. L’entreprise a signalé une attaque par rançongiciel contre sa filiale de Shenzhen. Elle n’avait pas divulgué de fuite de données au moment de l’article.[[secaff]]",
+   "Sarcoma a inscrit l’entreprise et a affirmé détenir 377 Go de fichiers.[[secweek]]"
+  ],
+  [
+   "Perfection Fresh, Australie",
+   "Octobre 2024",
+   "Confirmé. L’entreprise de fruits et légumes a signalé l’incident aux autorités et obtenu une ordonnance du tribunal interdisant la diffusion des données.[[perfection]]",
+   "Sarcoma l’a inscrite et a affirmé détenir 690 Go.[[perfection]]"
+  ],
+  [
+   "RISE Racing, Australie",
+   "Détecté en mai 2025",
+   "Confirmé. Des fichiers datant de 2017 à 2022 ont été consultés, dont certains contenaient des coordonnées bancaires.[[rise]]",
+   "Sarcoma l’a inscrite et a affirmé détenir 1,6 Go.[[rise]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Les cas canadiens.</b> Les organisations canadiennes que Sarcoma a nommées sont des revendications sur son site de fuite. Nous n’avons trouvé aucune confirmation publique de l’une d’elles.",
+  "<b>Ses débuts.</b> Plusieurs sources parlent d’octobre 2024.[[halcyon]][[tinexta]] Un rapport hebdomadaire parle de la fin de 2023.[[rp]] Un site de suivi fait remonter sa première inscription à juillet 2024, à titre d’estimation.[[rlive]]",
+  "<b>Son organisation.</b> Des sources décrivent un recrutement sélectif ou un petit nombre de partenaires de confiance, et certains chercheurs contestent qu’il s’agisse d’un véritable service de location.[[halcyon]][[socradar]]",
+  "<b>L’information officielle.</b> Nous n’avons trouvé aucun avis d’un gouvernement sur Sarcoma. Halcyon n’en signalait aucun non plus.[[halcyon]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Déclarations des victimes",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "halcyon": [
+   "Halcyon",
+   "Sarcoma threat group profile",
+   "13 octobre 2025",
+   "Entreprise de sécurité",
+   "https://www.halcyon.ai/threat-group/sarcoma"
+  ],
+  "socradar": [
+   "SOCRadar",
+   "Dark Web Profile: Sarcoma Ransomware",
+   "Mis à jour le 15 janvier 2026",
+   "Entreprise de sécurité",
+   "https://socradar.io/blog/dark-web-profile-sarcoma-ransomware/"
+  ],
+  "tinexta": [
+   "Tinexta Cyber",
+   "Sarcoma Ransomware Unveiled: Anatomy of a Double Extortion Gang (PDF)",
+   "2025",
+   "Entreprise de recherche",
+   "https://www.tinextacyber.com/wp-content/uploads/2025/05/Sarcoma-Ransomware.pdf"
+  ],
+  "trm": [
+   "TRM Labs",
+   "Nine emerging groups shaping the ransomware landscape",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://www.trmlabs.com/resources/blog/nine-emerging-groups-shaping-the-ransomware-landscape"
+  ],
+  "rp": [
+   "Red Piranha",
+   "Threat Intelligence Report, October 8 to 14, 2024",
+   "Octobre 2024",
+   "Entreprise de recherche",
+   "https://redpiranha.net/news/threat-intelligence-report-october-8-october-14-2024"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Sarcoma: statistics",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/sarcoma"
+  ],
+  "record": [
+   "The Record",
+   "Sarcoma ransomware breach at Swiss health nonprofit Radix",
+   "2025",
+   "Article de presse",
+   "https://therecord.media/sarcoma-ransomware-breach-swiss-healthcare-nonprofit-radix"
+  ],
+  "bacs": [
+   "Centre national suisse pour la cybersécurité",
+   "Ransomware attack on Radix",
+   "30 juin 2025",
+   "Gouvernement",
+   "https://www.bacs.admin.ch/en/25-radix-en"
+  ],
+  "secweek": [
+   "SecurityWeek",
+   "Circuit Board Maker Unimicron Targeted in Ransomware Attack",
+   "13 février 2025",
+   "Article de presse",
+   "https://www.securityweek.com/circuit-board-maker-unimicron-targeted-in-ransomware-attack/"
+  ],
+  "secaff": [
+   "Security Affairs",
+   "Sarcoma ransomware gang claims the theft of sensitive data from PCB maker Unimicron",
+   "13 février 2025",
+   "Article de presse",
+   "https://securityaffairs.com/174159/cyber-crime/sarcoma-ransomware-claims-the-theft-of-sensitive-data-from-pcb-maker-unimicron.html"
+  ],
+  "perfection": [
+   "Cyber Daily",
+   "Australian fresh produce company Perfection Fresh confirms ransomware attack",
+   "10 octobre 2024",
+   "Article de presse",
+   "https://www.cyberdaily.au/security/11221-exclusive-aussie-fresh-produce-company-perfection-fresh-confirms-ransomware-attack"
+  ],
+  "rise": [
+   "Cyber Daily",
+   "RISE Racing confirms Sarcoma ransomware attack",
+   "5 juin 2025",
+   "Article de presse",
+   "https://www.cyberdaily.au/security/12195-rise-racing-confirms-sarcoma-ransomware-attack"
+  ]
+ }
+}

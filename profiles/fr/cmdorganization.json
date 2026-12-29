@@ -1,0 +1,178 @@
+{
+ "group": "Cmdorganization",
+ "reviewed": "2026-12-27",
+ "level": "Peu connu",
+ "thin": true,
+ "kind": "Groupe de rançongiciel et de vente aux enchères de données",
+ "lede": "CMD Organization, apparu en 2026, vole des données, verrouille des fichiers et offre les données volées au plus offrant.[[bz]] L’Université Mount Royal, à Calgary, a confirmé une attaque que le groupe a revendiquée, mais l’avis de l’université ne nomme aucun groupe.[[bcm]][[mru]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Infrastructure mise en place à la fin de mars 2026; premières inscriptions au début d’avril[[bz]]"
+  ],
+  [
+   "Autres noms",
+   "CMD Organization, CMD Org.[[bcm]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Dans un cas, un faux téléchargement de document qui a installé un maliciel[[bz]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Exige un paiement et met aux enchères les données volées[[bz]][[bcm]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Beazley Security ne donne aucun lieu.[[bz]]",
+   0
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il a demandé 30 bitcoins à l’Université Mount Royal, soit environ 1,9 million de dollars américains selon un article de presse.[[bcm]]",
+   2
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Oui, dans un cas étudié",
+   "Beazley Security a constaté un vol de données suivi d’un chiffrement, environ 25 jours après le premier accès.[[bz]]",
+   3
+  ],
+  [
+   "Ses enchères fonctionnent-elles?",
+   "Pas clair",
+   "L’offre d’essai de Beazley n’a eu aucune suite, et l’entreprise a avancé que la fonction n’est peut-être pas terminée.[[bz]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Plusieurs secteurs, surtout aux États-Unis",
+   "Sur Ransomware.live, les États-Unis comptent le plus d’inscriptions, et la santé est le secteur le plus important.[[rl]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "Avril 2026",
+   "Les premières victimes apparaissent sur son site de fuite.[[bz]]"
+  ],
+  [
+   "Mai 2026",
+   "Beazley Security publie une analyse.[[bz]]"
+  ],
+  [
+   "Juillet 2026",
+   "Il revendique l’attaque contre l’Université Mount Royal.[[bcm]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Université Mount Royal, Alberta",
+   "Juin 2026",
+   "Confirmé. Des données de certains dossiers d’un lecteur partagé ont été prises et des fichiers ont été supprimés.[[mru]]",
+   "CMD Organization a revendiqué l’attaque et publié des échantillons.[[bcm]] L’avis de l’université ne nomme aucun groupe.[[mru]]"
+  ],
+  [
+   "Collège du Mont Notre-Dame, Québec",
+   "Signalé en septembre 2026",
+   "Confirmé. Le collège a dit avoir été victime d’une cyberattaque. La station de radio a rapporté que des données personnelles avaient été compromises.[[fm]]",
+   "Le groupe a inscrit le nom du collège.[[rlm]] Le reportage radio sur la déclaration du collège ne nomme aucun groupe.[[fm]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Quand il a commencé.</b> Beazley situe les premières inscriptions au début d’avril 2026.[[bz]] Ransomware.live donne une date d’attaque estimée antérieure, en janvier.[[rl]]",
+  "<b>S’il loue ses outils à d’autres.</b> Nous n’avons trouvé aucune recherche solide qui tranche la question."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Avis des victimes",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "bz": [
+   "Beazley Security",
+   "CMD Organization: New ransomware operator moves to place public bidding wars on ransomed data",
+   "14 mai 2026",
+   "Entreprise de recherche",
+   "https://labs.beazley.security/articles/cmd-organization-new-ransomware-operator-moves-to-place-public-bidding-wars-on-ransomed-data"
+  ],
+  "bcm": [
+   "BleepingComputer",
+   "Mount Royal University confirms breach as hackers claim attack",
+   "8 juillet 2026",
+   "Article de presse",
+   "https://bleepingcomputer.com/news/security/mount-royal-university-confirms-breach-as-hackers-claim-attack"
+  ],
+  "mru": [
+   "Université Mount Royal",
+   "2026 Cyber incident",
+   "Consulté le 27 décembre 2026",
+   "Avis de la victime",
+   "https://www.mtroyal.ca/CyberIncident/index.htm"
+  ],
+  "fm": [
+   "FM 107.7",
+   "Le Collège du Mont Notre-Dame visé par une cyberattaque",
+   "2 septembre 2026",
+   "Article de presse",
+   "https://www.fm1077.ca/audio/799203/le-college-du-mont-notre-dame-vise-par-une-cyberattaque"
+  ],
+  "rl": [
+   "Ransomware.live",
+   "cmdorganization: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/cmdorganization"
+  ],
+  "rlm": [
+   "Ransomware.live",
+   "Listing for Collège Mont Notre-Dame de Sherbrooke",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://ransomware.live/id/Q29sbGdlIE1vbnQgTm90cmUtRGFtZSBkZSBTaGVyYnJvb2tlQGNtZG9yZ2FuaXphdGlvbg=="
+  ]
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "group": "Medusalocker",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Famille de rançongiciels, apparemment louée à d’autres criminels",
+ "lede": "MedusaLocker est un rançongiciel qui verrouille des fichiers et exige un paiement. Des organismes américains ont lancé une mise en garde à son sujet en 2022 et ont dit qu’il semble être loué à des partenaires.[[adv]] Ce n’est pas la même chose que le groupe appelé Medusa.[[medadv]]",
+ "facts": [
+  [
+   "Première apparition",
+   "2019, selon un site de suivi et un chercheur indépendant[[rlive]][[raven]]"
+  ],
+  [
+   "À ne pas confondre avec",
+   "Medusa, un groupe de rançongiciel distinct[[medadv]]"
+  ],
+  [
+   "Base probable",
+   "Non établie"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Bureau à distance (RDP) mal configuré et courriels d’hameçonnage[[adv]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Fabrication, puis technologie, selon le décompte d’un site de suivi[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun trouvé dans ce que nous avons lu",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Des organismes américains décrivent des demandes de rançon, dont l’argent semble être partagé entre le partenaire et le développeur[[adv]]"
+  ]
+ ],
+ "statep": [
+  "L’avis américain de 2022 décrit un développeur et des partenaires qui travaillent pour l’argent des rançons. Il ne les lie à aucun gouvernement.[[adv]] C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "Un chercheur a retracé jusqu’à un serveur en Russie un site que le groupe utilise pour échanger des messages avec ses victimes.[[raven]] L’emplacement d’un serveur ne montre pas où se trouvent les personnes.",
+   1
+  ],
+  [
+   "Comment gagne-t-il de l’argent?",
+   "Des rançons, apparemment partagées avec des partenaires",
+   "Des organismes américains disent qu’il semble fonctionner comme un rançongiciel-service : le partenaire qui mène l’attaque reçoit de 55 à 60 % de la rançon, et le développeur reçoit le reste.[[adv]]",
+   4
+  ],
+  [
+   "Vole-t-il aussi des données?",
+   "Ses demandes de rançon peuvent l’affirmer",
+   "Dans un cas d’octobre 2026 qui, selon l’évaluation de Guardz (confiance faible à modérée), relevait le plus probablement de MedusaLocker, la demande de rançon disait que des données avaient été prises et menaçait de les publier ou de les vendre. Guardz n’a trouvé aucun signe de sortie de données des ordinateurs qu’elle pouvait surveiller.[[guardz]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "De nombreux secteurs et pays",
+   "Un site de suivi compte le plus souvent la fabrication et la technologie et, parmi les pays, les États-Unis. Le Canada figure aussi près du sommet.[[rlive]]",
+   2
+  ],
+  [
+   "Existe-t-il des variantes?",
+   "Oui",
+   "Cisco Talos en a décrit une, BabyLockerKZ, qui utilise les mêmes sites de clavardage et de fuite. L’entreprise a dit que la personne ou le groupe qui l’utilisait avait souvent compromis plus de 100 organisations par mois, et était probablement un vendeur d’accès ou un partenaire.[[talos]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "Nous n’avons trouvé aucun signalement d’arrestation ou d’accusation.",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Le bureau à distance est-il fermé à Internet, ou protégé par un deuxième facteur de connexion?",
+   "Des organismes américains disent que les acteurs de MedusaLocker entrent le plus souvent par un RDP mal configuré, et conseillent l’authentification multifacteur.[[adv]]"
+  ],
+  [
+   "Nos sauvegardes sont-elles hors ligne et protégées contre les modifications?",
+   "Le rançongiciel tente de supprimer les sauvegardes et les clichés instantanés. Des organismes américains conseillent des copies distinctes et hors ligne.[[adv]]"
+  ],
+  [
+   "Remarquerions-nous qu’un ordinateur que nous ne gérons pas se connecte avec un compte d’administrateur?",
+   "Dans un cas que Guardz a lié provisoirement à MedusaLocker, l’attaquant a utilisé le compte d’administrateur d’un fournisseur de TI à partir d’ordinateurs sans agent de sécurité.[[guardz]]"
+  ],
+  [
+   "Nos outils de sécurité peuvent-ils continuer de fonctionner si un attaquant tente de les arrêter?",
+   "Le rançongiciel arrête les logiciels de sécurité et redémarre les ordinateurs en mode sans échec.[[adv]] Talos a vu l’utilisateur de BabyLockerKZ exécuter un outil qui désactive les antivirus et les logiciels de détection.[[talos]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK cités par l’avis du gouvernement américain de 2022, sauf T1021.002, que Guardz cite pour un cas de 2026 qu’elle a lié provisoirement à MedusaLocker. Les outils et les méthodes ont peut-être changé depuis 2022.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1133",
+   "External Remote Services",
+   "Bureau à distance (RDP) mal configuré, le moyen d’accès le plus courant.[[adv]]"
+  ],
+  [
+   "Accès initial",
+   "T1566",
+   "Phishing",
+   "Courriels d’hameçonnage et pourriels, parfois avec le rançongiciel en pièce jointe.[[adv]]"
+  ],
+  [
+   "Propagation",
+   "T1059.001",
+   "PowerShell",
+   "Un fichier de commandes exécute un script PowerShell qui aide à le propager dans le réseau.[[adv]]"
+  ],
+  [
+   "Propagation",
+   "T1021.002",
+   "SMB/Windows Admin Shares",
+   "Dans le cas de 2026, des fichiers sur d’autres ordinateurs ont été chiffrés au moyen de partages administratifs.[[guardz]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1562.009",
+   "Safe Mode Boot",
+   "Ordinateurs redémarrés en mode sans échec avant le chiffrement.[[adv]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Fichiers chiffrés et demande de rançon laissée sur place.[[adv]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Sauvegardes et clichés instantanés supprimés.[[adv]]"
+  ]
+ ],
+ "events": [
+  [
+   "2019",
+   "Le rançongiciel est observé pour la première fois.[[raven]]"
+  ],
+  [
+   "Juin 2022",
+   "Des organismes américains publient un avis conjoint.[[adv]]"
+  ],
+  [
+   "Octobre 2024",
+   "Talos publie un rapport sur la variante BabyLockerKZ, utilisée surtout contre des cibles en Europe, puis en Amérique latine.[[talos]]"
+  ],
+  [
+   "Décembre 2025",
+   "Un chercheur rapporte que le groupe n’a pas de site de fuite public à ce moment, bien qu’il en ait déjà eu un.[[raven]]"
+  ],
+  [
+   "Octobre 2026",
+   "Guardz enquête sur une attaque par chiffrement qui, selon son évaluation (confiance faible à modérée), relève le plus probablement d’une version actuelle de MedusaLocker.[[guardz]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Comment ses revendications apparaissent.</b> Un chercheur a dit en décembre 2025 qu’il n’exploitait aucun site de fuite public.[[raven]] Des sites de suivi inscrivent de nombreux noms sous le sien en 2026.[[rlive]][[socradar]] Nous n’avons pas vérifié où ils les obtiennent, et nous n’avons pas confirmé ceux du Canada.",
+  "<b>Le nombre de victimes.</b> Les sites de suivi divergent grandement. Le décompte de SOCRadar pour les 12 derniers mois est plus du double de celui de Ransomware.live pour toute la période d’existence du groupe.[[socradar]][[rlive]]",
+  "<b>Qui a mené une attaque donnée.</b> De nombreuses versions portent d’autres noms, et le chercheur prévient que plusieurs sont des changements de nom faits par les partenaires eux-mêmes.[[raven]]",
+  "<b>Les victimes confirmées.</b> Nous n’avons trouvé aucune déclaration publique d’une organisation ou d’une autorité confirmant une attaque précise; aucune n’est donc inscrite ici."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Déclarations de victimes nommées",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "adv": [
+   "FBI, CISA, département du Trésor des États-Unis et FinCEN",
+   "#StopRansomware: MedusaLocker, AA22-181A (PDF)",
+   "30 juin 2022",
+   "Gouvernement",
+   "https://ic3.gov/CSA/2022/220630.pdf"
+  ],
+  "medadv": [
+   "CISA, FBI et département de la Santé et des Services sociaux des États-Unis",
+   "#StopRansomware: Medusa Ransomware, AA25-071A (PDF)",
+   "Mis à jour le 18 août 2026",
+   "Gouvernement",
+   "https://www.ic3.gov/CSA/2026/260818.pdf"
+  ],
+  "talos": [
+   "Cisco Talos",
+   "Threat actor believed to be spreading new MedusaLocker variant since 2022",
+   "3 octobre 2024",
+   "Entreprise de recherche",
+   "https://blog.talosintelligence.com/threat-actor-believed-to-be-spreading-new-medusalocker-variant-since-2022/"
+  ],
+  "raven": [
+   "The Raven File",
+   "Revisiting Medusa Locker ransomware",
+   "24 décembre 2025",
+   "Chercheur indépendant",
+   "https://theravenfile.com/2025/12/24/revisiting-medusa-locker-ransomware/"
+  ],
+  "guardz": [
+   "Guardz",
+   "Medusa Locker over the network, uncovered via agentic MDR",
+   "31 octobre 2026",
+   "Entreprise de sécurité",
+   "https://guardz.com/blog/medusa-locker-agentic-mdr/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "MedusaLocker leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/medusalocker"
+  ],
+  "socradar": [
+   "SOCRadar",
+   "MedusaLocker group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://ransomware.socradar.io/groups/medusalocker"
+  ]
+ }
+}
