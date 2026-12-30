@@ -1,0 +1,155 @@
+{
+ "group": "Deadlock",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "thin": true,
+ "kind": "Opération de rançongiciel et de vol de données",
+ "lede": "DeadLock est une opération de rançongiciel motivée par l’argent, observée pour la première fois en juillet 2025. Microsoft dit qu’elle verrouille les systèmes des victimes et menace de publier des données volées, et que plus d’un groupe d’attaquants la déploie.[[ms]] Elle est connue pour utiliser une chaîne de blocs publique afin de garder son canal de communication en fonction.[[gib]][[ms]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Juillet 2025[[ms]][[talos]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Probablement des mots de passe de comptes volés, dans un cas[[talos]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Microsoft et Cisco Talos la décrivent comme motivée par l’argent[[ms]][[talos]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Les demandes de rançon réclament des bitcoins ou des moneros.[[gib]] Microsoft décrit une double pression : payer pour déverrouiller les systèmes et pour garder les données confidentielles.[[ms]]",
+   3
+  ],
+  [
+   "A-t-il un site de fuite?",
+   "Oui, au plus tard au milieu de 2026",
+   "Des rapports de décembre 2025 et de janvier 2026 disaient qu’il n’en avait pas.[[talos]][[gib]] Microsoft a plus tard signalé un site de fuite où plus de 80 organisations étaient inscrites en juillet 2026, dont plus de la moitié en Europe.[[ms]]",
+   3
+  ],
+  [
+   "Qui l’utilise?",
+   "Plus d’un groupe",
+   "Microsoft l’a vu utilisé par plusieurs groupes d’attaquants, dont un affilié lié aux opérations de rançongiciel Lynx et INC.[[ms]]",
+   3
+  ],
+  [
+   "Comment entre-t-il?",
+   "Pas bien établi",
+   "Talos soupçonnait l’utilisation de comptes volés mais valides dans l’intrusion étudiée. L’attaquant a passé cinq jours dans le réseau avant de verrouiller des systèmes.[[talos]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Le programme s’arrête de lui-même sur les ordinateurs réglés en russe, dans plusieurs autres langues de l’ex-Union soviétique et dans quelques autres langues.[[ms]] Cela ne suffit pas à montrer où se trouvent ses créateurs.",
+   0
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK cités par Cisco Talos en décembre 2025 pour l’intrusion étudiée. D’autres attaquants peuvent travailler différemment.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1078",
+   "Valid Accounts",
+   "Comptes volés mais fonctionnels, selon les soupçons.[[talos]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1021.001, T1219.002",
+   "Remote Desktop Protocol, Remote Desktop Software",
+   "Bureau à distance, et AnyDesk installé un jour avant le chiffrement.[[talos]]"
+  ],
+  [
+   "Contournement de la détection",
+   "T1211, T1562.001",
+   "Exploitation for Defense Evasion, Disable or Modify Tools",
+   "Une faille dans un pilote de l’antivirus Baidu (CVE-2024-51324), utilisée pour arrêter les logiciels de sécurité.[[talos]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Les clichés instantanés de Windows, une forme de sauvegarde intégrée, sont supprimés.[[talos]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Qui a attaqué qui.</b> Comme plus d’un groupe déploie DeadLock, une inscription ne montre pas quels attaquants étaient en cause.[[ms]]",
+  "<b>Les revendications canadiennes.</b> Nous n’avons trouvé aucune confirmation liant DeadLock aux organisations canadiennes énumérées ci-dessous."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "ms": [
+   "Microsoft",
+   "DeadLock ransomware: Breaking down a Rust-based encryptor with decentralized recovery infrastructure",
+   "10 août 2026",
+   "Entreprise de recherche",
+   "https://www.microsoft.com/en-us/security/blog/2026/08/10/deadlock-ransomware-breaking-down-a-rust-based-encryptor-with-decentralized-recovery-infrastructure/"
+  ],
+  "talos": [
+   "Cisco Talos",
+   "New BYOVD loader behind DeadLock ransomware attack",
+   "9 décembre 2025",
+   "Entreprise de recherche",
+   "https://blog.talosintelligence.com/byovd-loader-deadlock-ransomware/"
+  ],
+  "gib": [
+   "Group-IB",
+   "DeadLock ransomware: Smart Contracts for Malicious Purposes",
+   "15 janvier 2026",
+   "Entreprise de recherche",
+   "https://www.group-ib.com/blog/deadlock-ransomware-polygon-smart-contracts"
+  ]
+ }
+}

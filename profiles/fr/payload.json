@@ -1,0 +1,257 @@
+{
+ "group": "Payload",
+ "reviewed": "2026-12-27",
+ "level": "Nouveau, en partie documenté",
+ "kind": "Groupe de rançongiciel et d’extorsion",
+ "lede": "Un groupe de rançongiciel actif depuis février 2026 qui vole des données et menace de les publier.[[csn]][[sa]] Ses outils empruntent à Babuk, un rançongiciel plus ancien dont le code a fuité en 2021.[[csn]] Dans un cas, il a pris le contrôle du réseau Windows d’une entreprise sans verrouiller les ordinateurs Windows.[[sl]]",
+ "facts": [
+  [
+   "Première apparition",
+   "17 février 2026[[csn]]"
+  ],
+  [
+   "Lié à",
+   "Utilise du code divulgué de Babuk[[csn]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Un mot de passe volé sur un VPN, dans le seul cas étudié publiquement[[sl]]"
+  ],
+  [
+   "Pays le plus souvent inscrit",
+   "Allemagne, environ 23 % des inscriptions[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il menace de diffuser les données volées si aucune rançon n’est payée[[sa]]"
+  ]
+ ],
+ "statep": [
+  "Nous n’avons trouvé aucun rapport de gouvernement ou de recherche liant Payload à un État. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Est-ce Babuk sous un nouveau nom?",
+   "Non démontré",
+   "Des chercheurs de Derp.Ca ont trouvé le code de Babuk dans ses outils, avec des modifications.[[csn]] Le code de Babuk est public depuis 2021; le partager ne prouve donc pas que les mêmes personnes sont en cause.",
+   2
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Aucune source consultée ne donne de lieu.",
+   0
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il fixe des échéances et menace de publier ce qu’il a pris.[[sa]]",
+   2
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Il en est capable, mais ne le fait pas toujours",
+   "Il a des versions pour Windows et Linux.[[csn]] Dans un cas d’avril 2026, Kaspersky n’a trouvé aucun fichier verrouillé sur les ordinateurs Windows, mais a trouvé une version pour les serveurs VMware.[[sl]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "De nombreux secteurs, surtout la fabrication",
+   "La fabrication représente environ 28 % de ses inscriptions. L’Allemagne et la Suisse sont les pays les plus souvent inscrits.[[rlive]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Chaque connexion par VPN exige-t-elle un deuxième facteur à l’épreuve de l’hameçonnage?",
+   "Dans le cas étudié par Kaspersky, l’attaquant a utilisé un compte valide volé sur le VPN de l’entreprise. Kaspersky recommande une connexion résistante à l’hameçonnage.[[sl]]"
+  ],
+  [
+   "Remarquerions-nous une nouvelle stratégie appliquée à tout notre réseau Windows?",
+   "L’attaquant a utilisé une stratégie Windows appliquée à tout le réseau pour afficher des demandes de rançon et désactiver des comptes d’administrateur locaux.[[sl]]"
+  ],
+  [
+   "Conservons-nous assez de journaux de connexion pour retracer une intrusion?",
+   "Kaspersky n’a pas pu déterminer comment l’attaquant s’était déplacé dans le réseau, parce que trop peu d’activités avaient été journalisées.[[sl]]"
+  ],
+  [
+   "Nos sauvegardes sont-elles hors de portée de quelqu’un qui contrôle notre réseau?",
+   "Le rançongiciel de Payload tente d’arrêter des programmes de sauvegarde courants.[[csn]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK. La plupart proviennent du rapport de Kaspersky sur un seul cas, celui d’un fabricant du Moyen-Orient en avril 2026. Nous avons associé les deux derniers au comportement signalé.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1078, T1133",
+   "Valid Accounts, External Remote Services",
+   "Un compte volé utilisé sur un VPN. On ne sait pas comment il a été volé.[[sl]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1484.001",
+   "Group Policy Modification",
+   "Une stratégie malveillante appliquée à tout le réseau Windows. Une deuxième a désactivé le pare-feu de Windows.[[sl]]"
+  ],
+  [
+   "Vol de données",
+   "T1005",
+   "Data from Local System",
+   "Données prises sur des serveurs de fichiers, puis publiées.[[sl]]"
+  ],
+  [
+   "Perturbation",
+   "T1531, T1491.001",
+   "Account Access Removal, Internal Defacement",
+   "Comptes d’administrateur locaux désactivés. Fonds d’écran, écrans de verrouillage et messages de connexion remplacés par des avis de rançon.[[sl]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Une version pour les serveurs VMware ESXi a été trouvée dans le même cas.[[sl]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Arrête les services de sauvegarde de Veeam, d’Acronis et d’autres.[[csn]]"
+  ]
+ ],
+ "events": [
+  [
+   "Février 2026",
+   "Le groupe devient actif et ses premières victimes apparaissent sur un site de fuite.[[csn]]"
+  ],
+  [
+   "Mars 2026",
+   "Il revendique une attaque contre le Royal Bahrain Hospital.[[sa]]"
+  ],
+  [
+   "Avril 2026",
+   "Un fabricant du Moyen-Orient est attaqué par son VPN et des stratégies Windows.[[sl]] Le groupe revendique une attaque contre la municipalité rurale de Gimli, au Manitoba.[[dx]]"
+  ],
+  [
+   "Septembre 2026",
+   "Kaspersky publie ses constatations sur le cas d’avril.[[sl]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Municipalité rurale de Gimli, Manitoba",
+   "Avril 2026",
+   "Confirmé. On a fait appel à une entreprise de cybersécurité après une cyberattaque.[[ctv]]",
+   "Payload a revendiqué l’attaque le 27 avril, disant avoir verrouillé des fichiers et pris des données.[[dx]] L’article de presse que nous avons pu ouvrir ne nomme aucun attaquant.[[ctv]]"
+  ],
+  [
+   "Royal Bahrain Hospital, Bahreïn",
+   "Mars 2026",
+   "Non confirmé. Nous n’avons trouvé aucune déclaration de l’hôpital.",
+   "Payload a affirmé avoir pris 110 Go.[[sa]]"
+  ],
+  [
+   "École de commerce HWZ, Suisse",
+   "Août 2026",
+   "Confirmé. Des données d’étudiants et de diplômés ont été prises par l’entremise d’un fournisseur de TI externe, que l’école n’a pas nommé.[[nw]]",
+   "Indirect. Payload a inscrit Qualiflex Datacenter ce mois-là, et Picus dit que l’école compterait parmi les clients touchés.[[picus]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Ce qui a été pris à Gimli.</b> Nous n’avons trouvé aucune déclaration publique indiquant si des renseignements personnels ont été volés, ni qui était responsable.",
+  "<b>Comment il est organisé.</b> Un rapport dit qu’il loue probablement son rançongiciel à des partenaires.[[sa]] Nous n’en avons trouvé aucune preuve.",
+  "<b>Si un seul cas est représentatif.</b> Le cas de Kaspersky est le seul compte rendu public détaillé d’une intrusion que nous ayons trouvé. Kaspersky n’a pas pu dire si le fait de ne pas verrouiller les fichiers Windows était prévu ou si l’attaque avait été interrompue.[[sl]]",
+  "<b>Un nom semblable.</b> Ce site répertorie aussi des revendications de 2021 de Payloadbin. Nous n’avons rien trouvé qui relie les deux."
+ ],
+ "sources": {
+  "sl": [
+   "Kaspersky Securelist",
+   "Group Policy hijacked: PAYLOAD ransomware weaponizes Active Directory GPO",
+   "21 septembre 2026",
+   "Entreprise de recherche",
+   "https://securelist.com/tr/payload-ransomware-via-group-policy/121335/"
+  ],
+  "csn": [
+   "Cybersecurity News, citant Derp.Ca",
+   "New Payload Ransomware Uses Babuk-Style Encryption",
+   "17 mars 2026",
+   "Article de presse",
+   "https://cybersecuritynews.com/new-payload-ransomware-uses-babuk-style-encryption/"
+  ],
+  "sa": [
+   "Security Affairs",
+   "Payload Ransomware claims the hack of Royal Bahrain Hospital",
+   "15 mars 2026",
+   "Article de presse",
+   "https://securityaffairs.com/189467/cyber-crime/payload-ransomware-claims-the-hack-of-royal-bahrain-hospital.html"
+  ],
+  "picus": [
+   "Picus Security",
+   "How Payload Ransomware Works and How to Test Your Defenses",
+   "20 novembre 2026",
+   "Entreprise de recherche",
+   "https://www.picussecurity.com/resource/blog/how-payload-ransomware-works-and-how-to-test-your-defenses"
+  ],
+  "ctv": [
+   "CTV News",
+   "Manitoba community hit by cyberattack",
+   "29 avril 2026",
+   "Article de presse",
+   "https://www.ctvnews.ca/winnipeg/article/manitoba-community-hit-by-cyberattack/"
+  ],
+  "dx": [
+   "DeXpose",
+   "Payload Ransomware Strikes Rural Municipality of Gimli",
+   "27 avril 2026",
+   "Site de suivi des revendications",
+   "https://www.dexpose.io/payload-ransomware-strikes-rural-municipality-of-gimli/"
+  ],
+  "nw": [
+   "Netzwoche",
+   "Hacker greifen HWZ-Daten über externen Dienstleister ab (in German)",
+   "26 août 2026",
+   "Article de presse",
+   "https://www.netzwoche.ch/news/2026-08-26/hacker-greifen-hwz-daten-ueber-externen-dienstleister-ab"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Payload: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/payload"
+  ]
+ }
+}

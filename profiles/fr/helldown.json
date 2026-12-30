@@ -1,0 +1,250 @@
+{
+ "group": "Helldown",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Groupe de rançongiciel éphémère lié à des intrusions par des pare-feu",
+ "lede": "Un groupe de rançongiciel actif pendant quelques mois en 2024. L’agence allemande de cybersécurité dit que des chercheurs croient que la plupart de ses attaques sont passées par des pare-feu Zyxel.[[bsi]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Août 2024[[bsi]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom confirmé"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Pare-feu Zyxel[[truesec]][[bsi]]"
+  ],
+  [
+   "État actuel",
+   "Aucune nouvelle inscription depuis novembre 2024[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Chiffre des données et menace de publier ce qu’il a volé[[bsi]]"
+  ]
+ ],
+ "statep": [
+  "Aucune des recherches que nous avons lues ne nomme un pays ou un gouvernement derrière Helldown. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Comment entre-t-il?",
+   "Surtout par des pare-feu Zyxel",
+   "Truesec l’a constaté dans la plupart des cas qu’elle a traités.[[truesec]] Sekoia dit qu’au moins huit victimes inscrites utilisaient des pare-feu Zyxel pour l’accès à distance au moment de l’intrusion.[[sekoia]] L’agence allemande de cybersécurité rapporte la même conviction chez des chercheurs.[[bsi]]",
+   4
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Aucune source consultée ne donne de lieu.",
+   0
+  ],
+  [
+   "Est-ce un ancien groupe sous un nouveau nom?",
+   "Non confirmé",
+   "Son rançongiciel pour Windows est construit à partir du code divulgué de LockBit et se comporte comme deux souches antérieures, DarkRace et DoNex.[[thn]] Sekoia n’a pas pu confirmer de lien.[[sekoia]]",
+   3
+  ],
+  [
+   "Combien de données prend-il?",
+   "Souvent des dizaines de gigaoctets",
+   "Sekoia évalue la moyenne à environ 70 Go par victime, sans les cas extrêmes, surtout des PDF et des documents numérisés.[[sekoia]] Ces chiffres reposent sur le propre site du groupe.",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Surtout des petites et moyennes entreprises",
+   "La plupart des victimes inscrites se trouvaient aux États-Unis, et les autres surtout en Europe.[[sekoia]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Utilisons-nous un pare-feu Zyxel, et est-il à la version 5.39 ou une version ultérieure?",
+   "Zyxel dit que les versions 5.39 et ultérieures sont à l’abri de l’exploitation signalée.[[zyxel]] Le Centre canadien pour la cybersécurité a aussi exhorté les utilisateurs à faire la mise à jour.[[cccs]]"
+  ],
+  [
+   "Avons-nous changé les mots de passe d’administrateur après la mise à jour?",
+   "Le CERT-Bund allemand a signalé des intrusions dans des organisations qui avaient fait la mise à jour sans changer les mots de passe.[[secweek]]"
+  ],
+  [
+   "Y a-t-il des comptes de pare-feu que nous ne reconnaissons pas?",
+   "Truesec a trouvé des comptes que les attaquants avaient créés sur des pare-feu.[[truesec]]"
+  ],
+  [
+   "Une personne qui contrôle le pare-feu pourrait-elle aussi atteindre nos sauvegardes?",
+   "SEC Consult a vu des attaquants passer du pare-feu aux sauvegardes Veeam.[[sec]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK. La plupart sont cités dans le rapport de Truesec sur des cas survenus à partir d’octobre 2024. Nous avons associé nous-mêmes la première ligne et la dernière à ce que décrivent les rapports.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Pare-feu Zyxel, probablement par une faille numérotée plus tard CVE-2024-11667.[[sekoia]]"
+  ],
+  [
+   "Accès initial",
+   "T1078.003",
+   "Local Accounts",
+   "Comptes créés sur le pare-feu.[[truesec]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1003",
+   "OS Credential Dumping",
+   "Mimikatz utilisé pour recueillir des mots de passe du réseau.[[truesec]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1021.001",
+   "Remote Desktop Protocol",
+   "Déplacements au moyen du bureau à distance de Windows.[[truesec]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Logiciels de sécurité désactivés.[[truesec]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Machines choisies chiffrées.[[truesec]] Une version Linux visant les serveurs VMware semblait inachevée.[[sekoia]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Supprime les clichés instantanés, que Windows conserve pour la récupération.[[sekoia]]"
+  ]
+ ],
+ "events": [
+  [
+   "Août 2024",
+   "Premiers incidents observés.[[bsi]] Helldown publie des données qui, selon lui, proviennent de Zyxel.[[sec]]"
+  ],
+  [
+   "Octobre 2024",
+   "Une plus grande vague d’attaques.[[bsi]]"
+  ],
+  [
+   "Novembre 2024",
+   "Des chercheurs et l’agence allemande de cybersécurité publient des mises en garde.[[truesec]][[sekoia]][[bsi]] La dernière inscription est relevée.[[rlive]]"
+  ],
+  [
+   "Décembre 2024",
+   "Les États-Unis ajoutent la faille de Zyxel à leur liste de failles dont l’utilisation dans des attaques est connue.[[secweek]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Quelle faille exactement a été utilisée.</b> Sekoia désigne CVE-2024-11667 comme probable.[[sekoia]] L’article de SecurityWeek lie les attaques signalées à une autre faille, CVE-2024-42057.[[secweek]] L’agence allemande disait à l’époque que ce n’était pas clair.[[bsi]]",
+  "<b>Si la mise à jour suffisait.</b> SEC Consult a vu des attaques réussies contre des pare-feu qui avaient déjà la version 5.39.[[sec]] Zyxel dit que cette version est sûre,[[zyxel]] et des mots de passe inchangés peuvent expliquer certains cas.[[secweek]]",
+  "<b>Si Zyxel elle-même a subi une intrusion.</b> Sa branche européenne figure sur la liste du groupe.[[sekoia]] Nous n’avons trouvé aucune déclaration de l’entreprise qui le confirme.",
+  "<b>La revendication canadienne.</b> Nous n’avons trouvé aucune déclaration publique confirmant une attaque de la part de l’organisation canadienne de la liste de ce site. Cette inscription est à considérer comme une revendication."
+ ],
+ "sources": {
+  "bsi": [
+   "Office fédéral allemand de la sécurité des technologies de l’information (BSI)",
+   "Zyxel Firewalls zur Verbreitung von Ransomware missbraucht (in German)",
+   "22 novembre 2024",
+   "Gouvernement",
+   "https://allianz-fuer-cybersicherheit.de/SharedDocs/Cybersicherheitswarnungen/DE/2024/2024-290907-1032.pdf"
+  ],
+  "truesec": [
+   "Truesec",
+   "Helldown Ransomware Group",
+   "7 novembre 2024",
+   "Entreprise de recherche",
+   "https://truesec.com/hub/blog/helldown-ransomware-group"
+  ],
+  "sekoia": [
+   "Sekoia",
+   "Helldown Ransomware: an overview of this emerging threat",
+   "19 novembre 2024",
+   "Entreprise de recherche",
+   "https://www.sekoia.com/blog/helldown-ransomware-an-overview-of-this-emerging-threat"
+  ],
+  "sec": [
+   "SEC Consult",
+   "Ransomgroup Helldown: Attacks on Zyxel Devices",
+   "21 novembre 2024",
+   "Entreprise de recherche",
+   "https://sec-consult.com/blog/detail/ransomgroup-helldown-attacks-on-zyxel-devices/"
+  ],
+  "thn": [
+   "The Hacker News",
+   "New ‘Helldown’ Ransomware Variant Expands Attacks to VMware and Linux Systems",
+   "19 novembre 2024",
+   "Article de presse",
+   "https://thehackernews.com/2024/11/new-helldown-ransomware-expands-attacks.html"
+  ],
+  "zyxel": [
+   "Zyxel",
+   "Security advisory: protecting against recent firewall threats",
+   "27 novembre 2024",
+   "Avis du fournisseur",
+   "https://www.zyxel.com/us/en-us/support/security-advisories/zyxel-security-advisory-protecting-against-recent-firewall-threats-11-27-2024"
+  ],
+  "cccs": [
+   "Centre canadien pour la cybersécurité",
+   "Zyxel security advisory (AV24-689)",
+   "2 décembre 2024",
+   "Gouvernement",
+   "https://cyber.gc.ca/en/alerts-advisories/zyxel-security-advisory-av24-689"
+  ],
+  "secweek": [
+   "SecurityWeek",
+   "CISA Warns of Zyxel Firewall Vulnerability Exploited in Attacks",
+   "4 décembre 2024",
+   "Article de presse",
+   "https://www.securityweek.com/cisa-warns-of-zyxel-firewall-vulnerability-exploited-in-attacks/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Helldown leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/helldown"
+  ]
+ }
+}

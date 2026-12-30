@@ -1,0 +1,208 @@
+{
+ "group": "Dragonransomware",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Groupe de hacktivistes prorusse doté d’un rançongiciel rudimentaire",
+ "lede": "Mieux connu sous le nom de Dragon RaaS, ce groupe est issu de Stormous, un groupe de pirates prorusse. Il défigure surtout des sites Web mal protégés et verrouille parfois leurs fichiers.[[s1]] Nous n’avons trouvé aucune preuve qu’il soit lié à DragonForce, qui a son propre profil sur ce site.",
+ "facts": [
+  [
+   "Première apparition",
+   "Juillet 2024[[s1]]"
+  ],
+  [
+   "Autres noms",
+   "Dragon RaaS, DragonRansom, Dragon Team[[s1]]"
+  ],
+  [
+   "Lié à",
+   "Stormous[[s1]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Failles de sites Web, mots de passe faibles ou par défaut, identifiants volés[[s1]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "part",
+   "Ses demandes de rançon réclament environ 300 dollars américains, mais son activité consiste surtout à défigurer des sites Web[[s1]]"
+  ]
+ ],
+ "statep": [
+  "SentinelOne qualifie le groupe de prorusse en raison de ses racines dans Stormous, qui vise des organisations qu’il considère comme hostiles à la Russie.[[s1]] Prendre parti n’est pas la même chose que travailler pour un gouvernement. Nous n’avons trouvé aucun rapport selon lequel un État le dirige, le paie ou l’abrite."
+ ],
+ "findings": [
+  [
+   "Est-ce un nouveau groupe?",
+   "Probablement une ramification",
+   "SentinelOne a constaté que son rançongiciel pour Windows était presque identique à un autre utilisé par Stormous, avec les mêmes voies de paiement.[[s1]] StealthMole le voit aussi comme une branche ou une marque d’un groupe plus grand, mais dit que c’est une question de probabilité.[[sm]]",
+   3
+  ],
+  [
+   "Est-ce le même groupe que DragonForce?",
+   "Aucun lien trouvé",
+   "Les rapports de SentinelOne et de StealthMole sur ce groupe ne relient pas les deux.[[s1]][[sm]]",
+   3
+  ],
+  [
+   "À quel point est-il dangereux?",
+   "Moins qu’il ne le prétend",
+   "Il annonçait un rançongiciel unique et très rapide. SentinelOne a trouvé du code existant légèrement modifié, utilisé seulement à l’occasion.[[s1]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "De petites organisations dont la sécurité est faible",
+   "De nombreux pays sont touchés, et SentinelOne nomme le Canada parmi ceux qu’on voit souvent.[[s1]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Ses messages mêlent un mauvais anglais et certains éléments russes.[[sm]] Cela ne montre pas où se trouvent ses membres.",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Les logiciels, les thèmes et les extensions de notre site Web sont-ils à jour?",
+   "Le groupe et ses alliés utilisent des failles connues dans des modules complémentaires de WordPress et des logiciels de serveur Web.[[s1]]"
+  ],
+  [
+   "Avons-nous changé les mots de passe par défaut du panneau de gestion de notre site Web?",
+   "Les mots de passe d’administrateur par défaut ou faciles à deviner font partie de ses moyens d’accès.[[s1]]"
+  ],
+  [
+   "Une seule intrusion exposerait-elle tous nos sites?",
+   "Un seul panneau d’hébergement exposé peut permettre au groupe de frapper plusieurs sites Web d’un coup, chacun étant ensuite revendiqué comme une victime distincte.[[s1]]"
+  ],
+  [
+   "Conservons-nous une copie saine de notre site Web ailleurs?",
+   "Son outil Web peut chiffrer tout le dossier d’un site et remplacer la page par un message de rançon.[[s1]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK, dont nous avons établi la correspondance avec les constatations de SentinelOne. SentinelOne décrit les moyens d’accès comme étant communs à plusieurs groupes alliés.[[s1]]",
+ "tech": [
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Failles connues dans des thèmes et des extensions WordPress et dans des serveurs Web LiteSpeed.[[s1]]"
+  ],
+  [
+   "Accès initial",
+   "T1110",
+   "Brute Force",
+   "Tentatives de deviner des mots de passe.[[s1]]"
+  ],
+  [
+   "Accès initial",
+   "T1078",
+   "Valid Accounts",
+   "Mots de passe d’administrateur par défaut et identifiants volés par des logiciels malveillants.[[s1]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1505.003",
+   "Server Software Component: Web Shell",
+   "Un script placé sur le site Web pour le contrôler et chiffrer des fichiers.[[s1]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Dossiers de sites Web et, dans certains cas, ordinateurs Windows.[[s1]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1491.002",
+   "Defacement: External Defacement",
+   "Pages Web remplacées par le message du groupe.[[s1]]"
+  ]
+ ],
+ "events": [
+  [
+   "Juillet 2024",
+   "Son canal Telegram ouvre.[[s1]]"
+  ],
+  [
+   "Octobre 2024",
+   "Il revendique une attaque contre une université privée du Yémen et annonce un service de rançongiciel le lendemain.[[s1]][[sm]]"
+  ],
+  [
+   "Décembre 2024",
+   "Le dernier mois où Ransomware.live a relevé des inscriptions.[[rlive]]"
+  ],
+  [
+   "Mars 2025",
+   "Il annonce plusieurs autres victimes.[[s1]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Ce que « victime » veut dire ici.</b> Beaucoup de ses revendications visent des sites Web défigurés,[[s1]] ce qui n’est pas la même chose qu’une intrusion dans les systèmes internes d’une organisation.",
+  "<b>Les revendications canadiennes.</b> Nous n’avons trouvé aucune déclaration publique de Phantom Security Group, une entreprise de sécurité de la région de Toronto, confirmant une attaque. L’inscription dit que ses fichiers ont été chiffrés.[[ph]]",
+  "<b>S’il est encore actif.</b> Ransomware.live n’a rien relevé depuis décembre 2024,[[rlive]] mais SentinelOne a vu des revendications en 2025;[[s1]] les sites de suivi ne montrent donc pas tout."
+ ],
+ "sources": {
+  "s1": [
+   "SentinelOne",
+   "Dragon RaaS: Pro-Russian Hacktivist Group Aims to Build on “The Five Families” Cybercrime Reputation",
+   "19 mars 2025",
+   "Entreprise de recherche",
+   "https://sentinelone.com/blog/dragon-raas-pro-russian-hacktivist-group-aims-to-build-on-the-five-families-cybercrime-reputation"
+  ],
+  "sm": [
+   "StealthMole",
+   "The Storm Behind the Dragon: Unmasking the Infrastructure Powering Dragon Ransom",
+   "5 août 2025",
+   "Entreprise de recherche",
+   "https://stealthmole-intelligence-hub.blogspot.com/2025/08/the-storm-behind-dragon-unmasking.html"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Dragonransomware: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/dragonransomware"
+  ],
+  "ph": [
+   "Ransomware.live",
+   "Listing for phantomsecurity.ca",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/cGhhbnRvbXNlY3VyaXR5LmNhQGRyYWdvbnJhbnNvbXdhcmU"
+  ]
+ }
+}

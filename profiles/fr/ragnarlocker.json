@@ -1,0 +1,152 @@
+{
+ "group": "Ragnarlocker",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de rançongiciel, démantelé par la police",
+ "lede": "Ragnar Locker volait des données, verrouillait des systèmes et exigeait un paiement. La police a mis hors service ses serveurs et son site de fuite en octobre 2023.[[euro]][[bleep]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Décembre 2019[[thn]]; connu du FBI depuis avril 2020[[fbi]]"
+  ],
+  [
+   "Autres noms",
+   "Ragnar Locker, RagnarLocker[[fbi]]"
+  ],
+  [
+   "Base probable",
+   "Non établie"
+  ],
+  [
+   "État actuel",
+   "Démantelé en octobre 2023[[euro]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il exigeait un paiement pour déverrouiller les fichiers et garder confidentielles les données volées[[thn]]"
+  ]
+ ],
+ "statep": [
+  "Le FBI a constaté que le rançongiciel cesse de fonctionner sur les ordinateurs réglés en russe, en ukrainien, en biélorusse et dans plusieurs autres langues d’anciens pays soviétiques.[[fbi]] C’est un indice sur ceux qu’il évite, pas une preuve de l’endroit où il est basé ni d’un lien avec un État."
+ ],
+ "findings": [
+  [
+   "Que voulait-il?",
+   "De l’argent",
+   "Il pratiquait la double extorsion : une demande pour déverrouiller les fichiers, appuyée par la menace de publier les données volées.[[thn]]",
+   2
+  ],
+  [
+   "Comment se cachait-il?",
+   "Il fonctionnait dans son propre ordinateur virtuel",
+   "Le FBI a dit que les attaquants installaient une machine virtuelle Windows XP personnalisée sur le système de la victime pour exécuter le rançongiciel.[[fbi]]",
+   4
+  ],
+  [
+   "Qui visait-il?",
+   "Des entreprises et des infrastructures essentielles",
+   "En janvier 2022, le FBI avait recensé au moins 52 organisations touchées dans 10 secteurs d’infrastructures essentielles.[[fbi]] La police parle de 168 entreprises internationales depuis 2020.[[euro]]",
+   4
+  ],
+  [
+   "Était-il loué à d’autres criminels?",
+   "Non, selon ce qui a été rapporté",
+   "BleepingComputer a rapporté qu’il était semi-privé et travaillait avec des testeurs d’intrusion externes au lieu d’avoir un programme d’affiliation ouvert.[[bleep]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Oui, un développeur soupçonné et d’autres personnes",
+   "Le principal développeur soupçonné a comparu devant des magistrats à Paris en octobre 2023. Six suspects en tout ont été entendus dans quatre pays.[[euro]]",
+   4
+  ]
+ ],
+ "events": [
+  [
+   "Décembre 2019",
+   "Le groupe apparaît.[[thn]]"
+  ],
+  [
+   "Septembre 2021",
+   "La police arrête deux suspects en Ukraine.[[euro]]"
+  ],
+  [
+   "Mars 2022",
+   "Le FBI publie des indices techniques à surveiller.[[fbi]]"
+  ],
+  [
+   "Octobre 2022",
+   "La police arrête un suspect au Canada.[[euro]]"
+  ],
+  [
+   "Octobre 2023",
+   "Une opération menée par la France, avec Eurojust et Europol, met hors service neuf serveurs aux Pays-Bas, en Allemagne et en Suède et saisit des cryptomonnaies.[[euro]]"
+  ]
+ ],
+ "unknown": [
+  "<b>L’objet de l’arrestation au Canada.</b> Eurojust la mentionne dans son compte rendu de l’affaire, mais ne dit pas à quel rançongiciel le suspect était lié.[[euro]]",
+  "<b>L’issue des procédures judiciaires.</b> Nous n’avons trouvé aucun signalement du résultat d’un procès pour le développeur soupçonné.",
+  "<b>Les revendications canadiennes.</b> Nos recherches n’ont donné aucun avis public des organisations que nous avons vérifiées. Une inscription est une affirmation, pas la preuve d’une attaque."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications",
+  "Avis des victimes elles-mêmes"
+ ],
+ "sources": {
+  "euro": [
+   "Eurojust",
+   "Major international operation against Ragnar Locker ransomware group",
+   "20 octobre 2023",
+   "Gouvernement",
+   "https://www.eurojust.europa.eu/news/major-international-operation-against-ragnar-locker-ransomware-group-eurojust-support"
+  ],
+  "fbi": [
+   "FBI",
+   "FLASH: RagnarLocker Ransomware Indicators of Compromise (PDF)",
+   "7 mars 2022",
+   "Gouvernement",
+   "https://ic3.gov/CSA/2022/220307.pdf"
+  ],
+  "bleep": [
+   "BleepingComputer",
+   "Police arrest Ragnar Locker ransomware developer in France",
+   "Octobre 2023",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/police-arrests-ragnar-locker-ransomware-developer-in-france/"
+  ],
+  "thn": [
+   "The Hacker News",
+   "Europol Dismantles Ragnar Locker Ransomware Infrastructure, Nabs Key Developer",
+   "Octobre 2023",
+   "Article de presse",
+   "https://thehackernews.com/2023/10/europol-dismantles-ragnar-locker.html"
+  ]
+ }
+}

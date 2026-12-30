@@ -1,0 +1,220 @@
+{
+ "group": "Alphalocker",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Groupe de rançongiciel aussi connu sous le nom d’Alpha",
+ "lede": "Un groupe de rançongiciel habituellement appelé Alpha, dont le site de fuite s’appelle MYDATA.[[ne]] Symantec a constaté que son programme ressemble beaucoup à NetWalker, une opération de rançongiciel démantelée par la police en 2021.[[sym]] Ce n’est pas ALPHV, aussi connu sous le nom de BlackCat.[[ne]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Février 2023, selon Symantec; mai 2023 dans d’autres recherches[[sym]][[ne]]"
+  ],
+  [
+   "Autres noms",
+   "Alpha, Alpha Locker, MyData[[wg]]"
+  ],
+  [
+   "Lié à",
+   "Code semblable à celui de NetWalker[[sym]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "État actuel",
+   "Aucune inscription depuis février 2026[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il exige un paiement en bitcoins et menace de publier des données[[wg]][[ne]]"
+  ]
+ ],
+ "statep": [
+  "Nous n’avons trouvé aucun rapport de gouvernement ou de recherche liant le groupe à un État. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Est-ce le retour de NetWalker?",
+   "Peut-être, mais ce n’est pas prouvé",
+   "Symantec a vu de fortes ressemblances dans le code et le site de paiement. Selon l’entreprise, d’anciens développeurs de NetWalker sont peut-être derrière, ou quelqu’un a peut-être obtenu et modifié l’ancien programme.[[sym]]",
+   3
+  ],
+  [
+   "Est-ce l’AlphaLocker de 2016?",
+   "Nous n’avons rien trouvé qui les relie",
+   "Une trousse plus ancienne de ce nom se vendait environ 65 dollars américains et reposait sur un exemple de code gratuit.[[tp]] La description du groupe actuel sur un site de suivi correspond à cette ancienne trousse[[rlive]] et semble confondre les deux.",
+   2
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Aucune source consultée ne donne de lieu.",
+   0
+  ],
+  [
+   "Comment fonctionne-t-il?",
+   "Il verrouille des fichiers et publie des données volées",
+   "Les victimes sont dirigées vers un site privé pour discuter et payer.[[ne]] Dans les attaques vues par Symantec, le groupe s’appuyait sur des outils Windows ordinaires.[[sym]]",
+   3
+  ],
+  [
+   "Quelle est l’ampleur de ses demandes?",
+   "Petites, dans les cas observés",
+   "Netenrich a relevé une demande d’environ 0,27 bitcoin dans un cas et a qualifié les demandes du groupe d’irrégulières.[[ne]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "De nombreux secteurs, surtout aux États-Unis",
+   "Les services professionnels, la technologie et la fabrication arrivent en tête de ses inscriptions.[[rlive]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "Nous n’avons trouvé aucune arrestation liée à ce groupe.",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Remarquerions-nous un usage inhabituel d’outils Windows normaux?",
+   "Symantec a vu le groupe utiliser quatre outils courants, dont PsExec pour passer d’un ordinateur à l’autre.[[sym]]"
+  ],
+  [
+   "Limitons-nous les personnes qui peuvent exécuter des outils d’administration à distance?",
+   "PsExec, un outil légitime de Microsoft, était le principal moyen de propagation des attaquants.[[sym]]"
+  ],
+  [
+   "Conservons-nous une sauvegarde qu’un attaquant présent dans notre réseau ne peut pas atteindre?",
+   "Le groupe chiffre les fichiers des systèmes qu’il atteint.[[sym]][[wg]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK. Nous les avons associés aux outils et aux comportements décrits par Symantec. Ce que nous avons lu ne décrit pas comment le groupe entre au départ.",
+ "tech": [
+  [
+   "Prise de contrôle",
+   "T1059.001",
+   "PowerShell",
+   "Utilisé pour charger le rançongiciel.[[sym]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1021.002",
+   "SMB/Windows Admin Shares",
+   "PsExec utilisé pour passer d’un ordinateur à l’autre.[[sym]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1489",
+   "Service Stop",
+   "Arrête des programmes et des services avant le chiffrement.[[sym]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Les fichiers reçoivent une extension aléatoire de huit caractères.[[ne]]"
+  ]
+ ],
+ "events": [
+  [
+   "Janvier 2021",
+   "Une opération policière internationale met NetWalker hors service.[[sym]]"
+  ],
+  [
+   "Février 2023",
+   "Première observation d’Alpha par Symantec.[[sym]]"
+  ],
+  [
+   "Juin 2023",
+   "Sa demande de rançon utilise le nom Alpha Locker.[[ne]]"
+  ],
+  [
+   "Janvier 2024",
+   "Son site de fuite MYDATA est signalé, avec six victimes.[[ne]]"
+  ],
+  [
+   "Février 2024",
+   "Symantec publie sa comparaison avec NetWalker.[[sym]]"
+  ],
+  [
+   "Février 2026",
+   "Sa dernière inscription sur le site de suivi.[[rlive]]"
+  ]
+ ],
+ "unknown": [
+  "<b>La revendication visant Levelwear et Accolade Group.</b> L’inscription du site de suivi combine les deux noms avec celui d’une entreprise taïwanaise et indique Taïwan comme pays.[[lev]] Nous n’avons trouvé aucune déclaration publique confirmant une attaque.",
+  "<b>Qui le dirige.</b> Symantec a présenté deux possibilités et n’a pas tranché entre elles.[[sym]]",
+  "<b>Comment il entre.</b> Nous n’avons trouvé aucun compte rendu publié de sa première étape dans un réseau."
+ ],
+ "sources": {
+  "sym": [
+   "Symantec",
+   "Alpha Ransomware Emerges From NetWalker Ashes",
+   "16 février 2024",
+   "Entreprise de recherche",
+   "https://www.security.com/threat-intelligence/alpha-netwalker-ransomware"
+  ],
+  "ne": [
+   "Netenrich",
+   "Alpha Ransomware: A Deep Dive Into Its Operations",
+   "29 janvier 2024",
+   "Entreprise de recherche",
+   "https://netenrich.com/blog/alpha-ransomware-a-deep-dive-into-its-operations"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Alpha Locker: ransomware tracker entry",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/alpha-locker"
+  ],
+  "tp": [
+   "Threatpost",
+   "Criminals Peddling Affordable AlphaLocker Ransomware",
+   "5 mai 2016",
+   "Article de presse",
+   "https://threatpost.com/criminals-peddling-affordable-alphalocker-ransomware"
+  ],
+  "lev": [
+   "Ransomware.live",
+   "Listing for Accolade Group and Levelwear",
+   "24 janvier 2024",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/YWNjb2xhZGUtZ3JvdXAuY29tICsgbGV2ZWx3ZWFyLmNvbSArVGFpd2FuICBtaWNyb2VsZWN0cm9uaWNzKENSTSkuQGFscGhhbG9ja2Vy"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Alphalocker leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/alphalocker"
+  ]
+ }
+}

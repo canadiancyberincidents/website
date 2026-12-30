@@ -1,0 +1,249 @@
+{
+ "group": "Fog",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de rançongiciel et d’extorsion de données",
+ "lede": "Rançongiciel suivi pour la première fois en mai 2024, alors qu’il touchait des écoles américaines au moyen de mots de passe VPN volés.[[aw]] Il a plus tard servi à voler des données en plus de verrouiller des systèmes, et s’est étendu à d’autres secteurs.[[awsw]][[symantec]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Mai 2024[[aw]]"
+  ],
+  [
+   "Autres noms",
+   "FOG; aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Non établie"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Mots de passe VPN volés, systèmes non corrigés, courriel[[aw]][[symantec]]"
+  ],
+  [
+   "Activité",
+   "Présence publique plus discrète depuis le début de 2025[[triskele]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun établi",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Arctic Wolf a jugé que ses utilisateurs étaient motivés par l’argent[[aw]]"
+  ]
+ ],
+ "statep": [
+  "Symantec a dit qu’une intrusion de mai 2025 dans une institution financière d’Asie avait peut-être été de l’espionnage, le rançongiciel servant de leurre. L’entreprise n’a nommé aucun État.[[symantec]]"
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "Arctic Wolf a dit que l’organisation derrière ce rançongiciel était inconnue.[[aw]]",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent, dans la plupart des cas observés",
+   "Arctic Wolf a jugé que le motif était financier.[[aw]] Symantec a évoqué la possibilité d’espionnage dans un cas.[[symantec]]",
+   3
+  ],
+  [
+   "Vole-t-il des données en plus de les verrouiller?",
+   "Oui, dans les attaques ultérieures",
+   "Les premiers cas ne montraient aucun vol de données.[[aw]] En octobre 2024, Arctic Wolf signalait que des fichiers étaient pris avant le chiffrement.[[awsw]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "L’éducation d’abord, puis d’autres secteurs",
+   "Environ 80 % des premiers cas touchaient l’éducation.[[aw]] Les intrusions ultérieures semblaient opportunistes.[[awsw]]",
+   3
+  ],
+  [
+   "Est-il encore actif?",
+   "Beaucoup plus discret",
+   "Triskele Labs a noté une présence publique plus discrète depuis le début de 2025, et a prévenu que cela ne veut pas dire qu’il a cessé ses activités.[[triskele]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "Nous n’avons trouvé aucun signalement d’arrestation ou d’accusation.",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Chaque compte VPN exige-t-il un deuxième facteur, y compris les comptes enregistrés sur le pare-feu lui-même?",
+   "Dans les intrusions visant SonicWall, les comptes étaient locaux à l’appareil et Arctic Wolf n’a pu confirmer un deuxième facteur pour aucun d’eux.[[awsw]]"
+  ],
+  [
+   "Le micrologiciel de nos appareils VPN et de nos pare-feu est-il à jour?",
+   "Aucun des appareils SonicWall touchés n’avait le correctif pour CVE-2024-40766, mais l’exploitation de cette faille n’a pas été prouvée.[[awsw]]"
+  ],
+  [
+   "Nos sauvegardes sont-elles hors ligne ou autrement hors de portée d’un attaquant?",
+   "Des attaquants ont supprimé des sauvegardes Veeam de l’espace de stockage.[[aw]]"
+  ],
+  [
+   "Le personnel reconnaîtrait-il un fichier ZIP se faisant passer pour un avis de paie?",
+   "Une campagne a utilisé un fichier appelé Pay Adjustment.zip.[[trend]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Accès initial",
+   "T1078, T1133",
+   "Valid Accounts, External Remote Services",
+   "Identifiants VPN compromis.[[aw]]"
+  ],
+  [
+   "Accès initial",
+   "T1566",
+   "Phishing",
+   "Un fichier de raccourci déguisé en PDF dans une archive ZIP.[[trend]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1550.002",
+   "Pass the Hash",
+   "Empreintes de mots de passe volées et bourrage d’identifiants utilisés pour se déplacer.[[aw]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1068",
+   "Exploitation for Privilege Escalation",
+   "Un pilote Intel vulnérable utilisé pour obtenir des droits plus élevés.[[trend]]"
+  ],
+  [
+   "Vol de données",
+   "T1560",
+   "Archive Collected Data",
+   "7-Zip, FreeFileSync et MegaSync observés dans le cas de 2025 en Asie.[[symantec]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Disques de machines virtuelles chiffrés; les noms de fichiers se terminent par .FOG ou .FLOCKED.[[aw]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Clichés instantanés de Windows et sauvegardes Veeam supprimés.[[aw]]"
+  ]
+ ],
+ "technote": "Les comportements décrits proviennent des sources citées. Les numéros de techniques MITRE ATT&CK sont notre propre correspondance. Différents attaquants travaillent différemment.",
+ "events": [
+  [
+   "Mai 2024",
+   "Arctic Wolf commence à suivre Fog dans des attaques contre des organisations américaines.[[aw]]"
+  ],
+  [
+   "Août à octobre 2024",
+   "Fog et Akira sont utilisés dans au moins 30 intrusions passant par des comptes VPN SonicWall, Fog dans environ le quart d’entre elles.[[awsw]]"
+  ],
+  [
+   "Avril 2025",
+   "Trend Micro signale des demandes de rançon qui se moquent du département de l’Efficacité gouvernementale des États-Unis (DOGE). Le site de fuite avait inscrit 100 victimes depuis janvier.[[trend]]"
+  ],
+  [
+   "Juin 2025",
+   "Symantec signale des outils inhabituels, dont un logiciel de surveillance des employés, dans une attaque en Asie.[[symantec]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Ville de Cold Lake, Alberta",
+   "Juillet 2024",
+   "Confirmé. Une cyberattaque a chiffré certains systèmes de la Ville, pour lesquels une rançon a été exigée. La Ville a dit que les renseignements personnels et sensibles n’avaient pas été touchés.[[coldlake]]",
+   "Fog a inscrit la Ville et affirmé détenir 10 Go de données.[[rlcold]] L’avis de la Ville ne nomme aucun groupe.[[coldlake]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Qui est derrière.</b> Arctic Wolf a constaté que la structure du groupe était inconnue, et nous n’avons trouvé aucune identification publique ultérieure.[[aw]]",
+  "<b>Si tous ceux qui l’utilisent forment une seule équipe.</b> Du code en commun peut indiquer une source commune, mais Arctic Wolf n’a pas jugé cela concluant.[[aw]]"
+ ],
+ "sources": {
+  "aw": [
+   "Arctic Wolf",
+   "Lost in the Fog: a new ransomware threat",
+   "4 juin 2024",
+   "Entreprise de recherche",
+   "https://arcticwolf.com/resources/blog/lost-in-the-fog-a-new-ransomware-threat"
+  ],
+  "awsw": [
+   "Arctic Wolf",
+   "Increased Fog and Akira ransomware activity linked to SonicWall SSL VPN",
+   "24 octobre 2024",
+   "Entreprise de recherche",
+   "https://arcticwolf.com/resources/blog-uk/arctic-wolf-labs-observes-increased-fog-akira-ransomware-activity-linked-to-sonicwall-ssl-vpn/"
+  ],
+  "trend": [
+   "Trend Micro",
+   "FOG ransomware concealed within binary loaders linking themselves",
+   "21 avril 2025",
+   "Entreprise de recherche",
+   "https://www.trendaisecurity.com/en/resources-insights/trendai-security-blog/fog-ransomware-concealed-within-binary-loaders-linking-themselve"
+  ],
+  "symantec": [
+   "Symantec",
+   "Fog ransomware: unusual toolset used in recent attack",
+   "12 juin 2025",
+   "Entreprise de recherche",
+   "https://www.security.com/threat-intelligence/fog-ransomware-attack"
+  ],
+  "triskele": [
+   "Triskele Labs",
+   "FOG threat profile",
+   "30 juin 2026",
+   "Entreprise de recherche",
+   "https://www.triskelelabs.com/resources/fog"
+  ],
+  "coldlake": [
+   "Ville de Cold Lake",
+   "City begins recovery after cyber attack",
+   "2024",
+   "Avis de la victime",
+   "https://coldlake.com/en/news/city-begins-recovery-after-cyber-attack.aspx"
+  ],
+  "rlcold": [
+   "Ransomware.live",
+   "Listing for City of Cold Lake",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/Q2l0eSBvZiBDb2xkIExha2VAZm9n"
+  ]
+ },
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Déclarations des victimes",
+  "Sites de suivi des revendications"
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "group": "Darkside",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Ancien groupe de location de rançongiciel",
+ "lede": "DarkSide louait son rançongiciel à d’autres criminels. Son attaque contre Colonial Pipeline, aux États-Unis, en mai 2021 a attiré l’attention du monde entier, et il a annoncé sa fermeture quelques jours plus tard.[[doj]][[krebs]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Août 2020[[mandiant]]"
+  ],
+  [
+   "Autres noms",
+   "DARKSIDE[[mandiant]]"
+  ],
+  [
+   "Base probable",
+   "Russie, selon le président Biden en mai 2021[[biden]]"
+  ],
+  [
+   "Moyens d’accès",
+   "Hameçonnage, logiciels accessibles par Internet, comptes d’accès à distance[[csa]]"
+  ],
+  [
+   "État actuel",
+   "Fermeture annoncée en mai 2021[[mandiant]][[krebs]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : des acteurs qui se trouveraient en Russie, aucun rôle gouvernemental démontré",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Les affiliés et les exploitants se partageaient les rançons[[mandiant]]"
+  ]
+ ],
+ "statep": [
+  "Le président Biden a dit le 11 mai 2021 que les services de renseignement américains n’avaient aucune preuve d’une participation de la Russie, que les auteurs du rançongiciel se trouvaient en Russie et que la Russie avait une certaine responsabilité d’agir à cet égard.[[biden]]",
+  "Mandiant a rapporté qu’il était interdit aux affiliés de viser des organisations de la Communauté des États indépendants, un groupe d’anciens pays soviétiques.[[mandiant]] Cela ne démontre pas un contrôle par un État."
+ ],
+ "findings": [
+  [
+   "Que voulait-il?",
+   "De l’argent",
+   "Il chiffrait et volait des données, puis menaçait de les publier.[[csa]]",
+   4
+  ],
+  [
+   "Comment gagnait-il de l’argent?",
+   "Un rançongiciel-service",
+   "Les exploitants fournissaient le rançongiciel et prenaient une part : 25 % des petites rançons, une part qui descendait à 10 % pour les plus grosses, selon des annonces sur des forums criminels rapportées par Mandiant.[[mandiant]]",
+   3
+  ],
+  [
+   "Qui visait-il?",
+   "De grandes organisations aux revenus élevés",
+   "Un avis américain, citant des informations publiques, le disait des attaques menées depuis août 2020.[[csa]] Mandiant a dit que la plupart des victimes étaient aux États-Unis.[[mandiant]]",
+   4
+  ],
+  [
+   "De l’argent a-t-il été récupéré?",
+   "Une partie d’une rançon",
+   "Le département américain de la Justice a saisi environ 2,3 millions de dollars américains en bitcoins provenant du paiement de Colonial Pipeline.[[doj]]",
+   4
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucune arrestation de dirigeant signalée",
+   "En novembre 2021, les États-Unis ont offert jusqu’à 10 millions de dollars américains pour des renseignements permettant de localiser ses dirigeants.[[cyberscoop]]",
+   2
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK tirés de l’avis de la CISA et du FBI de mai 2021. Certains détails viennent de Mandiant, qui a constaté que les différents affiliés travaillaient différemment.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1566, T1190, T1133",
+   "Phishing, Exploit Public-Facing Application, External Remote Services",
+   "Hameçonnage, failles logicielles et accès à distance.[[csa]] Un affilié a utilisé une faille de SonicWall, CVE-2021-20016.[[mandiant]]"
+  ],
+  [
+   "Vol de données",
+   "Not listed",
+   "Data theft",
+   "Rclone et des méthodes semblables utilisés pour copier des données vers l’extérieur avant le chiffrement.[[mandiant]]"
+  ],
+  [
+   "Dissimulation",
+   "T1090.003",
+   "Multi-hop Proxy",
+   "Trafic acheminé par des relais pour cacher sa source.[[csa]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Fichiers chiffrés avec les méthodes Salsa20 et RSA.[[csa]]"
+  ]
+ ],
+ "events": [
+  [
+   "Août 2020",
+   "Le rançongiciel apparaît pour la première fois.[[mandiant]]"
+  ],
+  [
+   "7 mai 2021",
+   "Colonial Pipeline est attaquée et met une partie de son réseau hors service.[[doj]]"
+  ],
+  [
+   "13 et 14 mai 2021",
+   "DarkSide dit à ses affiliés qu’il a perdu ses serveurs et qu’il ferme. Mandiant n’a pas pu le vérifier, et certains observateurs ont soupçonné une escroquerie de sortie.[[mandiant]][[krebs]]"
+  ],
+  [
+   "Juin 2021",
+   "Les autorités américaines annoncent la saisie d’une partie de la rançon de Colonial.[[doj]]"
+  ],
+  [
+   "Novembre 2021",
+   "Les États-Unis offrent des récompenses. CyberScoop a noté qu’un groupe appelé BlackMatter pourrait avoir des liens avec DarkSide.[[cyberscoop]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Colonial Pipeline, États-Unis",
+   "Mai 2021",
+   "Confirmé. L’entreprise a payé environ 75 bitcoins; environ 2,3 millions de dollars américains ont ensuite été récupérés par saisie.[[doj]]",
+   "Le département américain de la Justice nomme DarkSide.[[doj]]"
+  ],
+  [
+   "Brookfield Residential",
+   "Août 2020",
+   "Confirmé. L’entreprise a dit qu’un ensemble limité de fichiers avait été consulté et qu’elle croyait que les renseignements exposés se limitaient aux employés internes.[[brook]]",
+   "DarkSide a revendiqué une attaque sous le nom de Brookfield Asset Management; DataBreaches.net a conclu que la cible était Brookfield Residential, qui exploite un réseau distinct. La déclaration de l’entreprise, telle que rapportée, ne nomme aucun groupe.[[brook]]"
+  ],
+  [
+   "Location d’autos et camions Discount",
+   "Février 2021",
+   "Confirmé. L’entreprise a dit qu’un rançongiciel avait touché son siège social.[[discount]]",
+   "DarkSide a revendiqué 120 Go de données, ce qui n’a pas été vérifié.[[discount]]"
+  ],
+  [
+   "Home Hardware",
+   "Avril 2021",
+   "Confirmé. L’entreprise a dit que les systèmes de vente au détail des marchands et les données de paiement des consommateurs ne semblaient pas touchés.[[hardware]]",
+   "DarkSide a revendiqué l’attaque et publié ce qu’il disait être des données de l’entreprise.[[hardware]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Pourquoi il a fermé.</b> Le groupe a invoqué la perte de serveurs et de l’argent disparu. Cette version n’est pas vérifiée.[[mandiant]]",
+  "<b>Où sont allés ses membres.</b> Un lien avec BlackMatter a été signalé comme possible, mais n’est pas prouvé.[[cyberscoop]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications",
+  "Avis des victimes elles-mêmes"
+ ],
+ "sources": {
+  "csa": [
+   "CISA et FBI",
+   "DarkSide Ransomware: Best Practices, AA21-131A (PDF)",
+   "11 mai 2021",
+   "Gouvernement",
+   "https://www.cisa.gov/sites/default/files/publications/AA21-131A_Darkside_Ransomware.pdf"
+  ],
+  "doj": [
+   "Département de la Justice des États-Unis",
+   "Department of Justice Seizes $2.3 Million in Cryptocurrency Paid to the Ransomware Extortionists DarkSide",
+   "7 juin 2021",
+   "Gouvernement",
+   "https://www.justice.gov/archives/opa/pr/department-justice-seizes-23-million-cryptocurrency-paid-ransomware-extortionists-darkside"
+  ],
+  "mandiant": [
+   "Mandiant (Google Cloud)",
+   "Shining a Light on DARKSIDE Ransomware Operations",
+   "11 mai 2021; mis à jour le 14 mai",
+   "Entreprise de recherche",
+   "https://cloud.google.com/blog/topics/threat-intelligence/shining-a-light-on-darkside-ransomware-operations"
+  ],
+  "biden": [
+   "The Record",
+   "Biden: No evidence Russian government is involved in Colonial ransomware attack",
+   "11 mai 2021",
+   "Article de presse",
+   "https://therecord.media/biden-no-evidence-russian-government-is-involved-in-colonial-ransomware-attack/"
+  ],
+  "krebs": [
+   "KrebsOnSecurity",
+   "DarkSide Ransomware Gang Quits After Servers, Bitcoin Stash Seized",
+   "14 mai 2021",
+   "Article de presse",
+   "https://krebsonsecurity.com/2021/05/darkside-ransomware-gang-quits-after-servers-bitcoin-stash-seized/"
+  ],
+  "cyberscoop": [
+   "CyberScoop",
+   "State Department offers $10 million reward for help identifying DarkSide ringleaders",
+   "4 novembre 2021",
+   "Article de presse",
+   "https://www.cyberscoop.com/state-department-offers-10-million-reward-for-help-identifying-darkside-ringleaders/"
+  ],
+  "brook": [
+   "DataBreaches.net",
+   "Brookfield Residential confirms ransomware attack",
+   "24 août 2020",
+   "Article de presse",
+   "https://databreaches.net/2020/08/24/ca-brookfield-residential-confirms-ransomware-attack"
+  ],
+  "discount": [
+   "BleepingComputer",
+   "Leading Canadian rental car company hit by DarkSide ransomware",
+   "13 février 2021",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/leading-canadian-rental-car-company-hit-by-darkside-ransomware/amp/"
+  ],
+  "hardware": [
+   "Insurance Business",
+   "Canadian hardware store chain gets slammed by ransomware attack",
+   "5 avril 2021",
+   "Article de presse",
+   "https://insurancebusinessmag.com/ca/news/cyber/canadian-hardware-store-chain-gets-slammed-by-ransomware-attack-251259.aspx"
+  ]
+ }
+}

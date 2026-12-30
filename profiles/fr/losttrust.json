@@ -1,0 +1,211 @@
+{
+ "group": "Losttrust",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Groupe de rançongiciel, probablement un changement de nom de MetaEncryptor",
+ "lede": "LostTrust s’est fait largement connaître en septembre 2023, lorsqu’il a ouvert un site de fuite inscrivant 53 victimes.[[bleep]] Il semble être MetaEncryptor sous un nouveau nom.[[bleep]] Toutes ses inscriptions connues portent la même date, et des sites de suivi le disent inactif.[[rlive]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Mars 2023; site de fuite en septembre 2023[[bleep]]"
+  ],
+  [
+   "Lié à",
+   "MetaEncryptor, probablement un nom antérieur[[bleep]]"
+  ],
+  [
+   "Base probable",
+   "Non établie"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Non établis"
+  ],
+  [
+   "Demandes signalées",
+   "De 100 000 dollars américains à des millions[[bleep]]"
+  ],
+  [
+   "État actuel",
+   "Inactif, sans inscription après septembre 2023[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il exigeait une rançon et a divulgué les données de certaines victimes qui n’ont pas payé[[bleep]]"
+  ]
+ ],
+ "statep": [
+  "LostTrust a dit que son travail était uniquement commercial et n’avait rien à voir avec la politique ou les agences de renseignement.[[bleep]] C’est sa propre affirmation. Nous n’avons trouvé aucun rapport de gouvernement ou de recherche le liant à un État, ce qui est une lacune dans ce qui a été publié, pas une preuve."
+ ],
+ "findings": [
+  [
+   "Est-ce MetaEncryptor sous un nouveau nom?",
+   "Probablement",
+   "Les deux sites de fuite utilisaient le même modèle et la même description, et les outils de chiffrement sont presque identiques.[[bleep]] SentinelOne a aussi noté la ressemblance, mais les deux sites de fuite étaient actifs au moment où elle écrivait et aucune victime ne figurait sur les deux.[[s1]]",
+   3
+  ],
+  [
+   "D’où vient son rançongiciel?",
+   "De familles plus anciennes, SFile et Mindware",
+   "SentinelOne le décrit comme une évolution des deux.[[s1]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "Aucun des deux rapports que nous avons lus ne donne de lieu.",
+   0
+  ],
+  [
+   "Que voulait-il?",
+   "De l’argent",
+   "Il a décrit ses membres comme d’anciens testeurs de sécurité qui se sentaient mal payés.[[bleep]][[s1]] C’est sa propre version.",
+   2
+  ],
+  [
+   "Qui visait-il?",
+   "De nombreux secteurs",
+   "Les services professionnels et la fabrication arrivent en tête de ses inscriptions.[[rlive]] Ce sont les propres revendications du groupe, pas des attaques confirmées.",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Avons-nous des sauvegardes qu’un intrus sur notre réseau ne peut pas supprimer?",
+   "Le rançongiciel de LostTrust supprime les copies de sauvegarde que Windows conserve.[[s1]]"
+  ],
+  [
+   "Saurions-nous si des journaux de sécurité étaient effacés ou des services essentiels arrêtés?",
+   "Il efface les journaux de Windows et arrête les services de courriel et de bases de données avant de verrouiller les fichiers.[[s1]]"
+  ],
+  [
+   "Un seul ordinateur peut-il atteindre tous les lecteurs partagés?",
+   "Il peut trouver et chiffrer les lecteurs réseau partagés.[[s1]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Dissimulation",
+   "T1070.001",
+   "Clear Windows Event Logs",
+   "Journaux des applications, de sécurité et du système effacés.[[s1]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1489",
+   "Service Stop",
+   "Services de courriel, de bases de données et autres arrêtés.[[s1]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Copies de sauvegarde de Windows supprimées.[[s1]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Fichiers locaux et lecteurs réseau partagés chiffrés.[[s1]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK. Nous les avons associés nous-mêmes à ce que SentinelOne a décrit. Ils couvrent seulement ce que fait le rançongiciel une fois lancé; nous n’avons trouvé aucun rapport sur la façon dont les attaquants sont entrés.",
+ "events": [
+  [
+   "Août 2022",
+   "MetaEncryptor, probablement son nom antérieur, aurait commencé ses activités.[[bleep]]"
+  ],
+  [
+   "Mars 2023",
+   "LostTrust commence à attaquer des organisations.[[bleep]]"
+  ],
+  [
+   "Septembre 2023",
+   "Son site de fuite ouvre avec 53 victimes.[[bleep]] Deux entreprises canadiennes en font partie.[[mackie]][[doublev]]"
+  ],
+  [
+   "Octobre 2023",
+   "BleepingComputer et SentinelOne publient le lien avec des rançongiciels antérieurs.[[bleep]][[s1]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Si les revendications canadiennes sont vraies.</b> Nous n’avons trouvé aucune déclaration publique de Mackie Group ni de Double V Construction. Le site de suivi dit n’avoir vérifié aucune des deux inscriptions.[[mackie]][[doublev]]",
+  "<b>Si les inscriptions étaient le fruit de son propre travail.</b> SentinelOne a constaté que certaines victimes avaient déjà été inscrites par Royal, LockBit ou Medusa.[[s1]] Elle n’a pas dit lesquelles.",
+  "<b>Quand les attaques ont eu lieu.</b> Chaque inscription est datée du 26 septembre 2023, le jour où les sites de suivi les ont vues pour la première fois; les attaques peuvent donc être plus anciennes.[[rlive]][[bleep]]",
+  "<b>Ce qui s’est passé ensuite.</b> Les sites de suivi ne montrent aucune inscription de LostTrust après 2023,[[rlive]] tandis que le nom MetaEncryptor a continué d’apparaître.[[meta]] Nous n’avons rien trouvé qui explique pourquoi."
+ ],
+ "sources": {
+  "bleep": [
+   "BleepingComputer",
+   "Meet LostTrust ransomware, a likely rebrand of the MetaEncryptor gang",
+   "1er octobre 2023",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/meet-losttrust-ransomware-a-likely-rebrand-of-the-metaencryptor-gang/amp/"
+  ],
+  "s1": [
+   "SentinelOne",
+   "LostTrust Ransomware: Latest Multi-Extortion Threat Shares Traits with SFile and Mindware",
+   "5 octobre 2023",
+   "Entreprise de recherche",
+   "https://www.sentinelone.com/blog/losttrust-ransomware-latest-multi-extortion-threat-shares-traits-with-sfile-and-mindware/"
+  ],
+  "mackie": [
+   "Ransomware.live",
+   "Listing for Mackie Group",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/UHJvZmVzc2lvbmFsIE1vdmluZyBDb21wYW55IC0gTWFja2llIEdyb3VwQGxvc3R0cnVzdA=="
+  ],
+  "doublev": [
+   "Ransomware.live",
+   "Listing for Double V Construction",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/RG91YmxlIFYgQ29uc3RydWN0aW9uQGxvc3R0cnVzdA=="
+  ],
+  "meta": [
+   "Ransomware.live",
+   "Metaencryptor: group profile",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/metaencryptor"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "LostTrust leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/losttrust"
+  ]
+ }
+}

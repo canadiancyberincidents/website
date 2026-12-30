@@ -1,0 +1,267 @@
+{
+ "group": "Warlock",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de rançongiciel, peut-être basé en Chine",
+ "lede": "Warlock vole des données et verrouille des systèmes. Il s’est fait connaître en juillet 2025 en s’introduisant dans des serveurs Microsoft SharePoint.[[ms]] Les chercheurs ne s’entendent pas sur l’existence de liens avec l’État chinois.[[cw]][[sophos2]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Juin 2025; ses attaques pourraient remonter à mars 2025[[sophos1]]"
+  ],
+  [
+   "Autres noms",
+   "Storm-2603 et Gold Salem, des noms donnés aux pirates derrière le groupe[[ms]][[sophos1]]"
+  ],
+  [
+   "Base probable",
+   "Chine, selon Microsoft, avec une confiance modérée[[ms]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Serveurs SharePoint non corrigés[[ms]][[bleep]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Technologie, selon le décompte d’un site de suivi[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : la Chine est soupçonnée, mais les chercheurs ne s’entendent pas",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "part",
+   "Contesté. Halcyon le lie à des pirates de l’État chinois;[[cw]] Sophos n’a trouvé aucune preuve de direction par un gouvernement[[sophos2]]"
+  ],
+  [
+   "Protégé par un État",
+   "part",
+   "Halcyon croit que Pékin tolère probablement la plus grande partie de ces activités[[cw]]"
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Sophos conclut qu’il cherche à faire de l’argent[[sophos2]]"
+  ]
+ ],
+ "statep": [
+  "Être basé en Chine ne veut pas dire travailler pour la Chine. Microsoft y situe les pirates, mais a dit ne pas pouvoir juger de leurs objectifs.[[ms]] Sophos n’a qu’une faible confiance dans le fait que certains membres soient chinois.[[sophos2]]",
+  "Symantec a trouvé un certificat de signature volé, aussi utilisé par un groupe d’espionnage chinois plus ancien, mais considère aussi le crime comme une activité centrale du groupe.[[sym]] Nous n’avons trouvé aucune déclaration de gouvernement sur la question."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Probablement en Chine",
+   "Microsoft a une confiance modérée.[[ms]] Symantec dit aussi qu’il semble y être basé.[[sym]]",
+   3
+  ],
+  [
+   "Travaille-t-il pour l’État chinois?",
+   "Contesté",
+   "Halcyon est convaincue qu’il y a un lien, mais dit que sa nature exacte est difficile à cerner.[[cw]] Sophos n’a vu aucun signe de direction par un gouvernement ni d’intérêt pour l’espionnage.[[sophos2]]",
+   3
+  ],
+  [
+   "Comment entre-t-il?",
+   "Par SharePoint",
+   "Il utilise depuis juillet 2025 un ensemble de failles de SharePoint appelé ToolShell.[[ms]] Des attaques signalées en octobre 2026 s’en servaient encore.[[bleep]]",
+   3
+  ],
+  [
+   "Comment fonctionne-t-il?",
+   "Il vole des données et verrouille des systèmes",
+   "Il a utilisé les rançongiciels Warlock, LockBit et Babuk.[[sophos2]] Il semble travailler sans partenaires externes.[[sophos2]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Des organisations de toutes sortes, partout dans le monde",
+   "Les victimes vont de petites entreprises à des multinationales.[[sophos1]] En 2026, il s’est concentré sur des pays hispanophones et lusophones.[[bleep]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Avons-nous notre propre serveur SharePoint, et est-il entièrement corrigé?",
+   "Warlock a été déployé au moyen de failles de SharePoint que Microsoft a corrigées en juillet 2025.[[ms]]"
+  ],
+  [
+   "Après avoir appliqué les correctifs, avons-nous aussi changé les clés machine du serveur?",
+   "Les attaquants ont volé ces clés. Microsoft conseille de les remplacer et de redémarrer le service Web.[[ms]]"
+  ],
+  [
+   "Saurions-nous que nos logiciels de sécurité ont été désactivés?",
+   "Dans une attaque de 2026, la protection a été désactivée sur au moins 40 ordinateurs en environ deux heures.[[bleep]]"
+  ],
+  [
+   "Qui peut modifier les stratégies de groupe, et les changements sont-ils surveillés?",
+   "Le groupe a utilisé cette fonction de gestion de Windows pour propager son rançongiciel.[[ms]]"
+  ]
+ ],
+ "technote": "Les numéros de techniques MITRE ATT&CK proviennent du rapport de Microsoft de juillet 2025.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Serveurs SharePoint exposés à Internet.[[ms]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1505.003",
+   "Web Shell",
+   "Une page de contrôle cachée laissée sur le serveur.[[ms]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Microsoft Defender désactivé.[[ms]] Des attaques ultérieures ont utilisé un pilote vulnérable mais signé pour arrêter les outils de sécurité.[[bleep]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1003.001",
+   "LSASS Memory",
+   "Mots de passe extraits de la mémoire de Windows.[[ms]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1484.001",
+   "Group Policy Modification",
+   "Rançongiciel propagé au moyen des paramètres de stratégie de Windows.[[ms]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Warlock et LockBit sous Windows,[[ms]] et Babuk sur des serveurs VMware dans un cas.[[sophos2]]"
+  ]
+ ],
+ "events": [
+  [
+   "Mars 2025",
+   "Premières attaques inscrites plus tard sur son site de fuite.[[sophos1]] Des organismes publics du Portugal, de la Croatie et de la Turquie comptent parmi les premières victimes.[[comp]]"
+  ],
+  [
+   "Juin 2025",
+   "Warlock est annoncé sur un forum criminel.[[sophos1]]"
+  ],
+  [
+   "Juillet 2025",
+   "Microsoft signale son déploiement au moyen de failles de SharePoint.[[ms]]"
+  ],
+  [
+   "Août 2025",
+   "L’entreprise de télécommunications britannique Colt confirme un vol de données.[[colt]]"
+  ],
+  [
+   "Octobre 2025",
+   "Halcyon et Symantec publient des éléments de preuve de liens avec des activités chinoises plus anciennes.[[cw]][[sym]]"
+  ],
+  [
+   "Octobre 2026",
+   "De nouvelles attaques sont signalées contre un service d’eau, un fournisseur de télécommunications, un gouvernement régional et une université.[[bleep]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Colt Technology Services, Royaume-Uni",
+   "Août 2025",
+   "Confirmé. Des fichiers pouvant contenir des données de clients ont été pris, et certains services ont été mis hors ligne.[[colt]]",
+   "Le groupe a revendiqué l’attaque et mis les fichiers aux enchères.[[colt]]"
+  ],
+  [
+   "ERSAR, organisme de réglementation de l’eau du Portugal",
+   "Mars 2025",
+   "Confirmé par l’organisme.[[comp]]",
+   "Le groupe a revendiqué l’attaque.[[comp]]"
+  ]
+ ],
+ "unknown": [
+  "<b>La revendication visant Lactanet.</b> Comparitech note que Black Basta avait déjà revendiqué une attaque contre cette organisation laitière avant Warlock.[[comp]] Il s’agit peut-être d’une ancienne attaque inscrite de nouveau. Nous n’avons trouvé aucune confirmation publique que Warlock était l’auteur d’une attaque.",
+  "<b>La revendication visant mnpease.ca.</b> Nous n’avons trouvé que l’inscription sur le site de suivi.[[rlive]]",
+  "<b>Si ses ventes de données sont réelles.</b> Sophos croit que les affirmations du groupe, qui dit avoir vendu des données de victimes, sont probablement exagérées ou inventées.[[sophos1]]",
+  "<b>Son activité actuelle.</b> Un site de suivi ne montre aucune nouvelle inscription depuis novembre 2025,[[rlive]] mais des chercheurs ont signalé de nouvelles attaques en 2026.[[bleep]] Un site de fuite silencieux ne veut pas dire que le groupe a cessé ses activités."
+ ],
+ "sources": {
+  "ms": [
+   "Microsoft Threat Intelligence",
+   "Disrupting active exploitation of on-premises SharePoint vulnerabilities",
+   "22 juillet 2025, mis à jour le 23 juillet",
+   "Entreprise de recherche",
+   "https://www.microsoft.com/en-us/security/blog/2025/07/22/disrupting-active-exploitation-of-on-premises-sharepoint-vulnerabilities/"
+  ],
+  "sophos1": [
+   "Sophos",
+   "GOLD SALEM’s Warlock operation joins busy ransomware landscape",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://www.sophos.com/en-us/blog/gold-salems-warlock-operation-joins-busy-ransomware-landscape"
+  ],
+  "sophos2": [
+   "Sophos",
+   "GOLD SALEM tradecraft for deploying Warlock ransomware",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://www.sophos.com/en-us/blog/gold-salem-tradecraft-for-deploying-warlock-ransomware"
+  ],
+  "sym": [
+   "Symantec et Carbon Black",
+   "Warlock Ransomware: Old Actor, New Tricks?",
+   "22 octobre 2025",
+   "Entreprise de recherche",
+   "https://www.security.com/blog-post/warlock-ransomware-origins"
+  ],
+  "cw": [
+   "Computer Weekly, citant Halcyon",
+   "Warlock ransomware may be linked to Chinese state",
+   "9 octobre 2025",
+   "Article de presse",
+   "https://www.computerweekly.com/news/366632598/Warlock-ransomware-may-be-linked-to-Chinese-state"
+  ],
+  "bleep": [
+   "BleepingComputer, citant Symantec et Carbon Black",
+   "Warlock ransomware breach SharePoint in water, telecom operator attacks",
+   "2 octobre 2026",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/warlock-ransomware-breach-sharepoint-in-water-telecom-operator-attacks/"
+  ],
+  "colt": [
+   "SecurityWeek",
+   "Telecom Firm Colt Confirms Data Breach as Ransomware Group Auctions Files",
+   "21 août 2025",
+   "Article de presse",
+   "https://www.securityweek.com/telecom-firm-colt-confirms-data-breach-as-ransomware-group-auctions-files/"
+  ],
+  "comp": [
+   "Comparitech",
+   "New ransomware gang Warlock strikes government agencies worldwide",
+   "11 juin 2025",
+   "Article de presse",
+   "https://www.comparitech.com/news/new-ransomware-gang-warlock-strikes-government-agencies-worldwide"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Warlock: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/warlock"
+  ]
+ }
+}

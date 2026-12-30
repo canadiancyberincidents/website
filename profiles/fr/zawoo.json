@@ -1,0 +1,161 @@
+{
+ "group": "Zawoo",
+ "reviewed": "2026-12-27",
+ "level": "Très peu connu",
+ "thin": true,
+ "kind": "Nouveau groupe de vol de données et de rançongiciel",
+ "lede": "Zawoo, aussi écrit ZaWoo, est apparu en août 2026 et a nommé la plupart de ses victimes en quelques jours.[[wg]] Des sites de suivi relèvent les noms qu’il inscrit, mais nous n’avons trouvé aucune étude détaillée sur son fonctionnement ou sur ceux qui le dirigent.",
+ "facts": [
+  [
+   "Première apparition",
+   "Août 2026[[wg]]"
+  ],
+  [
+   "Autres noms",
+   "ZaWoo, ZAWOOO[[wg]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Inconnus"
+  ],
+  [
+   "Pays le plus souvent inscrit",
+   "Allemagne[[rlive]][[bs]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "part",
+   "WatchGuard indique qu’il extorque des victimes directement et au moyen de données volées. Aucun montant de rançon n’est publié[[wg]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Verrouille-t-il des systèmes?",
+   "Son logiciel semble en être capable",
+   "WatchGuard le classe comme un rançongiciel qui verrouille des fichiers, le lie à l’ancienne famille Babuk et en répertorie des échantillons.[[wg]] AhnLab décrit ses attaques comme de l’extorsion de données.[[asec]]",
+   3
+  ],
+  [
+   "Est-ce le Babuk d’origine?",
+   "Non démontré",
+   "WatchGuard indique un lien avec Babuk, mais ne donne aucune explication sur la page.[[wg]] L’outil de création de rançongiciels de Babuk a été divulgué en 2021, et d’autres groupes l’ont réutilisé.[[gp]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "La page de SOCRadar indique le Myanmar, mais ne donne aucune preuve et dit ne détenir aucune donnée de renseignement sur le groupe.[[soc]] Nous ne considérons pas cela comme établi.",
+   1
+  ],
+  [
+   "Comment entre-t-il?",
+   "Inconnu",
+   "Aucune source que nous avons lue ne décrit un cas précis.",
+   0
+  ],
+  [
+   "Qui vise-t-il?",
+   "Surtout l’Allemagne et la France jusqu’à présent",
+   "Ses inscriptions couvrent de nombreux secteurs; la technologie, les services professionnels et la fabrication figurent parmi les premiers.[[rlive]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Si la revendication canadienne est réelle.</b> Zawoo a inscrit Acqbuilt, une entreprise de construction, le 30 août 2026.[[acq]] SOCRadar a dit que la revendication n’était pas vérifiée, et nous n’avons trouvé aucune déclaration publique de l’entreprise.[[acq]]",
+  "<b>Quand ses attaques ont commencé.</b> Ransomware.live estime que la première attaque a eu lieu en juillet 2026, des semaines avant l’apparition des inscriptions.[[rlive]] Cette date est une estimation.",
+  "<b>Combien il y a de victimes.</b> Les sites de suivi donnent des totaux différents.[[rlive]][[bs]][[soc]] La liste de SOCRadar comprend certaines victimes plus d’une fois sous des noms différents.[[soc]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "wg": [
+   "WatchGuard",
+   "ZaWoo: ransomware tracker entry",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://www.watchguard.com/wgrd-red-cell/ransomware-tracker/zawoo"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "ZaWoo: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/zawoo"
+  ],
+  "bs": [
+   "Breachsense",
+   "ZaWoo: victims named",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.breachsense.com/ransomware-groups/zawoo/"
+  ],
+  "asec": [
+   "AhnLab ASEC",
+   "Ransom & Dark Web Issues Week 1, September 2026",
+   "3 septembre 2026",
+   "Entreprise de recherche",
+   "https://asec.ahnlab.com/en/95223/"
+  ],
+  "soc": [
+   "SOCRadar",
+   "ZaWoo: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://ransomware.socradar.io/groups/zawoo"
+  ],
+  "acq": [
+   "SOCRadar",
+   "AcqBuilt Data Breach",
+   "30 août 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://socradar.io/data-breach/acqbuilt-zawoo-2026/"
+  ],
+  "gp": [
+   "GuidePoint Security",
+   "Ongoing report: Babuk2 (Babuk-Bjorka)",
+   "29 janvier 2025",
+   "Entreprise de recherche",
+   "https://www.guidepointsecurity.com/blog/ongoing-report-babuk2-babuk-bjorka/"
+  ]
+ }
+}

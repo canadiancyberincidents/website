@@ -1,0 +1,274 @@
+{
+ "group": "Daixin",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de rançongiciel et d’extorsion de données, connu pour avoir frappé des hôpitaux",
+ "lede": "Daixin Team est un groupe criminel qui vole des données et verrouille des systèmes, et des organismes américains ont averti en 2022 qu’il visait surtout le secteur de la santé.[[csa]] En 2023, il a revendiqué l’attaque qui a perturbé cinq hôpitaux du sud-ouest de l’Ontario.[[secweek]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Juin 2022[[csa]]"
+  ],
+  [
+   "Autres noms",
+   "Daixin Team[[csa]]"
+  ],
+  [
+   "Base probable",
+   "Non établie"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Serveurs VPN, par des failles non corrigées ou des mots de passe volés[[csa]]"
+  ],
+  [
+   "Secteur le plus souvent inscrit",
+   "Santé[[rmob]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Des organismes américains décrivent un groupe cybercriminel qui pratique le rançongiciel et l’extorsion de données[[csa]]"
+  ]
+ ],
+ "statep": [
+  "Nous n’avons trouvé aucun rapport de gouvernement ou de recherche liant Daixin à un État. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "L’avis américain ne dit pas d’où le groupe opère, et nous n’avons trouvé aucun rapport fiable qui le dise.",
+   0
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il menace de publier des données de patients si une rançon n’est pas payée.[[csa]] Après l’attaque contre OakBend, au Texas, le porte-parole de l’hôpital a dit que la demande se chiffrait en dizaines de millions de dollars.[[oakbend]]",
+   4
+  ],
+  [
+   "Comment fonctionne-t-il?",
+   "Il vole des données, puis verrouille des serveurs",
+   "Il a chiffré des serveurs utilisés pour les dossiers de santé, les diagnostics et l’imagerie.[[csa]]",
+   4
+  ],
+  [
+   "D’où vient son rançongiciel?",
+   "Probablement du code divulgué de Babuk",
+   "L’avis américain relaie cette information, tirée de rapports externes. Elle n’est pas présentée comme une conclusion des organismes eux-mêmes.[[csa]]",
+   2
+  ],
+  [
+   "Qui vise-t-il?",
+   "La santé d’abord, mais pas seulement",
+   "Des organismes américains ont dit surtout la santé.[[csa]] Il a aussi revendiqué des attaques contre des hôtels, une compagnie aérienne et un district d’approvisionnement en eau du Texas.[[rmob]]",
+   4
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "Selon les médias, la police en Ontario, le FBI et INTERPOL enquêtaient sur l’attaque contre les hôpitaux.[[ctv]]",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Chaque compte VPN et d’administrateur exige-t-il un deuxième facteur?",
+   "Dans l’attaque contre les hôpitaux de l’Ontario, l’intrus a utilisé trois comptes d’administrateur, tous sans authentification multifacteur.[[ipc]]"
+  ],
+  [
+   "D’anciens serveurs VPN sont-ils encore en service ou non corrigés?",
+   "Des organismes américains ont attribué une intrusion à une faille VPN probablement non corrigée et une autre à un ancien VPN sans deuxième facteur.[[csa]]"
+  ],
+  [
+   "Si un fournisseur de TI commun est touché, qui fait quoi?",
+   "Un seul réseau commun desservait les hôpitaux de l’Ontario, et 192 de ses serveurs virtuels ont été chiffrés.[[ipc]]"
+  ],
+  [
+   "Conservons-nous des numéros sensibles dont nous n’avons pas besoin?",
+   "Environ 20 000 numéros d’assurance sociale se trouvaient dans les données volées à Bluewater Health. Le commissariat à la protection de la vie privée de l’Ontario n’était pas convaincu que l’hôpital avait l’autorité de les recueillir.[[ipc]]"
+  ],
+  [
+   "Aviserions-nous les gens si leurs dossiers étaient verrouillés, mais pas volés?",
+   "La même décision a conclu que le chiffrement à lui seul exigeait un avis en vertu de la loi ontarienne sur la protection des renseignements personnels sur la santé.[[ipc]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Une faille VPN probablement non corrigée dans un cas.[[csa]]"
+  ],
+  [
+   "Accès initial",
+   "T1078",
+   "Valid Accounts",
+   "Identifiants volés utilisés sur un ancien VPN sans deuxième facteur.[[csa]]"
+  ],
+  [
+   "Accès initial",
+   "T1598.002",
+   "Phishing for Information: Spearphishing Attachment",
+   "C’est ainsi que ces identifiants VPN auraient été obtenus, croit-on.[[csa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1003, T1550.002",
+   "OS Credential Dumping, Pass the Hash",
+   "Utilisé pour obtenir un accès d’administrateur.[[csa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1098",
+   "Account Manipulation",
+   "Mots de passe réinitialisés sur des serveurs VMware.[[csa]]"
+  ],
+  [
+   "Vol de données",
+   "T1567",
+   "Exfiltration Over Web Service",
+   "Données extraites avec Rclone dans un cas et avec Ngrok dans un autre.[[csa]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Rançongiciel visant des serveurs VMware ESXi.[[csa]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK cités par l’avis américain. Celui-ci date de 2022; des méthodes plus récentes peuvent donc manquer.",
+ "events": [
+  [
+   "Juin 2022",
+   "Des organismes américains font remonter l’activité du groupe à ce mois au plus tard.[[csa]]"
+  ],
+  [
+   "Septembre 2022",
+   "OakBend Medical Center, au Texas, est attaqué.[[oakbend]]"
+  ],
+  [
+   "Octobre 2022",
+   "Le FBI, la CISA et le département américain de la Santé publient un avertissement conjoint.[[csa]]"
+  ],
+  [
+   "Octobre 2023",
+   "Cinq hôpitaux du sud-ouest de l’Ontario perdent l’accès à des systèmes communs.[[ipc]]"
+  ],
+  [
+   "Novembre 2023",
+   "Daixin revendique cette attaque et publie des données.[[secweek]]"
+  ],
+  [
+   "Avril 2024",
+   "Il revendique une attaque contre Omni Hotels & Resorts.[[omni]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Cinq hôpitaux du sud-ouest de l’Ontario et leur fournisseur de TI, TransForm",
+   "Octobre 2023",
+   "Confirmé par les hôpitaux et le commissariat à la protection de la vie privée de l’Ontario. Des données sur 267 000 patients de Bluewater Health ont été prises, ainsi que des données des quatre autres hôpitaux et d’une équipe de santé familiale. Aucune rançon n’a été payée.[[ipc]]",
+   "Daixin a revendiqué l’attaque et a publié des données.[[secweek]] Ni les hôpitaux ni la décision du commissariat n’ont nommé l’attaquant.[[secweek]][[ipc]]"
+  ],
+  [
+   "OakBend Medical Center, États-Unis",
+   "Septembre 2022",
+   "Confirmé. Des données sur jusqu’à 500 000 personnes ont été téléchargées.[[oakbend]]",
+   "Daixin a revendiqué l’attaque.[[oakbend]]"
+  ],
+  [
+   "Omni Hotels & Resorts, États-Unis",
+   "Mars 2024",
+   "Confirmé. Des renseignements sur des clients ont été volés, mais pas de données de paiement.[[omni]]",
+   "Daixin a revendiqué l’attaque et a dit détenir des données sur 3,5 millions de clients.[[omni]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Comment les mots de passe ont été obtenus en Ontario.</b> L’enquête du commissariat n’a pas pu le déterminer.[[ipc]]",
+  "<b>Qui le dirige, et d’où.</b> Nous n’avons trouvé aucune personne accusée publiquement ni aucun lieu fiable.",
+  "<b>Comment il fonctionne aujourd’hui.</b> Des sites de suivi ont continué d’ajouter des inscriptions depuis 2024, mais la description détaillée de ses méthodes reste l’avis de 2022.[[rlive]][[csa]]"
+ ],
+ "sources": {
+  "csa": [
+   "CISA, FBI et département de la Santé et des Services sociaux des États-Unis",
+   "#StopRansomware: Daixin Team, advisory AA22-294A",
+   "21 octobre 2022",
+   "Gouvernement",
+   "https://www.cisa.gov/news-events/cybersecurity-advisories/aa22-294a"
+  ],
+  "ipc": [
+   "Commissaire à l’information et à la protection de la vie privée de l’Ontario",
+   "PHIPA Decision 284",
+   "16 juin 2025",
+   "Organisme de réglementation",
+   "https://decisions.ipc.on.ca/ipc-cipvp/phipa/en/521986/1/document.do"
+  ],
+  "secweek": [
+   "SecurityWeek",
+   "Ransomware Gang Leaks Data Allegedly Stolen From Canadian Hospitals",
+   "7 novembre 2023",
+   "Article de presse",
+   "https://www.securityweek.com/ransomware-gang-leaks-data-allegedly-stolen-from-canadian-hospitals/"
+  ],
+  "ctv": [
+   "CTV News Windsor",
+   "Notorious ransomware group claims responsibility for local hospitals cyberattack",
+   "Novembre 2023",
+   "Article de presse",
+   "https://windsor.ctvnews.ca/notorious-ransomware-group-claims-responsibility-for-local-hospitals-cyberattack-1.6630237"
+  ],
+  "oakbend": [
+   "GovInfoSecurity",
+   "Texas Hospital Says Ransomware Breach Affected 500,000",
+   "Novembre 2022",
+   "Article de presse",
+   "https://www.govinfosecurity.com/texas-hospital-says-ransomware-breach-affected-500000-a-20454"
+  ],
+  "omni": [
+   "SecurityWeek",
+   "Omni Hotels Says Personal Information Stolen in Ransomware Attack",
+   "Avril 2024",
+   "Article de presse",
+   "https://www.securityweek.com/omni-hotels-says-personal-information-stolen-in-ransomware-attack/"
+  ],
+  "rmob": [
+   "Ransomware.live",
+   "Daixin: list of victims",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://m.ransomware.live/group/daixin"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Daixin leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/daixin"
+  ]
+ }
+}

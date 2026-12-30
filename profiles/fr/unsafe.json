@@ -1,0 +1,236 @@
+{
+ "group": "Unsafe",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "thin": true,
+ "kind": "Site de fuite qui semble réutiliser des données volées par d’autres groupes",
+ "lede": "Unsafe publie des données volées et fait pression sur les organisations qu’il nomme. Des chercheurs ont constaté que la plupart de ses premières victimes avaient déjà été attaquées par d’autres groupes de rançongiciel.[[js]] Il est resté silencieux pendant environ deux ans, puis est revenu en 2026.[[cd]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Fin de 2022[[wg]][[cd]]"
+  ],
+  [
+   "Autres noms",
+   "UnSafeLeaks, UnsafeBlog, Unsafe Security Blog[[wgh]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Inconnus; il réutilise peut-être souvent des données volées par d’autres[[js]][[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun démontré, mais une entreprise en a évoqué la possibilité",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   "JUMPSEC a cité un acteur à motivation politique, soutenu par un État, comme l’une de quatre possibilités, sans preuve directe[[js]]"
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "part",
+   "WatchGuard le décrit comme un courtier de données volées[[wg]]"
+  ]
+ ],
+ "statep": [
+  "Les autres possibilités de JUMPSEC étaient une branche d’un groupe connu, un effort coordonné pour extorquer des gens en privé et un acteur peu qualifié qui avait obtenu des données. L’entreprise a dit que nommer les exploitants n’était pas l’essentiel.[[js]]",
+  "Nous n’avons trouvé aucun autre signalement d’un lien avec un État. C’est une lacune dans ce qui a été publié, pas un indice qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "S’introduit-il lui-même dans les systèmes?",
+   "Souvent non, croient des chercheurs",
+   "JUMPSEC a relié la plupart des premières victimes à des attaques de REvil ou d’ALPHV (BlackCat), dont certaines remontent à 2021.[[js]] Ransomware.live dit aussi qu’il semble recycler les fuites d’autres groupes.[[rlive]]",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Contesté",
+   "JUMPSEC et WatchGuard disent que non.[[js]][[wg]] Cybernews le décrit comme un groupe de location de rançongiciel qui le fait.[[cn]] Nous n’avons trouvé aucun cas publié qui le montre.",
+   3
+  ],
+  [
+   "Comment fait-il pression?",
+   "Des attaques personnelles contre des dirigeants",
+   "Ses premières publications se servaient de la vie privée de dirigeants, notamment un divorce et la consommation de drogues, pour les embarrasser.[[js]]",
+   3
+  ],
+  [
+   "Payer règle-t-il le problème?",
+   "Peut-être pas",
+   "Certaines victimes n’avaient jamais paru sur un site de fuite. JUMPSEC pense qu’elles avaient probablement payé une fois et qu’elles subissaient une nouvelle extorsion.[[js]]",
+   3
+  ],
+  [
+   "Que dit-il de lui-même?",
+   "Qu’il est un chercheur en sécurité",
+   "Il affirme être un spécialiste des tests d’intrusion qui n’appuie pas les activités illégales.[[cd]] C’est sa propre affirmation.",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Si nos données ont déjà été volées, sommes-nous prêts à ce que quelqu’un d’autre les publie?",
+   "La plupart des premières victimes d’Unsafe avaient été touchées plus tôt par d’autres groupes.[[js]]"
+  ],
+  [
+   "Savons-nous quels fournisseurs détiennent des données sur notre personnel ou nos partenaires?",
+   "Deutsche Bank a lié la revendication de 2026 à un incident chez un fournisseur externe, et non à son propre réseau.[[cn]]"
+  ],
+  [
+   "Nos dirigeants évitent-ils de garder des fichiers personnels sur les appareils de travail?",
+   "JUMPSEC conseille de séparer les appareils et les données personnels de ceux de l’entreprise.[[js]]"
+  ]
+ ],
+ "events": [
+  [
+   "Fin de 2022",
+   "Le site apparaît. WatchGuard fait remonter ses premières inscriptions à octobre; Cybernews parle de décembre.[[wg]][[cn]]"
+  ],
+  [
+   "Juin 2023",
+   "JUMPSEC publie son étude du site et qualifie l’approche de « compound extortion » (extorsion cumulée).[[js]]"
+  ],
+  [
+   "2024 et 2025",
+   "Il est en grande partie inactif.[[cd]]"
+  ],
+  [
+   "Juin 2026",
+   "Il revient.[[wg]]"
+  ],
+  [
+   "Juillet 2026",
+   "Il revendique Deutsche Bank, qui dit que ses propres systèmes n’ont pas été touchés.[[cn]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "CCR Solutions, Canada",
+   "Signalé en avril 2026",
+   "Confirmé. L’entreprise a signalé à l’État du Massachusetts une fuite qui a exposé les numéros de sécurité sociale américains de 13 résidents de cet État.[[ccr]]",
+   "Unsafe a publié son nom en juillet 2026.[[ccru]] DragonForce l’avait déjà fait en février.[[ccrd]] L’entrée publiée par l’État ne nomme aucun attaquant et est antérieure à l’inscription d’Unsafe.[[ccr]]"
+  ],
+  [
+   "Deutsche Bank, Allemagne",
+   "Juillet 2026",
+   "La banque a confirmé un incident chez un fournisseur de services externe allemand et a dit que rien n’indiquait que ses propres systèmes étaient touchés.[[cn]]",
+   "Unsafe a affirmé s’être introduit dans la banque et a publié des échantillons.[[cn]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Si l’Unsafe d’aujourd’hui regroupe les mêmes personnes qu’en 2022.</b> WatchGuard dit que le groupe a refait surface et qu’elle recueille encore de l’information.[[wg]]",
+  "<b>Si les données de CCR Solutions sont nouvelles.</b> Deux groupes ont nommé l’entreprise à cinq mois d’intervalle.[[ccrd]][[ccru]] Cela pourrait indiquer des données réutilisées, mais aucune source que nous avons lue ne le montre.",
+  "<b>Si une deuxième inscription est canadienne.</b> Les sites de suivi ne s’entendent pas sur le pays d’une entreprise de logiciels inscrite en août 2026.[[bs]][[con]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "js": [
+   "JUMPSEC",
+   "Compound Extortion: UnSafeLeaks",
+   "27 juin 2023",
+   "Entreprise de recherche",
+   "https://www.jumpsec.com/guides/compound-extortion-unsafeleaks-ransomware-threats/"
+  ],
+  "cd": [
+   "Cyber Daily",
+   "Major German bank says a third party may have been hit following claims of ransomware attack",
+   "15 juillet 2026",
+   "Article de presse",
+   "https://www.cyberdaily.au/security/13907-major-german-bank-says-a-third-party-may-have-been-hit-following-claims-of-ransomware-attack"
+  ],
+  "cn": [
+   "Cybernews",
+   "Deutsche Bank data breach fears rise after ransomware group posts “evidence”",
+   "Mis à jour le 8 juillet 2026",
+   "Article de presse",
+   "https://cybernews.com/security/deutsche-bank-ransomware-data-breach/"
+  ],
+  "wg": [
+   "WatchGuard",
+   "UnSafe: ransomware tracker entry",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://www.watchguard.com/wgrd-red-cell/ransomware-tracker/unsafe"
+  ],
+  "wgh": [
+   "WatchGuard",
+   "UnSafe: tracker entry with other names used",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/unsafe"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Unsafe: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/unsafe"
+  ],
+  "bs": [
+   "Breachsense",
+   "Unsafe: victims named",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.breachsense.com/ransomware-groups/unsafe/"
+  ],
+  "ccr": [
+   "Office of Consumer Affairs and Business Regulation du Massachusetts",
+   "2026 Data Breach Notification Report (PDF), entry 2026-598",
+   "Entrée du 17 avril 2026",
+   "Gouvernement",
+   "https://www.mass.gov/doc/data-breach-report-2026/download"
+  ],
+  "ccru": [
+   "Ransomware.live",
+   "Unsafe listing for CCR Solutions",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/Q0NSIFNvbHV0aW9uc0B1bnNhZmU"
+  ],
+  "ccrd": [
+   "Ransomware.live",
+   "DragonForce listing for CCR Solutions",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/Q0NSIFNvbHV0aW9uc0BkcmFnb25mb3JjZQ=="
+  ],
+  "con": [
+   "Ransomware.live",
+   "Unsafe listing from August 9, 2026",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/Q29uc3RlbGxhdGlvbiBIb21lQnVpbGRlciBTeXN0ZW1zQHVuc2FmZQ"
+  ]
+ }
+}

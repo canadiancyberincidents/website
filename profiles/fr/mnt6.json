@@ -1,0 +1,155 @@
+{
+ "group": "Mnt6",
+ "reviewed": "2026-12-27",
+ "level": "Très peu connu",
+ "thin": true,
+ "kind": "Groupe de vol de données et d’extorsion",
+ "lede": "Mnt6 a inscrit trois organisations en quelques jours au printemps 2026, dont deux canadiennes, et aucune depuis.[[rlive]][[nzh]] Une victime, en Nouvelle-Zélande, a confirmé une attaque survenue des mois avant l’inscription.[[cd]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Mars ou avril 2026[[rp]][[wg]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Inconnus"
+  ],
+  [
+   "État actuel",
+   "Aucune nouvelle inscription depuis le 2 mai 2026[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Son site met en vente des données volées, payables en bitcoins[[rp]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il menace de publier des données volées si la victime ne communique pas avec lui, et tient une page de vente de données contre des bitcoins.[[rp]]",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Non observé",
+   "En date du 10 mai 2026, Red Piranha ne connaissait aucun échantillon de rançongiciel de Mnt6.[[rp]] WatchGuard le classe comme un courtier de données.[[wg]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Aucune source consultée ne donne de lieu.",
+   0
+  ],
+  [
+   "Comment entre-t-il?",
+   "Inconnu",
+   "Aucune source que nous avons lue ne décrit comment il s’est introduit.",
+   0
+  ],
+  [
+   "Qui vise-t-il?",
+   "Trop peu d’inscriptions pour le dire",
+   "Ses trois inscriptions sont un entrepreneur en électricité de Nouvelle-Zélande et deux entreprises canadiennes.[[cd]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "attacks": [
+  [
+   "McKay, Nouvelle-Zélande",
+   "Janvier 2026",
+   "Confirmé. Un appareil interne a été touché. L’entreprise a avisé ses clients et les autorités, et a obtenu une ordonnance du tribunal limitant l’utilisation des données.[[cd]]",
+   "Mnt6 l’a inscrite le 30 avril.[[cd]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Les revendications canadiennes.</b> Nous n’avons trouvé aucune déclaration publique de Photonic ou de Silfab Solar confirmant une attaque. Ces inscriptions sont à considérer comme des revendications.",
+  "<b>Quand les données ont été prises.</b> Le cas de McKay montre que des mois peuvent s’écouler entre une attaque et une inscription.[[cd]]",
+  "<b>S’il est encore actif.</b> Il n’a inscrit personne depuis le début de mai 2026.[[rlive]] Les groupes de ce genre peuvent revenir ou changer de nom."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "rp": [
+   "Red Piranha",
+   "Threat Intelligence Report, May 5 to 11, 2026",
+   "Mai 2026",
+   "Entreprise de recherche",
+   "https://redpiranha.net/news/threat-intelligence-report-may-5-may-11-2026"
+  ],
+  "cd": [
+   "Cyber Daily",
+   "Exclusive: Kiwi electrical contractor confirms cyber attack",
+   "4 mai 2026",
+   "Article de presse",
+   "https://www.cyberdaily.au/security/13537-exclusive-kiwi-electrical-contractor-confirms-cyber-attack"
+  ],
+  "nzh": [
+   "New Zealand Herald",
+   "Cyber attack on Northland firm shows need for businesses to be prepared",
+   "11 mai 2026",
+   "Article de presse",
+   "https://www.nzherald.co.nz/northern-advocate/news/cyber-attack-on-northland-firm-shows-need-for-businesses-to-be-prepared/FMX2G24AVRGAZC53ZNK7TSRJ4U/"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Mnt6: ransomware tracker entry",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://www.watchguard.com/node/117966"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Mnt6: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/mnt6"
+  ]
+ }
+}

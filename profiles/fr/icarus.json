@@ -1,0 +1,232 @@
+{
+ "group": "Icarus",
+ "reviewed": "2026-12-27",
+ "level": "Nouveau, en partie documenté",
+ "kind": "Groupe de vol de données et d’extorsion",
+ "lede": "Icarus est apparu au printemps 2026.[[zf]] Il est surtout connu pour un cas : une intrusion chez l’entreprise de logiciels Klue, de Vancouver, en juin 2026, qui a exposé des données Salesforce appartenant aux clients de Klue.[[klue]][[bleep]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Fin d’avril ou début de mai 2026[[zf]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue[[zf]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Jetons d’accès volés et anciens identifiants qui relient un service en ligne à un autre[[zf]]"
+  ],
+  [
+   "État actuel",
+   "Aucune nouvelle inscription depuis juin 2026 sur un site de suivi[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "ZeroFox juge qu’il cherche de l’argent et n’a aucun but politique[[zf]]"
+  ]
+ ],
+ "statep": [
+  "Aucune source que nous avons lue ne parle d’un lien avec un État. C’est une lacune dans ce qui est publié, pas une preuve qu’il n’y en a aucun."
+ ],
+ "findings": [
+  [
+   "Qu’a-t-il fait chez Klue?",
+   "Il a utilisé les connexions de Klue pour atteindre les données de ses clients",
+   "Klue dit qu’un ancien identifiant d’un service d’intégration a été compromis. Des jetons d’accès ont ensuite servi à prendre des données dans les systèmes connectés des clients.[[klue]]",
+   3
+  ],
+  [
+   "Comment sait-on que c’était Icarus?",
+   "Il l’a dit, et les preuves des victimes concordent",
+   "Il a revendiqué l’attaque sur son site de fuite. L’entreprise de sécurité Huntress, elle-même victime, a établi une correspondance à partir des coordonnées figurant dans les courriels d’extorsion.[[bleep]]",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Non confirmé",
+   "ZeroFox indique que l’utilisation d’un rançongiciel n’est pas confirmée.[[zf]]",
+   3
+  ],
+  [
+   "Fait-il partie d’un groupe plus large?",
+   "Peut-être, selon des indices minces",
+   "ZeroFox a vu un lien circonstanciel avec Scattered Lapsus$ Hunters. Icarus n’en a revendiqué aucun.[[zf]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Un groupe criminel rival a dit que son exploitant est un adolescent du Royaume-Uni. Cela n’a pas pu être vérifié.[[tnw]]",
+   1
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Quels services externes peuvent lire nos données Salesforce ou d’autres données de clients?",
+   "Les clients de Klue ont perdu des données par une application connectée, pas par une faille de leurs propres systèmes.[[klue]][[dark]]"
+  ],
+  [
+   "Pouvons-nous couper rapidement l’accès d’un fournisseur et remplacer ses jetons?",
+   "LastPass a suspendu l’accès de Klue et remplacé les jetons exposés.[[dark]]"
+  ],
+  [
+   "Les anciens identifiants d’intégration fonctionnent-ils encore après que nous avons cessé de les utiliser?",
+   "Klue dit que l’attaquant est entré avec un ancien identifiant lié à un service d’intégration.[[klue]]"
+  ]
+ ],
+ "technote": "Nous avons associé nous-mêmes ces numéros de techniques MITRE ATT&CK aux méthodes signalées dans le cas de Klue. Il s’agit d’un seul cas; d’autres attaques peuvent donc être différentes.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1078",
+   "Valid Accounts",
+   "Un ancien identifiant d’un service d’intégration.[[klue]]"
+  ],
+  [
+   "Accès initial",
+   "T1199",
+   "Trusted Relationship",
+   "Les connexions de Klue utilisées pour atteindre ses clients.[[klue]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1550.001",
+   "Application Access Token",
+   "Jetons utilisés pour ouvrir les systèmes connectés des clients.[[klue]]"
+  ],
+  [
+   "Vol de données",
+   "T1213",
+   "Data from Information Repositories",
+   "Dossiers pris dans les comptes Salesforce des clients.[[dark]]"
+  ]
+ ],
+ "events": [
+  [
+   "Printemps 2026",
+   "ZeroFox voit son site de fuite pour la première fois.[[zf]]"
+  ],
+  [
+   "12 juin 2026",
+   "Klue détecte l’intrusion.[[klue]]"
+  ],
+  [
+   "17 juin 2026",
+   "Salesforce désactive l’application de Klue.[[dark]]"
+  ],
+  [
+   "19 juin 2026",
+   "La revendication publique d’Icarus est rapportée.[[bleep]]"
+  ],
+  [
+   "Fin de juin 2026",
+   "Klue dit qu’Icarus supprime les données. Un deuxième groupe, qui dit avoir obtenu les données auprès d’Icarus, commence à présenter ses propres demandes.[[tnw]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Klue, Colombie-Britannique",
+   "Juin 2026",
+   "Confirmé. Des données ont été prises dans des systèmes connectés de clients. Klue n’a vu aucune preuve que le contenu stocké dans sa propre plateforme ait été touché.[[klue]]",
+   "Icarus l’a revendiqué.[[bleep]] L’avis public de Klue ne nomme pas l’attaquant.[[klue]]"
+  ],
+  [
+   "Clients de Klue, dont LastPass et Huntress",
+   "Juin 2026",
+   "Confirmé. Environ deux douzaines d’entreprises avaient dit, au 26 juin, que leurs données Salesforce avaient été atteintes.[[sweek]]",
+   "Icarus a publié le nom de plusieurs d’entre elles sur son site de fuite.[[sweek]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Si Klue a payé.</b> L’entreprise n’a pas répondu à cette question. Le deuxième groupe affirme que oui, ce qui n’est pas vérifié.[[tnw]]",
+  "<b>Combien de clients ont été touchés.</b> Le deuxième groupe affirme qu’il y en a 195.[[tnw]] Environ deux douzaines l’avaient confirmé à la fin de juin.[[sweek]]",
+  "<b>Où se trouvent les données maintenant.</b> Icarus croit que le deuxième groupe n’a que des échantillons.[[tnw]] La promesse d’un criminel de supprimer des données ne peut pas être vérifiée.",
+  "<b>S’il est encore actif.</b> Un site de suivi ne montre rien de nouveau depuis juin 2026.[[rlive]] Les groupes peuvent revenir ou changer de nom."
+ ],
+ "sources": {
+  "klue": [
+   "Klue",
+   "An update on recent Klue security incident",
+   "18 juin 2026",
+   "Avis de la victime",
+   "https://klue.com/blog/an-update-on-recent-klue-security-incident"
+  ],
+  "zf": [
+   "ZeroFox",
+   "ZeroFox Intelligence Profile: Icarus",
+   "26 juin 2026",
+   "Entreprise de recherche",
+   "https://www.zerofox.com/intelligence/zerofox-intelligence-profile-icarus/"
+  ],
+  "bleep": [
+   "BleepingComputer",
+   "Klue OAuth breach victim list grows as Icarus hackers claim attack",
+   "19 juin 2026",
+   "Article de presse",
+   "https://bleepingcomputer.com/news/security/klue-oauth-breach-victim-list-grows-as-icarus-hackers-claim-attack"
+  ],
+  "dark": [
+   "Dark Reading",
+   "Scope of Salesforce Attacks Expands as Icarus Leaks Data",
+   "23 juin 2026",
+   "Article de presse",
+   "https://darkreading.com/cyberattacks-data-breaches/scope-salesforce-attacks-expands-icarus-leaks-data"
+  ],
+  "sweek": [
+   "SecurityWeek",
+   "More Klue Breach Victims Identified as Hackers Get Hacked",
+   "26 juin 2026",
+   "Article de presse",
+   "https://www.securityweek.com/more-klue-breach-victims-identified-as-hackers-get-hacked/amp/"
+  ],
+  "tnw": [
+   "The Next Web, citant TechCrunch",
+   "Klue says the hackers who stole its customer data are deleting it, but now a second group is making threats",
+   "25 juin 2026",
+   "Article de presse",
+   "https://thenextweb.com/news/klue-breach-icarus-deleting-data-second-hacker-group-extortion"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Icarus: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/Icarus"
+  ]
+ }
+}

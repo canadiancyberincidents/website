@@ -1,0 +1,133 @@
+{
+ "group": "Secp0",
+ "reviewed": "2026-12-27",
+ "level": "Nouveau, en partie documenté",
+ "thin": true,
+ "kind": "Groupe de rançongiciel",
+ "lede": "Un groupe de rançongiciel observé depuis février 2025. Selon les premiers signalements, il exigeait de l’argent pour garder secrètes des failles logicielles, mais l’entreprise de sécurité Lexfo a conclu que c’était une mauvaise interprétation : il vole des données et chiffre des systèmes comme d’autres groupes de rançongiciel.[[lexfo]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Février 2025[[lexfo]]"
+  ],
+  [
+   "Autres noms",
+   "SecP0[[early]]"
+  ],
+  [
+   "Base probable",
+   "Non établie"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Comptes compromis et une faille du VPN de Cisco, CVE-2023-20269, selon un site de suivi[[soc]]"
+  ],
+  [
+   "Cibles",
+   "Systèmes Linux et VMware ESXi[[soc]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il pratique la double extorsion : vol et chiffrement pour obtenir un paiement[[lexfo]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Fait-il de l’extorsion au moyen de failles logicielles?",
+   "Apparemment pas",
+   "En mars 2025, on a rapporté qu’il exigeait un paiement pour garder des failles secrètes, après une publication au sujet du gestionnaire de mots de passe Passwordstate.[[early]] Lexfo a dit plus tard que cette interprétation était erronée.[[lexfo]]",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il chiffre des fichiers et menace de publier des données volées.[[lexfo]]",
+   3
+  ],
+  [
+   "Comment verrouille-t-il les fichiers?",
+   "Un chiffrement robuste",
+   "Lexfo a analysé une version Linux et a dit que les fichiers ne peuvent pas être récupérés sans l’aide de l’attaquant.[[lexfo]]",
+   3
+  ],
+  [
+   "Est-il lié à un autre groupe?",
+   "À World Leaks, dans au moins un cas",
+   "Lexfo a estimé, avec une confiance élevée, que le rançongiciel Secp0 avait été utilisé contre une victime revendiquée par World Leaks, un groupe d’extorsion de données. Elle croyait aussi que Secp0 prévoyait utiliser la plateforme de World Leaks pour publier des données.[[lexfo]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "",
+   0
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Combien de victimes il compte.</b> Les sites de suivi ne montrent que quelques inscriptions, qui sont les affirmations du groupe lui-même.[[soc]]",
+  "<b>Son emplacement.</b> Le profil de SOCRadar donne la Russie comme pays d’origine sans dire pourquoi.[[soc]] Lexfo ne donne aucun lieu.[[lexfo]]",
+  "<b>Sa relation avec World Leaks.</b> L’utilisation du rançongiciel d’un groupe contre la victime d’un autre ne démontre pas qu’il s’agit des mêmes personnes.[[lexfo]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "lexfo": [
+   "Lexfo",
+   "Analysis of Secp0 ransomware",
+   "15 juillet 2025",
+   "Entreprise de recherche",
+   "https://blog.lexfo.fr/analysis-of-secp0-ransomware.html"
+  ],
+  "early": [
+   "Cyber Security News",
+   "SecP0 ransomware threatens organizations",
+   "6 mars 2025",
+   "Article de presse",
+   "https://cybersecuritynews.com/secp0-ransomware-threatens-organizations/"
+  ],
+  "soc": [
+   "SOCRadar",
+   "Secp0: threat actor profile",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’une entreprise de sécurité",
+   "https://ransomware.socradar.io/groups/secp0"
+  ]
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "group": "ShadowByt3$",
+ "reviewed": "2026-12-27",
+ "level": "Nouveau, en partie documenté",
+ "thin": true,
+ "kind": "Groupe d’extorsion de données qui recrute des affiliés et des complices internes",
+ "lede": "Un groupe d’extorsion criminel qui menace de publier ou de vendre des données qu’il dit avoir prises.[[sm]] Il dit fonctionner comme un service auquel d’autres peuvent se joindre, y compris des personnes qui ont accès de l’intérieur aux systèmes de leur employeur.[[sm]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Octobre 2025, selon lui-même et un site de suivi[[bc]][[rlive]]"
+  ],
+  [
+   "Autres noms",
+   "Le pseudonyme de forum BlackVortex1 lui a été associé[[sm]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Non établis. Il cherche des complices internes ayant accès à des systèmes d’entreprise[[sm]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Demandes d’extorsion et accès payant pour les affiliés[[bc]][[sm]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Dans le cas de Nintendo, il a affirmé exiger 2 millions de dollars américains avec un délai de 48 heures.[[bc]]",
+   2
+  ],
+  [
+   "Comment fonctionne-t-il?",
+   "Comme un service avec des affiliés",
+   "Un message de forum décrivant le programme disait que les complices internes pouvaient s’y joindre gratuitement et les autres pour environ 250 dollars américains, les affiliés gardant 70 %.[[sm]] StealthMole n’a pas pu le vérifier de façon indépendante.[[sm]]",
+   3
+  ],
+  [
+   "Ses revendications sont-elles réelles?",
+   "Au moins une partie des données était réelle",
+   "Nintendo of America a confirmé en juin 2026 que des données de sondage avaient été volées à TinyPulse, un service externe qu’elle utilisait. Elle a dit que ses propres systèmes n’avaient pas subi d’intrusion. La description des données par le groupe était beaucoup plus large que celle de Nintendo. L’article ne dit pas que Nintendo a nommé l’auteur du vol.[[bc]]",
+   2
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Aucun signalement trouvé",
+   "Les récits que nous avons lus décrivent des vols de données et des menaces de fuite, pas de chiffrement.[[sm]][[bc]]",
+   3
+  ],
+  [
+   "Est-il encore actif?",
+   "Il publiait des revendications à la fin de 2026",
+   "Ransomware.live relève des revendications jusqu’en novembre 2026.[[rlive]]",
+   2
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Aucune source consultée ne donne de lieu.",
+   0
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Ce qu’il peut vraiment faire.</b> StealthMole dit que l’essentiel de ce qu’on sait provient d’espaces contrôlés par le groupe ou ses affiliés.[[sm]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "sm": [
+   "StealthMole",
+   "From BlackVortex1 to ShadowByt3$: tracing a RaaS infrastructure and leak operations",
+   "23 avril 2026",
+   "Entreprise de recherche",
+   "https://stealthmole-intelligence-hub.blogspot.com/2026/04/from-blackvortex1-to-shadowbyt3-tracing_23.html"
+  ],
+  "bc": [
+   "BleepingComputer",
+   "Nintendo confirms data stolen in WebMD subsidiary cyberattack",
+   "18 juin 2026",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/nintendo-confirms-data-stolen-in-webmd-subsidiary-cyberattack/amp/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "ShadowByt3$: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://ransomware.live/group/ShadowByt3$"
+  ]
+ }
+}

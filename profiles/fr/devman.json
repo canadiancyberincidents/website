@@ -1,0 +1,156 @@
+{
+ "group": "Devman",
+ "reviewed": "2026-12-27",
+ "level": "Quelques recherches publiques",
+ "kind": "Groupe de location de rançongiciel",
+ "lede": "Une opération criminelle de rançongiciel, dont le nom s’écrit aussi DevMan. Elle a commencé comme partenaire d’autres groupes de rançongiciel, puis a lancé son propre service de location, selon des analyses résumées par The Hacker News.[[thn]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Avril 2025[[thn]]"
+  ],
+  [
+   "Autres noms",
+   "Funky Mantis, le nom que lui donne PRODAFT[[thn]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Mots de passe volés et services à distance exposés[[intel]]"
+  ],
+  [
+   "État actuel",
+   "Aucune nouvelle victime inscrite depuis février 2026, en date de juillet 2026[[thn]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun trouvé dans les sources que nous avons lues",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Prend une part des rançons versées à ses partenaires[[thn]]"
+  ]
+ ],
+ "statep": [
+  "La politique affichée par l’opération elle-même, telle que la rapporte The Hacker News, permet aux partenaires d’attaquer seulement à l’extérieur de la Communauté des États indépendants, un groupe d’anciens pays soviétiques, et de la Serbie.[[thn]] Une telle règle ne démontre pas qu’un gouvernement la dirige ou la protège."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "La règle de ciblage est un indice, pas une preuve de lieu.[[thn]]",
+   0
+  ],
+  [
+   "Comment gagne-t-il de l’argent?",
+   "En louant un rançongiciel",
+   "L’argent des rançons était partagé 80-20 entre les partenaires et le programme, rapporte The Hacker News.[[thn]]",
+   3
+  ],
+  [
+   "Est-il lié à un groupe plus ancien?",
+   "Son code s’inspire de DragonForce",
+   "Un des premiers échantillons était surtout composé de code de DragonForce, lui-même fondé sur Conti.[[anyrun]] L’acteur avait dit, au plus tard en juillet 2025, avoir cessé d’utiliser DragonForce.[[anyrun]]",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Oui",
+   "Il existe des versions pour Windows, Linux et VMware ESXi.[[thn]] Il vole aussi des données et menace de les publier.[[intel]]",
+   3
+  ],
+  [
+   "Est-il encore en activité?",
+   "Sa propre marque semble avoir cessé ses activités",
+   "PRODAFT n’a trouvé aucune raison claire. Elle estime, avec une confiance modérée, que la personne derrière l’opération travaille maintenant avec d’autres services de rançongiciel.[[thn]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "Avril 2025",
+   "Apparaît comme partenaire de Qilin, de DragonForce et d’autres groupes.[[thn]]"
+  ],
+  [
+   "Juillet 2025",
+   "ANY.RUN analyse un échantillon construit en grande partie à partir du code de DragonForce.[[anyrun]]"
+  ],
+  [
+   "Janvier 2026",
+   "Une nouvelle version de son portail pour partenaires est lancée.[[thn]]"
+  ],
+  [
+   "Février 2026",
+   "Les nouvelles inscriptions de victimes cessent.[[thn]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Son affirmation sur les systèmes industriels.</b> Dans une entrevue d’octobre 2025, DevMan a affirmé avoir créé un outil pour verrouiller des systèmes de contrôle industriels, visant une société gazière non nommée.[[thn]] Nous n’avons trouvé aucune confirmation.",
+  "<b>Où il a frappé.</b> Intel 471 a décrit une activité surtout en Asie.[[intel]] Les données d’un site de suivi placent les États-Unis en premier.[[rlive]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "thn": [
+   "The Hacker News",
+   "DevMan RaaS Portal Centralizes Payload Builds, Victim Management and Payouts",
+   "25 juillet 2026",
+   "Article de presse",
+   "https://thehackernews.com/2026/07/devman-raas-portal-centralizes-payload.html?m=1"
+  ],
+  "anyrun": [
+   "ANY.RUN",
+   "DEVMAN Ransomware: Analysis of New DragonForce Variant",
+   "1er juillet 2025",
+   "Entreprise de recherche",
+   "https://any.run/cybersecurity-blog/devman-ransomware-analysis/"
+  ],
+  "intel": [
+   "Intel 471",
+   "Emerging Threat: DevMan Ransomware (PDF)",
+   "21 janvier 2026",
+   "Entreprise de recherche",
+   "https://go.intel471.com/hubfs/Emerging%20Threats/2026%20Emerging%20Threats/Intel%20471%20%7C%20Emerging%20Threat%20-%20DevMan%20Ransomware.pdf"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Devman: group profile",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/devman"
+  ]
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "group": "Malas",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Groupe de rançongiciel au message politique, connu sous le nom de MalasLocker",
+ "lede": "Au printemps 2023, ce groupe a verrouillé des serveurs de courriel Zimbra partout dans le monde, puis a dit aux victimes de donner de l’argent à un organisme de bienfaisance au lieu de le payer.[[bleep]] Il a dit s’opposer aux grandes entreprises et aux inégalités économiques.[[bleep]][[scoop]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Fin de mars 2023[[bleep]]"
+  ],
+  [
+   "Autres noms",
+   "MalasLocker, un nom donné par BleepingComputer[[scoop]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue; son site avait un titre en espagnol[[bleep]]"
+  ],
+  [
+   "Moyen d’accès",
+   "Serveurs de courriel Zimbra non corrigés[[td]][[kite]]"
+  ],
+  [
+   "État actuel",
+   "Aucune nouvelle inscription sur les sites de suivi depuis 2023[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "part",
+   "Il exigeait un don de bienfaisance, pas un paiement pour lui-même, mais les victimes pouvaient lui envoyer l’argent pour qu’il le transmette[[scoop]]"
+  ]
+ ],
+ "statep": [
+  "Nous n’avons trouvé aucun rapport de gouvernement ou de recherche liant ce groupe à un État. Il a dit qu’il attaquerait des entreprises en Russie aussi bien qu’aux États-Unis et en Europe,[[scoop]] et Black Kite a compté environ 30 % de ses victimes en Russie.[[kite]] C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Est-ce une bande criminelle ou un groupe militant?",
+   "Non établi",
+   "BleepingComputer a dit que son message ressemble plus à du hacktivisme qu’à un rançongiciel ordinaire.[[bleep]] L’effet sur les victimes était le même : courriels verrouillés et données volées.[[kite]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Le titre de son site, en espagnol, signifie « Nous sommes mauvaises… nous pouvons être pires ».[[bleep]] Le slogan a été utilisé dans des manifestations féministes.[[scoop]] Ni l’un ni l’autre ne montre où se trouvent ses membres.",
+   2
+  ],
+  [
+   "Est-ce que payer un organisme de bienfaisance fonctionnait?",
+   "Non confirmé",
+   "ThreatDown était sceptique et n’a trouvé aucune confirmation que les donateurs aient reçu un moyen de déverrouiller leurs fichiers.[[td]]",
+   3
+  ],
+  [
+   "Comment est-il entré?",
+   "Très probablement par des failles connues de Zimbra",
+   "ThreatDown et Black Kite pointent vers une faille pour laquelle un correctif existait déjà.[[td]][[kite]] BleepingComputer n’a pas pu établir la méthode dans son premier article sur les attaques.[[bleep]]",
+   3
+  ],
+  [
+   "Qui visait-il?",
+   "De plus petites organisations utilisant Zimbra",
+   "L’Italie et la Russie ont été les plus touchées.[[td]] ThreatDown croit que cela reflète l’emplacement des serveurs vulnérables, pas un choix de cible.[[td]] Le groupe a dit qu’il épargnerait en grande partie l’Amérique latine et l’Afrique.[[scoop]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Utilisons-nous Zimbra, nous ou notre fournisseur de courriel, et est-il entièrement corrigé?",
+   "La faille que des chercheurs lient à ces attaques a été corrigée en février 2022, plus d’un an auparavant.[[cisa]][[td]]"
+  ],
+  [
+   "Les pages de gestion de notre serveur de courriel sont-elles accessibles par Internet?",
+   "La CISA déconseille d’exposer les interfaces de gestion à Internet.[[cisa]]"
+  ],
+  [
+   "Remarquerions-nous des fichiers inconnus sur notre serveur de courriel?",
+   "Des victimes ont trouvé des fichiers Web inconnus sur leurs serveurs Zimbra, dont un fondé sur un script connu de contrôle à distance.[[bleep]]"
+  ],
+  [
+   "Nos courriels sont-ils sauvegardés dans un endroit séparé?",
+   "Les attaques chiffraient les messages stockés sur le serveur.[[bleep]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK, que nous avons fait correspondre à ce qu’ont signalé des chercheurs et des victimes. Le programme utilisé pour verrouiller les fichiers n’avait pas été trouvé au moment des premiers signalements des attaques.[[bleep]]",
+ "tech": [
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Failles connues de Zimbra, dont CVE-2022-24682.[[td]][[kite]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1505.003",
+   "Server Software Component: Web Shell",
+   "Fichiers Web suspects laissés sur des serveurs Zimbra.[[bleep]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Fichiers de courriel verrouillés au moyen d’Age, un outil de chiffrement ouvert.[[bleep]]"
+  ]
+ ],
+ "events": [
+  [
+   "Mars 2023",
+   "Des utilisateurs de Zimbra commencent à signaler des courriels verrouillés vers la fin du mois.[[bleep]][[scoop]]"
+  ],
+  [
+   "2 avril 2023",
+   "Une victime publie la demande de rançon sur un forum d’utilisateurs de Zimbra.[[scoop]]"
+  ],
+  [
+   "Mai 2023",
+   "Son site de fuite est découvert. Il nomme trois entreprises et environ 170 « defaulters » (mauvais payeurs).[[bleep]][[scoop]]"
+  ],
+  [
+   "17 mai 2023",
+   "Le groupe de transparence DDoSecrets dit que le groupe a piraté Harita Group, une société minière indonésienne, et divulgué 510 Go de données.[[scoop]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Qui est derrière.</b> WatchGuard mentionne l’hypothèse d’un chercheur, celle d’un lien avec Guacamaya, un groupe hacktiviste, mais la considère comme non confirmée.[[wg]]",
+  "<b>Les revendications canadiennes.</b> Nous n’avons trouvé aucune déclaration publique d’une organisation canadienne confirmant une attaque de ce groupe. WatchGuard compte trois inscriptions canadiennes sans les nommer.[[wg]]",
+  "<b>Les liens avec des rançongiciels antérieurs.</b> Des attaques contre des appareils de stockage QNAP en 2020 et en 2022 ont utilisé le même outil de chiffrement et des demandes de rançon semblables. BleepingComputer juge le lien faible.[[bleep]]",
+  "<b>Les dates.</b> WatchGuard donne à toutes les victimes la même date d’avril 2023;[[wg]] il est donc peu probable que ce soit le moment de chaque attaque."
+ ],
+ "sources": {
+  "bleep": [
+   "BleepingComputer",
+   "MalasLocker ransomware targets Zimbra servers, demands charity donation",
+   "17 mai 2023",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/malaslocker-ransomware-targets-zimbra-servers-demands-charity-donation/"
+  ],
+  "scoop": [
+   "CyberScoop",
+   "A different kind of ransomware demand: Donate to charity to get your data back",
+   "18 mai 2023",
+   "Article de presse",
+   "https://cyberscoop.com/ransomware-charity-malaslocker/"
+  ],
+  "td": [
+   "ThreatDown by Malwarebytes",
+   "Ransomware review: June 2023",
+   "9 juin 2023",
+   "Entreprise de recherche",
+   "https://www.threatdown.com/blog/ransomware-review-june-2023/"
+  ],
+  "kite": [
+   "Black Kite",
+   "MalasLocker Ransomware: Exploiting Zimbra Servers for Charity and its Global Impact",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://blackkite.com/research/malaslocker-ransomware-targets-zimbra-servers-charity"
+  ],
+  "cisa": [
+   "CISA, États-Unis",
+   "Threat Actors Exploiting Multiple CVEs Against Zimbra Collaboration Suite (AA22-228A)",
+   "16 août 2022, révisé le 10 novembre 2022",
+   "Avis de gouvernement",
+   "https://www.cisa.gov/ncas/alerts/aa22-228a"
+  ],
+  "wg": [
+   "WatchGuard",
+   "MalasLocker: ransomware tracker entry",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/malaslocker"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Malas: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/malas"
+  ]
+ }
+}

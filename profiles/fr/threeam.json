@@ -1,0 +1,258 @@
+{
+ "group": "Threeam",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Groupe de rançongiciel, mieux connu sous le nom de 3AM",
+ "lede": "Un groupe de rançongiciel signalé pour la première fois en septembre 2023, lorsqu’un attaquant a utilisé son rançongiciel comme solution de rechange après le blocage d’un autre.[[sym]] Des chercheurs croient qu’il est probablement issu de l’ancien groupe criminel Conti.[[intr]][[sophos]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Signalé en septembre 2023[[sym]]; son propre site indique la mi-août 2023[[rlive]]"
+  ],
+  [
+   "Autres noms",
+   "3AM, ThreeAM[[rlive]]"
+  ],
+  [
+   "Lié à",
+   "Conti, et Royal, plus tard appelé BlackSuit (lien jugé probable)[[intr]][[bleep24]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Faux appels de soutien informatique après une avalanche de courriels[[sophos]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il vole des fichiers, menace de les vendre et exige un paiement[[sym]]"
+  ]
+ ],
+ "statep": [
+  "Nous n’avons trouvé aucun rapport de gouvernement ou de recherche liant 3AM à un État. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien.",
+  "Intrinsec le situe près de groupes de rançongiciel russophones.[[intr]] Cela décrit avec qui ses exploitants travaillent peut-être. Ce n’est pas une preuve du rôle d’un gouvernement."
+ ],
+ "findings": [
+  [
+   "Est-ce un nouveau groupe?",
+   "Probablement pas entièrement",
+   "Intrinsec dit qu’il travaille probablement sous une ancienne équipe de Conti devenue Royal.[[intr]] Elle se fonde sur des recoupements de serveurs, de canaux de communication et de méthodes.[[bleep24]] Symantec, qui l’a découvert en premier, ne savait pas si ses auteurs avaient des liens avec des groupes connus.[[sym]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Les recherches pointent vers un réseau criminel russophone, pas vers un pays.[[intr]]",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Sa demande de rançon dit que des données ont été volées et seront vendues si la victime ne paie pas.[[sym]]",
+   3
+  ],
+  [
+   "Comment fonctionne-t-il?",
+   "Il vole des données, puis tente de verrouiller des systèmes",
+   "Dans un cas de 2025, environ 868 Go ont été pris avant le lancement du rançongiciel.[[sophos]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Surtout la fabrication, les services professionnels et la santé",
+   "Ces secteurs arrivent en tête de ses inscriptions sur un site de suivi, et les États-Unis sont le pays le plus souvent inscrit.[[rlive]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Le personnel sait-il comment notre véritable équipe des TI communiquera avec lui?",
+   "Dans le cas de 2025, un appelant a affiché le numéro de téléphone du service des TI de l’entreprise et a convaincu un employé de lui accorder un accès à distance.[[sophos]]"
+  ],
+  [
+   "Limitons-nous les outils d’assistance à distance qui peuvent être exécutés?",
+   "Les attaquants ont utilisé Microsoft Quick Assist, puis installé un autre outil de gestion à distance.[[sophos]]"
+  ],
+  [
+   "Chaque serveur est-il couvert par un logiciel de sécurité?",
+   "Le rançongiciel a été lancé depuis le seul serveur sans protection.[[sophos]]"
+  ],
+  [
+   "Le bureau à distance exige-t-il un deuxième facteur?",
+   "C’était le cas ici, et Sophos dit que cela a bloqué les sessions de bureau à distance des attaquants.[[sophos]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK. Nous les avons fait correspondre à ce que décrivent Symantec et Sophos. Chaque rapport porte sur une seule attaque; d’autres attaques peuvent donc être différentes.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1566.004",
+   "Spearphishing Voice",
+   "Un appel d’un faux service de soutien informatique, pendant une rafale de 24 courriels en environ trois minutes.[[sophos]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1219",
+   "Remote Access Software",
+   "D’abord Quick Assist, puis un outil commercial de gestion à distance.[[sophos]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1136",
+   "Create Account",
+   "Nouveaux comptes ajoutés pour conserver l’accès.[[sym]][[sophos]]"
+  ],
+  [
+   "Contournement de la détection",
+   "T1564.006",
+   "Run Virtual Instance",
+   "Une petite machine virtuelle cachée contenait la porte dérobée.[[sophos]]"
+  ],
+  [
+   "Vol de données",
+   "T1048",
+   "Exfiltration Over Alternative Protocol",
+   "Fichiers envoyés au serveur FTP d’un attaquant en 2023.[[sym]]"
+  ],
+  [
+   "Vol de données",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "Environ 868 Go envoyés au service de stockage Backblaze en 2025.[[sophos]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Le rançongiciel est écrit dans le langage de programmation Rust.[[sym]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Copies de sauvegarde intégrées à Windows supprimées.[[sym]]"
+  ]
+ ],
+ "events": [
+  [
+   "Septembre 2023",
+   "Symantec signale 3AM après l’avoir vu dans une seule attaque, où le rançongiciel LockBit avait été bloqué.[[sym]]"
+  ],
+  [
+   "Janvier 2024",
+   "Intrinsec publie ses conclusions liant 3AM à l’ancien réseau Conti.[[intr]] Elle décrit aussi un essai dans lequel des comptes X automatisés ont probablement servi à faire honte à une victime.[[bleep24]]"
+  ],
+  [
+   "Mars 2024",
+   "3AM revendique l’attaque contre Kootenai Health, un réseau hospitalier américain.[[koot]]"
+  ],
+  [
+   "Début de 2025",
+   "Sophos intervient dans une attaque qui commence par un faux appel des TI. Les attaquants restent à l’intérieur pendant neuf jours avant de lancer le rançongiciel, qui est en grande partie arrêté.[[sophos]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Kootenai Health, États-Unis",
+   "Février et mars 2024",
+   "Confirmé. 464 088 personnes touchées.[[koot]]",
+   "3AM a revendiqué l’attaque et a publié une archive de 22 Go. L’hôpital n’a pas dit qui était responsable.[[koot]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Sa relation exacte avec Royal et BlackSuit.</b> Sophos cite d’autres chercheurs selon qui 3AM est un changement de nom de ces groupes.[[sophos]] Intrinsec le décrit comme travaillant sous le même réseau.[[intr]] Ce n’est pas la même chose.",
+  "<b>Les liens avec Black Basta.</b> Sophos dit que des clavardages divulgués de Black Basta mentionnent 3AM et laissent supposer un lien.[[sophos]] On ne sait pas à quel point ce lien était étroit.",
+  "<b>Quand HSJ Lawyers a été attaqué, s’il l’a été.</b> L’inscription est apparue en mai 2026, mais le site de suivi estime que l’attaque remonte à septembre 2025.[[hsj]] Nous n’avons trouvé aucune déclaration publique du cabinet.",
+  "<b>L’autre revendication canadienne.</b> Le site de suivi décrit thecsi.com comme une entreprise de Scarborough, en Ontario, et dit que l’inscription a été retirée du site de fuite en décembre 2026.[[csi]] Il ne dit pas pourquoi. Nous n’avons trouvé aucune confirmation d’une attaque."
+ ],
+ "sources": {
+  "sym": [
+   "Symantec",
+   "3AM: New Ransomware Family Used As Fallback in Failed LockBit Attack",
+   "13 septembre 2023",
+   "Entreprise de recherche",
+   "https://security.com/threat-intelligence/3am-ransomware-lockbit"
+  ],
+  "sophos": [
+   "Sophos",
+   "A familiar playbook with a twist: 3AM ransomware actors dropped virtual machine with vishing and Quick Assist",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://www.sophos.com/en-us/blog/a-familiar-playbook-with-a-twist-3am-ransomware-actors-dropped-virtual-machine-with-vishing-and-quick-assist"
+  ],
+  "intr": [
+   "Intrinsec",
+   "ThreeAM ransomware",
+   "19 janvier 2024",
+   "Entreprise de recherche",
+   "https://www.intrinsec.com/?p=227679"
+  ],
+  "bleep24": [
+   "BleepingComputer, citant Intrinsec",
+   "Researchers link 3AM ransomware to Conti, Royal cybercrime gangs",
+   "20 janvier 2024",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/researchers-link-3am-ransomware-to-conti-royal-cybercrime-gangs/"
+  ],
+  "koot": [
+   "SecurityWeek",
+   "460k Impacted by Kootenai Health Ransomware Attack",
+   "14 août 2024",
+   "Article de presse",
+   "https://www.securityweek.com/460k-impacted-by-kootenai-health-ransomware-attack/"
+  ],
+  "hsj": [
+   "Ransomware.live",
+   "Listing for hsjlawyers.com",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://ransomware.live/id/aHNqbGF3eWVycy5jb21AdGhyZWVhbQ"
+  ],
+  "csi": [
+   "Ransomware.live",
+   "Listing for thecsi.com",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/dGhlY3NpLmNvbUB0aHJlZWFt"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "ThreeAM leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/threeam"
+  ]
+ }
+}

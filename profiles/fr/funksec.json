@@ -1,0 +1,204 @@
+{
+ "group": "Funksec",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Groupe de rançongiciel éphémère qui utilisait des outils d’IA",
+ "lede": "Un groupe qui a ouvert son site de fuite en décembre 2024 et a rapidement publié une longue liste de victimes revendiquées.[[cp]] Des chercheurs doutent de bon nombre de ces revendications, et un outil gratuit peut maintenant déverrouiller les fichiers chiffrés par son rançongiciel.[[bd]][[avast]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Fin de 2024[[cp]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Peut-être l’Algérie, non confirmé[[cp]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Tromper le personnel et utiliser des mots de passe divulgués[[bd]]"
+  ],
+  [
+   "État actuel",
+   "Considéré comme mort par Avast depuis sa dernière victime connue, en mars 2025[[avast]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Demandait des rançons d’à peine 10 000 dollars américains et vendait des données volées[[cp]]"
+  ]
+ ],
+ "statep": [
+  "Nous n’avons trouvé aucun rapport liant FunkSec à un gouvernement. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien.",
+  "Le groupe a exprimé son appui au mouvement « Free Palestine » (Palestine libre) et affirmé avoir des liens avec d’anciens groupes d’hacktivistes. Check Point pense que ces affirmations visaient probablement à établir sa crédibilité.[[cp]]"
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Peut-être en Algérie",
+   "La plupart des versions de son rançongiciel trouvées par Check Point avaient été téléversées depuis l’Algérie, et la capture d’écran d’un membre montrait un clavier français.[[cp]] Bitdefender note d’autres indices qui pointent ailleurs et qui sont peut-être une tromperie délibérée.[[bd]]",
+   3
+  ],
+  [
+   "Que voulait-il?",
+   "De l’argent, et de l’attention",
+   "Il demandait de petites rançons et vendait des données à bas prix.[[cp]] Des chercheurs de Check Point pensaient que ses membres étaient probablement inexpérimentés et voulaient se faire remarquer.[[record]]",
+   3
+  ],
+  [
+   "L’IA a-t-elle écrit son rançongiciel?",
+   "En partie",
+   "Check Point a vu des signes d’une aide de l’IA dans son code.[[cp]] Avast estime la part de l’IA à environ 20 % des activités du groupe et dit que la plupart des échantillons observés ne fonctionnaient pas correctement.[[avast]]",
+   3
+  ],
+  [
+   "Ses revendications de victimes sont-elles réelles?",
+   "Beaucoup sont douteuses",
+   "Certaines fuites étaient recyclées de campagnes d’hacktivistes antérieures.[[cp]] Bitdefender dit que beaucoup moins d’organisations ont probablement été touchées par le rançongiciel de FunkSec lui-même que le groupe ne l’affirmait.[[bd]]",
+   3
+  ],
+  [
+   "Peut-on récupérer les fichiers verrouillés?",
+   "Oui, un outil gratuit existe",
+   "Avast a publié un outil de déchiffrement en juillet 2025.[[avast]] Le centre de lutte contre la cybercriminalité d’Europol l’a ajouté au projet No More Ransom.[[record]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Si nous avons été touchés, avons-nous essayé l’outil de déchiffrement gratuit?",
+   "L’outil d’Avast est gratuit et, par défaut, il sauvegarde d’abord les fichiers chiffrés.[[avast]]"
+  ],
+  [
+   "Un mot de passe divulgué pourrait-il encore ouvrir un de nos comptes?",
+   "Bitdefender compte les identifiants divulgués parmi les méthodes du groupe.[[bd]]"
+  ],
+  [
+   "Si notre nom est inscrit, les données sont-elles nouvelles ou proviennent-elles d’une fuite plus ancienne?",
+   "Check Point a constaté que certaines publications de FunkSec réutilisaient des fuites antérieures.[[cp]]"
+  ],
+  [
+   "Avons-nous des sauvegardes hors ligne que nous avons testées?",
+   "Le rançongiciel supprime les copies que Windows conserve pour la récupération.[[cp]] Bitdefender conseille des sauvegardes hors ligne et des tests réguliers.[[bd]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK. Nous les avons associés aux comportements décrits dans les rapports; les rapports n’énumèrent pas eux-mêmes les codes.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1078",
+   "Valid Accounts",
+   "Identifiants divulgués, en plus de la tromperie du personnel.[[bd]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Désactive la protection en temps réel de Windows Defender et certains journaux d’événements.[[cp]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1489",
+   "Service Stop",
+   "Ferme d’abord une liste définie de programmes et de services.[[cp]][[avast]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Chiffre les fichiers de tous les lecteurs locaux.[[avast]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Supprime les clichés instantanés.[[cp]]"
+  ]
+ ],
+ "events": [
+  [
+   "Octobre 2024",
+   "Une personne identifiée plus tard comme son membre principal apparaît pour la première fois sur un forum de piratage.[[cp]]"
+  ],
+  [
+   "Décembre 2024",
+   "Son site de fuite ouvre. Il revendique plus de 85 victimes en un peu plus d’un mois.[[cp]]"
+  ],
+  [
+   "Mars 2025",
+   "Avast relève la dernière victime connue.[[avast]]"
+  ],
+  [
+   "Juillet 2025",
+   "Avast déclare le rançongiciel mort et rend l’outil de déchiffrement public.[[avast]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Combien de vraies victimes il y a eu.</b> Avast en a compté 113 sur le site de fuite,[[avast]] tandis que le groupe en revendiquait plus de 120 en mars 2025.[[bd]] Aucun des deux chiffres ne montre combien d’attaques ont eu lieu.",
+  "<b>Qui le dirigeait.</b> Les chercheurs ne décrivent les membres que par leurs pseudonymes en ligne.[[cp]]",
+  "<b>Les revendications canadiennes.</b> Nous n’avons trouvé aucune déclaration publique confirmant une attaque de la part de l’une ou l’autre des organisations canadiennes de la liste de ce site. Ces inscriptions sont à considérer comme des revendications.",
+  "<b>Si ses membres sont passés à autre chose.</b> Il a annoncé des partenariats avec d’autres groupes avant de devenir silencieux.[[bd]] Nous n’avons trouvé aucun compte rendu fiable de ce que ses membres ont fait ensuite."
+ ],
+ "sources": {
+  "cp": [
+   "Check Point Research",
+   "FunkSec: Alleged Top Ransomware Group Powered by AI",
+   "10 janvier 2025",
+   "Entreprise de recherche",
+   "https://research.checkpoint.com/2025/funksec-alleged-top-ransomware-group-powered-by-ai/"
+  ],
+  "bd": [
+   "Bitdefender",
+   "FunkSec: An AI-Centric and Affiliate-Powered Ransomware Group",
+   "4 mars 2025",
+   "Entreprise de recherche",
+   "https://www.bitdefender.com/en-gb/blog/businessinsights/funksec-an-ai-centric-and-affiliate-powered-ransomware-group"
+  ],
+  "avast": [
+   "Gen (Avast)",
+   "Decrypted: FunkSec Ransomware",
+   "29 juillet 2025",
+   "Entreprise de recherche",
+   "https://www.gendigital.com/blog/insights/research/funksec-ai"
+  ],
+  "record": [
+   "The Record",
+   "Decryptor released for FunkSec ransomware; Avast works with law enforcement to help victims",
+   "30 juillet 2025",
+   "Article de presse",
+   "https://therecord.media/funksec-ransomware-decryptor-avast"
+  ]
+ }
+}

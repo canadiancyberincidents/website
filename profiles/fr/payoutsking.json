@@ -1,0 +1,300 @@
+{
+ "group": "Payoutsking",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Groupe de rançongiciel privé",
+ "lede": "Payouts King vole des données et verrouille des systèmes. Il dit travailler seul et ne pas louer son rançongiciel.[[gold]] Zscaler croit qu’il est probablement dirigé par des personnes qui travaillaient auparavant avec Black Basta, une bande qui s’est dissoute en 2025.[[zs]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Avril 2025[[zs]]; sa première liste publique de victimes est parue en juillet 2025[[gold]]"
+  ],
+  [
+   "Autres noms",
+   "Payouts King; Sophos appelle Gold Encounter les personnes qui en sont responsables[[qemu]]"
+  ],
+  [
+   "Lié à",
+   "D’anciens partenaires de Black Basta (jugé probable)[[zs]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Faux soutien informatique sur Microsoft Teams, VPN exposés, logiciels non corrigés[[zs]][[qemu]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Fabrication, environ 23 % des inscriptions[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Selon Sophos, ses buts sont le vol de données, l’extorsion et le gain financier[[gold]]"
+  ]
+ ],
+ "statep": [
+  "Nous n’avons trouvé aucun rapport de gouvernement ou de recherche liant Payouts King à un État. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Est-ce Black Basta sous un nouveau nom?",
+   "Probablement en partie les mêmes personnes",
+   "Zscaler dit que d’anciens partenaires de Black Basta le dirigent probablement, et que des attaques récentes utilisent des méthodes semblables.[[zs]] Le profil que Sophos consacre au groupe ne mentionne pas Black Basta.[[gold]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Aucune source consultée ne donne de lieu.",
+   0
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Sophos dit que sa campagne est motivée par l’argent.[[qemu]]",
+   3
+  ],
+  [
+   "Comment fonctionne-t-il?",
+   "Il vole des données, puis verrouille les systèmes",
+   "De grandes quantités de données sont prises avant le chiffrement des fichiers.[[zs]] Il accorde une attention particulière aux serveurs qui font fonctionner des machines virtuelles.[[qemu]]",
+   3
+  ],
+  [
+   "Loue-t-il son rançongiciel?",
+   "Il dit que non",
+   "Le groupe se présente comme une opération privée.[[gold]] Sophos pense que les différences entre les attaques reflètent ses propres choix, et non des partenaires différents.[[qemu]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Surtout des fabricants, principalement aux États-Unis",
+   "Cela repose sur les inscriptions relevées par un site de suivi.[[rlive]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Le personnel se méfierait-il d’un appel du « soutien informatique » sur Microsoft Teams?",
+   "Les attaquants inondent une boîte de courriel de pourriels, puis se font passer pour du personnel des TI et demandent à la personne d’ouvrir Quick Assist (Assistance rapide).[[zs]]"
+  ],
+  [
+   "Chaque VPN exige-t-il un deuxième facteur?",
+   "Des attaques plus anciennes sont passées par des VPN SonicWall qui n’en avaient pas.[[qemu]]"
+  ],
+  [
+   "SolarWinds Web Help Desk est-il corrigé, si nous l’utilisons?",
+   "Une attaque de janvier 2026 a utilisé la faille CVE-2025-26399 de ce produit.[[qemu]]"
+  ],
+  [
+   "Remarquerions-nous une machine virtuelle qui fonctionne là où elle ne devrait pas?",
+   "Le groupe a caché ses outils dans de petites machines virtuelles, où les logiciels de sécurité ne regardent pas toujours.[[qemu]][[bleep]]"
+  ],
+  [
+   "Nos hôtes de machines virtuelles sont-ils aussi bien protégés que nos autres serveurs?",
+   "Sophos dit que le groupe se concentre sur eux et possède un rançongiciel conçu pour VMware.[[qemu]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK. Nous les avons associés à ce que décrivent Zscaler et Sophos. Les méthodes ont changé d’une campagne à l’autre.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1566.004",
+   "Spearphishing Voice",
+   "Appels se faisant passer pour le soutien informatique, après une avalanche de pourriels.[[zs]]"
+  ],
+  [
+   "Accès initial",
+   "T1133",
+   "External Remote Services",
+   "VPN SonicWall et Cisco.[[qemu]]"
+  ],
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "CVE-2025-26399 dans SolarWinds Web Help Desk.[[qemu]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1003.003",
+   "NTDS",
+   "Copie de la base de données de mots de passe du domaine Windows.[[qemu]]"
+  ],
+  [
+   "Contournement de la détection",
+   "T1564.006",
+   "Run Virtual Instance",
+   "Machines virtuelles cachées, observées à partir de novembre 2025. Sophos dit que le groupe a abandonné cette méthode à partir de février 2026.[[qemu]]"
+  ],
+  [
+   "Vol de données",
+   "T1048",
+   "Exfiltration Over Alternative Protocol",
+   "Fichiers copiés avec Rclone vers un serveur distant.[[qemu]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Petits fichiers chiffrés en entier, gros fichiers chiffrés par parties.[[zs]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Copies de sauvegarde intégrées à Windows supprimées.[[zs]]"
+  ]
+ ],
+ "events": [
+  [
+   "Avril 2025",
+   "Le groupe apparaît, selon Zscaler.[[zs]] Un exploitant de cliniques américain, dont il revendiquera plus tard l’attaque, est piraté le même mois.[[gate]]"
+  ],
+  [
+   "Juillet 2025",
+   "Il commence à nommer publiquement des victimes.[[gold]]"
+  ],
+  [
+   "Novembre 2025",
+   "Sophos observe pour la première fois la campagne qui utilise des machines virtuelles cachées.[[qemu]]"
+  ],
+  [
+   "Début de 2026",
+   "Zscaler observe des attaques qui ressemblent au travail d’anciens partenaires de Black Basta.[[zs]]"
+  ],
+  [
+   "Avril 2026",
+   "Zscaler publie son analyse du rançongiciel.[[zs]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Gateway Community Services, États-Unis",
+   "Avril 2025",
+   "Confirmé. 34 498 personnes avisées.[[gate]]",
+   "Payouts King a revendiqué l’attaque et dit avoir pris 890 Go. Gateway ne l’avait pas vérifié.[[gate]]"
+  ],
+  [
+   "Crenshaw Community Hospital, États-Unis",
+   "Juin 2025",
+   "Confirmé. L’hôpital a signalé une perturbation de son réseau et dit que des fichiers avaient été copiés.[[cren]]",
+   "Payouts King a revendiqué l’attaque et dit avoir publié 53 Go.[[cren]]"
+  ],
+  [
+   "UFP Technologies, États-Unis",
+   "Février 2026",
+   "Confirmé. L’entreprise a dit aux autorités de réglementation américaines que bon nombre de ses systèmes de TI étaient touchés et que certaines données semblaient avoir été volées ou détruites.[[ufp]]",
+   "Payouts King a revendiqué l’attaque en avril 2026. L’entreprise n’avait pas reconnu cette revendication.[[ufp]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Qui le dirige.</b> Nous n’avons trouvé aucun rapport qui nomme ses exploitants, le lieu où ils se trouvent ou leur langue.",
+  "<b>Si tous les faux appels de soutien informatique sont son œuvre.</b> Sophos lie une de ces campagnes à un fournisseur d’accès probable et dit que la participation directe du groupe n’est pas confirmée.[[gold]]",
+  "<b>Les revendications canadiennes.</b> Nous n’avons trouvé aucune déclaration publique de Bariatrix Nutrition ou de Grant Production Testing Services confirmant une attaque. Le site de suivi dit que ces revendications ne sont pas vérifiées, et estime que chaque attaque a eu lieu environ deux mois ou plus avant son inscription.[[bari]][[grant]]"
+ ],
+ "sources": {
+  "gold": [
+   "Sophos",
+   "Threat profile: Gold Encounter",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://www.sophos.com/en-us/threat-profiles/gold-encounter"
+  ],
+  "zs": [
+   "Zscaler ThreatLabz",
+   "Payouts King Takes Aim at the Ransomware Throne",
+   "16 avril 2026",
+   "Entreprise de recherche",
+   "https://www.zscaler.com/blogs/security-research/payouts-king-takes-aim-ransomware-throne"
+  ],
+  "qemu": [
+   "Sophos",
+   "QEMU abused to evade detection and enable ransomware delivery",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://www.sophos.com/en-us/blog/qemu-abused-to-evade-detection-and-enable-ransomware-delivery"
+  ],
+  "bleep": [
+   "BleepingComputer",
+   "Payouts King ransomware uses QEMU VMs to bypass endpoint security",
+   "17 avril 2026",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/payouts-king-ransomware-uses-qemu-vms-to-bypass-endpoint-security/"
+  ],
+  "gate": [
+   "Comparitech",
+   "Florida rehab clinics targeted by new ransomware gang",
+   "7 juillet 2025",
+   "Article de presse",
+   "https://www.comparitech.com/news/rehab-clinics-in-jacksonville-fl-targeted-by-new-ransomware-gang/"
+  ],
+  "cren": [
+   "HIPAA Journal",
+   "Five Healthcare Providers Warn Patients About Cyberattacks & Data Breaches",
+   "16 octobre 2025",
+   "Article de presse",
+   "https://www.hipaajournal.com/five-healthcare-providers-cyberattacks-data-breaches-oct-2025/"
+  ],
+  "ufp": [
+   "Comparitech",
+   "Cybercriminals say they hacked medical manufacturer UFP Technologies",
+   "1er avril 2026",
+   "Article de presse",
+   "https://www.comparitech.com/news/cybercriminals-say-they-hacked-medical-manufacturer-ufp-technologies"
+  ],
+  "bari": [
+   "Ransomware.live",
+   "Listing for Bariatrix Nutrition",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/QkFSSUFUUklYIE5VVFJJVElPTkBwYXlvdXRza2luZw"
+  ],
+  "grant": [
+   "Ransomware.live",
+   "Listing for Grant Production Testing Services",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/R3JhbnQgUHJvZHVjdGlvbiBUZXN0aW5nIFNlcnZpY2VzQHBheW91dHNraW5n"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Payouts King leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/payoutsking"
+  ]
+ }
+}

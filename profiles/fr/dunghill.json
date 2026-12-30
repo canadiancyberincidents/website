@@ -1,0 +1,257 @@
+{
+ "group": "Dunghill",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Site de fuite du groupe de rançongiciel Dark Angels",
+ "lede": "Dunghill Leak est le site où le groupe Dark Angels publie des données volées.[[zs]] Le groupe choisit quelques très grandes entreprises et vole d’énormes quantités de données. Une victime lui a versé 75 millions de dollars américains en 2024, la plus grosse rançon connue publiquement à l’époque.[[zs]][[bleep]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Attaques depuis avril 2022; Dunghill Leak depuis avril 2023[[zs]]"
+  ],
+  [
+   "Autres noms",
+   "Dark Angels, Dark Angels Team[[zs]][[sabre]]"
+  ],
+  [
+   "Base probable",
+   "Régions russophones, aucun pays nommé[[zs]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Hameçonnage et logiciels non corrigés accessibles par Internet[[zs]]"
+  ],
+  [
+   "État actuel",
+   "Aucune inscription depuis juillet 2025[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il perçoit des rançons pour déverrouiller des systèmes ou garder confidentielles des données volées[[zs]]"
+  ]
+ ],
+ "statep": [
+  "Zscaler dit que le groupe opère depuis des régions russophones.[[zs]] Ce n’est pas la même chose que travailler pour un État, et nous n’avons trouvé aucun signalement en ce sens. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Dunghill et Dark Angels sont-ils le même groupe?",
+   "Oui, selon des chercheurs",
+   "Zscaler dit que Dark Angels a lancé Dunghill Leak comme son propre site.[[zs]] En 2023, Malwarebytes a décrit Dunghill comme une évolution ou un nouveau nom de Dark Angels.[[tc]]",
+   3
+  ],
+  [
+   "Comment fonctionne-t-il?",
+   "Il vole toujours des données et verrouille parfois des systèmes",
+   "Zscaler dit qu’il prend habituellement de 1 à 100 téraoctets et qu’il décide de verrouiller ou non les systèmes selon l’ampleur des perturbations que cela causerait.[[zs]]",
+   3
+  ],
+  [
+   "Loue-t-il son rançongiciel?",
+   "Non",
+   "Il mène ses propres attaques, sans partenaires ni aide engagée pour s’introduire dans les réseaux.[[zs]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "De grandes entreprises",
+   "On y trouve des entreprises de la santé, de la technologie, de la fabrication et des télécommunications, dans plusieurs régions du monde.[[zs]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il vraiment payé 75 millions de dollars américains?",
+   "Deux entreprises le disent",
+   "Zscaler a signalé le paiement et Chainalysis, une entreprise d’analyse de chaînes de blocs, l’a confirmé. Zscaler n’a pas nommé l’entreprise.[[bleep]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Remarquerions-nous des téraoctets de données qui sortent de notre réseau?",
+   "Zscaler dit que les gros transferts du groupe peuvent prendre des jours ou des semaines.[[zs]]"
+  ],
+  [
+   "Nos systèmes accessibles par Internet sont-ils corrigés?",
+   "Le groupe a utilisé des failles de logiciels exposés pour s’introduire, dont CVE-2023-22069.[[zs]]"
+  ],
+  [
+   "Nos serveurs de machines virtuelles sont-ils protégés et sauvegardés séparément?",
+   "Le groupe a chiffré les serveurs VMware de Johnson Controls en 2023, selon BleepingComputer.[[bleep]]"
+  ],
+  [
+   "Limitons-nous et surveillons-nous les comptes d’administrateur?",
+   "Une fois à l’intérieur, le groupe cherche à prendre le contrôle d’un compte d’administrateur de domaine, qui gère tout le réseau.[[zs]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK. Nous les avons associés aux méthodes que décrivent Zscaler et BleepingComputer.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1566",
+   "Phishing",
+   "Courriels d’hameçonnage.[[zs]]"
+  ],
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Failles de logiciels exposés, comme CVE-2023-22069.[[zs]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1078.002",
+   "Valid Accounts: Domain Accounts",
+   "Progresse jusqu’à un compte d’administrateur de domaine.[[zs]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Programmes Windows fondés sur Babuk, puis sur RTM Locker, et une version de RagnarLocker pour les serveurs Linux et VMware. Ils ne sont pas utilisés dans toutes les attaques.[[zs]]"
+  ]
+ ],
+ "events": [
+  [
+   "Avril 2022",
+   "Première attaque de Dark Angels connue publiquement.[[zs]]"
+  ],
+  [
+   "Janvier 2023",
+   "Il commence à divulguer des données volées sur Telegram.[[zs]]"
+  ],
+  [
+   "Avril 2023",
+   "Dunghill Leak est mis en ligne.[[zs]]"
+  ],
+  [
+   "Septembre 2023",
+   "Johnson Controls est attaquée.[[jci]] Dunghill revendique aussi une intrusion chez Sabre, une entreprise de technologie du voyage.[[tc]]"
+  ],
+  [
+   "Mars 2024",
+   "Le groupe reçoit une rançon de 75 millions de dollars américains, selon Zscaler.[[zs]]"
+  ],
+  [
+   "Avril 2024",
+   "Il revendique une attaque contre le fabricant de puces Nexperia.[[nex]]"
+  ],
+  [
+   "Juillet 2025",
+   "Il inscrit The Printing House, une entreprise canadienne. C’est sa dernière inscription sur le site de suivi.[[tph]][[rlive]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Johnson Controls",
+   "Septembre 2023",
+   "Confirmé. Des données ont été volées et des fichiers chiffrés. L’entreprise a évalué le coût à environ 27 millions de dollars américains pour un trimestre.[[jci]]",
+   "Des articles de presse de l’époque ont nommé Dark Angels. Les pirates ont affirmé détenir 27 To de données.[[jci]]"
+  ],
+  [
+   "Sabre, États-Unis",
+   "Juillet 2022, découvert en 2023",
+   "Confirmé. 29 590 personnes ont été avisées d’une fuite de données.[[sabre]]",
+   "Dunghill a affirmé détenir 1,3 To. Sabre n’a pas confirmé publiquement l’affirmation du groupe.[[sabre]]"
+  ],
+  [
+   "Nexperia, Pays-Bas",
+   "Mars 2024",
+   "Confirmé. L’entreprise a signalé un accès non autorisé à certains serveurs et en a informé la police et l’autorité de protection de la vie privée des Pays-Bas.[[nex]]",
+   "Dunghill a affirmé détenir environ 1 To, dont des plans de puces.[[nex]]"
+  ]
+ ],
+ "unknown": [
+  "<b>La revendication visant The Printing House.</b> Nous n’avons trouvé aucune déclaration publique de l’entreprise confirmant une attaque.[[tph]] Elle est à considérer comme une revendication.",
+  "<b>Qui a payé les 75 millions de dollars américains.</b> Zscaler a décrit une très grande entreprise, mais ne l’a pas nommée.[[bleep]]",
+  "<b>Ses liens avec d’autres groupes.</b> Il a utilisé des programmes de Babuk, de RTM Locker et de RagnarLocker. Zscaler juge peu probable qu’il fasse partie de RTM Locker et dit que sa relation avec RagnarLocker n’est pas claire.[[zs]]",
+  "<b>S’il est encore actif.</b> Les inscriptions ont cessé en juillet 2025.[[rlive]] Il nomme peu de ses victimes; un site silencieux ne prouve donc pas qu’il a cessé ses activités."
+ ],
+ "sources": {
+  "zs": [
+   "Zscaler ThreatLabz",
+   "Shining Light on the Dark Angels Ransomware Group",
+   "8 octobre 2024",
+   "Entreprise de recherche",
+   "https://www.zscaler.com/blogs/security-research/shining-light-dark-angels-ransomware-group"
+  ],
+  "bleep": [
+   "BleepingComputer",
+   "Dark Angels ransomware received record-breaking $75 million ransom",
+   "2024",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/dark-angels-ransomware-received-record-breaking-75-million-ransom/"
+  ],
+  "tc": [
+   "TechCrunch",
+   "Ransomware gang claims credit for Sabre data breach",
+   "6 septembre 2023",
+   "Article de presse",
+   "https://techcrunch.com/2023/09/06/ransomware-gang-claims-credit-for-sabre-data-breach"
+  ],
+  "sabre": [
+   "Comparitech",
+   "Travel tech giant Sabre notifies 30K of data breach that compromised SSNs",
+   "10 décembre 2024",
+   "Article de presse",
+   "https://comparitech.com/news/travel-tech-company-sabre-notifies-30k-people-about-data-breach-that-compromised-ssns"
+  ],
+  "jci": [
+   "SecurityWeek",
+   "Johnson Controls ransomware attack: data theft confirmed, cost exceeds $27 million",
+   "1er février 2024",
+   "Article de presse",
+   "https://www.securityweek.com/johnson-controls-ransomware-attacks-data-theft-confirmed-cost-exceeds-27-million/"
+  ],
+  "nex": [
+   "Security Affairs",
+   "Report on the Dark Angels claim against Nexperia",
+   "16 avril 2024",
+   "Article de presse",
+   "https://securityaffairs.com/161888/uncategorized/ransomware-dark-angels-nexperia.html"
+  ],
+  "tph": [
+   "Ransomware.live",
+   "Listing for The Printing House",
+   "1er juillet 2025",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/VGhlIFByaW50aW5nIEhvdXNlQGR1bmdoaWxs"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Dunghill leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/dunghill"
+  ]
+ }
+}

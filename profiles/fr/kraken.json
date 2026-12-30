@@ -1,0 +1,138 @@
+{
+ "group": "Kraken",
+ "reviewed": "2026-12-27",
+ "level": "Information limitée",
+ "kind": "Groupe de rançongiciel",
+ "lede": "Un groupe de rançongiciel russophone apparu en 2025, qui vole des données et chiffre des systèmes.[[talos]] Il ne faut pas le confondre avec la plateforme d’échange de cryptomonnaies Kraken, qui est une entreprise distincte.",
+ "facts": [
+  [
+   "Première apparition",
+   "Février 2025[[talos]]"
+  ],
+  [
+   "Base probable",
+   "Non établie; ses membres sont décrits comme russophones[[talos]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Failles dans des services de partage de fichiers (SMB) accessibles par Internet, dans un cas étudié[[talos]]"
+  ],
+  [
+   "État actuel",
+   "Un site de suivi des sites de fuite le dit inactif[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun trouvé dans les sources que nous avons lues",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Double extorsion pour obtenir un paiement[[talos]]"
+  ]
+ ],
+ "statep": [
+  "Parler russe ne démontre pas un lien avec le gouvernement russe. La recherche de Talos que nous avons lue n’en signale aucun.[[talos]]"
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "Talos dit que le groupe est russophone, mais ne le situe dans aucun pays.[[talos]]",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Dans un cas, la demande était d’environ 1 million de dollars américains en bitcoins, avec menace de publier des données.[[talos]]",
+   3
+  ],
+  [
+   "Est-il lié à un groupe plus ancien?",
+   "Peut-être à HelloKitty",
+   "Son site de fuite nomme HelloKitty, et les deux utilisent le même nom de fichier pour la demande de rançon. Talos rapporte qu’il pourrait être issu de ce groupe ou avoir été lancé par d’anciens membres.[[talos]]",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Oui",
+   "Il a des outils de chiffrement pour Windows, Linux et VMware ESXi, et teste la vitesse d’une machine avant de choisir la proportion de chaque fichier à chiffrer.[[talos]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Aucun secteur en particulier",
+   "Talos décrit son choix de cibles comme opportuniste, avec des victimes dans des pays comme le Canada et les États-Unis, d’après son site de fuite.[[talos]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "Février 2025",
+   "Le groupe apparaît.[[talos]]"
+  ],
+  [
+   "Août 2025",
+   "Talos observe les intrusions qu’elle décrit plus tard.[[talos]]"
+  ],
+  [
+   "Septembre 2025",
+   "Le groupe annonce un forum criminel appelé The Last Haven.[[talos]]"
+  ],
+  [
+   "Novembre 2025",
+   "Talos publie son analyse.[[talos]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Comment il entre habituellement.</b> La méthode d’accès décrite provient d’une seule intrusion.[[talos]]",
+  "<b>S’il a cessé ses activités ou changé de nom.</b> Un site de suivi le dit inactif.[[rlive]] Nous n’avons trouvé aucune explication."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "talos": [
+   "Cisco Talos",
+   "Kraken ransomware group",
+   "13 novembre 2025",
+   "Entreprise de recherche",
+   "https://blog.talosintelligence.com/kraken-ransomware-group/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Kraken: group profile",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/kraken"
+  ]
+ }
+}

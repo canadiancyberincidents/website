@@ -1,0 +1,128 @@
+{
+ "group": "Cry0",
+ "reviewed": "2026-12-27",
+ "level": "Peu connu",
+ "thin": true,
+ "kind": "Rançongiciel loué à des affiliés",
+ "lede": "Cry0 est un service de rançongiciel qui a commencé à chercher des partenaires sur des forums criminels, décrit par l’entreprise Flare en janvier 2026.[[fl]] Les sites de suivi n’inscrivent que quelques victimes.[[rlive]] On ne sait pas qui le dirige.",
+ "facts": [
+  [
+   "Première inscription",
+   "Vers avril 2026[[rlive]][[bs]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue. Il recrute en russe et en anglais[[fl]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Inconnus"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il offre aux affiliés 90 % des paiements[[fl]]"
+  ]
+ ],
+ "statep": [
+  "Flare rapporte que le groupe utilise le russe et l’anglais.[[fl]] La langue seule ne montre pas où se trouve une personne ni pour qui elle travaille."
+ ],
+ "findings": [
+  [
+   "Comment fonctionne-t-il?",
+   "Rançongiciel à louer",
+   "Les exploitants gardent 10 % et les affiliés 90 %. Pour déchiffrer les fichiers d’une victime, il faut une clé de chacun.[[fl]]",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "C’est ce qu’il dit; non vérifié de façon indépendante",
+   "Le groupe dit que son programme est écrit en Rust et chiffre rapidement. Flare a dit que des chercheurs externes ne l’avaient pas vérifié.[[fl]]",
+   3
+  ],
+  [
+   "Qu’a-t-il d’inhabituel?",
+   "Des pages de paiement sur la chaîne de blocs",
+   "Il dit que ses pages de paiement se trouvent dans un stockage décentralisé, de sorte qu’elles ne peuvent pas être facilement retirées.[[fl]]",
+   3
+  ],
+  [
+   "Peut-on se fier à ses vantardises?",
+   "Au moins une semblait fausse",
+   "Une publicité montrait un prétendu paiement de 12 millions de dollars américains d’un fabricant. Flare a constaté que la transaction n’existait pas et a jugé que l’image était probablement fabriquée.[[fl]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Trop peu de victimes pour le dire",
+   "Ransomware.live inscrit cinq victimes, aux États-Unis, au Canada et en Italie, chacune dans un secteur différent.[[rlive]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Si la revendication visant Anaergia est vraie.</b> Des sites de suivi relèvent l’inscription.[[bs]] Nous n’avons trouvé aucune déclaration publique de l’entreprise.",
+  "<b>S’il est encore actif.</b> Ransomware.live le dit inactif, sans inscription depuis octobre 2026, tandis que Breachsense le dit toujours actif.[[rlive]][[bs]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "fl": [
+   "Flare",
+   "Cry0: a new RaaS emerges with blockchain-based extortion",
+   "7 janvier 2026",
+   "Entreprise de recherche",
+   "https://flare.io/learn/resources/blog/cry0-raas-ransomware-blockchain-extortion"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Cry0: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://ransomware.live/group/cry0"
+  ],
+  "bs": [
+   "Breachsense",
+   "Cry0 ransomware group",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.breachsense.com/ransomware-groups/cry0/"
+  ]
+ }
+}

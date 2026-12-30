@@ -1,0 +1,157 @@
+{
+ "group": "Wallstreet",
+ "reviewed": "2026-12-27",
+ "level": "Nouveau, en partie documenté",
+ "thin": true,
+ "kind": "Groupe d’extorsion apparu au milieu de 2026",
+ "lede": "Un groupe doté d’un site de fuite, devenu visible publiquement en juin 2026.[[rp]][[tm]] Il menace de publier des données qu’il dit avoir prises. On sait peu de choses établies sur ceux qui le dirigent ou sur son fonctionnement.[[tm]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Juin 2026[[rp]][[tm]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Non établis[[tl]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il inscrit des victimes avec des échéances et menace de diffuser leurs données[[tm]][[rp]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Que veut-il?",
+   "Un paiement, sous la menace d’une fuite",
+   "Son site de fuite affiche des comptes à rebours et énumère les types de données qu’il dit détenir.[[tm]] Green Clinic, en Louisiane, a plus tard confirmé avoir payé une rançon après l’attaque qu’elle a subie, sans en révéler le montant ni les détails.[[lpj2]]",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Signalé dans un cas",
+   "Green Clinic a dit qu’un rançongiciel avait chiffré ses fichiers, y compris une sauvegarde de renseignements sur les patients, et a d’abord lié l’attaque à un acteur utilisant le nom Wall Street, ou à un de ses affiliés.[[knoe]][[lpj]] Red Piranha avait auparavant jugé le chiffrement non confirmé.[[rp]]",
+   2
+  ],
+  [
+   "Comment entre-t-il?",
+   "Inconnu",
+   "Aucun moyen d’accès, aucune famille de logiciels malveillants ni aucun outil confirmé n’a été signalé.[[tl]]",
+   2
+  ],
+  [
+   "Qui vise-t-il?",
+   "Des cibles variées, souvent aux États-Unis",
+   "La santé, la fabrication et les services professionnels arrivent en tête. ThreatMon a aussi relevé une série d’organisations suédoises affichées en octobre 2026.[[tm]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Les sources que nous avons lues ne donnent aucun lieu fiable.[[tm]][[tl]]",
+   0
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "attacks": [
+  [
+   "Green Clinic, Louisiane",
+   "Octobre 2026",
+   "Confirmé. La clinique a dit qu’un rançongiciel avait frappé le 2 octobre et chiffré des dossiers de patients. Elle a dit plus tard n’avoir trouvé aucune preuve que des renseignements aient été consultés ou copiés, sans pouvoir l’exclure.[[lpj]] Elle a aussi confirmé qu’une rançon avait été payée.[[lpj2]]",
+   "Le 8 octobre, la clinique a dit que l’attaquant était un acteur se présentant sous le nom de « Wall Street », ou un de ses affiliés.[[knoe]] Son avis de décembre, tel que rapporté, ne confirmait pas qui était derrière l’attaque.[[lpj]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Si ses revendications sont exactes.</b> ThreatMon dit que les inscriptions ne sont pas vérifiées.[[tm]]",
+  "<b>Ses liens avec des groupes plus anciens.</b> Red Piranha n’a trouvé aucun lien confirmé avec une opération antérieure, que ce soit par le code, les affiliés ou un changement de nom.[[rp]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "rp": [
+   "Red Piranha",
+   "Threat Intelligence Report, July 7 to 13, 2026",
+   "Juillet 2026",
+   "Entreprise de recherche",
+   "https://redpiranha.net.au/news/threat-intelligence-report-jul-7-jul-13-2026"
+  ],
+  "tm": [
+   "ThreatMon",
+   "Wallstreet Ransomware: A Closer Look at Sweden’s Unusual Victim Cluster",
+   "15 octobre 2026",
+   "Entreprise de recherche",
+   "https://threatmon.io/wallstreet-ransomware-a-closer-look-at-swedens-unusual-victim-cluster/"
+  ],
+  "tl": [
+   "Threadlinqs",
+   "Green Clinic ransomware attack, claimed by Wallstreet",
+   "Décembre 2026",
+   "Entreprise de recherche",
+   "https://intel.threadlinqs.com/threat/TL-2026-7286"
+  ],
+  "lpj": [
+   "Lincoln Parish Journal",
+   "Green Clinic issues public notice on cyberattack; historical patient records remain unavailable",
+   "2 décembre 2026",
+   "Article de presse",
+   "https://lincolnparishjournal.com/2026/12/02/green-clinic-issues-public-notice-on-cyberattack-historical-patient-records-remain-unavailable/"
+  ],
+  "knoe": [
+   "KNOE",
+   "Green Clinic provides update following recent cybersecurity incident",
+   "8 octobre 2026",
+   "Article de presse",
+   "https://www.knoe.com/2026/10/08/green-clinic-provides-update-following-recent-cybersecurity-incident/"
+  ],
+  "lpj2": [
+   "Lincoln Parish Journal",
+   "Green Clinic confirms ransom paid, outstanding vendor debt delayed recovery of patient records",
+   "16 décembre 2026",
+   "Article de presse",
+   "https://lincolnparishjournal.com/2026/12/16/green-clinic-confirms-ransom-paid-outstanding-vendor-debt-delayed-recovery-of-patient-records/"
+  ]
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "group": "Krybit",
+ "reviewed": "2026-12-27",
+ "level": "Nouveau, en partie documenté",
+ "thin": true,
+ "kind": "Groupe de location de rançongiciel",
+ "lede": "Un groupe criminel apparu en 2026. Il loue son rançongiciel à d’autres attaquants, qui volent des données, verrouillent des fichiers et menacent de publier ce qu’ils ont pris.[[fortra]] Il a attiré l’attention en avril 2026, lorsque lui et un groupe rival, 0APT, ont divulgué leurs données internes respectives.[[infosec]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Fin de mars 2026[[cyble]][[rlive]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Identifiants volés ou existants, y compris pour le bureau à distance[[cyble]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il prend une part des rançons versées à ses affiliés[[fortra]]"
+  ]
+ ],
+ "statep": [
+  "Cyble n’a signalé aucun lien confirmé avec un autre gang ou avec un gouvernement.[[cyble]] Cela ne prouve pas qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Comment gagne-t-il de l’argent?",
+   "Il loue un rançongiciel",
+   "Les affiliés gardent 80 % d’une rançon et les exploitants 20 %.[[fortra]][[rlive]] Les demandes relevées dans des données divulguées allaient de 40 000 à 100 000 dollars américains, selon l’entreprise de sécurité Halcyon.[[infosec]]",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Oui",
+   "Les fichiers chiffrés reçoivent l’extension .KRYBIT, et des données sont d’abord volées pour servir de moyen de pression.[[fortra]] Il vise Windows, Linux, VMware ESXi et les appareils de stockage en réseau.[[fortra]][[rlive]]",
+   3
+  ],
+  [
+   "Comment entre-t-il?",
+   "Cela dépend de l’affilié",
+   "Cyble relève les comptes valides et le bureau à distance comme points d’entrée courants.[[cyble]] Fortra dit que l’hameçonnage et les mots de passe pris par des logiciels voleurs d’information seraient courants.[[fortra]]",
+   3
+  ],
+  [
+   "Que s’est-il passé avec 0APT?",
+   "Ils se sont exposés l’un l’autre",
+   "En avril 2026, 0APT a divulgué des données sur les activités de Krybit, qui montraient alors deux administrateurs, cinq affiliés et 20 victimes potentielles. En réponse, Krybit s’est introduit chez 0APT, a défiguré son site de fuite et a divulgué ses données.[[infosec]]",
+   3
+  ],
+  [
+   "Est-il fondé sur du code plus ancien?",
+   "Peut-être sur Babuk",
+   "Cyble le décrit comme dérivé de Babuk, un rançongiciel dont le code a fuité en 2021.[[cyble]] Fortra dit que certains antivirus font ce lien.[[fortra]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Aucune source consultée ne donne de lieu ni de langue.",
+   0
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Où se trouvent ses victimes.</b> Les sources divergent. Fortra nomme l’Allemagne, l’Italie et Taïwan comme les groupes les plus importants,[[fortra]] Cyble nomme l’Inde et la Thaïlande,[[cyble]] et Ransomware.live place le Mexique et l’Inde en tête.[[rlive]] Toutes comptent des revendications, pas des attaques confirmées.",
+  "<b>Ce que la querelle a changé pour lui.</b> Halcyon s’attendait à ce que Krybit doive remplacer ce qui avait été exposé.[[infosec]] Nous n’avons trouvé aucun texte disant s’il l’a fait."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "fortra": [
+   "Fortra",
+   "KryBit ransomware: what you need to know",
+   "16 octobre 2026",
+   "Entreprise de recherche",
+   "https://www.fortra.com/blog/krybit-ransomware-what-you-need-know"
+  ],
+  "cyble": [
+   "Cyble",
+   "Krybit ransomware threat actor profile",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://cyble.com/threat-actor-profiles/krybit-ransomware-threat-actor/"
+  ],
+  "infosec": [
+   "Infosecurity Magazine",
+   "Ransomware turf war as 0APT and KryBit groups trade blows",
+   "Avril 2026",
+   "Article de presse",
+   "https://infosecurity-magazine.com/news/ransomware-turf-war-0apt-krybit"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Krybit: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://ransomware.live/group/krybit"
+  ]
+ }
+}

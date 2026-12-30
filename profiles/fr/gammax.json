@@ -1,0 +1,157 @@
+{
+ "group": "Gammax",
+ "reviewed": "2026-12-27",
+ "level": "Très peu connu",
+ "thin": true,
+ "kind": "Nouveau groupe de vol de données et de rançongiciel",
+ "lede": "Gammax a commencé à inscrire des victimes en juillet 2026.[[rlive]] Des entreprises de sécurité l’ont relevé comme un nouveau nom, mais nous n’avons trouvé aucune étude détaillée à son sujet. La seule revendication « canadienne » sur ce site concerne peut-être une entreprise de Floride.[[soc]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Juillet 2026[[wg]]"
+  ],
+  [
+   "Autres noms",
+   "GammaX[[wg]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Inconnus"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "part",
+   "WatchGuard indique qu’il extorque des victimes directement et au moyen de données volées. Aucun montant de rançon n’est publié[[wg]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Que fait-il?",
+   "Il nomme des victimes et menace de publier leurs données",
+   "Dans une publication, il a dit qu’une fuite complète suivrait si l’entreprise ne communiquait pas avec lui.[[dex]]",
+   2
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Signalé, mais pas démontré en détail",
+   "WatchGuard le classe comme un rançongiciel qui verrouille des fichiers.[[wg]] AhnLab le compte parmi les nouveaux groupes de vol de données et de rançongiciel.[[asec]] Aucune des deux pages ne décrit un cas.",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Aucune source consultée ne donne de lieu.",
+   0
+  ],
+  [
+   "Comment entre-t-il?",
+   "Inconnu",
+   "SOCRadar mentionne l’hameçonnage, un accès de bureau à distance mal protégé et des mots de passe divulgués, mais ne cite aucun cas ni aucune preuve.[[socg]] Nous ne considérons pas cela comme établi.",
+   1
+  ],
+  [
+   "Qui vise-t-il?",
+   "Aucune tendance claire",
+   "Il a nommé peu de victimes, dans plusieurs pays. Les États-Unis reviennent le plus souvent.[[rlive]][[bs]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Si sa revendication canadienne est bien canadienne.</b> Des sites de suivi indiquent RE/MAX 1st Choice comme canadienne.[[rlive]][[soc]] La publication du groupe lui-même, telle que relayée par SOCRadar, décrit une agence immobilière du sud de la Floride.[[soc]] Breachsense l’inscrit sous les États-Unis.[[bs]]",
+  "<b>Si ses revendications sont réelles.</b> Nous n’avons trouvé aucune déclaration publique d’une organisation confirmant une attaque de Gammax.",
+  "<b>S’il est encore actif.</b> Breachsense n’a relevé aucune nouvelle victime dans les 30 jours précédant le 23 décembre 2026.[[bs]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "rlive": [
+   "Ransomware.live",
+   "Gammax: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/gammax"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Gammax: ransomware tracker entry",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://www.watchguard.com/wgrd-red-cell/ransomware-tracker/gammax"
+  ],
+  "soc": [
+   "SOCRadar",
+   "RE/MAX 1st Choice: victim listing",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://ransomware.socradar.io/victims/re-max-1st-choice-gammax-70b8ddbf"
+  ],
+  "socg": [
+   "SOCRadar",
+   "Gammax: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://ransomware.socradar.io/groups/gammax"
+  ],
+  "dex": [
+   "DeXpose",
+   "Gammax Ransomware Attack on RE/MAX 1st Choice",
+   "1er août 2026",
+   "Blogue d’un fournisseur de sécurité",
+   "https://www.dexpose.io/gammax-ransomware-attack-on-re-max-1st-choice/"
+  ],
+  "asec": [
+   "AhnLab ASEC",
+   "July 2026 Ransomware Trend Report",
+   "24 août 2026",
+   "Entreprise de recherche",
+   "https://asec.ahnlab.com/en/95112"
+  ],
+  "bs": [
+   "Breachsense",
+   "Gammax: victims named",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.breachsense.com/ransomware-groups/gammax/"
+  ]
+ }
+}

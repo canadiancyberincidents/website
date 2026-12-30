@@ -1,0 +1,209 @@
+{
+ "group": "Moneymessage",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "thin": true,
+ "kind": "Groupe de rançongiciel et de vol de données",
+ "lede": "Money Message, inscrit sur ce site sous le nom de Moneymessage, est une opération criminelle de rançongiciel observée pour la première fois en mars 2023. Il vole des données, verrouille des fichiers et menace de publier ce qu’il a pris.[[bleepnew]][[cyble]] Il a attiré l’attention cette année-là par ses revendications visant le fabricant d’ordinateurs MSI et l’entreprise de pharmacie PharMerica.[[bleepmsi]][[pharm]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Mars 2023[[cyble]]"
+  ],
+  [
+   "Autres noms",
+   "Money Message[[bleepnew]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Un compte VPN sans deuxième étape de connexion, dans un cas étudié par Sophos[[sophos]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Exige des rançons pour des données volées et verrouillées[[bleepnew]][[bleepmsi]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il menace de publier les données volées.[[bleepnew]] Il aurait demandé 4 millions de dollars américains à MSI.[[bleepmsi]]",
+   2
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Oui",
+   "Des chercheurs ont analysé son programme de chiffrement.[[cyble]][[bleepnew]] Sophos a aussi trouvé une version qui supprime les disques virtuels sur les serveurs VMware ESXi.[[sophos]]",
+   3
+  ],
+  [
+   "Comment entre-t-il?",
+   "Un cas documenté",
+   "Dans une attaque contre une organisation australienne, l’intrus a utilisé un compte VPN protégé seulement par un mot de passe.[[sophos]]",
+   3
+  ],
+  [
+   "Est-il encore actif?",
+   "Il publie encore des revendications",
+   "Ransomnews l’indiquait comme actif lors de notre vérification.[[rnews]]",
+   2
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Aucune source consultée ne donne de lieu.",
+   0
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK tirés d’un seul cas, sur lequel Sophos a enquêté en Australie et dont l’entreprise a rendu compte en 2023. D’autres attaques peuvent être différentes.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1078",
+   "Valid Accounts",
+   "Un compte VPN sans authentification multifacteur.[[sophos]]"
+  ],
+  [
+   "Contournement de la détection",
+   "T1562.001",
+   "Impair Defenses: Disable or Modify Tools",
+   "Protection de Microsoft Defender désactivée au moyen des stratégies de groupe.[[sophos]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1021.001",
+   "Remote Services: Remote Desktop Protocol",
+   "Bureau à distance activé et utilisé pour passer d’une machine à l’autre.[[sophos]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1003.002",
+   "OS Credential Dumping: Security Account Manager",
+   "Données de mots de passe extraites de Windows.[[sophos]]"
+  ],
+  [
+   "Vol de données",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "MEGAsync utilisé pour copier des fichiers vers l’extérieur.[[sophos]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Fichiers chiffrés et demande de rançon laissée sur place.[[sophos]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "MSI, Taïwan",
+   "Avril 2023",
+   "Confirmé. MSI a dit avoir subi une cyberattaque touchant une partie de ses systèmes d’information.[[msi]]",
+   "Le groupe a revendiqué l’attaque et environ 1,5 To de données. La déclaration de MSI, telle que rapportée, ne confirme pas ce chiffre.[[bleepmsi]][[msi]]"
+  ],
+  [
+   "PharMerica, États-Unis",
+   "Mars 2023",
+   "Confirmé. L’entreprise a avisé 5,8 millions de personnes de l’exposition de données personnelles et de santé.[[pharm]]",
+   "Le groupe a revendiqué l’attaque et publié des fichiers qui, selon lui, étaient des données de patients.[[pharm]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Qui le dirige.</b> Nous n’avons trouvé aucun avis gouvernemental ni aucune accusation ou arrestation où le groupe est nommé.",
+  "<b>Comment il s’introduit habituellement.</b> Le cas de Sophos est une seule intrusion et n’est peut-être pas typique.[[sophos]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "bleepnew": [
+   "BleepingComputer",
+   "New Money Message ransomware demands million dollar ransoms",
+   "2 avril 2023",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/new-money-message-ransomware-demands-million-dollar-ransoms/?web_view=true"
+  ],
+  "cyble": [
+   "Cyble",
+   "Demystifying Money Message Ransomware",
+   "2023",
+   "Entreprise de recherche",
+   "https://cyble.com/blog/demystifying-money-message-ransomware/"
+  ],
+  "bleepmsi": [
+   "BleepingComputer",
+   "Money Message ransomware gang claims MSI breach, demands $4 million",
+   "6 avril 2023",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/money-message-ransomware-gang-claims-msi-breach-demands-4-million/?web_view=true"
+  ],
+  "pharm": [
+   "BankInfoSecurity",
+   "PharMerica Reports Breach Affecting Nearly 6 Million People",
+   "15 mai 2023",
+   "Article de presse",
+   "https://www.bankinfosecurity.com/pharmerica-reports-breach-affecting-nearly-6-million-people-a-22073"
+  ],
+  "msi": [
+   "Security Affairs",
+   "MSI confirms security breach",
+   "Avril 2023",
+   "Article de presse",
+   "https://securityaffairs.com/144546/data-breach/msi-confirms-security-breach.html"
+  ],
+  "sophos": [
+   "Sophos",
+   "Step-by-step through the Money Message ransomware",
+   "2023",
+   "Entreprise de recherche",
+   "https://www.sophos.com/en-us/blog/step-by-step-through-the-money-message-ransomware"
+  ],
+  "rnews": [
+   "Ransomnews",
+   "Money Message: victims, status, activity",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://ransomnews.com/ransomtracker/group/money-message/"
+  ]
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "group": "Kairos",
+ "reviewed": "2026-12-27",
+ "level": "Quelques recherches publiques",
+ "kind": "Groupe d’extorsion par vol de données",
+ "lede": "Un groupe criminel qui vole des fichiers et exige un paiement pour ne pas les publier. Des chercheurs décrivent son activité comme de l’extorsion sans rançongiciel.[[soc]][[thn]]",
+ "facts": [
+  [
+   "Première apparition",
+   "2024[[soc]][[rlive]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Accès achetés à d’autres criminels; mots de passe faibles[[soc]][[triskele]]"
+  ],
+  [
+   "Cibles principales",
+   "Santé, services aux entreprises et fabrication[[soc]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun trouvé dans les sources que nous avons lues",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Fait payer les victimes pour que les fichiers volés ne soient pas publiés[[thn]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Le profil de SOCRadar indique où se trouvent les victimes, pas où se trouvent les exploitants.[[soc]]",
+   0
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Aucun chiffrement observé",
+   "Un chercheur n’a trouvé ni outil de chiffrement ni demande liée à une clé de déchiffrement dans le cas étudié.[[thn]] SOCRadar décrit aussi uniquement du vol de données.[[soc]]",
+   3
+  ],
+  [
+   "Comment entre-t-il?",
+   "Des accès achetés ou des identifiants faibles",
+   "SOCRadar dit qu’il achète surtout ses accès à des courtiers.[[soc]] Dans un cas de 2024, Triskele Labs a trouvé une passerelle de bureau à distance exposée, un mot de passe facile à deviner et aucun deuxième facteur de connexion.[[triskele]]",
+   3
+  ],
+  [
+   "Les victimes paient-elles?",
+   "Au moins une l’aurait fait",
+   "Un organisme gouvernemental américain a payé environ 1 million de dollars américains en juin 2025, selon une étude de Ransom-ISAC portant sur un clavardage de négociation divulgué et des relevés de paiement. L’identité de l’organisme n’a pas été confirmée.[[thn]]",
+   3
+  ],
+  [
+   "Les données ont-elles été supprimées?",
+   "Non prouvé",
+   "Le groupe a envoyé une « proof of deletion » (preuve de suppression) qui ne faisait qu’énumérer des noms de fichiers.[[thn]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "2024",
+   "Ses activités commencent.[[soc]][[rlive]]"
+  ],
+  [
+   "Juin 2025",
+   "Le paiement signalé de 1 million de dollars américains est effectué.[[thn]]"
+  ],
+  [
+   "Juillet 2026",
+   "The Hacker News rapporte que le site de fuite est hors ligne.[[thn]]"
+  ]
+ ],
+ "unknown": [
+  "<b>S’il est encore actif.</b> Le site de fuite a été signalé hors ligne en juillet 2026,[[thn]] mais un site de suivi a plus tard indiqué que le groupe était actif.[[rlive]]",
+  "<b>Qui le dirige.</b> Nous n’avons trouvé aucune autorité qui ait identifié ses membres ou l’ait lié à un autre groupe."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "soc": [
+   "SOCRadar",
+   "Dark Web Profile: Kairos Extortion Group",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://socradar.io/blog/dark-web-profile-kairos-extortion-group/"
+  ],
+  "thn": [
+   "The Hacker News",
+   "U.S. Government Entity Paid Kairos $1 Million in Data-Theft Extortion Case",
+   "4 juillet 2026",
+   "Article de presse",
+   "https://thehackernews.com/2026/07/us-government-entity-paid-kairos-group.html"
+  ],
+  "triskele": [
+   "Triskele Labs",
+   "Kairos: changing the ransomware playbook",
+   "Mis à jour en 2026",
+   "Entreprise de recherche",
+   "https://www.triskelelabs.com/blog/kairos-changing-the-ransomware-playbook"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Kairos: group profile",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/kairos"
+  ]
+ }
+}

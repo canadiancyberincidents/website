@@ -1,0 +1,161 @@
+{
+ "group": "Kazu",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "thin": true,
+ "kind": "Groupe d’extorsion par vol de données, perturbé en décembre 2026",
+ "lede": "Kazu est un groupe d’extorsion qui vole des données et menace de les publier. En décembre 2026, la police de la Nouvelle-Zélande a dit qu’une personne de nationalité marocaine soupçonnée de le diriger avait été arrêtée au Maroc, et que l’opération policière avait aussi permis de saisir de l’infrastructure.[[nzp]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Inscriptions sur un site de fuite à partir de novembre 2025[[rnews]]; une entreprise dit au milieu de 2025[[rp]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Non établie; un exploitant présumé a été arrêté au Maroc[[nzp]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Accès à distance exposés, applications Web non corrigées et mots de passe volés, rapporte une entreprise[[rp]]"
+  ],
+  [
+   "État actuel",
+   "Perturbé par la police, annonce faite le 12 décembre 2026[[nzp]][[itnews]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "La police décrit des demandes de rançon faites sous la menace de publier des données[[nzp]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Une personne soupçonnée arrêtée",
+   "Il s’agit d’une personne de nationalité marocaine que la police n’a pas nommée. L’affaire est devant les tribunaux marocains, et la police enquête encore sur d’autres personnes.[[nzp]] Une arrestation n’est pas une condamnation.",
+   4
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "La police l’a lié à au moins 42 victimes dans le monde en un an, avec des demandes d’environ 74 000 à 925 000 dollars néo-zélandais.[[nzp]]",
+   4
+  ],
+  [
+   "A-t-il été démantelé?",
+   "Perturbé",
+   "La police dit que l’arrestation et les saisies ont considérablement perturbé le groupe.[[itnews]] Homeland Security Investigations, aux États-Unis, dit avoir saisi un domaine et des serveurs.[[record]]",
+   4
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Pas clair",
+   "Red Piranha cite des rapports faisant état d’un programme de chiffrement ayant des liens techniques avec LockBit.[[rp]] Nous n’avons trouvé aucune déclaration officielle disant qu’il verrouille des fichiers.",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Des organismes gouvernementaux et de santé, entre autres",
+   "Red Piranha énumère des cibles gouvernementales, de la santé et financières, les premières victimes comprenant des assureurs et des organismes sans but lucratif.[[rp]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "L’arrestation a eu lieu au Maroc, mais aucune source que nous avons lue ne dit d’où opère l’ensemble du groupe.[[nzp]]",
+   4
+  ]
+ ],
+ "attacks": [
+  [
+   "ManageMyHealth, Nouvelle-Zélande",
+   "Décembre 2025",
+   "Confirmé. La police dit qu’environ 100 000 patients actuels et anciens ont été touchés.[[nzp]]",
+   "La police de la Nouvelle-Zélande lie le groupe à l’attaque. Il l’avait revendiquée et avait exigé environ 111 000 dollars néo-zélandais.[[nzp]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Si d’autres continueront.</b> La police a dit que ses enquêtes sur d’autres personnes impliquées se poursuivent.[[nzp]]",
+  "<b>Son origine.</b> Un site de suivi inscrit la Russie comme pays d’origine sans dire pourquoi.[[socradar]] Nous ne considérons pas cela comme établi."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "nzp": [
+   "New Zealand Police",
+   "International arrest made in ManageMyHealth cyber-attack",
+   "12 décembre 2026",
+   "Gouvernement",
+   "https://www.police.govt.nz/news/release/international-arrest-made-managemyheath-cyber-attack"
+  ],
+  "itnews": [
+   "iTnews",
+   "Morocco arrests suspected KAZU operator over ManageMyHealth breach",
+   "14 décembre 2026",
+   "Article de presse",
+   "https://www.itnews.com.au/news/morocco-arrests-suspected-kazu-operator-over-managemyhealth-breach-631073"
+  ],
+  "record": [
+   "The Record",
+   "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+   "Décembre 2026",
+   "Article de presse",
+   "https://therecord.media/ransomware-kazu-morocco-arrest"
+  ],
+  "rp": [
+   "Red Piranha",
+   "Threat Intelligence Report, December 9 to 15, 2025",
+   "Décembre 2025",
+   "Entreprise de recherche",
+   "https://redpiranha.net/news/threat-intelligence-report-december-9-december-15-2025"
+  ],
+  "rnews": [
+   "Ransomnews",
+   "Kazu: victims, status, activity",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://ransomnews.com/ransomtracker/group/kazu/"
+  ],
+  "socradar": [
+   "SOCRadar",
+   "Kazu: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://ransomware.socradar.io/groups/kazu"
+  ]
+ }
+}

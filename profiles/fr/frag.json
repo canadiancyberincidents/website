@@ -1,0 +1,214 @@
+{
+ "group": "Frag",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Groupe de rançongiciel qui est entré par des serveurs de sauvegarde",
+ "lede": "Un groupe de rançongiciel décrit pour la première fois en novembre 2024, lorsque Sophos a vu son rançongiciel utilisé après une intrusion passée par une faille du logiciel de sauvegarde Veeam.[[sophos]][[bleep]] Il a ouvert un site de fuite en février 2025.[[cyjax]] Des chercheurs spécialisés dans la chaîne de blocs croient qu’il pourrait être une extension du groupe Akira.[[trm]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Signalé en novembre 2024; site de fuite depuis le 28 février 2025[[bleep]][[cyjax]]"
+  ],
+  [
+   "Lié à",
+   "Peut-être Akira et Fog[[trm]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Appareils VPN compromis, puis une faille des serveurs de sauvegarde Veeam[[sophos]]"
+  ],
+  [
+   "État actuel",
+   "Aucune inscription sur le site de suivi depuis juin 2025[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il exige un paiement et n’affiche aucun message politique, selon Cyjax[[cyjax]]"
+  ]
+ ],
+ "statep": [
+  "Nous n’avons trouvé aucun rapport de gouvernement ou de recherche liant Frag à un État. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Fait-il partie d’Akira?",
+   "Peut-être",
+   "TRM Labs a constaté que les deux groupes utilisaient le même petit ensemble de portefeuilles de cryptomonnaie et le même service de paiement. L’entreprise dit que Frag pourrait être une extension d’Akira.[[trm]] Sophos a vu un même ensemble d’activités derrière des cas liés à Akira, à Fog et à Frag.[[sophos]] Aucun de ces constats ne prouve qu’il s’agit des mêmes personnes.",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Aucune source consultée ne donne de lieu.",
+   0
+  ],
+  [
+   "Comment fonctionne-t-il?",
+   "Il verrouille des fichiers et menace de publier des données",
+   "Cyjax a jugé qu’il fait probablement les deux.[[cyjax]] L’attaquant choisit la proportion de chaque fichier à chiffrer.[[sophos]]",
+   3
+  ],
+  [
+   "Loue-t-il son rançongiciel?",
+   "Aucun signe en ce sens",
+   "En mars 2025, Cyjax n’a trouvé aucun recrutement de partenaires ni aucune présence connue sur des forums.[[cyjax]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Surtout des organisations aux États-Unis",
+   "Sur 27 premières inscriptions, 25 visaient les États-Unis, dans de nombreux secteurs.[[cyjax]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Notre serveur de sauvegarde Veeam est-il corrigé et inaccessible depuis Internet?",
+   "Veeam a corrigé la faille CVE-2024-40711 en septembre 2024. Des attaquants l’ont utilisée sur des serveurs non corrigés exposés à Internet.[[bleep]] L’agence américaine de cybersécurité CISA l’inscrit comme ayant servi à des attaques par rançongiciel.[[record]]"
+  ],
+  [
+   "Chaque connexion VPN exige-t-elle un deuxième facteur?",
+   "TRM Labs dit que Frag utilisait souvent des mots de passe VPN volés là où il n’y avait pas d’authentification multifacteur.[[trm]]"
+  ],
+  [
+   "Remarquerions-nous un nouveau compte d’administrateur sur un serveur de sauvegarde?",
+   "Dans le cas de Frag traité par Sophos, l’attaquant a créé deux nouveaux comptes.[[sophos]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK. Nous les avons associés à ce que décrivent les rapports; ceux-ci ne les donnent pas. La plupart des détails proviennent d’un seul cas traité par Sophos.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1133",
+   "External Remote Services",
+   "Un appareil VPN compromis.[[sophos]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1210",
+   "Exploitation of Remote Services",
+   "La faille CVE-2024-40711 de Veeam.[[sophos]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1136.001",
+   "Create Account: Local Account",
+   "Nouveaux comptes locaux, dont un d’administrateur.[[sophos]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Les fichiers sont chiffrés et reçoivent une nouvelle extension. Sophos dit que son logiciel l’a empêché dans le cas observé.[[sophos]]"
+  ]
+ ],
+ "events": [
+  [
+   "Septembre 2024",
+   "Veeam publie un correctif pour CVE-2024-40711.[[bleep]]"
+  ],
+  [
+   "Octobre 2024",
+   "La CISA confirme que la faille est exploitée et indique qu’elle a servi à des attaques par rançongiciel.[[record]]"
+  ],
+  [
+   "Novembre 2024",
+   "Le rapport de Sophos sur un nouveau rançongiciel appelé Frag est repris dans la presse.[[bleep]]"
+  ],
+  [
+   "Février 2025",
+   "Le site de fuite de Frag apparaît.[[cyjax]]"
+  ],
+  [
+   "Mars 2025",
+   "Il a inscrit 27 organisations en environ un mois.[[cyjax]]"
+  ],
+  [
+   "Juin 2025",
+   "Sa dernière inscription sur le site de suivi.[[rlive]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Les revendications canadiennes.</b> Nous n’avons trouvé aucune déclaration publique d’une organisation de la liste de ce site confirmant une attaque de Frag. Ces inscriptions sont à considérer comme des revendications.",
+  "<b>Comment il choisit d’entrer.</b> Sa demande de rançon dit qu’il exploite des faiblesses dans les réseaux des victimes. Cyjax a prévenu que cela pourrait être exagéré.[[cyjax]]",
+  "<b>S’il a disparu.</b> Les inscriptions ont cessé en juin 2025.[[rlive]] Les groupes de rançongiciel peuvent revenir ou changer de nom."
+ ],
+ "sources": {
+  "sophos": [
+   "Sophos X-Ops",
+   "Veeam exploit seen used again with a new ransomware: “Frag”",
+   "Novembre 2024",
+   "Entreprise de recherche",
+   "https://www.sophos.com/en-us/blog/veeam-exploit-seen-used-again-with-a-new-ransomware-frag"
+  ],
+  "bleep": [
+   "BleepingComputer",
+   "Critical Veeam RCE bug now used in Frag ransomware attacks",
+   "8 novembre 2024",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/critical-veeam-rce-bug-now-used-in-frag-ransomware-attacks/amp/"
+  ],
+  "cyjax": [
+   "Cyjax",
+   "Frag explodes onto the scene: new DLS emerges for Frag ransomware",
+   "26 mars 2025",
+   "Entreprise de recherche",
+   "https://www.cyjax.com/resources/blog/frag-explodes-onto-the-scene-new-dls-emerges-for-frag-ransomware"
+  ],
+  "trm": [
+   "TRM Labs",
+   "Nine Emerging Groups Shaping the Ransomware Landscape",
+   "6 octobre 2025",
+   "Entreprise de recherche",
+   "https://trmlabs.com/resources/blog/nine-emerging-groups-shaping-the-ransomware-landscape"
+  ],
+  "record": [
+   "The Record",
+   "CISA confirms Veeam vulnerability is being used in ransomware attacks",
+   "18 octobre 2024",
+   "Article de presse",
+   "https://therecord.media/veam-vulnerability-exploited-ransomware-cisa-kev"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Frag leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/frag"
+  ]
+ }
+}

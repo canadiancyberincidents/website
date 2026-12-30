@@ -1,0 +1,137 @@
+{
+ "group": "Dark Project",
+ "reviewed": "2026-12-27",
+ "level": "Très peu connu",
+ "thin": true,
+ "kind": "Groupe de rançongiciel et d’extorsion de données",
+ "lede": "Dark Project est un nouveau groupe qui exploite un site de fuite. L’entreprise de sécurité Gurucul, citée dans la presse spécialisée, dit qu’il vole des données, chiffre des systèmes et loue ses outils à des partenaires. Nous n’avons trouvé aucune déclaration de gouvernement ou de police à son sujet.",
+ "facts": [
+  [
+   "Première apparition",
+   "Les sites de suivi et les entreprises donnent des mois différents, d’avril à août 2026[[wg]][[csn]][[soc]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Non établie"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Hameçonnage, bureau à distance exposé, mots de passe et identifiants VPN volés[[csn]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "part",
+   "Décrit comme motivé par l’argent, avec une part des paiements pour les partenaires[[csn]]"
+  ]
+ ],
+ "statep": [
+  "Le site de suivi de SOCRadar donne la Russie comme pays d’origine du groupe, mais la page que nous avons lue n’indique pas sur quoi cela repose.[[soc]] Un pays d’origine ne démontrerait pas à lui seul un lien avec un État.",
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Que fait-il?",
+   "Il vole des données, puis chiffre",
+   "Le compte rendu de Gurucul, relayé par Cyber Security News, décrit une double extorsion : des fichiers sont copiés et chiffrés, et le groupe menace de les publier.[[csn]]",
+   2
+  ],
+  [
+   "Loue-t-il ses outils?",
+   "Oui, il fait de la publicité auprès de partenaires",
+   "Les partenaires se voient offrir la plus grande part de chaque paiement. Les conditions annoncées ne montrent pas que quelqu’un ait été payé.[[csn]]",
+   2
+  ],
+  [
+   "Comment entre-t-il?",
+   "Des moyens courants, selon les signalements",
+   "Hameçonnage, bureau à distance exposé, mots de passe compromis et accès VPN achetés à d’autres ou pris par des logiciels malveillants voleurs de mots de passe.[[csn]]",
+   2
+  ],
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "Un site de suivi indique la Russie sans expliquer pourquoi.[[soc]]",
+   2
+  ],
+  [
+   "Qui vise-t-il?",
+   "De nombreux secteurs",
+   "La fabrication et la santé arrivent en tête de ses inscriptions, et la plupart des organisations inscrites se trouvent aux États-Unis.[[rlive]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Quand il a commencé.</b> WatchGuard indique avril 2026, Gurucul juin et SOCRadar août.[[wg]][[csn]][[soc]] Les dates peuvent mesurer des choses différentes.",
+  "<b>Si les inscriptions sont réelles.</b> Ce sont les affirmations du groupe lui-même. Le compte rendu de Gurucul ne les traite pas comme des intrusions vérifiées.[[csn]]",
+  "<b>Quel logiciel il utilise.</b> Le rapport que nous avons lu ne donne ni échantillons de fichiers ni autres marqueurs techniques.[[csn]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "csn": [
+   "Cyber Security News",
+   "New Dark Project ransomware group (reporting Gurucul research)",
+   "6 novembre 2026",
+   "Presse spécialisée",
+   "https://cybersecuritynews.com/new-dark-project-ransomware-group/"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Dark Project: ransomware tracker entry",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://www.watchguard.com/wgrd-red-cell/ransomware-tracker/dark-project"
+  ],
+  "soc": [
+   "SOCRadar",
+   "Dark Project: group profile",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://ransomware.socradar.io/groups/dark-project"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Dark Project: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/dark%20project"
+  ]
+ }
+}

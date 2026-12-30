@@ -1,0 +1,244 @@
+{
+ "group": "Trinity",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Groupe de rançongiciel, peut-être un changement de nom",
+ "lede": "Un groupe de rançongiciel vu pour la première fois vers mai 2024. Les autorités sanitaires américaines ont mis en garde les organisations de santé à son sujet en octobre de la même année, et disent qu’il pourrait s’agir d’une version plus récente d’un rançongiciel appelé 2023Lock.[[hhs]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Vers mai 2024[[hhs]]"
+  ],
+  [
+   "Lié à",
+   "2023Lock et, avec moins de certitude, Venus[[hhs]][[cyble]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Hameçonnage, logiciels non corrigés, mots de passe de bureau à distance faibles ou volés[[hhs]]"
+  ],
+  [
+   "État actuel",
+   "Aucune nouvelle inscription depuis mars 2025[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il vole des données, verrouille des systèmes et menace de divulguer ou de vendre les données[[hhs]]"
+  ]
+ ],
+ "statep": [
+  "Le profil du département américain de la Santé ne nomme ni pays ni gouvernement derrière Trinity.[[hhs]] C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Est-ce un ancien groupe sous un nouveau nom?",
+   "Peut-être",
+   "Les autorités sanitaires américaines ont trouvé des demandes de rançon identiques et du code commun avec 2023Lock, ainsi que des ressemblances avec Venus.[[hhs]] Cyble parle d’un lien possible avec Venus, pas d’un lien prouvé.[[cyble]]",
+   4
+  ],
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "SOCRadar évoque une possible origine russe, mais seulement par l’intermédiaire d’un rançongiciel plus ancien qu’elle croit apparenté.[[soc]] Ce n’est pas une preuve directe au sujet de Trinity.",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "La demande de rançon donne aux victimes 24 heures pour prendre contact avant que les données soient divulguées ou vendues.[[hhs]]",
+   4
+  ],
+  [
+   "Qui vise-t-il?",
+   "Des cibles variées, dont la santé",
+   "Deux des sept victimes que les autorités américaines connaissaient en octobre 2024 étaient des fournisseurs de soins de santé.[[hhs]] Les services professionnels arrivent en tête de ses inscriptions sur le site de suivi, devant la santé.[[rlive]]",
+   4
+  ],
+  [
+   "Peut-on récupérer les fichiers verrouillés?",
+   "Aucun outil connu en 2024",
+   "Les autorités sanitaires américaines ne connaissaient aucun outil de déchiffrement en octobre 2024.[[hhs]]",
+   4
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Le bureau à distance est-il placé derrière un VPN avec un deuxième facteur?",
+   "Les autorités sanitaires américaines le recommandent, et citent les mots de passe de bureau à distance faibles ou volés comme moyen d’accès probable.[[hhs]]"
+  ],
+  [
+   "Avons-nous des sauvegardes hors ligne protégées par mot de passe?",
+   "Le rançongiciel tente d’empêcher la récupération, et aucun outil de déchiffrement gratuit n’était connu en 2024.[[hhs]]"
+  ],
+  [
+   "Notre réseau est-il divisé pour qu’une seule intrusion ne puisse pas tout atteindre?",
+   "Trinity balaie les réseaux pour se propager,[[cyble]] et les autorités conseillent de les séparer.[[hhs]]"
+  ],
+  [
+   "Le personnel saurait-il reconnaître et signaler un courriel d’hameçonnage?",
+   "L’hameçonnage fait partie des moyens d’accès cités par les autorités.[[hhs]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK cités dans le profil du département américain de la Santé et dans l’analyse de Cyble. Ils décrivent surtout le rançongiciel lui-même, pas la façon dont chaque intrusion a commencé.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1204.002",
+   "User Execution: Malicious File",
+   "Compte sur le fait que quelqu’un ouvre un fichier malveillant.[[hhs]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1134",
+   "Access Token Manipulation",
+   "Tente d’emprunter les droits de comptes plus puissants.[[cyble]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1083, T1570",
+   "File and Directory Discovery, Lateral Tool Transfer",
+   "Cherche des fichiers et tente de se propager dans le réseau.[[hhs]][[cyble]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Chiffre des fichiers et ajoute l’extension « .trinitylock ».[[hhs]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Supprime les clichés instantanés que Windows conserve pour la récupération.[[cyble]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1491.001",
+   "Internal Defacement",
+   "Change le fond d’écran du bureau.[[cyble]]"
+  ]
+ ],
+ "events": [
+  [
+   "Mai 2024",
+   "Cyble publie une analyse du nouveau rançongiciel. Son site de fuite n’affiche encore aucune victime.[[cyble]]"
+  ],
+  [
+   "Octobre 2024",
+   "Le département américain de la Santé lance une mise en garde aux organisations de santé.[[hhs]]"
+  ],
+  [
+   "Décembre 2024",
+   "Trinity affirme avoir touché l’administration fiscale espagnole. Celle-ci dit n’en avoir trouvé aucune preuve.[[eld]]"
+  ],
+  [
+   "Mars 2025",
+   "La dernière inscription relevée par Ransomware.live.[[rlive]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Rocky Mountain Gastroenterology, États-Unis",
+   "Septembre 2024",
+   "Confirmé. La clinique a dit que quelqu’un avait consulté des fichiers et les avait peut-être copiés, et a avisé 366 491 patients.[[hipaa]]",
+   "Trinity a revendiqué 330 Go. RansomHub et Meow ont aussi revendiqué l’attaque contre la clinique; on ne sait donc pas clairement qui a pris quoi.[[db]]"
+  ],
+  [
+   "Administration fiscale espagnole",
+   "Décembre 2024",
+   "Non confirmé. L’administration a dit qu’il n’y avait aucune preuve que ses systèmes ou ses données avaient été touchés.[[eld]]",
+   "Revendication de Trinity. Des sources anonymes du secteur ont dit à elDiario.es que la vraie victime était un petit cabinet de conseil fiscal de Málaga.[[eld]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Qui le dirige.</b> Nous n’avons trouvé aucun rapport qui nomme ses exploitants ou établisse où ils se trouvent.",
+  "<b>La solidité de la filiation.</b> Du code et des demandes de rançon en commun peuvent indiquer les mêmes personnes, une vente ou une copie. La formulation de Cyble est prudente.[[cyble]]",
+  "<b>Si ses revendications sont exactes.</b> Le cas espagnol montre qu’il peut nommer la mauvaise organisation.[[eld]]",
+  "<b>Les revendications canadiennes.</b> Nous n’avons trouvé aucune déclaration publique confirmant une attaque de la part de l’une ou l’autre des organisations canadiennes de la liste de ce site. Ces inscriptions sont à considérer comme des revendications."
+ ],
+ "sources": {
+  "hhs": [
+   "Département de la Santé et des Services sociaux des États-Unis",
+   "Trinity Ransomware: threat actor profile (PDF)",
+   "4 octobre 2024",
+   "Gouvernement",
+   "https://www.hhs.gov/sites/default/files/trinity-ransomware-threat-actor-profile.pdf"
+  ],
+  "cyble": [
+   "Cyble",
+   "In the Shadow of Venus: Trinity Ransomware’s Covert Ties",
+   "10 mai 2024",
+   "Entreprise de recherche",
+   "https://cyble.com/blog/in-the-shadow-of-venus-trinity-ransomwares-covert-ties/?web_view=true"
+  ],
+  "soc": [
+   "SOCRadar",
+   "Dark Web Profile: Trinity Ransomware",
+   "26 décembre 2024",
+   "Entreprise de recherche",
+   "https://socradar.io/blog/dark-web-profile-trinity-ransomware/"
+  ],
+  "hipaa": [
+   "HIPAA Journal",
+   "Rocky Mountain Gastroenterology Associates Data Breach Affects 366K Patients",
+   "20 décembre 2024",
+   "Article de presse",
+   "https://www.hipaajournal.com/rocky-mountain-gastroenterology-associates-data-breach/"
+  ],
+  "db": [
+   "DataBreaches.net",
+   "Rocky Mountain Gastroenterology appears to have been attacked by three different groups",
+   "21 octobre 2024",
+   "Article de presse",
+   "https://databreaches.net/2024/10/21/rocky-mountain-gastroenterology-appears-to-have-been-attacked-by-three-different-groups-more-than-169000-patients-affected"
+  ],
+  "eld": [
+   "elDiario.es",
+   "No hubo hackeo a la Agencia Tributaria: era una pequeña gestoría (in Spanish)",
+   "5 décembre 2024",
+   "Article de presse",
+   "https://www.eldiario.es/tecnologia/no-hubo-hackeo-agencia-tributaria-pequena-gestoria_1_11880406.html"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Trinity leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/trinity"
+  ]
+ }
+}

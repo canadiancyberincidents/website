@@ -1,0 +1,173 @@
+{
+ "group": "Silent",
+ "reviewed": "2026-12-27",
+ "level": "Très peu connu",
+ "thin": true,
+ "kind": "Groupe d’extorsion par vol de données, silencieux depuis 2025",
+ "lede": "Silent, aussi appelé Silent Team, a inscrit une poignée d’entreprises entre avril et juin 2025.[[cyble]][[bs]] Il est suivi séparément de Silent Ransom Group, aussi connu sous le nom de Luna Moth, bien qu’au moins un site de suivi confonde les deux.[[socr]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Avril 2025[[cyble]]"
+  ],
+  [
+   "Autres noms",
+   "Silent Team[[cyble]]"
+  ],
+  [
+   "Lié à",
+   "Peut-être Hunters International[[mag]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Inconnus"
+  ],
+  [
+   "État actuel",
+   "Aucune nouvelle inscription depuis juin 2025[[bs]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il dit voler des données d’entreprises pour les vendre ou les publier[[cyfirma]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Que dit-il faire?",
+   "Voler des secrets d’entreprise et les vendre",
+   "Il affirme éviter les négociations publiques, chiffrer peu, et vendre les données à des concurrents ou en publier des parties.[[cyfirma]]",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Non observé",
+   "Cyble a rapporté au printemps 2025 qu’aucun échantillon d’un logiciel de verrouillage n’avait fait surface.[[cyble]]",
+   3
+  ],
+  [
+   "Est-ce un nouveau groupe?",
+   "Peut-être un groupe dérivé",
+   "LeMagIT a rapporté qu’il semble issu de Hunters International.[[mag]] Cyble a noté que son site de fuite imite la conception de celui de ce groupe.[[cyble]] Ni l’un ni l’autre ne prouve qu’ils ont des membres en commun.",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Aucune source consultée ne donne de lieu.",
+   0
+  ],
+  [
+   "Qui vise-t-il?",
+   "Quelques organisations nord-américaines",
+   "Presque toutes ses inscriptions sont aux États-Unis, et une est au Canada.[[rlive]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "attacks": [
+  [
+   "Versa Networks, États-Unis",
+   "Avril 2025",
+   "Confirmé. L’entreprise de sécurité réseau a dit qu’un intrus avait atteint un environnement de test qui ne contenait aucune donnée de clients, et qu’il avait été expulsé.[[mag]]",
+   "LeMagIT et le site de suivi RansomLook ont lié l’attaque à Silent.[[mag]] Versa est apparue plus tard parmi les inscriptions du groupe.[[bs]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Si la revendication canadienne est réelle.</b> Silent a inscrit Fleet Canada, un fabricant, en avril 2025.[[fleet]] Cyble, sans nommer l’entreprise, a dit que le groupe avait publié des échantillons comprenant des dessins techniques d’aéronefs après avoir revendiqué une attaque contre un fabricant canadien du secteur aérospatial.[[cyble]] Nous n’avons trouvé aucune déclaration publique de Fleet Canada confirmant une attaque.",
+  "<b>S’il existe encore.</b> Il n’a inscrit personne depuis juin 2025.[[bs]] Il a peut-être cessé ses activités ou changé de nom.",
+  "<b>Des fiches mélangées.</b> La page de SOCRadar sur « Silent » décrit Silent Ransom Group et énumère ses victimes, des cabinets d’avocats.[[socr]] Ces détails ne doivent pas être appliqués à ce groupe-ci."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "cyble": [
+   "Cyble",
+   "Qilin tops April 2025 ransomware report",
+   "6 mai 2025",
+   "Entreprise de recherche",
+   "https://cyble.com/blog/qilin-tops-april-2025-ransomware-report/"
+  ],
+  "cyfirma": [
+   "CYFIRMA",
+   "Tracking Ransomware: April 2025",
+   "7 mai 2025",
+   "Entreprise de recherche",
+   "https://www.cyfirma.com/research/tracking-ransomware-april-2025/"
+  ],
+  "mag": [
+   "LeMagIT",
+   "Versa Networks confronté à une cyberattaque (in French)",
+   "23 avril 2025",
+   "Article de presse",
+   "https://www.lemagit.fr/actualites/366623040/Versa-Networks-confronte-a-une-cyberattaque"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Silent: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/silent"
+  ],
+  "fleet": [
+   "Ransomware.live",
+   "Listing for Fleet Canada",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/RmxlZXQgQ2FuYWRhQHNpbGVudA"
+  ],
+  "bs": [
+   "Breachsense",
+   "Silent: victim list",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://www.breachsense.com/ransomware-groups/silent/"
+  ],
+  "socr": [
+   "SOCRadar",
+   "Silent: ransomware group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://ransomware.socradar.io/groups/silent"
+  ]
+ }
+}

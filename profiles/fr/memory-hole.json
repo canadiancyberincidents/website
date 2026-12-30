@@ -1,0 +1,122 @@
+{
+ "group": "Memory Hole",
+ "reviewed": "2026-12-27",
+ "level": "Très peu connu",
+ "thin": true,
+ "kind": "Nouveau groupe d’extorsion de données",
+ "lede": "Memory Hole est un site de fuite qui a commencé à inscrire des organisations en décembre 2026. On sait très peu de choses sur ceux qui le dirigent, et nous n’avons trouvé aucune déclaration de victime confirmant l’une ou l’autre de ses revendications.",
+ "facts": [
+  [
+   "Première inscription",
+   "16 décembre 2026[[rnews]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Inconnus"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "part",
+   "Décrit comme motivé par l’argent; publie des données pour faire pression sur ceux qu’il nomme[[mallory]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Que fait-il?",
+   "Il revendique des vols de données et publie des fichiers",
+   "Mallory, un service de renseignement sur les menaces, dit que le groupe publie des données internes et se sert de l’exposition publique comme moyen de pression.[[mallory]] Ces constats reposent en grande partie sur les propres publications du groupe.",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Non établi",
+   "Mallory le décrit comme un acteur de rançongiciel et d’extorsion, mais ne lui associe aucun logiciel malveillant.[[mallory]]",
+   3
+  ],
+  [
+   "Qui nomme-t-il?",
+   "Surtout des organisations européennes",
+   "Mallory énumère plusieurs secteurs et pays, surtout en Europe, mais aussi le Canada, l’Australie et les États-Unis.[[mallory]]",
+   3
+  ],
+  [
+   "Les revendications sont-elles vraies?",
+   "Non confirmées",
+   "Ransomnews ne répertorie que des revendications, sans aucun incident confirmé.[[rnews]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>La revendication canadienne.</b> Le groupe dit avoir publié une archive complète provenant de mikadomtl.com, que l’inscription sur Ransomware.live décrit comme un entrepreneur général de Montréal. La revendication n’a pas été vérifiée.[[ca]]",
+  "<b>Qui est derrière.</b> Nous n’avons trouvé ni lieu, ni langue, ni lien avec un groupe plus ancien."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "rnews": [
+   "Ransomnews",
+   "Memory Hole ransomware group: victims, status, activity",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://ransomnews.com/ransomtracker/group/memory-hole/"
+  ],
+  "mallory": [
+   "Mallory",
+   "Memory Hole (threat actor profile)",
+   "Consulté le 27 décembre 2026",
+   "Service de renseignement sur les menaces",
+   "https://mallory.ai/actors/01a280f8-748f-7dee-8f77-627fa6634953"
+  ],
+  "ca": [
+   "Ransomware.live",
+   "Listing for mikadomtl.com",
+   "16 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/bWlrYWRvbXRsLmNvbUBNZW1vcnkgSG9sZQ"
+  ]
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "group": "Crypto24",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Groupe de rançongiciel qui vise de grandes organisations",
+ "lede": "Un groupe de rançongiciel signalé pour la première fois en septembre 2024.[[bleep]] Trend Micro dit qu’il vise de grandes entreprises en Asie, en Europe et aux États-Unis, et qu’il s’emploie à désactiver les logiciels de sécurité avant de verrouiller des fichiers.[[trend]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Septembre 2024[[bleep]][[hivepro]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Non établis par la recherche de Trend Micro[[trend]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Technologie, environ 22 % des inscriptions[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il vole des données, chiffre des fichiers et menace de publier ce qu’il a pris[[trend]]"
+  ]
+ ],
+ "statep": [
+  "Les recherches que nous avons lues ne nomment aucun pays ni gouvernement derrière Crypto24. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Qui est derrière?",
+   "Peut-être des criminels expérimentés",
+   "Trend Micro croit qu’il a très probablement été formé par des membres centraux de groupes de rançongiciel aujourd’hui disparus. Elle n’en a nommé aucun.[[bleep]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Aucune source consultée ne donne de lieu.",
+   0
+  ],
+  [
+   "Comment fonctionne-t-il?",
+   "Discrètement, avec des outils ordinaires",
+   "Il combine des programmes d’administration courants et ses propres logiciels malveillants, dont un qui enregistre les frappes au clavier et les envoie à Google Drive.[[trend]]",
+   3
+  ],
+  [
+   "Loue-t-il son rançongiciel?",
+   "Signalé, non confirmé",
+   "Ransomware.live le décrit comme un service de location de rançongiciel apparu sur un forum criminel au milieu de 2024.[[rlive]] Nous n’avons pas trouvé cette information dans le rapport de Trend Micro.",
+   2
+  ],
+  [
+   "Qui vise-t-il?",
+   "De grandes organisations",
+   "Trend Micro nomme la finance, la fabrication, le divertissement et la technologie.[[trend]] Hive Pro compte le Canada parmi les pays visés.[[hivepro]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Les comptes d’administrateur inutilisés sont-ils désactivés?",
+   "Des attaquants ont réactivé des comptes d’administrateur par défaut et en ont créé de nouveaux avec des noms d’apparence ordinaire.[[trend]]"
+  ],
+  [
+   "Peut-on désinstaller nos logiciels de sécurité sans déclencher d’alerte?",
+   "Ils ont exécuté un programme de désinstallation légitime une fois les droits d’administrateur obtenus. Trend Micro conseille d’activer l’autoprotection et de surveiller les tentatives de désinstallation.[[trend]]"
+  ],
+  [
+   "Remarquerions-nous des téléversements inattendus vers Google Drive?",
+   "Les frappes au clavier captées y étaient envoyées.[[trend]]"
+  ],
+  [
+   "Les outils d’accès à distance exigent-ils un deuxième facteur, et savons-nous lesquels sont installés?",
+   "AnyDesk et d’autres outils à distance ont été utilisés. Trend Micro conseille de les limiter et d’exiger l’authentification multifacteur.[[trend]]"
+  ],
+  [
+   "Conservons-nous des sauvegardes hors ligne et en testons-nous la restauration?",
+   "Le rançongiciel supprime les copies de récupération que Windows conserve.[[trend]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK cités dans l’avis de Hive Pro. Ce qui a été observé provient du rapport de Trend Micro.",
+ "tech": [
+  [
+   "Prise de contrôle",
+   "T1136.001, T1078",
+   "Local Account, Valid Accounts",
+   "Comptes créés et comptes d’administrateur par défaut réactivés.[[hivepro]][[trend]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1548.002",
+   "Bypass User Account Control",
+   "Contournement de l’invite de Windows demandant les droits d’administrateur.[[hivepro]][[trend]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Utilisation d’un outil adapté pour aveugler les produits de sécurité de nombreux fournisseurs.[[hivepro]][[trend]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1021",
+   "Remote Services",
+   "Déplacement dans le réseau au moyen d’outils d’accès à distance.[[hivepro]][[trend]]"
+  ],
+  [
+   "Vol de données",
+   "T1056.001",
+   "Keylogging",
+   "Enregistrement des frappes au clavier et des titres de fenêtres.[[hivepro]][[trend]]"
+  ],
+  [
+   "Vol de données",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "Envoi des renseignements captés à Google Drive.[[hivepro]][[trend]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Fichiers chiffrés et demande de rançon laissée sur place.[[hivepro]][[trend]]"
+  ]
+ ],
+ "events": [
+  [
+   "Septembre 2024",
+   "Une première activité est signalée sur les forums de BleepingComputer.[[bleep]]"
+  ],
+  [
+   "Avril 2025",
+   "CMC, une entreprise technologique vietnamienne, confirme une attaque par rançongiciel qui est plus tard liée à Crypto24.[[cmc]][[cmc2]]"
+  ],
+  [
+   "Août 2025",
+   "Trend Micro publie l’étude la plus détaillée de ses méthodes que nous ayons trouvée.[[trend]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "CMC, Vietnam",
+   "Avril 2025",
+   "Confirmé. L’entreprise a dit qu’un rançongiciel avait touché un service d’une filiale et que les systèmes centraux étaient en sécurité.[[cmc]]",
+   "VietNamNet a cité des informations provenant de forums de sécurité internationaux. La déclaration de l’entreprise, telle que rapportée, ne nommait aucun groupe.[[cmc]][[cmc2]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Ses débuts.</b> Les premiers signalements datent de septembre 2024.[[bleep]] Ransomware.live estime qu’une attaque a eu lieu dès décembre 2023.[[rlive]]",
+  "<b>Comment il entre au départ.</b> Le rapport de Trend Micro ne précise pas la première étape.[[trend]]",
+  "<b>La revendication canadienne.</b> Nous n’avons trouvé aucune déclaration publique confirmant une attaque de la part de l’organisation canadienne de la liste de ce site. Cette inscription est à considérer comme une revendication."
+ ],
+ "sources": {
+  "trend": [
+   "Trend Micro",
+   "Crypto24 Ransomware Group Blends Legitimate Tools with Custom Malware for Stealth Attacks",
+   "14 août 2025",
+   "Entreprise de recherche",
+   "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/crypto24-ransomware-stealth-attacks"
+  ],
+  "bleep": [
+   "BleepingComputer",
+   "Crypto24 ransomware hits large orgs with custom EDR evasion tool",
+   "14 août 2025",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/crypto24-ransomware-hits-large-orgs-with-custom-edr-evasion-tool/"
+  ],
+  "hivepro": [
+   "Hive Pro",
+   "Crypto24 threat advisory (PDF)",
+   "20 août 2025",
+   "Entreprise de recherche",
+   "https://hivepro.com/wp-content/uploads/2025/08/TA2025255.pdf"
+  ],
+  "cmc": [
+   "VietNamNet",
+   "CMC confirms ransomware attack, says core services remain safe",
+   "15 avril 2025",
+   "Article de presse",
+   "https://vietnamnet.vn/en/cmc-confirms-ransomware-attack-says-core-services-remain-safe-2391371.html"
+  ],
+  "cmc2": [
+   "VietNamNet",
+   "CMC Group hit by ransomware attack, authorities launch investigation",
+   "15 avril 2025",
+   "Article de presse",
+   "https://vietnamnet.vn/en/cmc-group-hit-by-ransomware-attack-authorities-launch-investigation-2391420.html"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Crypto24 leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/crypto24"
+  ]
+ }
+}

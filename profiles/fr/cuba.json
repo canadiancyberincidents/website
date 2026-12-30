@@ -1,0 +1,203 @@
+{
+ "group": "Cuba",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de rançongiciel, sans rapport avec le pays",
+ "lede": "Cuba est le nom d’une opération criminelle de rançongiciel. Des organismes américains disent que rien n’indique qu’elle ait un lien quelconque avec la République de Cuba.[[csa]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Le rançongiciel est apparu en décembre 2019[[unit42]]"
+  ],
+  [
+   "Autres noms",
+   "Tropical Scorpius, UNC2596[[unit42]]"
+  ],
+  [
+   "Base probable",
+   "Non établie. Certains membres parlent peut-être russe, selon Kaspersky.[[kasp]]"
+  ],
+  [
+   "Moyens d’accès",
+   "Failles logicielles, hameçonnage, mots de passe volés, bureau à distance[[csa]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé, malgré le nom",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Des organismes américains font état de demandes et de paiements de rançon[[csa]]"
+  ]
+ ],
+ "statep": [
+  "Le FBI et la CISA disent que rien n’indique que les acteurs du rançongiciel Cuba aient un lien ou une affiliation quelconque avec la République de Cuba.[[csa]]",
+  "Kaspersky a trouvé des mots russes dans des chemins de fichiers laissés dans deux des outils du groupe, ce qui donne à penser que certains membres parlent peut-être russe.[[kasp]] Un indice linguistique n’est pas un lien avec un État."
+ ],
+ "findings": [
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "En août 2022, le FBI avait recensé 101 organisations compromises, 145 millions de dollars américains exigés et 60 millions de dollars américains reçus.[[csa]]",
+   4
+  ],
+  [
+   "Comment gagne-t-il de l’argent?",
+   "Il vole des données et verrouille des systèmes",
+   "Il pratique la double extorsion avec un site de fuite.[[unit42]] Kaspersky le décrit comme un rançongiciel-service, dont les partenaires prennent une part.[[kasp]]",
+   3
+  ],
+  [
+   "Est-il lié à d’autres groupes?",
+   "Peut-être à RomCom et à Industrial Spy",
+   "Des organismes américains citent des recherches externes qui laissent croire à un lien, notamment l’utilisation d’une porte dérobée appelée RomCom et du marché Industrial Spy pour vendre des données volées.[[csa]]",
+   4
+  ],
+  [
+   "Qui vise-t-il?",
+   "De nombreux secteurs, souvent aux États-Unis",
+   "Kaspersky dit que la plupart des victimes se trouvent aux États-Unis, au Canada et en Europe.[[kasp]] Parmi les organisations recensées par le FBI, 65 étaient américaines et 36 ne l’étaient pas.[[csa]]",
+   4
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK tirés de l’avis du FBI et de la CISA de décembre 2022. Certains détails viennent d’Unit 42. Les attaquants ne travaillent pas tous de la même façon; aucune attaque ne comportera donc toutes ces lignes.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Failles connues dans des logiciels commerciaux.[[csa]] Unit 42 a observé les failles de Microsoft Exchange connues sous les noms de ProxyShell et de ProxyLogon.[[unit42]]"
+  ],
+  [
+   "Accès initial",
+   "T1566, T1078",
+   "Phishing, Valid Accounts",
+   "Courriels d’hameçonnage et identifiants volés.[[csa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1558.003, T1003.001",
+   "Kerberoasting, LSASS Memory",
+   "Mots de passe et tickets de connexion recueillis sur le réseau.[[csa]][[unit42]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1068",
+   "Exploitation for Privilege Escalation",
+   "Failles utilisées pour obtenir des droits plus élevés, dont CVE-2022-24521 dans Windows.[[unit42]]"
+  ],
+  [
+   "Contournement de la détection",
+   "T1562.001",
+   "Impair Defenses: Disable or Modify Tools",
+   "Un pilote malveillant utilisé pour arrêter les logiciels de sécurité.[[unit42]]"
+  ],
+  [
+   "Déplacement",
+   "T1563.002",
+   "RDP Hijacking",
+   "Prise de contrôle de sessions de bureau à distance.[[csa]]"
+  ]
+ ],
+ "events": [
+  [
+   "Décembre 2019",
+   "Le rançongiciel apparaît.[[unit42]]"
+  ],
+  [
+   "Mai 2022",
+   "Unit 42 commence à suivre une nouvelle campagne utilisant de nouveaux outils, dont la porte dérobée RomCom.[[unit42]]"
+  ],
+  [
+   "Décembre 2022",
+   "Le FBI et la CISA publient une mise en garde conjointe.[[csa]]"
+  ],
+  [
+   "Septembre 2023",
+   "Kaspersky signale des logiciels malveillants et des outils mis à jour.[[kasp]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Ville de Halton Hills, Ontario",
+   "Mars 2022",
+   "Confirmé. La Ville a arrêté des systèmes après un cyberincident et a plus tard avisé les personnes dont des renseignements sensibles avaient peut-être été touchés. Elle a dit ne pas croire avoir été visée expressément.[[insauga]]",
+   "Ce site relève une revendication de Cuba. L’article de presse que nous avons lu ne nomme aucun groupe.[[insauga]]"
+  ]
+ ],
+ "unknown": [
+  "<b>S’il est encore en activité.</b> Nous n’avons trouvé ni intervention policière ni fermeture annoncée. La plus récente inscription sur Ransomware.live date du début de 2024.[[rlive]]",
+  "<b>Les autres revendications canadiennes.</b> Nos recherches n’ont donné aucun avis public de la Nation Squamish ou de Regulvar au sujet des revendications qui les nomment. Une inscription est une affirmation, pas la preuve d’une attaque.",
+  "<b>Qui est aux commandes.</b> Aucun membre n’a été identifié publiquement dans ce que nous avons lu."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications",
+  "Avis des victimes elles-mêmes"
+ ],
+ "sources": {
+  "csa": [
+   "FBI et CISA",
+   "#StopRansomware: Cuba Ransomware, AA22-335A (PDF)",
+   "1er décembre 2022; mis à jour le 12 décembre 2022",
+   "Gouvernement",
+   "https://ic3.gov/CSA/2022/221201-2.pdf"
+  ],
+  "unit42": [
+   "Palo Alto Networks Unit 42",
+   "Novel News on Cuba Ransomware: Greetings From Tropical Scorpius",
+   "Août 2022",
+   "Entreprise de recherche",
+   "https://unit42.paloaltonetworks.com/cuba-ransomware-tropical-scorpius/"
+  ],
+  "kasp": [
+   "Kaspersky (Securelist)",
+   "Kaspersky crimeware report: Cuba ransomware",
+   "11 septembre 2023",
+   "Entreprise de recherche",
+   "https://securelist.com/cuba-ransomware/110533/"
+  ],
+  "insauga": [
+   "insauga",
+   "Town of Halton Hills still dealing with aftermath of cybersecurity incident",
+   "19 août 2022",
+   "Article de presse",
+   "https://www.insauga.com/town-of-halton-hills-still-dealing-with-aftermath-of-cybersecurity-incident/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Cuba: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/cuba"
+  ]
+ }
+}

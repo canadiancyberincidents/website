@@ -1,0 +1,232 @@
+{
+ "group": "Obscura",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Groupe de rançongiciel dont une faille détruit les gros fichiers",
+ "lede": "Un groupe de rançongiciel découvert par l’entreprise de sécurité Huntress en août 2025.[[huntress]] Il vole des données et verrouille des systèmes.[[comp]] Une faille dans la version étudiée en 2025 fait que les fichiers de plus de 1 Go ne peuvent pas être récupérés, même par les attaquants.[[coveware]]",
+ "facts": [
+  [
+   "Première apparition",
+   "29 août 2025[[huntress]]"
+  ],
+  [
+   "Nommé d’après",
+   "Sa demande de rançon[[huntress]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Inconnus; Huntress n’a pas pu le déterminer[[huntress]]"
+  ],
+  [
+   "État actuel",
+   "Aucune inscription depuis janvier 2026[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il exige un paiement pour rétablir les systèmes et ne pas publier les données volées[[comp]]"
+  ]
+ ],
+ "statep": [
+  "Huntress n’a pas dit qui est derrière Obscura,[[huntress]] et nous n’avons trouvé aucun rapport le liant à un État. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Comment fonctionne-t-il?",
+   "Il se propage à partir du serveur qui gère les connexions",
+   "Dans le cas étudié par Huntress, le programme se trouvait dans un dossier partagé qui se copie entre les contrôleurs de domaine, les serveurs qui gèrent les comptes d’un réseau. Des tâches planifiées l’exécutaient ensuite sur de nombreux ordinateurs.[[huntress]]",
+   3
+  ],
+  [
+   "Peut-on récupérer les fichiers verrouillés?",
+   "Pas les gros, dans la version étudiée",
+   "Coveware a constaté que le programme n’enregistre pas la clé des fichiers de plus de 1 Go. Payer ne permettrait pas de les récupérer.[[coveware]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Aucune source consultée ne donne de lieu.",
+   0
+  ],
+  [
+   "Loue-t-il son rançongiciel?",
+   "C’est ce qu’il dit",
+   "Une publication sur son site de fuite en décembre 2025 offrait « Obscura 2.0 » en location.[[v2]] C’est sa propre affirmation.",
+   1
+  ],
+  [
+   "Qui vise-t-il?",
+   "Un large éventail de pays et de secteurs",
+   "Les États-Unis et la Malaisie arrivent en tête de ses inscriptions. Les services professionnels et la technologie sont les secteurs les plus courants.[[rlive]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Surveillons-nous l’ajout ou la modification de fichiers sur nos contrôleurs de domaine?",
+   "Huntress le recommande, y compris pour les modifications aux stratégies de groupe, après y avoir trouvé le rançongiciel dans un dossier partagé.[[huntress]]"
+  ],
+  [
+   "Pouvons-nous restaurer de gros fichiers, comme des bases de données, à partir de nos propres sauvegardes?",
+   "La faille découverte par Coveware détruit définitivement les fichiers de plus de 1 Go.[[coveware]]"
+  ],
+  [
+   "Serions-nous alertés si des logiciels de sécurité ou de sauvegarde étaient arrêtés?",
+   "Obscura tente d’arrêter environ 120 programmes, dont des produits de sécurité, de sauvegarde et de bases de données.[[huntress]]"
+  ],
+  [
+   "Nos outils de surveillance couvrent-ils tous les ordinateurs?",
+   "Huntress n’a pas pu déterminer comment l’attaquant était entré, parce que son logiciel n’était installé que sur certaines machines.[[huntress]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK. Nous les avons associés à ce que décrit Huntress; son rapport porte sur un seul cas.",
+ "tech": [
+  [
+   "Prise de contrôle",
+   "T1053.005",
+   "Scheduled Task",
+   "Utilisées pour exécuter le rançongiciel sur plusieurs ordinateurs et pour autoriser le bureau à distance dans le pare-feu.[[huntress]]"
+  ],
+  [
+   "Discrétion",
+   "T1036.005",
+   "Match Legitimate Resource Name or Location",
+   "Le fichier portait le nom du réseau de la victime.[[huntress]]"
+  ],
+  [
+   "Discrétion",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Des produits de sécurité figurent parmi les programmes qu’il arrête.[[huntress]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Supprime les copies de sauvegarde conservées par Windows.[[huntress]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Chiffre les fichiers, sauf quelques types de fichiers système.[[huntress]]"
+  ]
+ ],
+ "events": [
+  [
+   "Août 2025",
+   "Huntress observe le rançongiciel pour la première fois.[[huntress]]"
+  ],
+  [
+   "Septembre 2025",
+   "Il commence à publier des revendications sur son site de fuite.[[comp]]"
+  ],
+  [
+   "Octobre 2025",
+   "Michigan City, en Indiana, confirme une attaque par rançongiciel qu’Obscura avait revendiquée.[[comp]] Plus tard ce mois-là, le groupe inscrit le cabinet d’avocats canadien Thompson Dorfman Sweatman.[[tds]]"
+  ],
+  [
+   "Novembre 2025",
+   "Coveware publie sa découverte au sujet des gros fichiers.[[coveware]]"
+  ],
+  [
+   "Décembre 2025",
+   "Le groupe annonce « Obscura 2.0 ».[[v2]]"
+  ],
+  [
+   "Janvier 2026",
+   "Sa dernière inscription sur le site de suivi.[[rlive]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Michigan City, Indiana",
+   "Septembre 2025",
+   "Confirmé. La ville a signalé une attaque par rançongiciel qui a touché des données ainsi que l’accès du personnel au téléphone et à Internet.[[comp]]",
+   "Obscura a revendiqué 450 Go de données. La ville n’avait pas vérifié cette affirmation.[[comp]]"
+  ]
+ ],
+ "unknown": [
+  "<b>La revendication visant Thompson Dorfman Sweatman.</b> Obscura dit avoir pris 250 Go au cabinet d’avocats.[[tds]] Nous n’avons trouvé aucune déclaration publique du cabinet confirmant une attaque. Elle est à considérer comme une revendication.",
+  "<b>Si la faille a été corrigée.</b> Le groupe dit que la version 2.0 corrige des erreurs de la première.[[v2]] Nous n’avons trouvé aucun test indépendant à ce sujet.",
+  "<b>Qui est derrière.</b> Huntress a noté que de nouveaux noms apparaissent souvent après que la police a perturbé des groupes plus anciens, mais n’a lié Obscura à aucun d’eux.[[huntress]]"
+ ],
+ "sources": {
+  "huntress": [
+   "Huntress",
+   "Obscura, an Obscure New Ransomware Variant",
+   "2 septembre 2025",
+   "Entreprise de recherche",
+   "https://www.huntress.com/blog/obscura-ransomware-variant"
+  ],
+  "coveware": [
+   "Coveware by Veeam",
+   "Obscura Ransomware: A Case Study in Ransomware Data Loss",
+   "19 novembre 2025",
+   "Entreprise de recherche",
+   "https://www.veeam.com/blog/obscura-ransomware-data-loss-validation.html"
+  ],
+  "comp": [
+   "Comparitech",
+   "Ransomware gang says it hacked Michigan City, IN",
+   "13 octobre 2025",
+   "Article de presse",
+   "https://www.comparitech.com/news/ransomware-gang-says-it-hacked-michigan-city-indiana-stole-data"
+  ],
+  "v2": [
+   "Ransomware.live",
+   "Obscura’s post about version 2.0",
+   "12 décembre 2025",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/TmV3IE9ic2N1cmEgMi4wIUBvYnNjdXJh"
+  ],
+  "tds": [
+   "Ransomware.live",
+   "Listing for Thompson Dorfman Sweatman",
+   "30 octobre 2025",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/VGhvbXBzb24gRG9yZm1hbiBTd2VhdG1hbkBvYnNjdXJh"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Obscura leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/obscura"
+  ]
+ }
+}

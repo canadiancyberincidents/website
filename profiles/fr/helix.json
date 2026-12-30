@@ -1,0 +1,251 @@
+{
+ "group": "Helix",
+ "reviewed": "2026-12-27",
+ "level": "Nouveau, en partie documenté",
+ "kind": "Groupe de vol de données et d’extorsion",
+ "lede": "Helix trompe des employés au téléphone, copie des fichiers des comptes infonuagiques de leur entreprise et menace de les publier.[[rq]][[tc]] Google croit que c’est l’un de plusieurs noms utilisés par les mêmes criminels.[[gtig]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Premier rapport public en juillet 2026; WatchGuard indique avril[[bc]][[wg]]"
+  ],
+  [
+   "Lié à",
+   "BlackFile, Redact, Pink et Falcon, que Google suit ensemble sous le nom UNC6671[[gtig]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Appels téléphoniques qui amènent le personnel à approuver une connexion[[rq]]"
+  ],
+  [
+   "Cible principale",
+   "Les fichiers dans Microsoft SharePoint[[rq]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il menace de publier les données volées s’il n’est pas payé[[tc]]"
+  ]
+ ],
+ "statep": [
+  "Nous n’avons trouvé aucun rapport de gouvernement ou de recherche liant Helix à un État. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Est-ce un nouveau groupe?",
+   "Probablement un nouveau nom pour un groupe existant",
+   "Google voit des pages d’hameçonnage, des cibles et une infrastructure communes à cinq noms, et estime qu’un seul groupe coordonné est l’explication la plus probable. Il dit que d’autres explications sont possibles, comme des partenaires qui se seraient séparés.[[gtig]] ReliaQuest a vu des liens avec BlackFile et ShinyHunters, mais ne les a pas confirmés.[[rq]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Aucune source consultée ne donne de lieu.",
+   0
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il exige un paiement pour garder privées les données volées.[[tc]] Google a compté plus de 10 millions de dollars américains versés à BlackFile, un nom lié, entre janvier et mai 2026.[[gtig]] Nous n’avons trouvé aucun chiffre pour Helix lui-même.",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Non signalé",
+   "Les recherches que nous avons lues décrivent un vol de données infonuagiques, pas un rançongiciel.[[rq]][[gtig]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "De nombreux secteurs",
+   "Des sites d’hameçonnage que Google lie aux cibles de Helix visaient des secteurs comme la santé, la finance, le transport, l’immobilier et l’énergie.[[gtig]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Avons-nous désactivé la connexion par code d’appareil là où nous n’en avons pas besoin?",
+   "C’est la méthode de connexion que Helix exploite. ReliaQuest dit que la désactiver est la mesure individuelle la plus efficace.[[rq]]"
+  ],
+  [
+   "Le personnel peut-il vérifier l’identité d’une personne qui appelle en se disant gestionnaire ou du centre d’assistance?",
+   "Helix s’est fait passer pour le gestionnaire d’un employé, avec un faux numéro d’appelant.[[rq]] Google décrit des usurpations du centre d’assistance sous l’ensemble des noms liés.[[gtig]]"
+  ],
+  [
+   "Remarquerions-nous une nouvelle application de connexion ajoutée à un compte?",
+   "Helix enregistrait habituellement sa propre application d’authentification dans les minutes suivant son entrée.[[rq]]"
+  ],
+  [
+   "SharePoint peut-il être ouvert seulement à partir d’appareils que nous gérons?",
+   "Les connexions étudiées par ReliaQuest provenaient d’appareils non gérés.[[rq]]"
+  ],
+  [
+   "Après un message d’extorsion, vérifions-nous tous les comptes, et pas seulement celui de l’expéditeur?",
+   "Helix a utilisé un compte pour prendre des données et un autre pour envoyer la demande.[[rq]]"
+  ]
+ ],
+ "technote": "ReliaQuest décrit ces méthodes sans numéros de techniques. Nous avons établi nous-mêmes la correspondance avec MITRE ATT&CK. ReliaQuest a confirmé un appel téléphonique dans un cas et juge probable une tromperie semblable dans les autres.[[rq]]",
+ "tech": [
+  [
+   "Accès initial",
+   "T1566.004",
+   "Spearphishing Voice",
+   "Appels d’une personne se faisant passer pour le gestionnaire de l’employé.[[rq]]"
+  ],
+  [
+   "Accès initial",
+   "T1528",
+   "Steal Application Access Token",
+   "L’employé est amené à entrer un code d’appareil, ce qui donne une session déjà ouverte sans mot de passe.[[rq]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1098.005",
+   "Device Registration",
+   "L’application d’authentification de l’attaquant est ajoutée au compte.[[rq]]"
+  ],
+  [
+   "Dissimulation",
+   "T1090",
+   "Proxy",
+   "Les connexions passent par des adresses Internet résidentielles de la ville même de la cible.[[rq]]"
+  ],
+  [
+   "Vol de données",
+   "T1213.002",
+   "Data from Information Repositories: Sharepoint",
+   "Des scripts dressent la liste des sites SharePoint et copient des fichiers en masse.[[rq]]"
+  ],
+  [
+   "Demande de paiement",
+   "T1657",
+   "Financial Theft",
+   "La demande arrive par Microsoft Teams et par courriel, à partir d’un deuxième compte détourné.[[rq]]"
+  ]
+ ],
+ "events": [
+  [
+   "Avril 2026",
+   "BlackFile, un groupe aux méthodes semblables, cesse ses activités.[[rq]]"
+  ],
+  [
+   "Juillet 2026",
+   "ReliaQuest publie le premier rapport détaillé sur Helix.[[bc]][[rq]]"
+  ],
+  [
+   "Août 2026",
+   "Helix inscrit Uber Freight et d’autres organisations sur un site de fuite.[[fw]][[bs]] Google lie Helix aux criminels derrière BlackFile.[[sw]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Uber Freight, États-Unis",
+   "Août 2026",
+   "Confirmé. L’entreprise a dit que quelqu’un avait accédé sans autorisation à une partie de ses systèmes et que l’incident était maîtrisé. Elle n’a pas dit quels renseignements étaient en cause.[[fw]]",
+   "Helix a affirmé détenir près d’un million de fichiers. L’entreprise ne l’avait pas vérifié, et Google ne l’a pas nommée parmi les victimes confirmées du groupe élargi.[[fw]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Les revendications canadiennes.</b> Helix a inscrit Morguard et Westland Insurance en août 2026.[[bs]] Nous n’avons trouvé aucune déclaration publique de l’une ou l’autre de ces organisations confirmant une attaque. Ces inscriptions sont à considérer comme des revendications.",
+  "<b>Le rapport entre les noms.</b> Google dit que des partenaires dissidents ou des services d’hameçonnage partagés pourraient aussi expliquer les recoupements.[[gtig]]",
+  "<b>Le numéro de suivi qui s’applique.</b> Ransomware.live affiche Helix avec l’étiquette UNC7761,[[rlive]] tandis que le rapport de Google le place sous UNC6671.[[gtig]] Nous n’avons trouvé aucune explication publique de cette différence."
+ ],
+ "sources": {
+  "rq": [
+   "ReliaQuest",
+   "Helix, a New Name in the Data Extortion Ecosystem?",
+   "10 juillet 2026",
+   "Entreprise de recherche",
+   "https://reliaquest.com/blog/threat-spotlight-helix-new-name-in-data-extortion-ecosystem"
+  ],
+  "gtig": [
+   "Google Threat Intelligence Group",
+   "UNC6671 Rebrands: Multi-Brand Vishing Extortion Targets Financial Services and Enterprise Cloud Environments",
+   "6 août 2026",
+   "Entreprise de recherche",
+   "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments"
+  ],
+  "sw": [
+   "SecurityWeek",
+   "Vishing Extortion Group UNC6671 Rebrands After Making Millions",
+   "7 août 2026",
+   "Article de presse",
+   "https://www.securityweek.com/vishing-extortion-group-unc6671-rebrands-after-making-millions/"
+  ],
+  "bc": [
+   "BleepingComputer",
+   "New Helix vishing group emerges in SharePoint data theft attacks",
+   "9 juillet 2026",
+   "Article de presse",
+   "https://bleepingcomputer.com/news/security/new-helix-vishing-group-emerges-in-sharepoint-data-theft-attacks"
+  ],
+  "fw": [
+   "FreightWaves",
+   "Uber Freight confirms cyber incident after hackers claim nearly 1 million files",
+   "13 août 2026",
+   "Article de presse",
+   "https://www.freightwaves.com/news/uber-freight-confirms-cyber-incident-after-hackers-claim-nearly-1-million-files"
+  ],
+  "tc": [
+   "TechCrunch",
+   "Uber Freight reportedly investigating after hacking group claims data breach",
+   "12 août 2026",
+   "Article de presse",
+   "https://techcrunch.com/2026/08/12/uber-freight-reportedly-investigating-after-hacking-group-claims-data-breach/"
+  ],
+  "bs": [
+   "Breachsense",
+   "Helix: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.breachsense.com/ransomware-groups/helix/"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Helix: ransomware tracker entry",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://www.watchguard.com/wgrd-red-cell/ransomware-tracker/helix"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Helix: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/helix"
+  ]
+ }
+}

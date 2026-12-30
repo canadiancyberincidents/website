@@ -1,0 +1,209 @@
+{
+ "group": "Payloadbin",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Site de fuite du gang Babuk, et non le rançongiciel d’Evil Corp",
+ "lede": "Deux choses différentes portent ce nom. Payload.bin était un site de fuite lancé par le gang Babuk en mai 2021.[[sophos]][[db]] PayloadBIN était un rançongiciel que des chercheurs ont relié à un autre gang, Evil Corp, qui semble avoir emprunté le nom.[[tp]][[bis]] Les revendications présentées ici semblent provenir du site de fuite.",
+ "facts": [
+  [
+   "Première apparition",
+   "31 mai 2021, sous le nom Payload Bin[[db]]"
+  ],
+  [
+   "Issu de",
+   "Le gang de rançongiciel Babuk[[sophos]]"
+  ],
+  [
+   "Souvent confondu avec",
+   "Le rançongiciel PayloadBIN, lié à Evil Corp[[sophos]][[tp]]"
+  ],
+  [
+   "Base probable",
+   "Non établie"
+  ],
+  [
+   "État actuel",
+   "Aucune inscription depuis janvier 2022[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé pour le site de fuite",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Babuk a dit qu’il volerait des données et menacerait de les publier[[db]]; Sophos dit que le groupe est motivé par l’argent[[sophos]]"
+  ]
+ ],
+ "statep": [
+  "Nous n’avons trouvé aucun rapport liant le site de fuite Payload.bin à un État. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien.",
+  "Evil Corp est un cas distinct. Le Trésor américain a dit en 2019 que son chef, Maksim Yakubets, travaillait en 2017 pour le FSB, le service de sécurité russe.[[ofac]] Cela concerne le gang lié au rançongiciel au nom semblable, et non ce site de fuite."
+ ],
+ "findings": [
+  [
+   "Est-ce Evil Corp?",
+   "Pas le site de fuite",
+   "Sophos dit qu’il ne faut pas confondre l’opération Payload Bin avec le rançongiciel du même nom.[[sophos]] Un chercheur d’Emsisoft a déterminé que ce programme était WastedLocker, d’Evil Corp, sous une nouvelle étiquette.[[bis]]",
+   3
+  ],
+  [
+   "Pourquoi Evil Corp copierait-il le nom?",
+   "Probablement pour contourner les sanctions américaines",
+   "Payer Evil Corp peut enfreindre les sanctions américaines; se faire passer pour un autre gang pourrait donc amener des victimes à payer par erreur.[[bis]][[tp]]",
+   3
+  ],
+  [
+   "Comment fonctionnait le site de fuite?",
+   "Il publiait des données volées, les siennes et celles d’autres groupes",
+   "Babuk a dit qu’il cesserait de verrouiller des systèmes et ne ferait que voler des données.[[db]] Le site offrait aussi de publier des données volées par d’autres groupes.[[bis2]] Sa première fuite concernait CD Projekt, un fabricant de jeux probablement attaqué par un autre gang.[[db]]",
+   2
+  ],
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "Aucune source que nous avons lue ne dit où se trouvent les exploitants du site.",
+   0
+  ],
+  [
+   "Babuk2 est-il le même groupe?",
+   "Non, selon des chercheurs",
+   "Rapid7 a conclu que le site Babuk2 de 2025 n’était pas un retour du Babuk d’origine.[[rapid7]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Une personne est accusée relativement à des attaques de Babuk",
+   "Les États-Unis ont accusé un ressortissant russe, Mikhail Matveev, en 2023 relativement à des attaques par rançongiciel, dont celles de Babuk. Ces accusations sont des allégations.[[doj]] Nous n’avons trouvé aucune accusation visant expressément Payload.bin.",
+   4
+  ]
+ ],
+ "events": [
+  [
+   "Janvier 2021",
+   "Le rançongiciel Babuk apparaît.[[sophos]]"
+  ],
+  [
+   "Avril 2021",
+   "Babuk attaque le service de police de Washington, DC, puis dit qu’il cessera de verrouiller des systèmes.[[sophos]]"
+  ],
+  [
+   "Mai 2021",
+   "Le site de fuite du gang est renommé Payload Bin.[[db]]"
+  ],
+  [
+   "Juin 2021",
+   "Un rançongiciel appelé PayloadBIN est découvert. Des chercheurs soupçonnent d’abord Babuk, puis le relient à Evil Corp.[[tp]]"
+  ],
+  [
+   "Juillet 2021",
+   "Un article de presse dit que le site est devenu RAMP, un forum de cybercriminalité.[[bis2]]"
+  ],
+  [
+   "Fin de juillet 2021 à janvier 2022",
+   "Des sites de suivi relèvent encore de nouvelles victimes sous le nom Payload.bin.[[bs]][[rlive]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Qui dirigeait le site dans ses derniers mois.</b> Le gang Babuk se serait divisé après l’attaque contre la police de Washington.[[sophos]] Nous n’avons trouvé aucune source qui dise qui a publié les revendications ultérieures, y compris les canadiennes.",
+  "<b>Ce que signifie l’étiquette du site de suivi.</b> Ransomware.live décrit Payloadbin comme le rançongiciel d’Evil Corp.[[rlive]] Ses inscriptions commencent en septembre 2021, et un autre site de suivi rattache les mêmes noms au site de fuite Payload.bin.[[bs]] Nous pensons que l’étiquette mélange les deux.",
+  "<b>Quand les revendications canadiennes ont été faites.</b> Breachsense date coreslab.com et sklarwilton.com des 18 et 19 août 2021, soit environ trois semaines avant la date indiquée sur ce site.[[bs]]",
+  "<b>Si elles sont réelles.</b> Nous n’avons trouvé aucune déclaration publique de l’une ou l’autre des organisations. Comme le site offrait aussi de publier les données d’autres groupes,[[bis2]] une inscription ne montre pas qui a mené une attaque."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "sophos": [
+   "Sophos",
+   "GOLD SONATA: threat profile",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://www.sophos.com/en-us/threat-profiles/gold-sonata"
+  ],
+  "db": [
+   "DataBreaches.net",
+   "Babuk re-organizes as Payload Bin, offers its first leak",
+   "31 mai 2021",
+   "Article de presse",
+   "https://databreaches.net/2021/05/31/babuk-re-organizes-as-payload-bin-offers-its-first-leak/"
+  ],
+  "tp": [
+   "Threatpost",
+   "Evil Corp Impersonates PayloadBin Group",
+   "8 juin 2021",
+   "Article de presse",
+   "https://threatpost.com/evil-corp-impersonates-payloadbin/166710/"
+  ],
+  "bis": [
+   "BankInfoSecurity",
+   "Evil by a Different Name: Cybercrime Gang Rebrands Malware",
+   "7 juin 2021",
+   "Article de presse",
+   "https://www.bankinfosecurity.com/blogs/evil-by-different-name-cybercrime-gang-rebrands-malware-p-3053"
+  ],
+  "bis2": [
+   "BankInfoSecurity",
+   "Ransomware Changes: DoppelPaymer Rebrands; Babuk Evolves",
+   "30 juillet 2021",
+   "Article de presse",
+   "https://www.bankinfosecurity.com/ransomware-changes-doppelpaymer-rebrands-babuk-evolves-a-17185"
+  ],
+  "ofac": [
+   "Département du Trésor des États-Unis",
+   "Evil Corp sanctions announcement",
+   "5 décembre 2019",
+   "Gouvernement",
+   "https://home.treasury.gov/news/press-releases/sm845"
+  ],
+  "rapid7": [
+   "Rapid7",
+   "A Rebirth of a Cursed Existence? The Babuk Locker 2.0",
+   "2 avril 2025",
+   "Entreprise de recherche",
+   "https://www.rapid7.com/blog/post/2025/04/02/a-rebirth-of-a-cursed-existence-the-babuk-locker-2-0/"
+  ],
+  "doj": [
+   "Département de la Justice des États-Unis",
+   "Russian National Charged with Ransomware Attacks Against Critical Infrastructure",
+   "16 mai 2023",
+   "Gouvernement",
+   "https://www.justice.gov/usao-nj/pr/russian-national-charged-ransomware-attacks-against-critical-infrastructure"
+  ],
+  "bs": [
+   "Breachsense",
+   "Payload.bin: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.breachsense.com/ransomware-groups/payload-bin/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Payloadbin leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/payloadbin"
+  ]
+ }
+}

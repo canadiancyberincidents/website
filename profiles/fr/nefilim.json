@@ -1,0 +1,302 @@
+{
+ "group": "Nefilim",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de rançongiciel disparu",
+ "lede": "Un groupe de rançongiciel actif de mars 2020 à environ octobre 2021.[[trend]][[charge]] Il privilégiait les grandes entreprises des États-Unis, du Canada et de l’Australie, volait leurs données et menaçait de les publier.[[plea]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Mars 2020[[trend]]"
+  ],
+  [
+   "Autres noms",
+   "Nephilim; des articles de presse et des sites de suivi ont aussi écrit Netfilim, Netfilm et Netflim[[s1]][[itwc]][[ib]]"
+  ],
+  [
+   "Base probable",
+   "Non établie; deux Ukrainiens ont été accusés[[charge]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Bureau à distance, VPN, systèmes Citrix[[certnz]]"
+  ],
+  [
+   "État actuel",
+   "Inactif; dernière inscription sur le site de suivi en septembre 2021[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Des administrateurs ont pris une part de 20 % des rançons obtenues par un affilié[[plea]]"
+  ]
+ ],
+ "statep": [
+  "Nous n’avons trouvé aucun rapport de gouvernement ou de recherche liant Nefilim à un État. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Pourquoi le nom s’écrit-il de tant de façons?",
+   "Il semble s’agir d’un seul groupe",
+   "La revendication visant Colliers a été rapportée sous les noms Netfilim, Netfilm et Nefilim,[[itwc]][[ib]] et le site de suivi qui l’a relevée a écrit Netflim. Dans un autre cas, DataBreaches.net a signalé que Netfilim était une graphie erronée de Nefilim.[[db]] Qu’il s’agisse d’un seul groupe est notre conclusion.",
+   2
+  ],
+  [
+   "Que voulait-il?",
+   "De l’argent",
+   "Il volait des données, verrouillait des systèmes et menaçait de publier les fichiers sur des sites appelés Corporate Leaks.[[plea]]",
+   4
+  ],
+  [
+   "Qui visait-il?",
+   "De grandes entreprises, y compris au Canada",
+   "Des procureurs américains disent que les cibles privilégiées se trouvaient aux États-Unis, au Canada ou en Australie et avaient un chiffre d’affaires annuel de plus de 100 millions de dollars américains.[[plea]]",
+   4
+  ],
+  [
+   "Louait-il son rançongiciel?",
+   "Oui, en 2021 au plus tard, selon des procureurs",
+   "Un affilié a reçu le code en juin 2021 en échange d’une part de ses gains.[[extra]] Une recherche antérieure de SentinelOne et un profil de Sophos disaient qu’il ne fonctionnait pas ainsi.[[s1]][[gold]]",
+   4
+  ],
+  [
+   "D’où vient-il?",
+   "Il partage du code avec Nemty",
+   "Sophos dit qu’un même groupe exploitait les deux.[[gold]] SentinelOne a trouvé beaucoup de code en commun, mais a jugé que le lien entre les exploitants n’était pas clair.[[s1]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Un affilié condamné",
+   "Artem Stryzhak, de nationalité ukrainienne, a plaidé coupable aux États-Unis et a été condamné en octobre 2026 à 70 mois.[[bleep]] Volodymyr Tymoshchuk est accusé d’avoir été un administrateur et est toujours en fuite. Cette accusation est une allégation.[[charge]][[bleep]]",
+   4
+  ]
+ ],
+ "checks": [
+  [
+   "Le bureau à distance est-il accessible depuis Internet?",
+   "Le bureau à distance exposé était l’un des principaux moyens d’accès.[[trend]][[s1]]"
+  ],
+  [
+   "Nos systèmes Citrix et VPN sont-ils corrigés et protégés par un deuxième facteur?",
+   "L’agence de cybersécurité de la Nouvelle-Zélande a désigné les logiciels non corrigés, les mots de passe faibles et l’absence d’authentification multifacteur comme les ouvertures utilisées.[[certnz]]"
+  ],
+  [
+   "Après une attaque, chercherions-nous l’intrus avant de restaurer?",
+   "L’agence de cybersécurité de la Nouvelle-Zélande a averti que restaurer à partir d’une sauvegarde n’élimine pas un attaquant qui a encore un accès.[[certnz]]"
+  ],
+  [
+   "Est-il facile pour des criminels de trouver en ligne notre chiffre d’affaires et notre taille?",
+   "Des procureurs américains disent que les attaquants utilisaient des bases de données en ligne pour vérifier la valeur, la taille et les coordonnées d’une entreprise.[[extra]]"
+  ]
+ ],
+ "technote": "Les rapports que nous avons utilisés décrivent des méthodes sans numéros MITRE ATT&CK; nous avons donc établi nous-mêmes la correspondance avec les numéros de techniques. Ils décrivent l’activité de 2020 et de 2021.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1133, T1110",
+   "External Remote Services, Brute Force",
+   "Bureau à distance exposé, y compris en devinant des mots de passe.[[trend]]"
+  ],
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Une faille de 2019 dans les systèmes Citrix, CVE-2019-19781.[[trend]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1003",
+   "OS Credential Dumping",
+   "Mots de passe volés avec Mimikatz et des outils semblables.[[trend]][[certnz]]"
+  ],
+  [
+   "Contournement de la détection",
+   "T1685",
+   "Disable or Modify Tools",
+   "Antivirus arrêté ou supprimé avec des utilitaires gratuits.[[trend]]"
+  ],
+  [
+   "Propagation",
+   "T1569.002, T1047",
+   "Service Execution, Windows Management Instrumentation",
+   "PsExec et des outils intégrés à Windows utilisés pour atteindre d’autres ordinateurs.[[trend]]"
+  ],
+  [
+   "Vol de données",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "Fichiers compressés avec 7-Zip et téléversés vers MEGA.[[trend]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Fichiers chiffrés avec une version adaptée à chaque victime.[[extra]]"
+  ]
+ ],
+ "events": [
+  [
+   "Mars 2020",
+   "Nefilim est découvert pour la première fois.[[trend]]"
+  ],
+  [
+   "Mai 2020",
+   "Toll Group, une entreprise de logistique australienne, nomme Nefilim dans une attaque.[[toll]]"
+  ],
+  [
+   "Juin 2020",
+   "L’agence de cybersécurité de la Nouvelle-Zélande met en garde contre une campagne qui utilise surtout Nefilim.[[certnz]]"
+  ],
+  [
+   "Novembre 2020",
+   "Colliers découvre une cyberattaque contre ses systèmes nord-américains.[[itwc]]"
+  ],
+  [
+   "Octobre 2021",
+   "La période visée par les accusations américaines prend fin.[[charge]]"
+  ],
+  [
+   "Septembre 2025",
+   "Les États-Unis rendent publiques des accusations contre un administrateur présumé.[[charge]]"
+  ],
+  [
+   "Octobre 2026",
+   "Stryzhak est condamné à 70 mois de prison.[[bleep]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Colliers International, Ontario",
+   "Novembre 2020",
+   "Confirmé. L’entreprise a découvert une cyberattaque contre ses systèmes de TI nord-américains. Elle n’a pas voulu dire s’il s’agissait d’un rançongiciel ni si des données avaient été copiées.[[itwc]]",
+   "Le groupe a inscrit Colliers et publié deux fichiers.[[itwc]] L’entreprise n’a nommé aucun groupe."
+  ],
+  [
+   "Toll Group, Australie",
+   "Mai 2020",
+   "Confirmé. L’entreprise a dit avoir été touchée par un rançongiciel et qu’elle ne paierait pas.[[toll]]",
+   "Toll a elle-même nommé Nefilim.[[toll]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Le nombre de victimes.</b> Un procureur américain l’a estimé à environ 1 500 dans le monde.[[bleep]] Le site de suivi en compte beaucoup moins.[[rlive]]",
+  "<b>Ce qui s’est passé chez Colliers.</b> Rien de ce que nous avons trouvé ne montre que l’entreprise ait publiquement lié son incident à ce groupe."
+ ],
+ "sources": {
+  "plea": [
+   "Département de la Justice des États-Unis",
+   "Ukrainian National Pleads Guilty to Conspiracy to Use Nefilim Ransomware (press release)",
+   "19 décembre 2025",
+   "Gouvernement",
+   "https://www.justice.gov/opa/pr/ukrainian-national-pleads-guilty-conspiracy-use-nefilim-ransomware-attack-companies-united"
+  ],
+  "charge": [
+   "Bureau du procureur des États-Unis, district est de New York",
+   "Ransomware Administrator Charged with Cybercrimes for Deploying LockerGoga, Nefilim and MegaCortex (press release)",
+   "9 septembre 2025",
+   "Gouvernement",
+   "https://www.justice.gov/usao-edny/pr/ransomware-administrator-charged-cybercrimes-deploying-lockergoga-nefilim-and"
+  ],
+  "extra": [
+   "Bureau du procureur des États-Unis, district est de New York",
+   "Ukrainian National Extradited from Spain to Face Conspiracy to Use Ransomware Charge",
+   "1er mai 2025",
+   "Gouvernement",
+   "https://www.justice.gov/usao-edny/pr/ukrainian-national-extradited-spain-face-conspiracy-use-ransomware-charge"
+  ],
+  "certnz": [
+   "CERT NZ, l’agence de cybersécurité de la Nouvelle-Zélande",
+   "Active ransomware campaign leveraging remote access technologies",
+   "16 juin 2020",
+   "Gouvernement",
+   "https://www.cert.govt.nz/it-specialists/advisories/active-ransomware-campaign-leveraging-remote-access-technologies"
+  ],
+  "trend": [
+   "Trend Micro",
+   "An Analysis of the Nefilim Ransomware",
+   "23 février 2021",
+   "Entreprise de recherche",
+   "https://www.trendmicro.com/en_id/research/21/b/nefilim-ransomware.html"
+  ],
+  "s1": [
+   "SentinelLabs",
+   "Meet NEMTY Successor, Nefilim/Nephilim Ransomware",
+   "5 mai 2020",
+   "Entreprise de recherche",
+   "https://www.sentinelone.com/labs/meet-nemty-successor-nefilim-nephilim-ransomware/"
+  ],
+  "gold": [
+   "Sophos",
+   "Gold Mansard threat profile",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://www.sophos.com/en-us/threat-profiles/gold-mansard"
+  ],
+  "bleep": [
+   "BleepingComputer",
+   "Nefilim and Hive ransomware affiliate gets 70 months in prison",
+   "28 octobre 2026",
+   "Article de presse",
+   "https://bleepingcomputer.com/news/security/nefilim-and-hive-ransomware-affiliate-gets-70-months-in-prison"
+  ],
+  "itwc": [
+   "IT World Canada",
+   "Report on the Colliers International cyberattack",
+   "Janvier 2021",
+   "Article de presse",
+   "https://www.itworldcanada.com/?p=441136"
+  ],
+  "ib": [
+   "Insurance Business Canada",
+   "Colliers International Group gets slammed by cyberattack",
+   "22 janvier 2021",
+   "Article de presse",
+   "https://www.insurancebusinessmag.com/ca/news/cyber/colliers-international-group-gets-slammed-by-cyberattack-244294.aspx"
+  ],
+  "db": [
+   "DataBreaches.net",
+   "Netfilim Ransomware Operators Leak Massive Data From A Global Logistic Group",
+   "20 mai 2020",
+   "Article de presse",
+   "https://databreaches.net/2020/05/20/netfilim-ransomware-operators-leak-massive-data-from-a-global-logistic-group/"
+  ],
+  "toll": [
+   "iTnews",
+   "Toll Group suffers second ransomware attack this year",
+   "Mai 2020",
+   "Article de presse",
+   "https://www.itnews.com.au/news/toll-group-suffers-second-ransomware-attack-this-year-547757"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Nefilim leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://ransomware.live/group/nefilim"
+  ]
+ }
+}

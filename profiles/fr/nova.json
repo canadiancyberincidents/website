@@ -1,0 +1,289 @@
+{
+ "group": "Nova",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Groupe de location de rançongiciel, anciennement RALord",
+ "lede": "Un service criminel qui loue un rançongiciel à d’autres pirates. Il a débuté sous le nom de RALord en mars 2025 et a pris le nom de Nova en quelques semaines.[[cyjax]][[attack]] Il est surtout connu pour une attaque contre un laboratoire médical néerlandais qui a touché 941 000 patients.[[gis]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Mars 2025, sous le nom de RALord[[cyjax]]"
+  ],
+  [
+   "Autres noms",
+   "RALord, son ancien nom[[attack]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Peu documentés; il a cherché, par des annonces, des accès à des VPN et à des bureaux à distance[[stealth]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Technologie, environ 24 % des inscriptions[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il perçoit des rançons et loue ses outils à des partenaires[[north]][[stealth]]"
+  ]
+ ],
+ "statep": [
+  "Un chercheur de Rapid7 a dit en septembre 2025 qu’il n’y avait aucune preuve crédible qu’un État parraine Nova.[[gis]] Nous n’avons trouvé aucun rapport ultérieur affirmant le contraire."
+ ],
+ "findings": [
+  [
+   "Est-ce le même groupe que RALord?",
+   "Oui, selon la plupart des sources",
+   "Cyjax a vu le site de RALord devenir Nova au plus tard à la fin d’avril 2025, avec 15 de ses 16 inscriptions conservées.[[cyjax]] AttackIQ décrit aussi un changement de nom.[[attack]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Son premier site utilisait l’anglais et le russe.[[cyjax]] Un message en alphabet cyrillique est apparu plus tard sur son site de fuite.[[north]] La langue ne prouve pas le lieu.",
+   3
+  ],
+  [
+   "Comment gagne-t-il de l’argent?",
+   "Il loue un rançongiciel",
+   "Les partenaires garderaient environ 80 % de chaque paiement, et davantage avec le temps.[[stealth]]",
+   3
+  ],
+  [
+   "Tient-il parole après un paiement?",
+   "Pas de façon fiable",
+   "Après le paiement du laboratoire néerlandais, Nova a exigé une deuxième rançon. Il a ensuite fait marche arrière.[[north]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Tous les secteurs",
+   "AttackIQ qualifie son ciblage d’opportuniste; la technologie et la fabrication sont les plus souvent inscrites.[[attack]] Il a déjà promis d’épargner les écoles et les organismes sans but lucratif.[[sonic]] Les écoles et les collèges représentent tout de même environ 10 % de ses inscriptions.[[rlive]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Nos fournisseurs détiennent-ils des données sensibles, et doivent-ils nous aviser rapidement d’une fuite?",
+   "L’attaque aux Pays-Bas a touché un laboratoire qui effectuait des tests de dépistage du cancer pour un programme national.[[gis]]"
+  ],
+  [
+   "Notre plan prévoit-il que payer pourrait ne pas mettre fin à l’affaire?",
+   "Nova est revenu demander plus d’argent après le paiement du laboratoire.[[north]]"
+  ],
+  [
+   "Remarquerions-nous la désactivation d’un logiciel de sécurité?",
+   "Un échantillon étudié par AttackIQ désactivait Microsoft Defender et arrêtait d’autres programmes de sécurité.[[attack]]"
+  ],
+  [
+   "Les comptes de VPN et de bureau à distance sont-ils protégés et vérifiés?",
+   "StealthMole rapporte que Nova a cherché, par des annonces, des gens capables de fournir ce type d’accès.[[stealth]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK. Nous les avons fait correspondre à l’étude d’un seul échantillon par AttackIQ. Elle porte sur ce que fait le rançongiciel une fois lancé, pas sur la façon dont les attaquants entrent.",
+ "tech": [
+  [
+   "Contournement de la détection",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Désactive Microsoft Defender et arrête d’autres programmes de sécurité.[[attack]]"
+  ],
+  [
+   "Contournement de la détection",
+   "T1070.001",
+   "Clear Windows Event Logs",
+   "Efface les journaux de Windows.[[attack]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Supprime les copies de sauvegarde intégrées à Windows.[[attack]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Chiffre des fichiers, laisse une demande de rançon, puis se supprime lui-même.[[attack]]"
+  ]
+ ],
+ "events": [
+  [
+   "Mars 2025",
+   "Le site de fuite de RALord apparaît.[[cyjax]]"
+  ],
+  [
+   "Avril 2025",
+   "Le groupe prend le nom de Nova.[[attack]] Diallog, une entreprise canadienne de télécommunications, est inscrite sous les deux noms à un jour d’intervalle.[[listr]][[listn]]"
+  ],
+  [
+   "Juillet 2025",
+   "Il attaque Clinical Diagnostics, un laboratoire néerlandais.[[north]]"
+  ],
+  [
+   "Août 2025",
+   "Il exige plus d’argent du laboratoire, puis abandonne cette demande et retire l’inscription.[[north]]"
+  ],
+  [
+   "Novembre 2025",
+   "Des chercheurs qui se font appeler Dos-Op publient ce qu’ils disent être des renseignements sur ses membres et ses serveurs. Nova les conteste.[[dbr]]"
+  ],
+  [
+   "Janvier 2026",
+   "Il affirme avoir piraté KPMG aux Pays-Bas. KPMG le nie.[[kpmg]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Clinical Diagnostics, Pays-Bas",
+   "Juillet 2025",
+   "Confirmé. 941 000 patients touchés, selon l’organisme national de dépistage.[[gis]]",
+   "Nova en a parlé sur son site de fuite. Le laboratoire n’a pas nommé le groupe.[[gis]]"
+  ],
+  [
+   "Diallog Telecommunications, Ontario",
+   "Avril 2025",
+   "Confirmé. L’entreprise a signalé un accès non autorisé à certains systèmes et a avisé le Commissariat à la protection de la vie privée du Canada.[[diallog]]",
+   "Inscrite par RALord le 27 avril et par Nova le 28 avril.[[listr]][[listn]] L’avis de l’entreprise ne nomme aucun attaquant.[[diallog]]"
+  ],
+  [
+   "KPMG Pays-Bas",
+   "Janvier 2026",
+   "Nié. KPMG a dit que les systèmes qu’elle gère n’avaient pas été compromis.[[kpmg]]",
+   "Nova a publié son nom et fixé un délai de 10 jours.[[kpmg]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Pourquoi il a changé de nom.</b> AttackIQ rapporte la version des exploitants eux-mêmes, selon laquelle le changement de nom a suivi un contact d’un autre groupe, RA World.[[attack]] Nova a aussi nié tout lien avec RA World.[[dbr]]",
+  "<b>Qui le dirige.</b> Dos-Op a publié des identités présumées, et Nova les dit fausses.[[dbr]] Nous ne les répétons pas, parce que ce rapport ne mentionne aucune accusation.",
+  "<b>D’où vient son code.</b> Certains rapports évoquent le code divulgué du rançongiciel Babuk. AttackIQ dit que cela n’est pas confirmé.[[attack]]",
+  "<b>S’il est encore actif.</b> Un site de suivi n’a relevé aucune nouvelle inscription après la fin de juillet 2026.[[rlive]] Des groupes peuvent revenir ou changer de nom.",
+  "<b>L’inscription de Phi.</b> Nous n’avons trouvé aucune déclaration publique de Phi confirmant une attaque. Le site de suivi dit qu’il n’a pas vérifié la revendication.[[phi]]"
+ ],
+ "sources": {
+  "cyjax": [
+   "Cyjax",
+   "ARaaStocracy: RALord ransomware emerges with new DLS",
+   "Mis à jour le 30 avril 2025",
+   "Entreprise de recherche",
+   "https://www.cyjax.com/resources/blog/araastocracy-ralord-ransomware-emerges-with-new-dls"
+  ],
+  "attack": [
+   "AttackIQ",
+   "Analyzing Nova Ransomware",
+   "31 juillet 2026",
+   "Entreprise de recherche",
+   "https://www.attackiq.com/2026/07/31/analyzing-nova-ransomware/"
+  ],
+  "gis": [
+   "GovInfoSecurity",
+   "Dutch Lab Cancer Screening Hack Balloons to 941,000 Victims",
+   "3 septembre 2025",
+   "Article de presse",
+   "https://www.govinfosecurity.com/dutch-lab-cancer-screening-hack-balloons-to-941000-victims-a-29360"
+  ],
+  "north": [
+   "Northwave",
+   "A New Phase in Ransomware? Criminals Break Their Own Rules",
+   "Août 2025",
+   "Entreprise de recherche",
+   "https://northwave-cybersecurity.com/article/new-ransomware-tactics-in-nova-clinical-diagnostics-cyber-extortion-case"
+  ],
+  "stealth": [
+   "StealthMole",
+   "Beyond the Leak Blog: Investigating Nova’s Affiliate Network, Infrastructure, and Operations",
+   "5 juin 2026",
+   "Entreprise de recherche",
+   "https://stealthmole-intelligence-hub.blogspot.com/2026/06/beyond-leak-blog-investigating-novas.html"
+  ],
+  "sonic": [
+   "SonicWall",
+   "Nova RaaS: The Ransomware That Spares Schools and Nonprofits, For Now",
+   "11 avril 2025",
+   "Entreprise de recherche",
+   "https://www.sonicwall.com/blog/nova-raas-the-ransomware-that-spares-schools-and-nonprofits-for-now"
+  ],
+  "diallog": [
+   "Diallog Telecommunications",
+   "Security Notice",
+   "Mis à jour le 30 avril 2025",
+   "Avis de la victime",
+   "https://diallog.com/?p=266780"
+  ],
+  "listr": [
+   "Ransomware.live",
+   "RALord listing for DIALLOG",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/RElBTExPRyBjb21wYW55QHJhbG9yZA"
+  ],
+  "listn": [
+   "Ransomware.live",
+   "Nova listing for DIALLOG",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/RElBTExPR0Bub3Zh"
+  ],
+  "dbr": [
+   "DataBreaches.net",
+   "Breaking: Dos-Op exposes the Nova RaaS gang",
+   "Mis à jour le 2 décembre 2025",
+   "Article de presse",
+   "https://databreaches.net/2025/11/30/breaking-dos-op-exposes-the-nova-raas-gang/"
+  ],
+  "kpmg": [
+   "SC World",
+   "KPMG refutes alleged Nova ransomware hack of Dutch branch",
+   "27 janvier 2026",
+   "Article de presse",
+   "https://www.scworld.com/brief/kpmg-refutes-alleged-nova-ransomware-hack-of-dutch-branch"
+  ],
+  "phi": [
+   "Ransomware.live",
+   "Listing for Phi",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/UGhpQG5vdmE"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Nova leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/nova"
+  ]
+ }
+}

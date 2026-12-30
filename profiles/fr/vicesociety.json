@@ -1,0 +1,322 @@
+{
+ "group": "Vicesociety",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de rançongiciel et d’extorsion de données, connu pour ses attaques contre des écoles",
+ "lede": "Vice Society est un groupe criminel apparu en 2021 et devenu connu pour ses attaques contre des écoles et des collèges.[[csa]] Son site de fuite est devenu silencieux en juin 2023, et des chercheurs disent qu’au moins une partie des personnes derrière lui sont passées au rançongiciel Rhysida.[[cp]][[sophos]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Été 2021[[csa]][[unit42]]"
+  ],
+  [
+   "Autres noms",
+   "Vanilla Tempest, DEV-0832, Vice Spider, Gold Victor[[gold]]"
+  ],
+  [
+   "Base probable",
+   "Non établie"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Mots de passe volés et failles de systèmes accessibles par Internet[[csa]]"
+  ],
+  [
+   "Secteur le plus souvent inscrit",
+   "Éducation, environ un tiers des inscriptions[[rlive]]"
+  ],
+  [
+   "État actuel",
+   "Le nom est inactif; des personnes qui y sont liées ont utilisé Rhysida[[cp]][[sophos]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Microsoft dit qu’il est motivé par l’argent[[ms]]"
+  ]
+ ],
+ "statep": [
+  "Nous n’avons trouvé aucun rapport de gouvernement ou de recherche liant Vice Society à un État. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Est-ce maintenant Rhysida?",
+   "Étroitement lié, mais il n’est pas prouvé qu’il s’agit d’un simple changement de nom",
+   "Sophos a une confiance élevée dans le fait qu’un même ensemble d’attaquants est passé de Vice Society à Rhysida, mais n’a trouvé aucune preuve d’un changement de nom.[[sophos]] Check Point estimait, avec une confiance au moins moyenne, que les exploitants de Vice Society utilisaient Rhysida.[[cp]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "Aucun des rapports de gouvernement ou de recherche que nous avons lus ne donne de lieu.",
+   0
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Unit 42 a vu des demandes initiales de plus de 1 million de dollars américains, et des demandes finales atteignant 460 000 dollars américains après négociation.[[unit42]]",
+   3
+  ],
+  [
+   "Comment fonctionne-t-il?",
+   "Il vole des données et, en général, verrouille aussi des systèmes",
+   "Des organismes américains décrivent un vol de données suivi d’une menace de publication.[[csa]] Dans plusieurs cas, Microsoft n’a vu aucun chiffrement, seulement la menace de fuite.[[ms]]",
+   4
+  ],
+  [
+   "Qui vise-t-il?",
+   "Les écoles et les collèges, plus que la plupart des autres secteurs",
+   "Des organismes américains ont dit qu’il touchait l’éducation de façon disproportionnée, surtout les écoles de la maternelle à la 12e année.[[csa]] La santé, des gouvernements et des fabricants ont aussi été touchés.[[unit42]]",
+   4
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Chaque compte VPN exige-t-il un deuxième facteur?",
+   "Dans chacun des six cas étudiés par Sophos, les attaquants ont utilisé des identifiants VPN valides sans authentification multifacteur.[[sophos]]"
+  ],
+  [
+   "Nos systèmes accessibles par Internet sont-ils corrigés?",
+   "Des organismes américains citent les failles d’applications accessibles par Internet comme moyen d’accès probable.[[csa]]"
+  ],
+  [
+   "Pourrions-nous nous rétablir si les administrateurs perdaient leur accès?",
+   "Les attaquants ont changé les mots de passe de victimes pour ralentir la reprise.[[csa]]"
+  ],
+  [
+   "Conservons-nous des sauvegardes chiffrées et hors ligne que nous avons mises à l’essai?",
+   "C’est une des premières mesures que recommandent les organismes américains.[[csa]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Accès initial",
+   "T1078",
+   "Valid Accounts",
+   "Identifiants compromis,[[csa]] y compris des comptes VPN sans deuxième facteur.[[sophos]]"
+  ],
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Failles de systèmes accessibles par Internet.[[csa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1068",
+   "Exploitation for Privilege Escalation",
+   "Les failles PrintNightmare de Windows.[[csa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1047",
+   "Windows Management Instrumentation",
+   "Outils intégrés à Windows utilisés pour exécuter des commandes.[[csa]]"
+  ],
+  [
+   "Vol de données",
+   "T1567",
+   "Exfiltration Over Web Service",
+   "Sophos cite des signalements de données envoyées au service de partage de fichiers MEGA.[[gold]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Des rançongiciels d’autres familles, dont Hello Kitty/Five Hands et Zeppelin.[[csa]] Microsoft a aussi vu BlackCat et Quantum Locker.[[ms]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1531",
+   "Account Access Removal",
+   "Scripts qui changent les mots de passe des comptes de courriel des victimes.[[csa]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK. Tous sauf un figurent dans l’avis américain; nous avons fait correspondre le code relatif au service Web à ce que décrit Sophos.",
+ "events": [
+  [
+   "Été 2021",
+   "Vice Society apparaît pour la première fois.[[csa]]"
+  ],
+  [
+   "Septembre 2022",
+   "Le FBI, la CISA et un centre américain pour les États et les administrations locales avertissent qu’il vise des écoles.[[csa]]"
+  ],
+  [
+   "Octobre 2022",
+   "Des données du district scolaire de Los Angeles sont publiées. Le surintendant confirme la fuite.[[lausd]]"
+  ],
+  [
+   "Janvier 2023",
+   "Il publie des données après une attaque contre l’Okanagan College, en Colombie-Britannique.[[castanet]]"
+  ],
+  [
+   "Janvier 2023",
+   "Trend Micro rapporte que le groupe a créé son propre outil de fabrication de rançongiciels.[[trend]]"
+  ],
+  [
+   "Juin 2023",
+   "Son site de fuite devient silencieux.[[cp]] Sophos voit les mêmes attaquants commencer à utiliser Rhysida.[[sophos]]"
+  ],
+  [
+   "Octobre 2025",
+   "Microsoft perturbe une campagne de Vanilla Tempest, le nom qu’elle donne au groupe. De faux programmes d’installation de Microsoft Teams ont été utilisés, et la campagne a été liée à Rhysida.[[thn]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Okanagan College, Colombie-Britannique",
+   "Janvier 2023",
+   "Confirmé. Le collège a parlé d’une attaque à double extorsion, a refusé de payer et a dit que des données qui semblaient être les siennes avaient été publiées en ligne.[[ocjan31]] Environ 17 000 étudiants et 1 100 employés se sont vu offrir une surveillance du crédit.[[ocjan23]]",
+   "Vice Society a revendiqué l’attaque et publié les données.[[castanet]] Les avis du collège parlent seulement d’un groupe criminel.[[ocjan31]]"
+  ],
+  [
+   "Los Angeles Unified School District, États-Unis",
+   "Septembre 2022",
+   "Confirmé. Le surintendant a dit qu’une partie des données volées avait été publiée.[[lausd]]",
+   "Vice Society a revendiqué l’attaque. The Record lui attribue la fuite.[[lausd]]"
+  ]
+ ],
+ "unknown": [
+  "<b>S’il loue un rançongiciel.</b> Le Center for Internet Security le décrit comme un groupe de rançongiciel-service.[[cis]] Sophos dit qu’il ne semble pas en être un, parce qu’il n’a jamais fait de publicité pour recruter des partenaires.[[gold]]",
+  "<b>Ce qui a été pris à l’Okanagan College.</b> Le collège a dit qu’il ne préciserait pas exactement quels renseignements personnels avaient été compromis.[[ocjan31]] Deux mois après l’attaque, il a dit qu’il ne commenterait pas les conclusions.[[ocmar]]",
+  "<b>La revendication visant Filgo.</b> Nous n’avons trouvé aucune déclaration publique de l’entreprise. Cette inscription est à considérer comme une revendication.",
+  "<b>Qui le dirige.</b> Nous n’avons trouvé aucun signalement de personne accusée."
+ ],
+ "sources": {
+  "csa": [
+   "FBI, CISA et MS-ISAC, copie hébergée par l’Arizona Department of Education",
+   "#StopRansomware: Vice Society, advisory AA22-249A (PDF)",
+   "6 septembre 2022",
+   "Gouvernement",
+   "https://azed.gov/sites/default/files/2022/09/AA22-249A%20Stop%20Ransomware%20Vice%20Society.pdf"
+  ],
+  "ms": [
+   "Microsoft",
+   "DEV-0832 (Vice Society) opportunistic ransomware campaigns impacting US education sector",
+   "25 octobre 2022",
+   "Entreprise de recherche",
+   "https://www.microsoft.com/en-us/security/blog/2022/10/25/dev-0832-vice-society-opportunistic-ransomware-campaigns-impacting-us-education-sector/"
+  ],
+  "unit42": [
+   "Palo Alto Networks Unit 42",
+   "Vice Society: Profiling a Persistent Threat to the Education Sector",
+   "6 décembre 2022",
+   "Entreprise de recherche",
+   "https://unit42.paloaltonetworks.com/vice-society-targets-education-sector/"
+  ],
+  "cp": [
+   "Check Point Research",
+   "The Rhysida Ransomware: Activity Analysis and Ties to Vice Society",
+   "8 août 2023",
+   "Entreprise de recherche",
+   "https://research.checkpoint.com/2023/the-rhysida-ransomware-activity-analysis-and-ties-to-vice-society"
+  ],
+  "sophos": [
+   "Sophos",
+   "Same threats, different ransomware",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://www.sophos.com/en-us/blog/vice-society-and-rhysida-ransomware"
+  ],
+  "gold": [
+   "Sophos",
+   "Threat profile: GOLD VICTOR",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://www.sophos.com/en-us/threat-profiles/gold-victor"
+  ],
+  "trend": [
+   "Trend Micro",
+   "Vice Society Ransomware Group Targets Manufacturing Companies",
+   "24 janvier 2023",
+   "Entreprise de recherche",
+   "https://www.trendmicro.com/en_us/research/23/a/vice-society-ransomware-group-targets-manufacturing-companies.html"
+  ],
+  "cis": [
+   "Center for Internet Security",
+   "K-12 Sector Under Attack by Vice Society RaaS Group",
+   "Consulté le 27 décembre 2026",
+   "Organisme de sécurité sans but lucratif",
+   "https://www.cisecurity.org/insights/blog/us-schools-a-top-target-for-the-vice-society-raas-group"
+  ],
+  "thn": [
+   "The Hacker News, citant Microsoft",
+   "Microsoft Revokes 200 Fraudulent Certificates Used in Rhysida Ransomware Campaign",
+   "17 octobre 2025",
+   "Article de presse",
+   "https://thehackernews.com/2025/10/microsoft-revokes-200-fraudulent.html"
+  ],
+  "lausd": [
+   "The Record",
+   "LA officials confirm ransomware group leaked students’ personal data",
+   "3 octobre 2022",
+   "Article de presse",
+   "https://therecord.media/la-officials-confirm-ransomware-group-leaked-students-personal-data"
+  ],
+  "castanet": [
+   "Castanet",
+   "Ransomware group follows through on threat and publishes Okanagan College information",
+   "30 janvier 2023",
+   "Article de presse",
+   "https://www.castanet.net/news/Kelowna/409008/Ransomware-group-follows-through-on-threat-and-publishes-Okanagan-College-information"
+  ],
+  "ocjan23": [
+   "Okanagan College",
+   "College notifies current students and employees of privacy incident and offers credit monitoring",
+   "23 janvier 2023",
+   "Avis de la victime",
+   "https://www.okanagancollege.ca/node/10147"
+  ],
+  "ocjan31": [
+   "Okanagan College",
+   "Update: Related to the cyber-incident, Jan. 2023",
+   "31 janvier 2023",
+   "Avis de la victime",
+   "https://www.okanagancollege.ca/node/10169"
+  ],
+  "ocmar": [
+   "Okanagan College",
+   "Untitled update on the January 2023 cyber incident",
+   "Vers mars 2023",
+   "Avis de la victime",
+   "https://www.okanagan.bc.ca/node/10261"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Vice Society leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/vicesociety"
+  ]
+ }
+}

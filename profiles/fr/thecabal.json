@@ -1,0 +1,176 @@
+{
+ "group": "Thecabal",
+ "reviewed": "2026-12-27",
+ "level": "Nouveau, en partie documenté",
+ "thin": true,
+ "kind": "Nouveau groupe d’extorsion de données",
+ "lede": "The Cabal est un groupe d’extorsion par vol de données qui a commencé à publier à la fin de novembre 2026 et a nommé de grandes entreprises, dont Bell Canada.[[gis]] Plusieurs entreprises qu’il a nommées ont signalé des incidents, mais cela ne confirme pas tout ce que le groupe dit avoir pris.",
+ "facts": [
+  [
+   "Première inscription",
+   "Fin de novembre 2026[[gis]]"
+  ],
+  [
+   "Autres noms",
+   "The Cabal[[gis]]"
+  ],
+  [
+   "Base probable",
+   "Non confirmée publiquement"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Outils d’attaque fondés sur l’IA et accès achetés, selon KELA[[kela]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Décrit comme un groupe d’extorsion de données[[kela]][[gis]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Qui est derrière?",
+   "Non confirmé publiquement",
+   "KELA a publié sa propre évaluation des exploitants.[[kela]] Nous n’en avons vu aucune vérification indépendante, et nous n’avons trouvé aucune accusation contre qui que ce soit en lien avec ce groupe.",
+   1
+  ],
+  [
+   "Utilise-t-il l’IA?",
+   "Signalé",
+   "KELA dit que des cadres d’attaque fondés sur l’IA, ainsi que des accès achetés, ont aidé le groupe à atteindre des cibles beaucoup plus grandes.[[kela]]",
+   3
+  ],
+  [
+   "Est-il lié à un groupe plus ancien?",
+   "Successeur autoproclamé de TeamPCP",
+   "KELA dit que le groupe se présente comme le successeur de TeamPCP, un groupe de pirates.[[gis]] Le récit d’un chercheur, rapporté par le même média, décrit aussi un lien par l’intermédiaire d’un des premiers membres.[[gis]]",
+   3
+  ],
+  [
+   "Comment pratique-t-il l’extorsion?",
+   "Site de fuite, fuites gratuites et vente de données",
+   "WatchGuard décrit une extorsion directe et double, des fuites de données gratuites et du courtage de données.[[gis]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé pour ce groupe",
+   "Les arrestations signalées en août 2026 visaient des membres présumés de TeamPCP, avant l’apparition de The Cabal.[[gis]]",
+   2
+  ]
+ ],
+ "attacks": [
+  [
+   "Bell Canada",
+   "Intrusion du 17 novembre 2026",
+   "Bell a signalé un accès non autorisé à un système interne contenant certains renseignements de clients, et a dit que les données de cartes de crédit et les données bancaires n’étaient pas touchées.[[bell]]",
+   "The Cabal affirme détenir 31,9 Go de Bell et de Bell Média.[[bn]] Bell a dit plus tard croire qu’un auteur de menace avait publié un échantillon des données volées, sans nommer le groupe.[[ms]]"
+  ],
+  [
+   "United States Postal Service",
+   "Décembre 2026",
+   "L’USPS a dit avoir trouvé une activité suspecte et l’avoir contenue. Il n’a pas dit si des données avaient été prises.[[usps]]",
+   "Le groupe a inscrit l’USPS trois jours avant cette déclaration.[[usps]] Il a mis en vente ce qu’il a appelé un échantillon de données; ses affirmations ne sont pas vérifiées.[[gis]][[usps]]"
+  ],
+  [
+   "Nestlé",
+   "Décembre 2026",
+   "Le 10 décembre, Nestlé a reconnu un incident de sécurité dans lequel des données d’employés, de clients et de partenaires ont été volées.[[gis]]",
+   "Le groupe a publié ce qu’il disait être des dossiers de Nestlé. BleepingComputer a constaté qu’ils correspondaient à des données divulguées par un autre groupe; on ne sait donc pas clairement qui les a prises.[[bc]]"
+  ],
+  [
+   "DoorDash",
+   "Octobre à novembre 2026",
+   "DoorDash a dit que des personnes non autorisées avaient utilisé des outils d’IA pour accéder à des renseignements d’utilisateurs.[[gis]]",
+   "Le groupe revendique l’intrusion. DoorDash n’a pas commenté cette revendication.[[bn]]"
+  ]
+ ],
+ "unknown": [
+  "<b>S’il a pris tout ce qu’il dit avoir pris à Bell.</b> BreachNews n’a pas pu vérifier l’inscription et a noté que Bell n’avait pas signalé le vol d’identifiants de connexion ni de données de Bell Média, deux éléments que le groupe affirme détenir.[[bn]]",
+  "<b>Ses liens avec un État.</b> Nous n’en avons trouvé aucun signalé."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "gis": [
+   "GovInfoSecurity",
+   "USPS hit by emerging data extortion group",
+   "Décembre 2026",
+   "Article de presse",
+   "https://www.govinfosecurity.com/usps-hit-by-emerging-data-extortion-group-a-33790"
+  ],
+  "kela": [
+   "KELA",
+   "The Cabal threat actor profile",
+   "Décembre 2026",
+   "Entreprise de sécurité",
+   "https://www.kelacyber.com/resources/research/the-cabal-threat-actor-profile/"
+  ],
+  "bell": [
+   "Bell",
+   "Important cyber security update",
+   "Consulté le 27 décembre 2026",
+   "Avis de l’entreprise",
+   "https://www.bell.ca/Residential_services/cybernotice"
+  ],
+  "bn": [
+   "BreachNews",
+   "New extortion group The Cabal claims DoorDash, Komatsu and Bell Canada data thefts",
+   "Décembre 2026",
+   "Article de presse",
+   "https://breachnews.com/breaches/the-cabal-doordash-komatsu-bell-canada-leak-claims/"
+  ],
+  "ms": [
+   "MobileSyrup",
+   "Hacker group claims responsibility for Bell data breach",
+   "11 décembre 2026",
+   "Article de presse",
+   "https://mobilesyrup.com/2026/12/11/hacker-group-claims-responsibility-bell-data-breach/"
+  ],
+  "usps": [
+   "Daily Security Review",
+   "USPS confirms contained cyberattack after The Cabal lists it",
+   "23 décembre 2026",
+   "Article de presse",
+   "https://dailysecurityreview.com/cyber-security/usps-confirms-contained-cyberattack-after-the-cabal-lists-it/"
+  ],
+  "bc": [
+   "BleepingComputer",
+   "Nestlé investigates cyberattack claimed by two hacking groups",
+   "Décembre 2026",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
+  ]
+ }
+}

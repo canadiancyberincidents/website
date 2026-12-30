@@ -1,0 +1,262 @@
+{
+ "group": "Nightspire",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Groupe de rançongiciel et de vol de données",
+ "lede": "Un groupe d’extorsion apparu au début de 2025, qui est probablement le nouveau nom d’un groupe plus petit appelé Rbfs.[[srm]] Il vole des fichiers, verrouille souvent des systèmes et peut ne donner que deux jours aux victimes pour payer.[[srm]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Février ou mars 2025, selon la source[[huntress]][[srm]]"
+  ],
+  [
+   "Lié à",
+   "Rbfs, « highly likely » (très probablement) les mêmes personnes[[srm]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Pare-feu Fortinet non corrigés, VPN exposés[[srm]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Fabrication, selon les inscriptions sur les sites de suivi[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "S-RM le décrit comme motivé par l’argent et opportuniste[[srm]]"
+  ]
+ ],
+ "statep": [
+  "Nous n’avons trouvé aucun rapport de gouvernement ou de recherche liant NightSpire à un État. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien.",
+  "Barracuda, dans un texte de mai 2026, a dit qu’aucun gouvernement n’avait indiqué qui est derrière le groupe.[[barra]]"
+ ],
+ "findings": [
+  [
+   "Est-ce un nouveau groupe?",
+   "Probablement un changement de nom",
+   "S-RM a constaté que les mêmes identités en ligne faisaient la promotion de NightSpire et de Rbfs. Au moins deux victimes sont apparues sous les deux noms.[[srm]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Barracuda relève une adresse de serveur en Inde et des indices d’une personne parlant chinois, mais dit que le serveur a plus probablement été piraté qu’il n’appartenait au groupe.[[barra]] Aucun de ces éléments ne tranche la question.",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il exige un paiement et met aussi en vente des données volées.[[srm]]",
+   3
+  ],
+  [
+   "Loue-t-il son rançongiciel?",
+   "Non tranché",
+   "Une personne utilisant un nom lié au groupe a tenté de recruter des partenaires en mars 2025.[[srm]] Les rapports publiés depuis se contredisent, et Huntress dit que ce n’est pas clair.[[huntress]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Surtout des organisations de plus petite taille, dans tous les domaines",
+   "Dans ses premières semaines, 73 % des victimes inscrites comptaient moins de 1 000 employés.[[srm]] Les États-Unis sont le pays le plus souvent inscrit.[[rlive]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Nos pare-feu Fortinet sont-ils corrigés contre la faille CVE-2024-55591?",
+   "NightSpire a utilisé cette faille, qui peut donner à un attaquant le contrôle complet du pare-feu sans mot de passe.[[srm]]"
+  ],
+  [
+   "Remarquerions-nous une connexion inhabituelle par bureau à distance?",
+   "Dans un cas étudié par Huntress, l’attaquant utilisait le bureau à distance des jours avant que quiconque ne le surveille. On ne sait pas comment il est entré au départ.[[huntress]]"
+  ],
+  [
+   "Remarquerions-nous des outils de recherche de fichiers, d’archivage ou d’accès à distance que nous n’avons pas installés?",
+   "Huntress a trouvé Everything, 7-Zip, AnyDesk et Chrome Remote Desktop, dont aucun n’était normalement utilisé à cet endroit.[[huntress]]"
+  ],
+  [
+   "Savons-nous qui prendrait les décisions dans un délai de 48 heures?",
+   "S-RM signale des délais de paiement d’à peine deux jours et des courriels envoyés directement aux employés.[[srm]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK. Certains sont cités par SOCRadar. Nous avons associé les autres à ce que décrivent S-RM et Huntress.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "CVE-2024-55591 dans les pare-feu Fortinet.[[srm]][[soc]]"
+  ],
+  [
+   "Accès initial",
+   "T1078",
+   "Valid Accounts",
+   "Comptes existants, y compris pour le bureau à distance.[[soc]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1219",
+   "Remote Access Software",
+   "Chrome Remote Desktop et AnyDesk.[[huntress]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1003.001",
+   "LSASS Memory",
+   "Mots de passe extraits de la mémoire avec Mimikatz.[[soc]]"
+  ],
+  [
+   "Vol de données",
+   "T1560.001",
+   "Archive via Utility",
+   "Fichiers compressés avec 7-Zip avant leur envoi à l’extérieur.[[srm]][[huntress]]"
+  ],
+  [
+   "Vol de données",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "Fichiers probablement envoyés au service de stockage MEGA.[[huntress]][[srm]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Observé par Huntress en décembre 2025 et en mars 2026, avec des changements entre les deux.[[huntress]]"
+  ]
+ ],
+ "events": [
+  [
+   "Début de mars 2025",
+   "Les dernières publications faisant la promotion de Rbfs paraissent, et NightSpire devient actif.[[srm]]"
+  ],
+  [
+   "12 mars 2025",
+   "S-RM repère son site de fuite pour la première fois.[[srm]]"
+  ],
+  [
+   "14 mars 2025",
+   "Une identité liée au groupe publie une offre de recrutement de partenaires sur un forum de pirates et en est bannie.[[srm]]"
+  ],
+  [
+   "Janvier 2026",
+   "Il affirme avoir volé des données à un hôtel Hyatt de New York. Hyatt ne l’avait pas confirmé au moment de la publication de l’article.[[hyatt]]"
+  ],
+  [
+   "Mars 2026",
+   "Huntress observe une version mise à jour de son rançongiciel et de sa demande de rançon.[[huntress]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Orem Eye Clinic, États-Unis",
+   "Signalé en mars 2026",
+   "Confirmé. La clinique a dit aux autorités sanitaires américaines que des renseignements sur environ 5 800 patients avaient été exposés.[[hipaa]][[orem]]",
+   "NightSpire a inscrit son nom et affirmé détenir 1 To de données. La clinique n’avait pas confirmé ces détails.[[hipaa]]"
+  ],
+  [
+   "Hyatt Place New York / Chelsea, États-Unis",
+   "Janvier 2026",
+   "Non confirmé. Hyatt n’avait pas répondu à Cybernews au moment de la publication.[[hyatt]]",
+   "NightSpire a affirmé détenir 48,5 Go et a publié des échantillons.[[hyatt]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Qui le dirige.</b> Les chercheurs connaissent deux pseudonymes en ligne.[[srm]][[barra]] Nous n’avons trouvé aucun signalement d’accusation contre qui que ce soit.",
+  "<b>Son niveau de compétence.</b> En mars 2025, S-RM jugeait ses membres inexpérimentés et peut-être novices en extorsion.[[srm]] C’était une première évaluation.",
+  "<b>Ce qu’il a vraiment volé.</b> Dans un cas, le groupe a affirmé détenir 2,5 To. Huntress n’a pas pu le vérifier.[[huntress]]",
+  "<b>Les revendications canadiennes.</b> Nous n’avons trouvé aucune déclaration publique d’une organisation canadienne de la liste de ce site confirmant une attaque de NightSpire. Ces inscriptions sont à considérer comme des revendications."
+ ],
+ "sources": {
+  "srm": [
+   "S-RM",
+   "Ransomware in focus: Meet NightSpire",
+   "25 mars 2025",
+   "Entreprise de recherche",
+   "https://s-rminform.com/latest-thinking/ransomware-in-focus-meet-nightspire"
+  ],
+  "huntress": [
+   "Huntress",
+   "Leveling Up with NightSpire Ransomware",
+   "7 avril 2026",
+   "Entreprise de recherche",
+   "https://www.huntress.com/blog/nightspire-ransomware"
+  ],
+  "barra": [
+   "Barracuda",
+   "NightSpire: Wannabe warlords in ransomware’s shadow realm",
+   "1er mai 2026",
+   "Entreprise de recherche",
+   "https://blog.barracuda.com/2026/05/01/nightspire-wannabe-warlords-in-ransomwares-shadow-realm"
+  ],
+  "soc": [
+   "SOCRadar",
+   "Dark Web Profile: NightSpire Ransomware",
+   "30 mai 2025",
+   "Entreprise de recherche",
+   "https://socradar.io/dark-web-profile-nightspire-ransomware/"
+  ],
+  "hyatt": [
+   "Cybernews",
+   "US hotel giant Hyatt allegedly attacked as stolen data appears online",
+   "19 janvier 2026",
+   "Article de presse",
+   "https://cybernews.com/security/hyatt-ransomware-nightspire-darkweb-leak/"
+  ],
+  "hipaa": [
+   "HIPAA Journal",
+   "Ransomware Groups Claim Responsibility for Attacks on 3 Healthcare Providers",
+   "15 mai 2026",
+   "Article de presse",
+   "https://www.hipaajournal.com/ransomware-groups-claim-responsibility-for-attacks-3-healthcare-providers/"
+  ],
+  "orem": [
+   "ClaimDepot",
+   "Orem Eye Clinic Data Breach Impacts 5,800 Patients",
+   "Consulté le 27 décembre 2026",
+   "Article de presse",
+   "https://www.claimdepot.com/data-breach/orem-eye-clinic-2026"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "NightSpire leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/nightspire"
+  ]
+ }
+}

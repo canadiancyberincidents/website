@@ -1,0 +1,337 @@
+{
+ "group": "Netwalker",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de location de rançongiciel disparu",
+ "lede": "NetWalker louait un rançongiciel à d’autres criminels et a particulièrement visé le secteur de la santé pendant la pandémie de COVID-19.[[doj21]] Un de ses affiliés était un homme de Gatineau, au Québec, qui a visé 17 entreprises canadiennes et a été condamné à la prison au Canada et aux États-Unis.[[rcmp]][[doj22]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Septembre 2019[[hhs]]"
+  ],
+  [
+   "Autres noms",
+   "Koko; exploitants suivis sous le nom de Circus Spider[[hhs]]"
+  ],
+  [
+   "Base probable",
+   "Non établie; exploitants décrits comme russophones[[hhs]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Hameçonnage, VPN et logiciels Web non corrigés, mots de passe faibles de bureau à distance[[fbi]]"
+  ],
+  [
+   "État actuel",
+   "Perturbé par la police en janvier 2021[[doj21]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Les développeurs et les affiliés se partageaient les rançons[[doj21]]"
+  ]
+ ],
+ "statep": [
+  "Des responsables américains de la santé ont écrit en 2020 qu’il y avait des spéculations, mais aucune preuve, sur ceux qui se trouvaient derrière NetWalker, et qu’un groupe criminel était probable.[[hhs]] Nous n’avons trouvé aucune déclaration officielle ultérieure le liant à un État. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Que voulait-il?",
+   "De l’argent",
+   "Les affiliés s’introduisaient dans les systèmes, volaient et verrouillaient les données, puis partageaient la rançon avec les développeurs.[[doj21]] Une analyse juridique du dossier ontarien dit que la part des développeurs allait jusqu’à 20 %.[[clyde]]",
+   4
+  ],
+  [
+   "Où était-il basé?",
+   "Non établi",
+   "Des responsables américains de la santé ont décrit les exploitants comme russophones et ont dit que le logiciel évitait les systèmes situés en Russie et dans les pays voisins.[[hhs]] Cela n’indique pas de lieu. Les affiliés condamnés jusqu’à présent venaient du Canada et de la Roumanie.[[doj22]][[hulea]]",
+   4
+  ],
+  [
+   "Quel est le lien avec le Canada?",
+   "Un affilié condamné et 17 cibles canadiennes",
+   "Sebastien Vachon-Desjardins a plaidé coupable à Brampton, en Ontario, et a été condamné à sept ans de prison. La police a saisi 719 bitcoins et 790 000 dollars canadiens.[[rcmp]] Un tribunal américain l’a ensuite condamné à 20 ans.[[doj22]]",
+   4
+  ],
+  [
+   "Qui visait-il?",
+   "Des hôpitaux, des écoles, des villes et des entreprises",
+   "Des procureurs américains disent que des hôpitaux, des services d’urgence, des districts scolaires et des universités figuraient parmi les victimes.[[doj21]]",
+   4
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Deux affiliés condamnés",
+   "Outre Vachon-Desjardins, Daniel Christian Hulea, de Roumanie, a été condamné à 20 ans de prison aux États-Unis en décembre 2024.[[hulea]] Nous n’avons trouvé aucun signalement de l’arrestation d’un développeur.",
+   4
+  ]
+ ],
+ "checks": [
+  [
+   "Nos appareils VPN et nos logiciels Web sont-ils entièrement corrigés?",
+   "Le FBI a vu NetWalker utiliser des failles connues des VPN Pulse Secure et de composants Web Telerik.[[fbi]]"
+  ],
+  [
+   "L’accès à distance exige-t-il un deuxième facteur?",
+   "Des mots de passe faibles de bureau à distance étaient un des moyens d’entrer.[[fbi]] La Société d’énergie des Territoires du Nord-Ouest a exigé l’authentification multifacteur pour l’accès à distance après l’attaque qu’elle a subie.[[cabin20]]"
+  ],
+  [
+   "Pourrions-nous fonctionner manuellement si nos ordinateurs étaient en panne pendant des semaines?",
+   "La société d’énergie a exploité sa centrale d’Inuvik en mode manuel, sous surveillance jour et nuit, jusqu’au 29 mai.[[cabin20]]"
+  ],
+  [
+   "Remarquerions-nous un intrus avant que des fichiers soient verrouillés?",
+   "Des procureurs américains disent que les attaquants étaient souvent dans un réseau depuis des jours ou des semaines avant l’apparition de la demande de rançon.[[doj21]]"
+  ],
+  [
+   "Nos sauvegardes sont-elles hors ligne et protégées contre la suppression?",
+   "Le FBI recommandait les deux.[[fbi]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK tirés de la fiche de MITRE sur NetWalker et d’un rapport du département américain de la Santé; nous avons associé la ligne sur le vol de données à la description du FBI. Ils décrivent des activités de 2019 et de 2020.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1566.001",
+   "Spearphishing Attachment",
+   "Des courriels sur le thème de la COVID-19 contenant un script malveillant.[[fbi]][[hhs]]"
+  ],
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Des failles connues des VPN Pulse Secure et de composants Web Telerik.[[fbi]][[hhs]]"
+  ],
+  [
+   "Accès initial",
+   "T1078",
+   "Valid Accounts",
+   "Des comptes de bureau à distance compromis.[[hhs]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1003",
+   "OS Credential Dumping",
+   "Des mots de passe d’administrateur recueillis avec des outils comme Mimikatz.[[fbi]][[hhs]]"
+  ],
+  [
+   "Contournement de la détection",
+   "T1059.001, T1055.001",
+   "PowerShell, Dynamic-link Library Injection",
+   "Un rançongiciel exécuté en mémoire et caché dans un programme normal.[[mitre]]"
+  ],
+  [
+   "Vol de données",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "Des fichiers téléversés vers les services de partage MEGA et dropmefiles.[[fbi]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490, T1486",
+   "Inhibit System Recovery, Data Encrypted for Impact",
+   "Les copies de récupération de Windows supprimées, puis les fichiers chiffrés.[[mitre]]"
+  ]
+ ],
+ "events": [
+  [
+   "Septembre 2019",
+   "Le rançongiciel est découvert pour la première fois.[[hhs]]"
+  ],
+  [
+   "30 avril 2020",
+   "La Société d’énergie des Territoires du Nord-Ouest est attaquée.[[cabinapr]]"
+  ],
+  [
+   "Juillet 2020",
+   "Le FBI avertit que des gouvernements, des écoles, des entreprises et des organismes de santé sont touchés.[[fbi]]"
+  ],
+  [
+   "Août 2020",
+   "La GRC ouvre une enquête à la demande du FBI.[[rcmp]]"
+  ],
+  [
+   "27 janvier 2021",
+   "Vachon-Desjardins est arrêté à Gatineau.[[doj22]] Les États-Unis annoncent les accusations portées contre lui, et la Bulgarie saisit un site de NetWalker sur le Web clandestin.[[doj21]]"
+  ],
+  [
+   "Février 2022",
+   "Le tribunal ontarien le condamne à sept ans de prison.[[clyde]]"
+  ],
+  [
+   "Octobre 2022",
+   "Un tribunal américain le condamne à 20 ans de prison et ordonne la confiscation de 21,5 millions de dollars américains.[[doj22]]"
+  ],
+  [
+   "Décembre 2024",
+   "Un deuxième affilié, de Roumanie, est condamné à 20 ans de prison.[[hulea]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Société d’énergie des Territoires du Nord-Ouest",
+   "Avril 2020",
+   "Confirmé. Le courriel, le site Web et la facturation sont tombés en panne; les systèmes d’électricité ont continué de fonctionner. La société dit qu’aucune donnée n’a été prise et qu’aucune rançon n’a été payée.[[cabinapr]][[cabin20]]",
+   "Le rapport d’enquête de la société elle-même désigne NetWalker.[[cabin20]] En janvier 2021, l’auteur de l’attaque n’avait pas été établi.[[cabin21]]"
+  ],
+  [
+   "Ordre des infirmières et infirmiers de l’Ontario",
+   "Septembre 2020",
+   "Confirmé. L’organisme de réglementation a découvert l’attaque le 8 septembre, et certains services étaient encore en panne des semaines plus tard.[[global]]",
+   "NetWalker a inscrit son nom.[[itwc]] Les déclarations que nous avons lues ne nomment aucun groupe."
+  ],
+  [
+   "Xpertdoc, Québec",
+   "2020",
+   "Confirmé. Son chef de la direction a dit que les dommages étaient limités et qu’aucun renseignement confidentiel ou personnel de clients n’avait été compromis.[[global]]",
+   "NetWalker a publié un message à son sujet.[[global]]"
+  ],
+  [
+   "Magasin Canadian Tire de Kelowna, en Colombie-Britannique",
+   "2020",
+   "Confirmé. L’entreprise a dit que des ordinateurs du magasin avaient été touchés et que des renseignements personnels d’employés du magasin avaient été compromis. Elle a dit que les réseaux de l’entreprise n’avaient pas été touchés.[[global]]",
+   "NetWalker a publié des données internes du magasin.[[global]]"
+  ],
+  [
+   "Groupe Nygard, Manitoba",
+   "Décembre 2020",
+   "Confirmé. Le séquestre nommé par le tribunal a dit qu’un rançongiciel découvert le 12 décembre avait compromis le système informatique de façon permanente.[[nyg]]",
+   "Faible. L’article sur l’avis du séquestre dit que les attaquants n’ont pas été identifiés.[[nyg]] La date correspond à la dernière inscription de NetWalker sur un site de suivi.[[rlive]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Qui l’a créé.</b> Les personnes condamnées étaient des affiliés. Nous n’avons trouvé aucune accusation publique contre un développeur.",
+  "<b>Quelles organisations canadiennes l’homme condamné a attaquées.</b> La GRC et les résumés juridiques que nous avons lus parlent de 17, mais n’en nomment aucune.[[rcmp]][[clyde]] Ne présumez pas qu’une organisation mentionnée ici en faisait partie.",
+  "<b>Si des données sont sorties de la société d’énergie.</b> Ses enquêteurs ont conclu que non. Des experts externes ont dit que le rapport ne permettait pas une telle certitude.[[cabin20]]"
+ ],
+ "sources": {
+  "rcmp": [
+   "Gendarmerie royale du Canada",
+   "Successful collaboration between the RCMP and the FBI leads to guilty plea and forfeiture of over $34 Million in assets",
+   "10 mars 2022",
+   "Police",
+   "https://newswire.ca/news-releases/successful-collaboration-between-the-rcmp-and-the-fbi-leads-to-guilty-plea-and-forfeiture-of-over-34-million-in-assets-865266069.html"
+  ],
+  "doj22": [
+   "Département de la Justice des États-Unis",
+   "Canadian National Sentenced in Connection with Ransomware Attacks Resulting in the Payment of Tens of Millions of Dollars in Ransoms",
+   "4 octobre 2022",
+   "Gouvernement",
+   "https://www.justice.gov/archives/opa/pr/canadian-national-sentenced-connection-ransomware-attacks-resulting-payment-tens-millions"
+  ],
+  "doj21": [
+   "Département de la Justice des États-Unis",
+   "Department of Justice Launches Global Action Against NetWalker Ransomware",
+   "27 janvier 2021",
+   "Gouvernement",
+   "https://www.justice.gov/opa/pr/department-justice-launches-global-action-against-netwalker-ransomware"
+  ],
+  "hulea": [
+   "Département de la Justice des États-Unis",
+   "Romanian National Sentenced to 20 Years in Prison in Connection with NetWalker Ransomware Attacks",
+   "19 décembre 2024",
+   "Gouvernement",
+   "https://www.justice.gov/opa/pr/romanian-national-sentenced-20-years-prison-connection-netwalker-ransomware-attacks"
+  ],
+  "fbi": [
+   "FBI, publié par l’American Hospital Association",
+   "Indicators Associated with Netwalker Ransomware, MI-000130-MW (PDF)",
+   "28 juillet 2020",
+   "Gouvernement",
+   "https://www.aha.org/system/files/media/file/2020/08/FLASH-MI-000130-MW.pdf"
+  ],
+  "hhs": [
+   "Département de la Santé et des Services sociaux des États-Unis",
+   "NetWalker Ransomware (PDF)",
+   "24 septembre 2020",
+   "Gouvernement",
+   "https://www.hhs.gov/sites/default/files/netwalker.pdf"
+  ],
+  "mitre": [
+   "MITRE ATT&CK",
+   "Netwalker, software S0457",
+   "Mis à jour le 16 avril 2025",
+   "Organisme de recherche",
+   "https://attack.mitre.org/software/S0457/"
+  ],
+  "clyde": [
+   "Clyde & Co",
+   "Cybersecurity: A Promising Restitution Order",
+   "30 mars 2022",
+   "Analyse d’un cabinet d’avocats",
+   "https://www.clydeco.com/en/insights/2022/03/cybersecurity-a-promising-restitution-order"
+  ],
+  "cabinapr": [
+   "Cabin Radio",
+   "NWT Power Corporation confirms ransomware attack",
+   "30 avril 2020",
+   "Article de presse",
+   "https://cabinradio.ca/36092/news/nwt-power-corporation-confirms-ransomware-attack/"
+  ],
+  "cabin20": [
+   "Cabin Radio",
+   "NTPC still unsure how ransomware attack happened, documents show",
+   "21 décembre 2020",
+   "Article de presse",
+   "https://cabinradio.ca/51884/news/crime/ntpc-still-unsure-how-ransomware-attack-happened-documents-show/"
+  ],
+  "cabin21": [
+   "Cabin Radio",
+   "Canadian man charged in international NetWalker investigation",
+   "28 janvier 2021",
+   "Article de presse",
+   "https://cabinradio.ca/54607/news/crime/canadian-man-charged-in-international-netwalker-investigation/"
+  ],
+  "global": [
+   "Global News, La Presse Canadienne",
+   "‘Netwalker’ ransomware attacks pose challenge for businesses, organizations in Canada",
+   "27 septembre 2020",
+   "Article de presse",
+   "https://globalnews.ca/news/7362769/netwalker-ransomware-attacks-canada/"
+  ],
+  "itwc": [
+   "IT World Canada",
+   "Ontario nurses’ governing body hit by ransomware attack",
+   "Septembre 2020",
+   "Article de presse",
+   "https://itworldcanada.com/?p=435884"
+  ],
+  "nyg": [
+   "DataBreaches.net",
+   "Already in receivership, Nygard hit with ransomware that permanently compromised their IT system",
+   "23 janvier 2021",
+   "Article de presse",
+   "https://www.databreaches.net/already-in-receivership-nygard-hit-with-ransomware-that-permanently-compromised-their-it-system"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "NetWalker leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/netwalker"
+  ]
+ }
+}

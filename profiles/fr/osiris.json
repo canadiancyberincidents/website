@@ -1,0 +1,143 @@
+{
+ "group": "Osiris",
+ "reviewed": "2026-12-27",
+ "level": "Peu connu",
+ "thin": true,
+ "kind": "Groupe de rançongiciel et d’extorsion",
+ "lede": "Une entreprise de sécurité a documenté un nouveau rançongiciel appelé Osiris dans une attaque de novembre 2025.[[sym]] Des sites de suivi recensent aussi un site de fuite sous ce nom. Il n’est pas certain que toutes les inscriptions qui s’y trouvent viennent des mêmes attaquants que dans ce cas. Ce n’est pas le rançongiciel de 2016 aussi appelé Osiris.[[sym]]",
+ "facts": [
+  [
+   "Première inscription",
+   "Décembre 2025 sur les sites de suivi[[rlive]][[bs]]"
+  ],
+  [
+   "Autres noms",
+   "WatchGuard le suit sous le nom d’Osiris2026[[wg]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue[[cyble]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Non établis. Dans la seule attaque étudiée, les attaquants ont utilisé des outils d’accès à distance et un pilote malveillant pour désactiver les logiciels de sécurité[[sym]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Sa demande de rançon affirme que des données ont été volées et dirige les victimes vers un clavardage de négociation[[sym]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Verrouille-t-il des systèmes?",
+   "Oui, dans le cas étudié",
+   "Symantec a constaté qu’Osiris chiffre des fichiers, supprime les clichés instantanés de sauvegarde de Windows et laisse une demande de rançon. Des données avaient d’abord été copiées vers un stockage infonuagique.[[sym]]",
+   3
+  ],
+  [
+   "Est-il lié à un autre groupe?",
+   "Possible, non démontré",
+   "Symantec a vu des outils et des habitudes déjà observés chez le rançongiciel INC, et a dit qu’il pouvait s’agir d’une imitation ou d’un ancien affilié d’INC.[[sym]] Ransomware.live va plus loin et classe Osiris sous INC.[[rlive]]",
+   3
+  ],
+  [
+   "Est-ce le même Osiris que celui de 2016?",
+   "Non",
+   "Symantec n’a trouvé aucun signe d’un lien avec le rançongiciel de 2016 portant ce nom, une version de Locky.[[sym]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Plusieurs secteurs et pays",
+   "Les sites de suivi recensent des victimes dans la santé, la fabrication et d’autres secteurs, les États-Unis en tête.[[rlive]][[bs]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Si le site de fuite et l’attaque étudiée relèvent d’une seule opération.</b> Le cas de Symantec concernait une entreprise de services alimentaires d’Asie du Sud-Est, et son rapport ne décrit aucun site de fuite.[[sym]] WatchGuard fait remonter à octobre 2026 le groupe qu’elle appelle Osiris2026.[[wg]] Les sites de suivi ne s’entendent pas à ce sujet.",
+  "<b>Si la revendication visant Aurora Cannabis est vraie.</b> SOCRadar considère l’inscription comme une allégation et dit que la façon dont quiconque se serait introduit n’est pas confirmée.[[aur]] Nous n’avons trouvé aucune déclaration publique de l’entreprise."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "sym": [
+   "Symantec",
+   "Osiris: New Ransomware, Experienced Attackers?",
+   "22 janvier 2026",
+   "Entreprise de recherche",
+   "https://www.security.com/threat-intelligence/new-ransomware-osiris"
+  ],
+  "cyble": [
+   "Cyble",
+   "Osiris ransomware group profile",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://cyble.com/threat-actor-profiles/osiris-ransomware-group/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Osiris: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://ransomware.live/group/osiris"
+  ],
+  "bs": [
+   "Breachsense",
+   "OSIRIS ransomware group",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.breachsense.com/ransomware-groups/osiris/"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Ransomware tracker: Osiris2026",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’une entreprise de sécurité",
+   "https://www.watchguard.com/fr/wgrd-security-hub/ransomware-tracker/osiris2026"
+  ],
+  "aur": [
+   "SOCRadar",
+   "Aurora Cannabis: alleged breach listed by Osiris",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de sécurité",
+   "https://socradar.io/data-breach/aurora-cannabis-osiris-2026/"
+  ]
+ }
+}

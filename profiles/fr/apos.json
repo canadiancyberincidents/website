@@ -1,0 +1,168 @@
+{
+ "group": "Apos",
+ "reviewed": "2026-12-27",
+ "level": "Très peu connu",
+ "thin": true,
+ "kind": "Groupe d’extorsion de données, silencieux depuis 2025",
+ "lede": "Apos, ou Apos Security, est décrit comme un groupe qui vole des données et menace de les publier ou de les vendre, au lieu de verrouiller des systèmes.[[rlive]] Nous avons trouvé des sites de suivi qui relèvent ses revendications, mais aucune étude détaillée à son sujet.",
+ "facts": [
+  [
+   "Première apparition",
+   "Avril 2024 ou novembre 2024; les sites de suivi divergent[[rlive]][[wg]]"
+  ],
+  [
+   "Autres noms",
+   "Apos Security[[wg]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Inconnus"
+  ],
+  [
+   "État actuel",
+   "Aucune nouvelle inscription depuis août 2025[[bs]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "part",
+   "Des sites de suivi le décrivent comme un courtier en données qui menace de publier ou de vendre ce qu’il prend[[rlive]][[wg]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Que fait-il?",
+   "Il vole des données et menace de les publier ou de les vendre",
+   "C’est ainsi que Ransomware.live le décrit. WatchGuard le classe aussi parmi les courtiers en données.[[rlive]][[wg]]",
+   2
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Ce n’est pas son activité principale, selon des sites de suivi",
+   "Ransomware.live dit qu’il mise davantage sur les données volées que sur le verrouillage de fichiers.[[rlive]]",
+   2
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Aucune source consultée ne donne de lieu.",
+   0
+  ],
+  [
+   "Comment entre-t-il?",
+   "Inconnu",
+   "Aucune source que nous avons lue ne décrit ses méthodes.",
+   0
+  ],
+  [
+   "Qui vise-t-il?",
+   "Surtout le Brésil et les États-Unis, parmi les victimes qu’il a nommées",
+   "La technologie et la santé figurent parmi les secteurs inscrits.[[rlive]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "attacks": [
+  [
+   "Auxis, États-Unis",
+   "Novembre 2024",
+   "Confirmé. L’entreprise a signalé une intrusion de pirates au procureur général du Maine.[[me]]",
+   "Apos a inscrit l’entreprise en janvier 2025.[[rlive]] La fiche publique du Maine ne nomme aucun attaquant.[[me]]"
+  ],
+  [
+   "Lawton Partners, Canada",
+   "Juin 2025",
+   "Non confirmé. Nous n’avons trouvé aucune déclaration publique de l’entreprise.",
+   "Apos a inscrit l’entreprise le 12 juin 2025. Le site de suivi ne donne aucun détail sur ce qui a été pris et dit que les inscriptions ne sont pas vérifiées.[[law]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Si la revendication visant Lawton Partners est réelle.</b> Aucun des deux sites de suivi que nous avons lus ne dit quelles données étaient en cause.[[law]][[bsl]] Une inscription ne suffit pas à prouver une fuite.",
+  "<b>Quand il a commencé.</b> Les premières entrées de Ransomware.live datent d’avril 2024, WatchGuard donne novembre 2024 et Breachsense indique avril 2023.[[rlive]][[wg]][[bs]]",
+  "<b>S’il a disparu.</b> Les sites de suivi ne montrent rien de nouveau depuis août 2025.[[bs]] Des groupes peuvent revenir ou changer de nom."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "rlive": [
+   "Ransomware.live",
+   "Apos: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/apos"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Apos Security: ransomware tracker entry",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://www.watchguard.com/node/99531"
+  ],
+  "bs": [
+   "Breachsense",
+   "Apos: victims named",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.breachsense.com/ransomware-groups/apos/"
+  ],
+  "me": [
+   "Bureau du procureur général du Maine",
+   "Data breach notification: Auxis Investment Holdings, LLC",
+   "Fuite datée du 21 novembre 2024",
+   "Gouvernement",
+   "https://www.maine.gov/agviewer/content/ag/985235c7-cb95-4be2-8792-a1252b4f8318/30d3e527-9a54-4cd7-9599-1d15bd0f00fc.html"
+  ],
+  "law": [
+   "Ransomware.live",
+   "Listing for Lawton Partners",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/TGF3dG9uIFBhcnRuZXJzQGFwb3M"
+  ],
+  "bsl": [
+   "Breachsense",
+   "Lawton Partners data breach claim",
+   "13 juin 2025",
+   "Site de suivi des revendications",
+   "https://www.breachsense.com/breaches/lawton-partners-data-breach/"
+  ]
+ }
+}

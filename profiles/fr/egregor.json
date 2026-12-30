@@ -1,0 +1,268 @@
+{
+ "group": "Egregor",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de location de rançongiciel disparu",
+ "lede": "Egregor a été actif pendant environ cinq mois, de septembre 2020 jusqu’à une intervention policière en Ukraine en février 2021.[[fbi]][[sbu]] Sa demande de rançon est apparue lors de l’attaque de décembre 2020 contre TransLink, la régie des transports en commun du Grand Vancouver.[[bleeptl]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Septembre 2020[[fbi]]"
+  ],
+  [
+   "Lié à",
+   "Maze et Sekhmet, des rançongiciels antérieurs au code semblable[[anssi]]"
+  ],
+  [
+   "Base probable",
+   "Non établie; l’Ukraine dit qu’un groupe actif sur son territoire l’utilisait[[sbu]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Hameçonnage, bureau à distance, VPN[[fbi]]"
+  ],
+  [
+   "État actuel",
+   "Perturbé en février 2021[[sbu]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Le service de sécurité de l’Ukraine dit qu’il exigeait de grosses sommes, surtout en cryptomonnaie[[sbu]]"
+  ]
+ ],
+ "statep": [
+  "Nous n’avons trouvé aucun rapport de gouvernement ou de recherche liant Egregor à un État. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien.",
+  "Le logiciel épargnait les ordinateurs réglés en russe et dans plusieurs autres langues de la région. L’agence française de cybersécurité note que c’est courant chez les rançongiciels.[[anssi]] Cela ne démontre pas un lien avec un État."
+ ],
+ "findings": [
+  [
+   "Que voulait-il?",
+   "De l’argent",
+   "Il volait des données, verrouillait des systèmes et publiait les fichiers de ceux qui ne payaient pas.[[fbi]] L’agence française de cybersécurité a fait état de demandes supérieures à 4 millions de dollars américains.[[anssi]]",
+   4
+  ],
+  [
+   "Comment était-il organisé?",
+   "Il louait un rançongiciel",
+   "Le FBI estimait que plusieurs personnes différentes prenaient part à chaque intrusion, et que les méthodes variaient donc beaucoup.[[fbi]]",
+   4
+  ],
+  [
+   "Était-ce Maze sous un nouveau nom?",
+   "Étroitement lié",
+   "L’agence française de cybersécurité rapporte que des chercheurs y voient un descendant direct, en raison du code commun, des demandes de rançon semblables et du moment de son apparition.[[anssi]] Un utilisateur de forum qui affirmait avoir développé les deux a plus tard publié des clés pour les deux.[[keys]]",
+   4
+  ],
+  [
+   "Qui visait-il?",
+   "Des entreprises de nombreux pays",
+   "Le groupe revendiquait plus de 150 victimes.[[fbi]] Les autorités françaises en ont compté au moins 69, dont beaucoup aux États-Unis.[[anssi]]",
+   4
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Des suspects en Ukraine",
+   "Le service de sécurité de l’Ukraine a dit que des membres, dont un organisateur, avaient été officiellement avisés qu’ils étaient suspects.[[sbu]] Il ne les a pas nommés, et selon la lecture que Sophos a faite des premiers rapports, il s’agissait d’affiliés et non des principaux exploitants.[[sophos]] Nous n’avons trouvé aucun signalement de condamnation.",
+   4
+  ]
+ ],
+ "checks": [
+  [
+   "Un seul courriel d’hameçonnage pourrait-il mener à nos dossiers de paie?",
+   "Un résumé d’un tribunal de la Colombie-Britannique dit que les attaquants de TransLink sont entrés en hameçonnant un employé d’une filiale. Des dossiers de paie, des numéros d’assurance sociale et des coordonnées bancaires figuraient parmi les fichiers consultés.[[court]]"
+  ],
+  [
+   "Le personnel utilise-t-il des comptes personnels pour accéder aux systèmes de travail?",
+   "Le FBI a cité comme cible les comptes personnels d’employés qui partagent un accès avec les réseaux d’entreprise.[[fbi]]"
+  ],
+  [
+   "Les services de bureau à distance et de VPN sont-ils corrigés, restreints et protégés par un deuxième facteur?",
+   "Egregor utilisait les deux pour entrer, et le FBI recommandait ces mesures.[[fbi]]"
+  ],
+  [
+   "Savons-nous de qui nous détenons des renseignements personnels, y compris d’anciens employés?",
+   "TransLink a dû envoyer 57 820 lettres à 38 958 personnes.[[castanet]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK. Ceux qui concernent la prise de contrôle, la dissimulation et le chiffrement proviennent de la fiche de MITRE sur Egregor; nous avons associé les autres à la description du FBI. Le FBI a averti que les méthodes variaient d’une attaque à l’autre.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1566.001",
+   "Spearphishing Attachment",
+   "Des courriels avec des pièces jointes malveillantes.[[fbi]]"
+  ],
+  [
+   "Accès initial",
+   "T1133",
+   "External Remote Services",
+   "Des services de bureau à distance et de VPN.[[fbi]]"
+  ],
+  [
+   "Exploration",
+   "T1069.002",
+   "Domain Groups",
+   "Des comptes du réseau répertoriés avec AdFind et SharpHound.[[mitre]]"
+  ],
+  [
+   "Contournement de la détection",
+   "T1685, T1484.001",
+   "Disable or Modify Tools, Group Policy Modification",
+   "Windows Defender désactivé et des paramètres modifiés dans tout le réseau.[[mitre]]"
+  ],
+  [
+   "Vol de données",
+   "T1048",
+   "Exfiltration Over Alternative Protocol",
+   "Des fichiers compressés avec 7-Zip et copiés vers l’extérieur avec Rclone, parfois déguisé en programme Windows.[[fbi]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Des fichiers chiffrés, puis une demande de rançon affichée.[[mitre]]"
+  ]
+ ],
+ "events": [
+  [
+   "Septembre 2020",
+   "Egregor est observé pour la première fois alors que Maze cesse graduellement ses activités.[[fbi]][[bleeparr]]"
+  ],
+  [
+   "1er décembre 2020",
+   "TransLink découvre un rançongiciel dans son réseau.[[court]]"
+  ],
+  [
+   "Janvier 2021",
+   "Le FBI publie un avertissement destiné aux entreprises.[[fbi]]"
+  ],
+  [
+   "Février 2021",
+   "L’Ukraine intervient contre le groupe avec l’aide de la France et des États-Unis.[[sbu]] Son site de fuite est signalé hors ligne.[[sophos]]"
+  ],
+  [
+   "Février 2022",
+   "Un utilisateur de forum qui dit avoir créé Maze, Sekhmet et Egregor publie des clés de déchiffrement.[[keys]]"
+  ],
+  [
+   "Avril 2026",
+   "Un tribunal de la Colombie-Britannique autorise une action collective contre TransLink au sujet de la fuite de 2020.[[court]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "TransLink, Colombie-Britannique",
+   "Décembre 2020",
+   "Confirmé. Un rançongiciel a mis des systèmes hors service pendant des semaines.[[bleeptl]] Près de 39 000 personnes ont été avisées que leurs renseignements avaient été consultés.[[castanet]]",
+   "BleepingComputer a établi que la demande de rançon imprimée correspondait à celle d’Egregor.[[bleeptl]] Les déclarations de TransLink et le résumé du tribunal que nous avons lus ne nomment aucun groupe."
+  ]
+ ],
+ "unknown": [
+  "<b>Qui le dirigeait.</b> L’Ukraine n’a pas dit publiquement qui étaient les suspects.[[sbu]] Computer Weekly a noté qu’on ne savait pas clairement s’il s’agissait d’organisateurs ou d’affiliés.[[cw]]",
+  "<b>Ce qui a été pris à TransLink.</b> Des données ont été copiées vers l’extérieur, mais les registres ne montrent pas exactement quels fichiers.[[court]]",
+  "<b>Si les clés publiées venaient du véritable développeur.</b> L’identité de cette personne ne repose que sur sa propre affirmation.[[keys]]"
+ ],
+ "sources": {
+  "fbi": [
+   "FBI",
+   "Egregor Ransomware Targets Businesses Worldwide, 20210106-001 (PDF)",
+   "Janvier 2021",
+   "Gouvernement",
+   "https://www.ic3.gov/Media/News/2021/210108.pdf"
+  ],
+  "sbu": [
+   "Service de sécurité d’Ukraine",
+   "SBU blocks activity of transnational hacking group",
+   "17 février 2021",
+   "Police",
+   "https://ssu.gov.ua/en/novyny/sbu-zablokuvala-diialnist-transnatsionalnoho-khakerskoho-uhrupovannia"
+  ],
+  "anssi": [
+   "ANSSI, l’agence française de cybersécurité",
+   "Egregor ransomware, CERTFR-2021-CTI-007 (PDF)",
+   "2 mars 2021",
+   "Gouvernement",
+   "https://cert.cyber.gouv.fr/uploads/CERTFR-2021-CTI-007.pdf"
+  ],
+  "court": [
+   "Canadian Lawyer",
+   "Case summary: G.D. v. South Coast British Columbia Transportation Authority, B.C. Supreme Court",
+   "29 avril 2026",
+   "Résumé d’une décision judiciaire",
+   "https://www.canadianlawyermag.com/cl-plus/cases/14800"
+  ],
+  "castanet": [
+   "Castanet",
+   "B.C. judge certifies major class action against TransLink over 2020 ransomware breach",
+   "1er mai 2026",
+   "Article de presse",
+   "https://www.castanetkamloops.net/news/BC/612115/BC-judge-certifies-major-class-action-against-TransLink-over-2020-ransomware-breach"
+  ],
+  "bleeptl": [
+   "BleepingComputer",
+   "TransLink confirms ransomware data theft, still restoring systems",
+   "4 janvier 2021",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/translink-confirms-ransomware-data-theft-still-restoring-systems/?mid=1"
+  ],
+  "bleeparr": [
+   "BleepingComputer",
+   "Egregor ransomware affiliates arrested by Ukrainian, French police",
+   "14 février 2021",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/egregor-ransomware-affiliates-arrested-by-ukrainian-french-police/"
+  ],
+  "sophos": [
+   "Sophos",
+   "Egregor ransomware criminals allegedly busted in Ukraine",
+   "Février 2021",
+   "Entreprise de recherche",
+   "https://www.sophos.com/en-us/blog/egregor-ransomware-criminals-allegedly-busted-in-ukraine"
+  ],
+  "cw": [
+   "Computer Weekly",
+   "Egregor ransomware arrests confirmed",
+   "17 février 2021",
+   "Article de presse",
+   "https://www.computerweekly.com/news/252496480/Egregor-ransomware-arrests-confirmed"
+  ],
+  "keys": [
+   "Bitdefender",
+   "Ransomware Dev Releases Master Encryption Keys for Maze, Egregor, Sekhmet Ransomware",
+   "10 février 2022",
+   "Blogue d’un fournisseur de sécurité",
+   "https://www.bitdefender.com/blog/hotforsecurity/ransomware-dev-releases-master-encryption-keys-for-maze-egregor-sekhmet-ransomware"
+  ],
+  "mitre": [
+   "MITRE ATT&CK",
+   "Egregor, software S0554",
+   "Mis à jour le 25 avril 2025",
+   "Organisme de recherche",
+   "https://attack.mitre.org/software/S0554/"
+  ]
+ }
+}

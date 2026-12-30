@@ -1,0 +1,135 @@
+{
+ "group": "Majinahanashi",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "thin": true,
+ "kind": "Groupe de rançongiciel et de vol de données",
+ "lede": "Majinahanashi est un groupe de rançongiciel apparu au milieu de 2026. Il chiffre des fichiers et publie aussi des données volées.[[cy]] Son nom à consonance japonaise ne prouve rien sur le lieu où se trouvent ses exploitants.[[cy]]",
+ "facts": [
+  [
+   "Première inscription",
+   "27 juin 2026[[rf]]"
+  ],
+  [
+   "Autres noms",
+   "Majin Ransom, après un changement de nom de son site de fuite en octobre 2026[[rf]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Non établis"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il chiffre des fichiers et exige un paiement; une demande signalée était de 15 000 dollars américains[[rf]][[cy]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Verrouille-t-il des systèmes?",
+   "Oui",
+   "Cynet a analysé un programme de chiffrement pour Windows qui arrête de nombreux outils de sécurité et désactive des fonctions de récupération. Les fichiers chiffrés reçoivent l’extension .majin.[[cy]]",
+   3
+  ],
+  [
+   "Vole-t-il des données?",
+   "C’est ce qu’il dit",
+   "La demande de rançon dit que des données ont été copiées, et le site de fuite publie des archives de victimes. Cynet a constaté que le programme de chiffrement ne peut pas lui-même prendre des données; tout vol a donc lieu avant.[[cy]]",
+   3
+  ],
+  [
+   "Comment entre-t-il?",
+   "Non établi",
+   "Le groupe a affirmé être entré par un fournisseur d’accès Internet et un appareil USB. The Raven File n’a pas jugé ce récit digne de foi.[[rf]]",
+   1
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Le programme s’arrête sur les ordinateurs dont les paramètres régionaux correspondent à d’anciens États soviétiques, une précaution courante dans les opérations russophones. Cynet n’a attribué le groupe à personne.[[cy]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Des entreprises de taille moyenne",
+   "Cynet mentionne des détaillants, des fabricants, des hôtels, des bijoutiers et des producteurs alimentaires parmi les victimes nommées.[[cy]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>La revendication canadienne.</b> Le groupe dit avoir pris 9,9 Go à NetX, une entreprise de TI et de télécommunications de Markham, en Ontario. Les articles sur cette revendication ne font état d’aucune confirmation de NetX et ne l’ont pas vérifiée.[[qp]][[bsn]]",
+  "<b>Qui le dirige.</b> Nous n’avons trouvé aucune attribution ferme.[[rf]][[cy]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "cy": [
+   "Cynet",
+   "All green on the dashboard while Majinahanashi ransomware gets to work",
+   "21 octobre 2026",
+   "Entreprise de sécurité",
+   "https://www.cynet.com/blog/majinahanashi-ransomware-analysis/"
+  ],
+  "rf": [
+   "The Raven File",
+   "Majinahanashi ransomware: yet another Japanese locker",
+   "14 août 2026, mis à jour par la suite",
+   "Chercheur indépendant",
+   "https://theravenfile.com/2026/08/14/majinahanashi-ransomware-another-japanese-locker/"
+  ],
+  "qp": [
+   "QPulse",
+   "Majinahanashi ransomware group claims data theft from NetX Inc.",
+   "Décembre 2026",
+   "Résumé d’actualités",
+   "https://qpulse.quasarcybertech.com/news/9883/majinahanashi-ransomware-group-claims-data-theft-from-netx-inc"
+  ],
+  "bsn": [
+   "Breachsense",
+   "NetX listing",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.breachsense.com/breaches/netx-data-breach/"
+  ]
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "group": "Direwolf",
+ "reviewed": "2026-12-27",
+ "level": "Quelques recherches publiques",
+ "kind": "Groupe de rançongiciel",
+ "lede": "Un groupe criminel, dont le nom s’écrit habituellement Dire Wolf, qui vole des données, chiffre des systèmes et menace de publier ce qu’il a pris. Il est apparu en 2025.[[lb]][[csasg]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Mai 2025[[lb]][[csasg]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue[[barracuda]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Aucune méthode habituelle établie[[barracuda]]"
+  ],
+  [
+   "Secteurs les plus touchés",
+   "Fabrication et technologie, au début[[csasg]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun trouvé dans les sources que nous avons lues",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Double extorsion contre paiement[[csasg]][[barracuda]]"
+  ]
+ ],
+ "statep": [
+  "Barracuda n’a trouvé aucune preuve de soutien d’un État ni de hacktivisme.[[barracuda]] Le groupe dit être motivé par l’argent et ne prendre aucun parti politique, ce qui est sa propre affirmation.[[lb]]"
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Le groupe a affirmé se trouver à New York, ce que les chercheurs de LevelBlue n’ont pas jugé crédible.[[lb]]",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il donne aux victimes environ un mois pour payer avant de publier les données. Une demande observée était d’environ 500 000 dollars américains.[[lb]]",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Oui",
+   "Il chiffre des fichiers, ajoute l’extension « .direwolf » et supprime les copies de sauvegarde que Windows conserve.[[lb]][[barracuda]]",
+   3
+  ],
+  [
+   "Comment entre-t-il?",
+   "Non établi",
+   "Dans le seul cas détaillé, des administrateurs des TI avaient exécuté des logiciels piratés qui avaient été altérés, et des mots de passe d’administrateur en mémoire cache ont été exposés. Ce n’est peut-être pas typique.[[barracuda]]",
+   3
+  ],
+  [
+   "Est-ce un autre groupe qui a changé de nom?",
+   "Aucun lien établi",
+   "",
+   0
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "Mai 2025",
+   "Première observation.[[lb]]"
+  ],
+  [
+   "Août 2025",
+   "L’agence de cybersécurité de Singapour publie une alerte.[[csasg]]"
+  ],
+  [
+   "Novembre 2026",
+   "Barracuda rapporte que le groupe est toujours actif.[[barracuda]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Qui est derrière.</b> Ses exploitants n’ont pas été identifiés publiquement.[[barracuda]]",
+  "<b>Combien de revendications sont réelles.</b> Barracuda a rapporté en novembre 2026 que seule une petite part des organisations inscrites avait été vérifiée au moyen de sources publiques.[[barracuda]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "lb": [
+   "LevelBlue SpiderLabs",
+   "Dire Wolf Strikes: New Ransomware Group Targeting Global Sectors",
+   "24 juin 2025",
+   "Entreprise de recherche",
+   "https://levelblue.com/blogs/spiderlabs-blog/dire-wolf-strikes-new-ransomware-group-targeting-global-sectors"
+  ],
+  "csasg": [
+   "Agence de cybersécurité de Singapour",
+   "Ongoing Dire Wolf Ransomware Campaign",
+   "18 août 2025",
+   "Gouvernement",
+   "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2025-082/"
+  ],
+  "barracuda": [
+   "Barracuda",
+   "Dire Wolf ransomware: An apex predator stalking your data",
+   "10 novembre 2026",
+   "Entreprise de recherche",
+   "https://blog.barracuda.com/2026/11/10/dire-wolf-ransomware--the-apex-predator-stalking-your-data"
+  ]
+ }
+}

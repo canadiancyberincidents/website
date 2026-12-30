@@ -1,0 +1,114 @@
+{
+ "group": "Booba Project",
+ "reviewed": "2026-12-27",
+ "level": "Nouveau, en partie documenté",
+ "thin": true,
+ "kind": "Groupe de rançongiciel et d’extorsion de données",
+ "lede": "Un groupe criminel apparu au milieu de 2026. Il vole des données, verrouille des fichiers et menace de publier ce qu’il a pris. L’équipe Unit 42 de Palo Alto Networks a constaté que le Canada n’était devancé que par les États-Unis parmi les victimes revendiquées dont le lieu a pu être déterminé.[[u42]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Site de fuite trouvé à la fin de juin 2026; les intrusions peuvent remonter au 28 mai[[u42]]"
+  ],
+  [
+   "Autres noms",
+   "Booba Team, Booba[[u42]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Identifiants volés, bureau à distance exposé ou VPN compromis[[u42]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Unit 42 dit qu’il semble s’agir d’une opération strictement criminelle[[u42]]"
+  ]
+ ],
+ "statep": [
+  "Unit 42 n’a signalé aucun indice liant le groupe à un gouvernement.[[u42]] Ce n’est pas une preuve qu’il n’y en a aucun."
+ ],
+ "findings": [
+  [
+   "Verrouille-t-il des systèmes?",
+   "Oui",
+   "Il copie des données, puis chiffre des fichiers, ajoute l’extension .booba et laisse une note appelée booba.txt. Il vise surtout Windows, et une version Linux a été signalée.[[u42]]",
+   3
+  ],
+  [
+   "Comment entre-t-il?",
+   "Par des accès à distance",
+   "Unit 42 énumère les mots de passe volés, souvent par des logiciels malveillants voleurs d’information, le bureau à distance exposé et les accès VPN compromis. Les attaquants se déplacent ensuite au moyen du bureau à distance et d’outils de gestion de Windows.[[u42]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "La santé avant tout",
+   "Environ 30 % des cibles revendiquées sont dans le secteur de la santé. Il a aussi nommé plus d’une douzaine d’organismes municipaux et de comté, de districts scolaires et de cabinets d’avocats.[[u42]]",
+   3
+  ],
+  [
+   "Loue-t-il ses outils?",
+   "Aucun signe en ce sens",
+   "Unit 42 n’a trouvé ni recrutement d’affiliés ni présence sur des forums.[[u42]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Unit 42 ne dit pas où se trouvent les exploitants.[[u42]]",
+   0
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Combien de victimes il a vraiment.</b> Unit 42 a fait état de 95 inscriptions sur le site de fuite et de 114 revendications comptées par une autre entreprise, dans les deux cas en date du 9 décembre 2026.[[u42]] Ce sont des revendications, pas des attaques confirmées.",
+  "<b>Qui le dirige.</b> Unit 42 ne nomme aucun groupe antérieur dont il serait issu.[[u42]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "u42": [
+   "Palo Alto Networks Unit 42",
+   "Booba Project extortion",
+   "14 décembre 2026",
+   "Entreprise de recherche",
+   "https://unit42.paloaltonetworks.com/booba-project-extortion/"
+  ]
+ }
+}

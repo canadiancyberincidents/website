@@ -1,0 +1,142 @@
+{
+ "group": "Scarlettgroup",
+ "reviewed": "2026-12-27",
+ "level": "Très peu connu",
+ "thin": true,
+ "kind": "Groupe d’extorsion par fuite de données",
+ "lede": "Scarlettgroup, aussi écrit ScarlettGroup, est un nouveau groupe d’extorsion qui menace de publier des données après un compte à rebours.[[cp]] Ses revendications sont en grande partie non vérifiées et rien de fiable ne dit qui le dirige.",
+ "facts": [
+  [
+   "Première inscription",
+   "Septembre ou octobre 2026[[cp]][[wg]][[soc]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Inconnus[[cp]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "part",
+   "Utilise des échéances pour pousser les victimes à négocier; aucun montant de rançon n’a été signalé[[cp]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Comment fait-il pression sur les victimes?",
+   "Inscription publique et compte à rebours",
+   "Des articles sur les recherches de l’entreprise Foresiet disent qu’il publie une fuite revendiquée, ouvre une période limitée pour négocier, puis menace de publier les données.[[cp]]",
+   2
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Non établi",
+   "Les mêmes articles n’ont trouvé aucune preuve solide qu’il utilise un rançongiciel.[[cp]] WatchGuard le classe comme courtier en données.[[wg]]",
+   3
+  ],
+  [
+   "Où est-il actif?",
+   "Sur des forums criminels en ligne et sur Telegram",
+   "WatchGuard énumère BreachForums, PwnForums, Telegram et l’application de messagerie Session.[[wg]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "De nombreux secteurs",
+   "Un site de suivi montre la santé et l’éducation près du sommet, avec des victimes aux États-Unis, au Royaume-Uni, en Inde, en France et au Canada.[[soc]]",
+   2
+  ],
+  [
+   "Les revendications sont-elles vraies?",
+   "Un incident confirmé, mais pas le lien",
+   "Sunnybrook, un hôpital de Toronto, a confirmé que des données, dont certains renseignements personnels sur la santé, avaient été volées dans un incident dont il a pris connaissance le 29 octobre 2026. Il n’a pas nommé d’attaquant.[[sb]] Le groupe a inscrit l’hôpital ce jour-là.[[rls]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Si Scarlettgroup est derrière le vol chez Sunnybrook.</b> L’avis de l’hôpital ne nomme pas le groupe, et nous n’avons rien trouvé qui confirme le lien.[[sb]]",
+  "<b>Si le groupe fait ce qu’il dit.</b> Sa promesse de supprimer les données après une entente n’est pas vérifiée.[[cp]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "cp": [
+   "Cyber Press",
+   "ScarlettGroup cyber extortion gang uses Tor leak site and disclosure deadlines to pressure victims",
+   "22 octobre 2026",
+   "Article de presse",
+   "https://cyberpress.org/scarlettgroup-threatens-victim-exposure/"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Ransomware tracker: Scarlettgroup",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’une entreprise de sécurité",
+   "https://www.watchguard.com/fr/wgrd-security-hub/ransomware-tracker/scarlettgroup"
+  ],
+  "soc": [
+   "SOCRadar",
+   "ScarlettGroup ransomware group",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://ransomware.socradar.io/groups/scarlettgroup"
+  ],
+  "sb": [
+   "Sunnybrook Health Sciences Centre",
+   "Cyber investigation",
+   "12 novembre 2026, mis à jour",
+   "Avis de l’organisation",
+   "https://sunnybrook.ca/2026/11/cyber-investigation/"
+  ],
+  "rls": [
+   "Ransomware.live",
+   "Listing for sunnybrook.ca",
+   "29 octobre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/c3Vubnlicm9vay5jYUBTY2FybGV0dGdyb3Vw"
+  ]
+ }
+}

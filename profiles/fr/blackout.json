@@ -1,0 +1,190 @@
+{
+ "group": "Blackout",
+ "reviewed": "2026-12-27",
+ "level": "Très peu connu",
+ "thin": true,
+ "kind": "Groupe de rançongiciel ayant peu de victimes connues",
+ "lede": "Blackout s’est fait connaître en février 2024 par une attaque contre un hôpital français.[[lmi]][[eu1]] Il a inscrit un petit nombre d’organisations depuis, dont certaines à la fin de 2026.[[metal]] Nous n’avons trouvé aucune étude détaillée du groupe par une entreprise de sécurité.",
+ "facts": [
+  [
+   "Première apparition",
+   "Février 2024[[wg]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Inconnus"
+  ],
+  [
+   "État actuel",
+   "Actif, avec de nouvelles inscriptions à la fin de 2026[[metal]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il a exigé une rançon d’un hôpital français et publié des données faute de paiement[[lmi]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Un porte-parole a dit au site Zataz que le groupe avait présumé que l’hôpital avait le budget pour payer, selon Le Monde Informatique.[[lmi]]",
+   2
+  ],
+  [
+   "Comment fonctionne-t-il?",
+   "Il verrouille des systèmes et publie des données volées",
+   "Plus de 100 serveurs et postes de travail auraient été chiffrés à l’hôpital, selon ce qui a été rapporté.[[lmi]]",
+   2
+  ],
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "Le site de suivi de SOCRadar donne la Russie comme pays d’origine, sans présenter de preuve.[[socr]] Nous ne considérons pas cela comme établi.",
+   1
+  ],
+  [
+   "Comment entre-t-il?",
+   "Inconnu",
+   "Nous n’avons trouvé aucun récit publié de la façon dont il est entré dans le réseau d’une victime.",
+   0
+  ],
+  [
+   "Qui vise-t-il?",
+   "Aucune tendance claire",
+   "Ses inscriptions sont réparties dans de nombreux pays et secteurs, dont la santé et les services professionnels.[[rlive]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "attacks": [
+  [
+   "Hôpital d’Armentières, France",
+   "Février 2024",
+   "Confirmé. Les urgences ont fermé pendant un certain temps. L’hôpital a dit que les fichiers volés concernaient environ 300 000 patients.[[eu1]]",
+   "Blackout a revendiqué l’attaque. Deux experts ont dit à l’Agence France-Presse que le groupe était responsable, alors que les premiers indices pointaient vers LockBit.[[eu1]]"
+  ],
+  [
+   "Suzlon Energy, Inde",
+   "Novembre 2026",
+   "L’entreprise a confirmé un cyberincident et a dit que ses applications d’affaires essentielles n’étaient pas touchées.[[suz]]",
+   "Blackout l’a inscrite le 23 novembre 2026, le jour où l’incident a été divulgué.[[suzsoc]][[suz]] L’article sur la déclaration de l’entreprise ne nomme aucun attaquant.[[suz]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Si la revendication canadienne est réelle.</b> Le groupe a dit être entré dans le réseau de metal7.com, un fabricant canadien, en février 2024.[[metal]] Nous n’avons trouvé aucune déclaration publique de l’entreprise le confirmant.",
+  "<b>S’il s’agit d’un seul groupe du début à la fin.</b> Ransomware.live classe ensemble les inscriptions de 2024 et de 2026.[[metal]] Une page de SOCRadar décrit le groupe comme n’ayant aucun historique avant novembre 2026,[[suzsoc]] ce qui ne concorde pas avec ce qui est documenté pour 2024. Le nom est un mot courant; on ne peut donc pas exclure qu’un deuxième groupe l’utilise.",
+  "<b>Les dates de certaines revendications.</b> Ransomware.live situe deux inscriptions en juillet 2026,[[metal]] tandis que Breachsense les date de 2025.[[bs]]",
+  "<b>La quantité de données de l’hôpital qui a fuité.</b> Un chercheur en sécurité a compté des dossiers de plus de 950 000 patients.[[lmi]] Le chiffre de l’hôpital était d’environ 300 000.[[eu1]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "lmi": [
+   "Le Monde Informatique",
+   "Piratage de l’hôpital d’Armentières : près d’1 million de données patients publiées (in French)",
+   "27 février 2024",
+   "Article de presse",
+   "https://www.lemondeinformatique.fr/actualites/lire-piratage-de-l-hopital-d-armentieres-pres-d-1-million-de-donnees-patients-publiees-93082.html"
+  ],
+  "eu1": [
+   "Europe 1, avec l’Agence France-Presse",
+   "Cyberattaque à l’hôpital d’Armentières : les fichiers dérobés concernent environ 300 000 patients (in French)",
+   "28 février 2024",
+   "Article de presse",
+   "https://www.europe1.fr/societe/cyberattaque-a-lhopital-darmentieres-les-fichiers-derobes-concernent-environ-300000-patients-4233194"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Blackout: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/blackout"
+  ],
+  "metal": [
+   "Ransomware.live",
+   "Listing for metal7.com, with recent Blackout listings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/bWV0YWw3LmNvbUBibGFja291dA"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Blackout: ransomware tracker entry",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/blackout"
+  ],
+  "socr": [
+   "SOCRadar",
+   "Blackout: ransomware group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://ransomware.socradar.io/groups/blackout"
+  ],
+  "suzsoc": [
+   "SOCRadar",
+   "Suzlon Energy: alleged Blackout listing",
+   "Novembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://socradar.io/data-breach/suzlon-energy-blackout-ransomware-2026/"
+  ],
+  "suz": [
+   "Cyber Security News",
+   "Suzlon Energy Cyberattack: Company Confirms Critical Infrastructure Operational",
+   "24 novembre 2026",
+   "Article de presse",
+   "https://cybersecuritynews.com/suzlon-energy-cyberattack/"
+  ],
+  "bs": [
+   "Breachsense",
+   "Blackout: victim list",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://www.breachsense.com/ransomware-groups/blackout/"
+  ]
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "group": "Brotherhood",
+ "reviewed": "2026-12-27",
+ "level": "Très peu connu",
+ "thin": true,
+ "kind": "Groupe d’extorsion de données, apparemment inactif",
+ "lede": "Brotherhood est apparu en octobre 2025 avec dix victimes d’un coup[[cd1]] et n’a inscrit personne depuis janvier 2026.[[rlive]] Au moins deux de ses inscriptions avaient déjà été revendiquées par d’autres groupes.[[comp]][[sar]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Octobre 2025[[cd1]][[wg]]"
+  ],
+  [
+   "Autres noms",
+   "The Brotherhood, Brohood[[cd2]][[wg]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Inconnus"
+  ],
+  [
+   "État actuel",
+   "Aucune nouvelle inscription depuis le 6 janvier 2026[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il divise les fichiers volés en lots gratuits et payants et a publié ses négociations avec une victime[[cd2]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "A-t-il mené les attaques qu’il revendique?",
+   "Pas clair pour au moins deux d’entre elles",
+   "Sarcoma a inscrit Woodmen Valley Chapel six mois avant Brotherhood.[[sar]][[rlive]] PEAR a revendiqué la fuite chez Motility Software,[[comp]] que Brotherhood a aussi inscrite.[[rlive]] Il a peut-être obtenu des données auprès d’autres, mais nous n’avons trouvé aucune recherche qui tranche la question.",
+   2
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il s’est plaint publiquement d’une victime qui n’avait pas respecté ses conditions.[[cd2]]",
+   2
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Non établi",
+   "On l’appelle souvent un groupe de rançongiciel,[[cd1]] mais WatchGuard le classe comme un courtier en données.[[wg]] Nous n’avons trouvé aucune étude d’un quelconque rançongiciel.",
+   2
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Son site de fuite en dit très peu à son sujet.[[cd1]]",
+   0
+  ],
+  [
+   "Qui vise-t-il?",
+   "De petites et moyennes organisations dans plusieurs pays",
+   "Les États-Unis et l’Australie arrivent en tête de ses inscriptions, et les services professionnels forment la catégorie la plus importante.[[rlive]] La taille des organisations est notre interprétation des noms inscrits.",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "attacks": [
+  [
+   "Motility Software Solutions, États-Unis",
+   "Août 2025",
+   "Confirmé. Une partie de ses systèmes a été verrouillée, et 766 670 personnes ont été avisées.[[comp]]",
+   "Faible. PEAR a revendiqué l’attaque,[[comp]] et Brotherhood a inscrit l’entreprise en octobre.[[rlive]] L’entreprise n’a pas vérifié la revendication de PEAR.[[comp]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Les revendications canadiennes.</b> Nous n’avons trouvé aucune déclaration publique d’Integlia ou de Sternthal Montigny Greenberg St-Germain confirmant une attaque. Ces inscriptions sont à considérer comme des revendications.",
+  "<b>Comment il obtient des données.</b> Aucune source que nous avons lue ne décrit une intrusion. Des fichiers publiés pour une entreprise australienne dataient de juillet 2025, trois mois avant l’inscription.[[cd1]]",
+  "<b>S’il a disparu.</b> Son site de fuite était inaccessible lors de la dernière vérification de Ransomware.live.[[rlive]] De tels groupes peuvent revenir ou changer de nom."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "cd1": [
+   "Cyber Daily",
+   "Exclusive: Brotherhood ransomware group claims cyber attack on WA trade supplier",
+   "13 octobre 2025",
+   "Article de presse",
+   "https://www.cyberdaily.au/security/12762-exclusive-brotherhood-ransomware-group-claims-cyber-attack-on-wa-trade-supplier"
+  ],
+  "cd2": [
+   "Cyber Daily",
+   "Exclusive: Ransomware newcomer The Brotherhood claims two Aussie victims in one day",
+   "20 novembre 2025",
+   "Article de presse",
+   "https://www.cyberdaily.au/security/12917-exclusive-ransomware-newcomer-the-brotherhood-claims-two-aussie-victims-in-one-day"
+  ],
+  "comp": [
+   "Comparitech",
+   "Auto dealership software company notifies 767,000 people of data breach claimed by ransomware gang",
+   "1er octobre 2025",
+   "Article de presse",
+   "https://www.comparitech.com/news/auto-dealership-software-company-notifies-767000-people-of-data-breach-claimed-by-ransomware-gang/"
+  ],
+  "sar": [
+   "Ransomware.live",
+   "Sarcoma listing for Woodmen Valley Chapel",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/V29vZG1lbiBWYWxsZXkgQ2hhcGVsQHNhcmNvbWE="
+  ],
+  "wg": [
+   "WatchGuard",
+   "BrotherHood: ransomware tracker entry",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://www.watchguard.com/fr/wgrd-red-cell/ransomware-tracker/brotherhood"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Brotherhood: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/brotherhood"
+  ]
+ }
+}

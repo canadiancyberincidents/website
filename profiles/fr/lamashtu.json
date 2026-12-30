@@ -1,0 +1,170 @@
+{
+ "group": "Lamashtu",
+ "reviewed": "2026-12-27",
+ "level": "Nouveau, en partie documenté",
+ "kind": "Nouveau groupe d’extorsion par vol de données",
+ "lede": "Un groupe d’extorsion apparu au printemps 2026. Il dit voler des données et menace de les publier. En avril 2026, l’entreprise de sécurité Red Piranha n’a trouvé aucun signe qu’il verrouille aussi des systèmes.[[rp]]",
+ "facts": [
+  [
+   "Première apparition",
+   "12 avril 2026 sur les sites de suivi; WatchGuard recense des revendications à partir de mars[[rp]][[wg]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Non confirmés[[rp]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Fabrication, environ 31 % des inscriptions[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il menace de publier les données volées si les victimes ne communiquent pas avec lui; Malpedia le dit motivé par l’argent[[malp]]"
+  ]
+ ],
+ "statep": [
+  "Red Piranha n’a trouvé aucun lien avec un État ou une cause politique.[[rp]] C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Que veut-il?",
+   "De l’argent, selon des chercheurs",
+   "Aucun montant de rançon n’est affiché publiquement. Les discussions se déroulent en privé.[[rp]] Malpedia le décrit comme motivé par l’argent.[[malp]]",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Non démontré",
+   "En avril 2026, Red Piranha n’a trouvé ni programme de verrouillage ni demande de rançon.[[rp]] Un site de suivi dit aussi que cela n’a pas été confirmé.[[rlive]]",
+   3
+  ],
+  [
+   "Comment entre-t-il?",
+   "Inconnu",
+   "Red Piranha croit que les mots de passe volés sont le moyen le plus probable, suivis de l’hameçonnage. C’est un jugement, et non quelque chose que l’entreprise a observé.[[rp]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Le nom vient d’un démon de la mythologie mésopotamienne, ce qui ne dit rien de l’endroit où se trouve le groupe.[[rp]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "De nombreux pays, surtout l’Allemagne",
+   "Les fabricants arrivent en tête de ses inscriptions. L’Allemagne en compte le plus, suivie de la Malaisie.[[rlive]] Red Piranha n’a vu aucune tendance claire dans le choix des cibles.[[rp]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Remarquerions-nous un très gros téléversement qui sort de notre réseau?",
+   "Le vol de données est la seule méthode que Red Piranha a confirmée. L’entreprise conseille des alertes en cas de trafic sortant soutenu et volumineux.[[rp]]"
+  ],
+  [
+   "Chaque connexion VPN exige-t-elle un deuxième facteur?",
+   "Red Piranha le recommande et croit que les mots de passe volés sont le moyen d’accès le plus probable du groupe.[[rp]]"
+  ],
+  [
+   "Avons-nous un plan en cas de fuite de données où rien n’est verrouillé?",
+   "Aucun verrouillage de systèmes n’avait été confirmé pour ce groupe.[[rp]][[rlive]] WatchGuard dit que ses tactiques de pression comprennent la prise de contact avec les clients des victimes et des plaintes aux organismes de réglementation.[[wg]]"
+  ]
+ ],
+ "events": [
+  [
+   "Mars 2026",
+   "Les premières revendications de la liste de WatchGuard.[[wg]]"
+  ],
+  [
+   "Avril 2026",
+   "Des sites de suivi commencent à relever son site de fuite.[[rp]] Le 14 avril, il inscrit Pièces d’Auto Lacroix, une entreprise québécoise de pièces d’automobile.[[lac]]"
+  ]
+ ],
+ "unknown": [
+  "<b>La revendication visant Lacroix.</b> L’inscription vise Pièces d’Auto Lacroix, au Québec.[[lac]] Il ne faut pas la confondre avec l’entreprise française d’électronique Lacroix. Nous n’avons trouvé aucune déclaration publique de l’entreprise québécoise confirmant une attaque.",
+  "<b>Quand il a commencé.</b> WatchGuard fait remonter des revendications au 24 mars 2026,[[wg]] tandis que les sites de suivi ont vu le site pour la première fois à la mi-avril.[[rp]]",
+  "<b>La quantité de données qu’il a prises.</b> Le rapport de Red Piranha donne deux totaux différents,[[rp]] et la plupart des quantités viennent du groupe lui-même."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "rp": [
+   "Red Piranha",
+   "Threat Intelligence Report, April 21 to 27, 2026",
+   "Avril 2026",
+   "Entreprise de recherche",
+   "https://redpiranha.net/news/threat-intelligence-report-april-21-april-27-2026"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Lamashtu: ransomware tracker entry",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://www.watchguard.com/wgrd-red-cell/ransomware-tracker/lamashtu"
+  ],
+  "malp": [
+   "Malpedia, Fraunhofer FKIE",
+   "Lamashtu (Threat Actor)",
+   "Consulté le 27 décembre 2026",
+   "Base de données de recherche",
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/lamashtu"
+  ],
+  "lac": [
+   "Ransomware.live",
+   "Listing for Lacroix",
+   "14 avril 2026",
+   "Site de suivi des revendications",
+   "https://ransomware.live/id/TEFDUk9JWEBsYW1hc2h0dQ"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Lamashtu leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://ransomware.live/group/lamashtu"
+  ]
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "group": "Genesis",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "thin": true,
+ "kind": "Groupe d’extorsion par vol de données",
+ "lede": "Un groupe qui dit voler des données et exiger un paiement pour qu’elles restent privées. Il a commencé à publier des noms de victimes en octobre 2025, et la plupart de ses revendications visent des organisations des États-Unis.[[halcyon]][[rlive]] Un exploitant de cliniques de l’Ontario qu’il a nommé plus tard a confirmé que des données avaient été volées.[[carepoint]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Site de fuite ouvert en octobre 2025; intrusions à partir de septembre 2025[[halcyon]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Non établis; une campagne d’hameçonnage est la seule voie corroborée[[halcyon]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Exige un paiement pour des données volées[[halcyon]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Verrouille-t-il des systèmes?",
+   "Les sources ne s’entendent pas",
+   "Halcyon n’a trouvé aucune preuve informatique qu’il chiffre des fichiers.[[halcyon]] Comparitech décrit un logiciel malveillant qui vole des données et verrouille aussi des systèmes.[[carepoint]]",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Halcyon fait état de demandes en bitcoins, de délais courts et de prix plus élevés lorsque les délais ne sont pas respectés. Les données volées sont publiées si la rançon n’est pas payée.[[halcyon]]",
+   3
+  ],
+  [
+   "Comment entre-t-il?",
+   "En grande partie inconnu",
+   "Halcyon n’a pu corroborer qu’une seule voie : une campagne de courriels d’hameçonnage en décembre 2025 dans un cabinet de santé de Californie.[[halcyon]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Surtout de plus petites organisations américaines",
+   "La santé, les services professionnels et la fabrication reviennent souvent.[[halcyon]][[rlive]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Aucune source consultée ne donne de lieu.",
+   0
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "attacks": [
+  [
+   "CarePoint Health, Mississauga, Ontario",
+   "Signalé en mars 2026",
+   "Confirmé. L’exploitant de cliniques a dit que des données avaient été volées, dont des noms, des coordonnées, des dates de naissance et des renseignements médicaux.[[carepoint]]",
+   "Genesis a revendiqué 70 Go de données en mai 2026. CarePoint n’a pas reconnu cette revendication.[[carepoint]]"
+  ],
+  [
+   "IMA, États-Unis",
+   "Décembre 2025",
+   "Confirmé. L’entreprise de services financiers a avisé 525 306 personnes que des fichiers avaient été pris.[[ima]]",
+   "Genesis a revendiqué l’attaque et 700 Go de données. IMA n’a pas reconnu la revendication.[[ima]]"
+  ]
+ ],
+ "unknown": [
+  "<b>S’il chiffre des fichiers.</b> Les récits divergent, et les avis de victimes résumés par Comparitech que nous avons lus ne règlent pas la question.[[halcyon]][[carepoint]][[ima]]",
+  "<b>Quand il a commencé.</b> Halcyon fait remonter les premières revendications à octobre 2025.[[halcyon]] Ransomware.live estime que la plus ancienne attaque de ses inscriptions remonte à mai 2024.[[rlive]] Une date d’attaque plus ancienne ne montre pas que le groupe existait alors."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "halcyon": [
+   "Halcyon",
+   "Genesis: threat group profile",
+   "Mis à jour le 22 mai 2026",
+   "Entreprise de recherche",
+   "https://www.halcyon.ai/threat-group/genesis"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Genesis: statistics",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/genesis"
+  ],
+  "carepoint": [
+   "Comparitech",
+   "Cybercriminals say they hacked CarePoint Health, stole data",
+   "11 mai 2026",
+   "Article de presse",
+   "https://www.comparitech.com/news/cybercriminals-say-they-hacked-carepoint-health-stole-data/"
+  ],
+  "ima": [
+   "Comparitech",
+   "Finance firm IMA warns 525,000+ people of data breach",
+   "Consulté le 27 décembre 2026",
+   "Article de presse",
+   "https://www.comparitech.com/news/finance-firm-ima-warns-525000-people-of-data-breach/"
+  ]
+ }
+}

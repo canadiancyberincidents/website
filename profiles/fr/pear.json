@@ -1,0 +1,175 @@
+{
+ "group": "Pear",
+ "reviewed": "2026-12-27",
+ "level": "Nouveau, en partie documenté",
+ "thin": true,
+ "kind": "Groupe de vol de données et d’extorsion",
+ "lede": "PEAR, abréviation de « Pure Extraction and Ransom » (extraction pure et rançon), vole des données et exige un paiement pour ne pas les divulguer. Contrairement à la plupart des groupes de rançongiciel, il ne verrouille pas de fichiers.[[atbay]][[compt]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Juin 2025[[atbay]]"
+  ],
+  [
+   "Autres noms",
+   "PEAR Team[[atbay]]"
+  ],
+  [
+   "Base probable",
+   "Non établie"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Identifiants VPN volés ou compromis[[atbay]]"
+  ],
+  [
+   "Cibles courantes",
+   "De plus petites organisations, dont beaucoup en santé et en services professionnels, surtout aux États-Unis[[atbay]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Il exige des rançons pour des données volées[[atbay]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "L’assureur At-Bay a vu des demandes initiales d’environ 550 000 dollars américains en moyenne.[[atbay]]",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Non",
+   "Il compte sur la menace de publier des données volées.[[atbay]][[compt]]",
+   3
+  ],
+  [
+   "Comment fonctionne-t-il?",
+   "Des outils informatiques ordinaires",
+   "At-Bay signale des outils d’accès à distance et de transfert de fichiers comme Splashtop, WinSCP et RClone. Dans un cas, environ 732 Go sont sortis en 24 heures.[[atbay]]",
+   3
+  ],
+  [
+   "Comment fait-il pression sur les victimes?",
+   "Par messages directs",
+   "At-Bay dit qu’il communique avec des employés par texto et par WhatsApp.[[atbay]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "",
+   0
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Tous les comptes VPN exigent-ils un deuxième facteur de connexion?",
+   "At-Bay dit que l’accès passe souvent par des identifiants VPN compromis.[[atbay]]"
+  ],
+  [
+   "Serions-nous alertés d’un gros transfert de données vers l’extérieur pendant la nuit?",
+   "Dans un cas, environ 732 Go ont été transférés en une journée.[[atbay]]"
+  ],
+  [
+   "Le personnel sait-il quoi faire si un criminel lui écrit directement?",
+   "Le groupe a communiqué avec des employés par texto et par WhatsApp.[[atbay]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "MCBS, États-Unis",
+   "Septembre 2025",
+   "Confirmé. Une entreprise de facturation médicale a signalé une intrusion dans son réseau touchant 1 261 464 personnes.[[mcbs]]",
+   "PEAR a revendiqué l’attaque et dit avoir pris 3,3 To. L’article ne dit pas que l’entreprise a confirmé la revendication du groupe.[[mcbs]]"
+  ],
+  [
+   "Think Big, États-Unis",
+   "Juin 2025",
+   "Confirmé en partie. L’entreprise a dit qu’on avait accédé au compte de courriel d’un employé et que des fichiers avaient peut-être été compromis.[[compt]]",
+   "PEAR a revendiqué 60 Go, ce que l’entreprise n’avait pas vérifié.[[compt]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Quand il a commencé.</b> At-Bay situe ses débuts en juin 2025.[[atbay]] Ransomware.live indique une date d’attaque estimée remontant à août 2023, sans expliquer l’écart.[[rlive]]",
+  "<b>Son emplacement.</b> Le profil de SOCRadar donne la Russie comme pays d’origine sans dire pourquoi; nous ne considérons donc pas cela comme établi.[[soc]]",
+  "<b>S’il travaille seul.</b> Ransomware.live rapporte que le groupe se décrit comme une équipe privée sans lien avec d’autres groupes.[[rlive]] Nous n’avons trouvé aucune vérification externe de cette affirmation."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "atbay": [
+   "At-Bay",
+   "Pure extraction: ransomware groups prioritize data theft",
+   "11 février 2026",
+   "Entreprise de recherche",
+   "https://www.at-bay.com/threat-research/pure-extraction-ransomware-groups-prioritize-data-theft/"
+  ],
+  "compt": [
+   "Comparitech",
+   "Ransomware gang says it hacked healthcare management firm Think Big",
+   "6 août 2025",
+   "Article de presse",
+   "https://www.comparitech.com/news/ransomware-gang-says-it-stole-ssns-medical-and-financial-info-from-healthcare-management-firm-think-big"
+  ],
+  "mcbs": [
+   "BleepingComputer",
+   "Data breach at medical billing firm MCBS affects 1.26 million people",
+   "28 juillet 2026",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/data-breach-at-medical-billing-firm-mcbs-affects-126-million-people/amp/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "PEAR: group profile",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://ransomware.live/group/pear"
+  ],
+  "soc": [
+   "SOCRadar",
+   "PEAR: threat actor profile",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’une entreprise de sécurité",
+   "https://ransomware.socradar.io/groups/pear"
+  ]
+ }
+}

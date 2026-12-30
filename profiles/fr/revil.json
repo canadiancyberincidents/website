@@ -1,0 +1,339 @@
+{
+ "group": "Revil",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Ancien groupe de location de rançongiciel, aussi appelé Sodinokibi",
+ "lede": "REvil louait son rançongiciel à d’autres criminels à partir de 2019. En 2021, il a frappé l’entreprise de viande JBS, ce qui a arrêté le travail dans une usine de l’Alberta, et a propagé un rançongiciel par Kaseya, un outil que des fournisseurs de TI utilisent pour gérer les ordinateurs de leurs clients.[[global]][[cccs]] Une opération menée par les États-Unis l’a forcé à se retirer d’Internet en octobre de la même année.[[cccs]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Avril 2019[[sophos]]"
+  ],
+  [
+   "Autres noms",
+   "Sodinokibi, Sodin; ses exploitants sont suivis sous les noms de Gold Southfield et de Pinchy Spider[[mitre]][[hhs]]"
+  ],
+  [
+   "Base probable",
+   "Russie : la police allemande croit que ses deux dirigeants présumés s’y trouvent[[krebs]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Hameçonnage, connexions de bureau à distance, failles logicielles, fournisseurs de services de TI[[hhs]]"
+  ],
+  [
+   "État actuel",
+   "Forcé hors ligne en octobre 2021[[cccs]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun démontré; la Russie a arrêté des membres en 2022",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   "Le Centre pour la cybersécurité dit que la Russie laisse presque certainement des cybercriminels agir dans une quasi-impunité s’ils évitent les cibles au pays. Il le dit des cybercriminels en général, sans nommer REvil[[cccs]]"
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Des chercheurs décrivent le groupe comme motivé par l’argent[[sophos]]"
+  ]
+ ],
+ "statep": [
+  "Après l’attaque contre JBS, la Maison-Blanche a dit que le président Biden aborderait avec le président Poutine le fait que la Russie abrite des criminels du rançongiciel.[[npr]] La Russie a annoncé l’arrestation de membres de REvil en janvier 2022, et des tribunaux russes ont plus tard condamné huit personnes.[[secweek]][[cyberscoop]]",
+  "Nous n’avons trouvé aucune déclaration d’un gouvernement disant qu’un État dirigeait, payait ou commandait REvil."
+ ],
+ "findings": [
+  [
+   "Où était-il basé?",
+   "Probablement en Russie",
+   "La police fédérale allemande a nommé deux hommes russes comme ses dirigeants et présume qu’ils sont en Russie.[[krebs]] Le logiciel épargnait les ordinateurs réglés en russe et dans plusieurs langues apparentées.[[sophos]]",
+   4
+  ],
+  [
+   "Que voulait-il?",
+   "De l’argent",
+   "Des procureurs américains disent qu’un affilié a participé à plus de 2 500 attaques, dont les demandes dépassaient 700 millions de dollars américains au total.[[doj24]]",
+   4
+  ],
+  [
+   "Comment fonctionnait-il?",
+   "Il louait un rançongiciel",
+   "Il fonctionnait comme un rançongiciel-service.[[mitre]] Les victimes risquaient aussi de voir leurs fichiers volés publiés ou mis aux enchères.[[oipc]]",
+   4
+  ],
+  [
+   "Était-ce un nouveau groupe?",
+   "Probablement un successeur de GandCrab",
+   "Des chercheurs ont trouvé du code très semblable dans les deux, et REvil a pris de l’ampleur au moment où GandCrab annonçait sa retraite en 2019.[[sophos]] La police allemande dit que le même homme dirigeait les deux.[[krebs]]",
+   4
+  ],
+  [
+   "Qui visait-il?",
+   "De grandes entreprises et des fournisseurs de services de TI",
+   "Des responsables américains de la santé ont aussi relevé une attaque qui a atteint environ 400 cabinets dentaires par un seul fournisseur.[[hhs]]",
+   4
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Oui, aux États-Unis et en Russie",
+   "Yaroslav Vasinskyi, un Ukrainien, a été condamné aux États-Unis en mai 2024 à 13 ans et sept mois de prison.[[doj24]] Yevgeniy Polyanin, un Russe, a été accusé en 2021, et on croyait qu’il se trouvait à l’étranger.[[doj21]] Huit personnes ont été condamnées en Russie, où les poursuites portaient surtout sur des données de cartes de paiement volées.[[secweek]][[cyberscoop]]",
+   4
+  ]
+ ],
+ "checks": [
+  [
+   "Un attaquant pourrait-il nous atteindre par notre fournisseur de TI?",
+   "L’attaque contre Kaseya est passée par environ 30 fournisseurs de services de TI pour atteindre plus de 1 000 entreprises, avec des effets signalés au Canada.[[alert]]"
+  ],
+  [
+   "Notre fournisseur de TI utilise-t-il l’authentification multifacteur pour ses outils de gestion à distance?",
+   "Le Centre pour la cybersécurité a dit aux fournisseurs et à leurs clients de l’exiger après l’attaque contre Kaseya.[[alert]]"
+  ],
+  [
+   "Nos sauvegardes sont-elles tenues à l’écart du réseau?",
+   "Le Centre pour la cybersécurité a conseillé aux clients de conserver des sauvegardes à jour, coupées du réseau.[[alert]] REvil pouvait supprimer les copies de récupération de Windows.[[mitre]]"
+  ],
+  [
+   "Nos journaux de pare-feu remontent-ils assez loin pour montrer ce qui a été pris?",
+   "Dans un cabinet comptable ontarien, les journaux du pare-feu ont montré qu’environ 10 Go étaient sortis, mais le cabinet n’a pas pu dire ce qu’ils contenaient.[[oipc]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK. La plupart viennent de la fiche de MITRE sur le logiciel REvil; nous avons associé les lignes sur les logiciels exposés et les fournisseurs aux rapports de Sophos et du Centre pour la cybersécurité. Ils décrivent l’activité de 2019 à 2021.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1566.001",
+   "Spearphishing Attachment",
+   "Pièces jointes de courriels, comme des documents Word.[[mitre]]"
+  ],
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Une faille des serveurs Oracle WebLogic dans les premiers cas connus.[[sophos]]"
+  ],
+  [
+   "Accès initial",
+   "T1195",
+   "Supply Chain Compromise",
+   "Rançongiciel envoyé à des clients par des serveurs Kaseya VSA.[[alert]]"
+  ],
+  [
+   "Contournement de la détection",
+   "T1685",
+   "Disable or Modify Tools",
+   "Pouvait désactiver un serveur de sécurité Symantec sur le réseau.[[mitre]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1489, T1490",
+   "Service Stop, Inhibit System Recovery",
+   "Services arrêtés et copies de récupération de Windows supprimées.[[mitre]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Fichiers chiffrés et rançon exigée.[[mitre]]"
+  ]
+ ],
+ "events": [
+  [
+   "Avril 2019",
+   "Des chercheurs repèrent le rançongiciel pour la première fois.[[sophos]]"
+  ],
+  [
+   "Août 2019",
+   "Vingt-deux administrations locales du Texas sont touchées.[[hhs]]"
+  ],
+  [
+   "30 mai 2021",
+   "JBS est attaquée.[[hhs]] Le FBI nomme REvil quelques jours plus tard.[[npr]]"
+  ],
+  [
+   "2 juillet 2021",
+   "L’attaque contre Kaseya commence.[[alert]] Les sites du groupe disparaissent plus tard dans le mois.[[cnbc]]"
+  ],
+  [
+   "Octobre 2021",
+   "Après un retour en septembre, REvil est forcé hors ligne par une opération que le Centre pour la cybersécurité dit avoir été menée par les États-Unis.[[cccs]]"
+  ],
+  [
+   "Janvier 2022",
+   "La Russie annonce un coup de filet et arrête des membres présumés.[[secweek]]"
+  ],
+  [
+   "Mai 2024",
+   "Vasinskyi reçoit sa peine aux États-Unis.[[doj24]]"
+  ],
+  [
+   "Juin 2025",
+   "Quatre membres condamnés en Russie sont libérés en raison du temps déjà passé en détention.[[cyberscoop]]"
+  ],
+  [
+   "Avril 2026",
+   "La police allemande nomme publiquement deux dirigeants présumés.[[krebs]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "JBS, y compris son usine de Brooks, en Alberta",
+   "Mai 2021",
+   "Confirmé. L’usine de bœuf de l’Alberta a perdu plusieurs jours de production. JBS a payé environ 11 millions de dollars américains.[[global]]",
+   "Le FBI a nommé REvil.[[npr]]"
+  ],
+  [
+   "Kaseya et ses clients, dans le monde entier",
+   "Juillet 2021",
+   "Confirmé. Le Centre pour la cybersécurité estime que de 800 à 1 500 organisations ont été touchées en aval.[[cccs]]",
+   "Des procureurs américains et le Centre pour la cybersécurité nomment REvil.[[doj21]][[cccs]]"
+  ],
+  [
+   "Goodman Mintz LLP, Ontario",
+   "Juin 2020",
+   "Confirmé. Le cabinet comptable a signalé l’attaque au commissariat à la protection de la vie privée de l’Alberta, qui a conclu à un risque réel de préjudice grave. Il n’a pas payé.[[oipc]]",
+   "La décision du commissariat désigne le logiciel malveillant comme étant REvil.[[oipc]]"
+  ],
+  [
+   "Ronmor Holdings, Alberta",
+   "Septembre 2021",
+   "Confirmé. La société immobilière a dit qu’un rançongiciel avait frappé son réseau et que certaines données confidentielles de l’entreprise avaient été compromises.[[ronmor]]",
+   "REvil a revendiqué 755 Go de données. L’entreprise n’a nommé aucun groupe.[[ronmor]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Qui le dirigeait.</b> La police allemande a nommé deux hommes.[[krebs]] Nous ne répétons pas leurs noms, parce que les articles que nous avons lus ne mentionnent ni accusation ni condamnation.",
+  "<b>Si les inscriptions ultérieures étaient l’œuvre des mêmes personnes.</b> Un site de suivi montre des inscriptions jusqu’en novembre 2022, un an après que le groupe a été forcé hors ligne.[[rlive]] Nous n’avons rien trouvé qui établisse qui les a publiées.",
+  "<b>Ce que sont devenus ses membres.</b> Des responsables américains de la santé ont évoqué en 2021 la possibilité que certains aient formé BlackMatter.[[hhs]] C’était une hypothèse, pas une conclusion."
+ ],
+ "sources": {
+  "global": [
+   "Global News",
+   "Meat company JBS Foods confirms it paid US$11M ransom in cyberattack",
+   "9 juin 2021",
+   "Article de presse",
+   "https://globalnews.ca/news/7936930/jbs-foods-ransomware-attack-paid"
+  ],
+  "cccs": [
+   "Centre canadien pour la cybersécurité",
+   "Cyber threat bulletin: The ransomware threat in 2021",
+   "Mis à jour le 9 décembre 2021",
+   "Gouvernement",
+   "https://cyber.gc.ca/en/guidance/cyber-threat-bulletin-ransomware-threat-2021"
+  ],
+  "alert": [
+   "Centre canadien pour la cybersécurité",
+   "Supply chain enabled ransomware activity affecting multiple managed service providers, update 1",
+   "12 juillet 2021",
+   "Gouvernement",
+   "https://cyber.gc.ca/en/alerts/supply-chain-enabled-ransomware-activity-affecting-multiple-managed-service-providers"
+  ],
+  "oipc": [
+   "Commissariat à l’information et à la protection de la vie privée de l’Alberta",
+   "Breach notification decision P2020-ND-154 (PDF)",
+   "20 novembre 2020",
+   "Organisme de réglementation de la vie privée",
+   "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-154.pdf"
+  ],
+  "doj24": [
+   "Département de la Justice des États-Unis",
+   "Sodinokibi/REvil Affiliate Sentenced for Role in $700M Ransomware Scheme",
+   "1er mai 2024",
+   "Gouvernement",
+   "https://www.justice.gov/archives/opa/pr/sodinokibirevil-affiliate-sentenced-role-700m-ransomware-scheme"
+  ],
+  "doj21": [
+   "Département de la Justice des États-Unis",
+   "Ukrainian Arrested and Charged with Ransomware Attack on Kaseya",
+   "8 novembre 2021",
+   "Gouvernement",
+   "https://www.justice.gov/opa/pr/ukrainian-arrested-and-charged-ransomware-attack-kaseya"
+  ],
+  "hhs": [
+   "Département de la Santé et des Services sociaux des États-Unis",
+   "REvil/Sodinokibi Ransomware vs. The Health Sector (PDF)",
+   "19 août 2021",
+   "Gouvernement",
+   "https://www.hhs.gov/sites/default/files/revil-update-tlpwhite.pdf"
+  ],
+  "sophos": [
+   "Sophos (anciennement les recherches de Secureworks)",
+   "REvil/Sodinokibi Ransomware",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de recherche",
+   "https://www.sophos.com/en-us/research/revil-sodinokibi-ransomware"
+  ],
+  "mitre": [
+   "MITRE ATT&CK",
+   "REvil, software S0496",
+   "Mis à jour le 22 octobre 2025",
+   "Organisme de recherche",
+   "https://attack.mitre.org/software/S0496/"
+  ],
+  "krebs": [
+   "Krebs on Security, citant la police fédérale allemande",
+   "Germany Doxes “UNKN,” Head of RU Ransomware Gangs REvil, GandCrab",
+   "5 avril 2026",
+   "Article de presse",
+   "https://krebsonsecurity.com/2026/04/germany-doxes-unkn-head-of-ru-ransomware-gangs-revil-gandcrab/"
+  ],
+  "npr": [
+   "NPR",
+   "REvil, A Notorious Ransomware Gang, Was Behind JBS Cyberattack, The FBI Says",
+   "3 juin 2021",
+   "Article de presse",
+   "https://www.npr.org/2021/06/03/1002819883/revil-a-notorious-ransomware-gang-was-behind-jbs-cyberattack-the-fbi-says"
+  ],
+  "cnbc": [
+   "CNBC",
+   "Governments turn tables on ransomware gang REvil by pushing it offline",
+   "21 octobre 2021",
+   "Article de presse",
+   "https://www.cnbc.com/2021/10/21/sources-governments-target-ransomware-gang-revil-pushing-it-offline.html"
+  ],
+  "secweek": [
+   "SecurityWeek",
+   "Four REvil Ransomware Group Members Sentenced to Prison in Russia",
+   "28 octobre 2024",
+   "Article de presse",
+   "https://www.securityweek.com/four-revil-ransomware-group-members-sentenced-to-prison-in-russia/"
+  ],
+  "cyberscoop": [
+   "CyberScoop",
+   "Russian court releases several REvil ransomware gang members",
+   "23 juin 2025",
+   "Article de presse",
+   "https://cyberscoop.com/revil-ransomware-sentence-russia-time-served/"
+  ],
+  "ronmor": [
+   "IT World Canada",
+   "Calgary real estate developer hit by ransomware",
+   "2021",
+   "Article de presse",
+   "https://www.itworldcanada.com/article/calgary-real-estate-developer-hit-by-ransomware/463870"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "REvil leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/revil"
+  ]
+ }
+}

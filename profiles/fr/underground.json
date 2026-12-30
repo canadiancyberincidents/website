@@ -1,0 +1,145 @@
+{
+ "group": "Underground",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Groupe de rançongiciel lié à RomCom",
+ "lede": "Underground est un rançongiciel que Microsoft lie à un acteur criminel basé en Russie, connu sous le nom de RomCom ou de Storm-0978, qui a aussi mené ce qui semble être de l’espionnage.[[ms]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Juillet 2023[[forti]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé pour le rançongiciel. Microsoft dit qu’il s’agit peut-être d’un changement de nom d’Industrial Spy.[[ms]]"
+  ],
+  [
+   "Base probable",
+   "Russie, selon Microsoft, pour l’acteur qui est derrière[[ms]]"
+  ],
+  [
+   "Moyens d’accès",
+   "Peut-être une faille de Microsoft Office et de Windows (CVE-2023-36884), le courriel ou un accès acheté à d’autres[[forti]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : espionnage par le même acteur, aucun commanditaire nommé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "part",
+   "Microsoft dit que le vol d’identifiants par cet acteur servait probablement à appuyer des activités de renseignement. Elle ne nomme aucun commanditaire.[[ms]]"
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Le rançongiciel sert à extorquer de l’argent[[ms]][[forti]]"
+  ]
+ ],
+ "statep": [
+  "Microsoft décrit Storm-0978 comme un groupe cybercriminel basé en Russie. Ses attaques par rançongiciel semblaient en grande partie opportunistes et étaient distinctes de ses cibles d’espionnage, qui étaient surtout des organismes gouvernementaux et militaires en Ukraine, ainsi que des organisations d’Europe et d’Amérique du Nord peut-être mêlées aux affaires ukrainiennes.[[ms]]",
+  "ESET qualifie RomCom de groupe « Russia-aligned » (aligné sur la Russie) qui mène à la fois des activités de cybercriminalité et d’espionnage.[[eset]] Aligné ne veut pas dire contrôlé, et aucune des deux entreprises ne dit que le gouvernement russe le dirige.[[ms]][[eset]]"
+ ],
+ "findings": [
+  [
+   "Qui est derrière?",
+   "RomCom, aussi appelé Storm-0978",
+   "Microsoft a rapporté en juillet 2023 que cet acteur utilisait Underground, et que le code de celui-ci recoupe largement celui du rançongiciel Industrial Spy.[[ms]]",
+   3
+  ],
+  [
+   "Comment fonctionne-t-il?",
+   "Il chiffre des fichiers et publie des données volées",
+   "FortiGuard Labs dit qu’il supprime les copies de sauvegarde de Windows, arrête un service de base de données et laisse une demande de rançon. Son site de fuite publie des données volées.[[forti]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Aucun secteur en particulier",
+   "FortiGuard Labs a recensé des victimes dans la construction, les produits pharmaceutiques, les services professionnels, le secteur bancaire, la médecine et la fabrication, surtout aux États-Unis. Le Canada figurait parmi les pays.[[forti]]",
+   3
+  ],
+  [
+   "Est-il encore actif?",
+   "Un site de suivi en garde la trace depuis 2023",
+   "Les inscriptions de Ransomware.live commencent en 2023.[[rlive]] Sa plus récente inscription est indiquée ci-dessus.",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "Juillet 2023",
+   "Premier échantillon observé et première victime publiée.[[forti]] Microsoft signale le lien avec Storm-0978.[[ms]]"
+  ],
+  [
+   "Mars 2024",
+   "Un canal Telegram apparaît, avec des liens vers des données volées.[[forti]]"
+  ],
+  [
+   "Août 2025",
+   "ESET signale une campagne de courriels de RomCom visant des entreprises en Europe et au Canada. Le rapport ne mentionne pas Underground.[[eset]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Si toutes les attaques d’Underground sont l’œuvre de RomCom.</b> FortiGuard Labs s’appuie sur des rapports externes pour ce lien.[[forti]]",
+  "<b>Comment il entre.</b> FortiGuard Labs ne présente la faille d’Office que comme une possibilité.[[forti]]",
+  "<b>Les revendications canadiennes.</b> Nos recherches n’ont donné aucun avis public des organisations que nous avons vérifiées. Une inscription est une affirmation, pas la preuve d’une attaque."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications",
+  "Avis des victimes elles-mêmes"
+ ],
+ "sources": {
+  "ms": [
+   "Microsoft Threat Intelligence",
+   "Storm-0978 attacks reveal financial and espionage motives",
+   "11 juillet 2023",
+   "Entreprise de recherche",
+   "https://www.microsoft.com/en-us/security/blog/2023/07/11/storm-0978-attacks-reveal-financial-and-espionage-motives/"
+  ],
+  "forti": [
+   "FortiGuard Labs",
+   "Ransomware Roundup - Underground",
+   "30 août 2024",
+   "Entreprise de recherche",
+   "https://www.fortinet.com/blog/threat-research/ransomware-roundup-underground"
+  ],
+  "eset": [
+   "ESET",
+   "Russian RomCom group exploits new vulnerability, targets companies in Europe and Canada",
+   "11 août 2025",
+   "Entreprise de recherche",
+   "https://www.eset.com/us/about/newsroom/research/eset-research-russian-romcom-group-exploits-new-vulnerability-targets-companies-in-europe-and-canada/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Underground: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/underground"
+  ]
+ }
+}

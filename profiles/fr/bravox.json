@@ -1,0 +1,131 @@
+{
+ "group": "Bravox",
+ "reviewed": "2026-12-27",
+ "level": "Information limitée",
+ "kind": "Groupe de location de rançongiciel",
+ "lede": "Un service criminel assez récent, apparu publiquement en janvier 2026. Il recrute des affiliés qui volent des données et chiffrent des systèmes.[[socradar]][[infoguard]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Janvier 2026[[socradar]]"
+  ],
+  [
+   "Autres noms",
+   "BravoX[[socradar]]"
+  ],
+  [
+   "Base probable",
+   "Peut-être un pays de l’ex-Union soviétique, avance une entreprise[[infoguard]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Un VPN sans deuxième facteur de connexion et avec un mot de passe faible, dans l’intrusion décrite par une entreprise[[infoguard]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Un service d’extorsion qui partage le travail avec des affiliés[[socradar]]"
+  ]
+ ],
+ "statep": [
+  "Le groupe dit ne pas viser les organisations de la Communauté des États indépendants, un ensemble de pays de l’ex-Union soviétique.[[infoguard]] C’est une règle courante chez les criminels, qui ne démontre pas un lien avec un gouvernement."
+ ],
+ "findings": [
+  [
+   "Qu’est-ce que c’est?",
+   "Un service sélectif pour affiliés",
+   "SOCRadar dit que les candidats devaient démontrer un accès à une grande cible, verser un dépôt ou être recommandés par quelqu’un.[[socradar]]",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Oui, dans une intrusion décrite par une entreprise",
+   "InfoGuard fait état de serveurs virtuels et physiques chiffrés.[[infoguard]] Red Piranha n’avait trouvé aucun échantillon de logiciel malveillant en date de février 2026.[[rp]]",
+   3
+  ],
+  [
+   "Comment entre-t-il et se déplace-t-il?",
+   "Par un accès à distance faible, puis par le bureau à distance",
+   "InfoGuard décrit une connexion par VPN, un vol de mots de passe en mémoire, des déplacements par bureau à distance, un outil qui désactive les logiciels de sécurité et des données copiées vers l’extérieur avec Rclone.[[infoguard]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Non confirmé",
+   "Ses déclarations ressemblent à celles de groupes russophones, dit SOCRadar.[[socradar]] InfoGuard insiste sur le fait que cet indice ne prouve pas l’origine.[[infoguard]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Qui le dirige.</b> Aucune source que nous avons lue n’identifie qui que ce soit derrière ce groupe.",
+  "<b>Si l’attaque décrite est typique.</b> Le récit d’InfoGuard porte sur la méthode d’intrusion qu’elle a observée, et les affiliés peuvent travailler différemment.[[infoguard]]",
+  "<b>Si les organisations canadiennes inscrites ont été attaquées.</b> Les inscriptions sont des affirmations du groupe. Nos recherches n’ont donné aucune confirmation publique de la part des organisations, ce qui ne montre pas si une attaque a eu lieu ou non.",
+  "<b>Les dates.</b> Ransomware.live affiche une date d’attaque estimée de 2025, avant l’apparition publique du groupe.[[rlive]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Avis des victimes",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "socradar": [
+   "SOCRadar",
+   "Dark Web Profile: BravoX Ransomware",
+   "26 janvier 2026",
+   "Entreprise de recherche",
+   "https://socradar.io/blog/dark-web-profile-bravox-ransomware/"
+  ],
+  "infoguard": [
+   "InfoGuard Labs",
+   "BravoX",
+   "17 avril 2026",
+   "Entreprise de recherche",
+   "https://labs.infoguard.ch/posts/bravox/bravox/"
+  ],
+  "rp": [
+   "Red Piranha",
+   "Threat Intelligence Report, February 17 to 23, 2026",
+   "Février 2026",
+   "Entreprise de recherche",
+   "https://redpiranha.net/news/threat-intelligence-report-february-17-february-23-2026"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Bravox: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/bravox"
+  ]
+ }
+}

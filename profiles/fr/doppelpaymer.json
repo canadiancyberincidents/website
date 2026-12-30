@@ -1,0 +1,307 @@
+{
+ "group": "Doppelpaymer",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de rançongiciel disparu, renommé plus tard Grief",
+ "lede": "DoppelPaymer a attaqué des hôpitaux, des services d’urgence, des écoles et des entreprises à partir de 2019.[[fbi]] Des policiers d’Allemagne et d’Ukraine sont intervenus contre des membres principaux présumés en février 2023.[[bleep]] La police britannique dit qu’il a été créé par un homme qui s’était brouillé avec le chef d’Evil Corp, un groupe criminel russe.[[nca]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Juin 2019[[crowd]]"
+  ],
+  [
+   "Nom ultérieur",
+   "Grief, ou Pay or Grief, à partir de juillet 2021[[bleep]]"
+  ],
+  [
+   "Base probable",
+   "Liée à la Russie par la police allemande[[bleep]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Courriels d’hameçonnage et infections antérieures par Emotet ou Dridex[[trend]][[fbi]]"
+  ],
+  [
+   "État actuel",
+   "Disparu sous ce nom[[bleep]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun démontré pour ce groupe; Evil Corp, dont il s’est séparé, en avait",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   "La police britannique dit que le renseignement russe a confié des tâches à Evil Corp avant 2019. Elle ne le dit pas de DoppelPaymer[[nca]]"
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Le FBI dit qu’il exigeait couramment des rançons à six ou sept chiffres[[fbi]]"
+  ]
+ ],
+ "statep": [
+  "La National Crime Agency britannique dit qu’Igor Turashev a dirigé le développement de DoppelPaymer pendant la scission d’Evil Corp, en 2019. Les États-Unis l’ont accusé et sanctionné en décembre de la même année pour son rôle au sein d’Evil Corp.[[nca]][[treasury]]",
+  "Les membres d’Evil Corp dont les liens avec des responsables russes sont les mieux documentés étaient de l’autre côté de cette scission.[[nca]] Il ne faut donc pas présumer que ces liens s’étendent à DoppelPaymer. L’agence rapporte toutefois que l’entreprise de Turashev a terminé troisième d’un hackathon organisé en 2022 par le groupe Wagner, une force de mercenaires russe.[[nca]] C’était après l’époque de DoppelPaymer."
+ ],
+ "findings": [
+  [
+   "Faisait-il partie d’Evil Corp?",
+   "C’était un groupe dissident, selon la police britannique",
+   "CrowdStrike a constaté en 2019 qu’il partageait la plus grande partie de son code avec BitPaymer, le rançongiciel d’Evil Corp, et a avancé que certains membres étaient partis.[[crowd]] La National Crime Agency a décrit plus tard une brouille et une scission.[[nca]] Certains articles traitent encore les deux comme un seul groupe.[[ap]]",
+   4
+  ],
+  [
+   "Où était-il basé?",
+   "Lié à la Russie",
+   "La police allemande dit que ses dirigeants présumés ont des liens avec la Russie.[[bleep]] Des policiers ont aussi perquisitionné des lieux en Allemagne et en Ukraine.[[bleep]]",
+   4
+  ],
+  [
+   "Que voulait-il?",
+   "De l’argent",
+   "Europol dit que des victimes américaines ont payé au moins 40 millions d’euros entre mai 2019 et mars 2021.[[tc]]",
+   4
+  ],
+  [
+   "Comment augmentait-il la pression?",
+   "Par des fuites et des appels téléphoniques",
+   "Il a ouvert un site de fuite en février 2020.[[trend]] Le FBI dit qu’il a été parmi les premiers à téléphoner aux victimes, et qu’il a une fois appelé des proches d’un employé.[[fbi]]",
+   4
+  ],
+  [
+   "Qui visait-il?",
+   "La santé, les services d’urgence, les écoles et les entreprises",
+   "Le FBI a mis l’accent sur les trois premiers.[[fbi]] La police allemande a recensé au moins 601 victimes dans le monde.[[ap]]",
+   4
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Des perquisitions, des mandats et une arrestation ultérieure",
+   "La police allemande a lancé des mandats contre trois suspects, dont Turashev.[[bleep]] Un homme de 45 ans a été arrêté en Moldavie en mai 2025 et détenu en vue de son extradition vers les Pays-Bas.[[moldova]] Nous n’avons trouvé aucune condamnation.",
+   4
+  ]
+ ],
+ "checks": [
+  [
+   "Traitons-nous une petite infection par un logiciel malveillant comme un signe avant-coureur?",
+   "DoppelPaymer arrivait souvent après Emotet et Dridex, des logiciels malveillants déjà présents sur le réseau.[[trend]][[europol]]"
+  ],
+  [
+   "Vérifions-nous les comptes des outils de gestion à distance?",
+   "Le FBI a recommandé des vérifications régulières, surtout pour les outils accessibles par Internet.[[fbi]]"
+  ],
+  [
+   "Le personnel sait-il quoi faire si un criminel lui téléphone?",
+   "Le FBI a décrit des appels aux victimes, y compris des menaces et des appels à la famille d’un employé.[[fbi]]"
+  ],
+  [
+   "Les sauvegardes sont-elles débranchées après chaque utilisation?",
+   "Un centre médical américain a eu besoin de plusieurs semaines pour rétablir ses systèmes à partir de sauvegardes hors site.[[fbi]]"
+  ]
+ ],
+ "technote": "Les rapports que nous avons utilisés décrivent des méthodes sans numéros MITRE ATT&CK; nous avons donc établi nous-mêmes la correspondance avec les numéros de techniques. Ils décrivent des activités de 2019 à 2021.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1566",
+   "Phishing",
+   "Courriels contenant des liens ou des pièces jointes qui installent Emotet.[[trend]]"
+  ],
+  [
+   "Accès initial",
+   "T1189",
+   "Drive-by Compromise",
+   "Dans une ville américaine, une publicité en ligne malveillante qui a installé Dridex.[[fbi]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1003",
+   "OS Credential Dumping",
+   "Mots de passe volés avec Mimikatz.[[trend]]"
+  ],
+  [
+   "Propagation",
+   "T1569.002",
+   "Service Execution",
+   "PsExec utilisé pour passer d’un ordinateur à l’autre.[[trend]]"
+  ],
+  [
+   "Contournement de la détection",
+   "T1685",
+   "Disable or Modify Tools",
+   "Programmes de sécurité arrêtés avec l’outil Process Hacker.[[trend]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486, T1531",
+   "Data Encrypted for Impact, Account Access Removal",
+   "Fichiers chiffrés et mots de passe des utilisateurs changés.[[trend]]"
+  ]
+ ],
+ "events": [
+  [
+   "Juin 2019",
+   "Premières victimes connues.[[crowd]]"
+  ],
+  [
+   "Décembre 2019",
+   "Les États-Unis accusent et sanctionnent Turashev relativement à Evil Corp et à son logiciel malveillant Dridex.[[treasury]]"
+  ],
+  [
+   "Août 2020",
+   "Quatre entreprises de messagerie canadiennes appartenant à TFI International sont touchées.[[asi]]"
+  ],
+  [
+   "Septembre 2020",
+   "Un hôpital allemand est touché. Un patient envoyé ailleurs meurt.[[fbi]]"
+  ],
+  [
+   "Décembre 2020",
+   "Le FBI met en garde contre des attaques visant des services essentiels.[[fbi]]"
+  ],
+  [
+   "Juillet 2021",
+   "Le groupe prend le nom de Grief.[[bleep]]"
+  ],
+  [
+   "28 février 2023",
+   "Des policiers perquisitionnent des lieux en Allemagne et en Ukraine avec l’aide d’Europol et du FBI.[[ap]]"
+  ],
+  [
+   "Mai 2025",
+   "Un suspect est arrêté en Moldavie relativement à des attaques contre des organisations néerlandaises.[[moldova]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Entreprises de messagerie de TFI International, Canada",
+   "Août 2020",
+   "Confirmé. TFI a dit qu’un rançongiciel avait touché Canpar Express, ICS Courier, Loomis Express et TForce Integrated Solutions. Canpar a dit n’avoir aucune preuve que des données de clients avaient été prises.[[asi]]",
+   "DoppelPaymer a affirmé détenir des renseignements sur des clients de Canpar. Les documents trouvés en ligne montraient peu de choses.[[asi]]"
+  ],
+  [
+   "Collège militaire royal du Canada, Ontario",
+   "Juillet 2020",
+   "Confirmé en partie. La Défense nationale a confirmé une attaque par hameçonnage de masse, mais pas qu’il s’agissait d’un rançongiciel ni que les fichiers divulgués étaient ceux du collège.[[rmc]]",
+   "Un analyste d’Emsisoft a lié la fuite à DoppelPaymer. Les autorités ne l’ont pas fait.[[rmc]]"
+  ],
+  [
+   "Hôpital universitaire de Düsseldorf, Allemagne",
+   "Septembre 2020",
+   "Confirmé. Les soins d’urgence ont été perturbés. Le FBI dit que les attaquants ont abandonné leur demande et remis une clé après avoir été informés que des vies étaient en danger.[[fbi]]",
+   "Attribué à DoppelPaymer dans les articles parus lorsque la police allemande a annoncé son intervention.[[ap]]"
+  ],
+  [
+   "Conseil néerlandais de la recherche, Pays-Bas",
+   "2021",
+   "Confirmé. Les dommages ont été évalués à environ 4,5 millions d’euros.[[moldova]]",
+   "Les autorités allèguent que l’homme arrêté en Moldavie a participé à cette attaque de DoppelPaymer.[[moldova]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Ses liens exacts avec Evil Corp.</b> La police britannique décrit une scission en 2019.[[nca]] D’autres récits décrivent le groupe comme lié à Evil Corp.[[ap]]",
+  "<b>Si l’attaque contre l’hôpital a causé un décès.</b> TechCrunch a rapporté que les retards y avaient contribué.[[tc]] Le FBI dit seulement qu’une personne a été envoyée à 20 milles de là et qu’elle est morte plus tard.[[fbi]]",
+  "<b>Ce que les suspects ont fait.</b> Les mandats et les arrestations restent des allégations tant qu’un tribunal n’a pas tranché."
+ ],
+ "sources": {
+  "fbi": [
+   "FBI",
+   "DoppelPaymer Ransomware Attacks on Critical Infrastructure Impact Critical Services (PDF)",
+   "10 décembre 2020",
+   "Gouvernement",
+   "https://ic3.gov/CSA/2020/201215-1.pdf"
+  ],
+  "nca": [
+   "National Crime Agency du Royaume-Uni",
+   "Evil Corp: Behind the Screens (PDF)",
+   "Octobre 2024",
+   "Police",
+   "https://cdn.prgloo.com/media/download/8ec5c30445c34ba987576ff416d932ed"
+  ],
+  "europol": [
+   "Europol",
+   "Germany and Ukraine hit two high-value ransomware targets",
+   "6 mars 2023",
+   "Police",
+   "https://europol.europa.eu/media-press/newsroom/news/germany-and-ukraine-hit-two-high-value-ransomware-targets"
+  ],
+  "treasury": [
+   "Département du Trésor des États-Unis",
+   "Treasury Sanctions Evil Corp, the Russia-Based Cybercriminal Group Behind Dridex Malware",
+   "5 décembre 2019",
+   "Gouvernement",
+   "https://home.treasury.gov/news/press-releases/sm845"
+  ],
+  "crowd": [
+   "CrowdStrike",
+   "BitPaymer Source Code Fork: Meet DoppelPaymer Ransomware and Dridex 2.0",
+   "12 juillet 2019",
+   "Entreprise de recherche",
+   "https://www.crowdstrike.com/en-us/blog/doppelpaymer-ransomware-and-dridex-2/"
+  ],
+  "trend": [
+   "Trend Micro",
+   "An Overview of the DoppelPaymer Ransomware",
+   "5 janvier 2021",
+   "Entreprise de recherche",
+   "https://www.trendmicro.com/en_ca/research/21/a/an-overview-of-the-doppelpaymer-ransomware.html"
+  ],
+  "bleep": [
+   "BleepingComputer",
+   "Core DoppelPaymer ransomware gang members targeted in Europol operation",
+   "6 mars 2023",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/core-doppelpaymer-ransomware-gang-members-targeted-in-europol-operation/?web_view=true"
+  ],
+  "ap": [
+   "Associated Press, par SecurityWeek",
+   "European Police, FBI Bust International Cybercrime Gang",
+   "6 mars 2023",
+   "Article de presse",
+   "https://www.securityweek.com/european-police-fbi-bust-international-cybercrime-gang/"
+  ],
+  "tc": [
+   "TechCrunch, citant Europol",
+   "Police arrest suspected members of prolific DoppelPaymer ransomware gang",
+   "6 mars 2023",
+   "Article de presse",
+   "https://techcrunch.com/2023/03/06/police-arrest-suspected-members-of-prolific-doppelpaymer-ransomware-gang"
+  ],
+  "moldova": [
+   "SecurityWeek",
+   "Suspected DoppelPaymer Ransomware Group Member Arrested",
+   "13 mai 2025",
+   "Article de presse",
+   "https://www.securityweek.com/suspected-doppelpaymer-ransomware-group-member-arrested/"
+  ],
+  "asi": [
+   "ASI Central",
+   "Canadian Courier Companies Suffer Ransomware Attack",
+   "26 août 2020",
+   "Article de presse",
+   "https://members.asicentral.com/news/newsletters/promogram/august-2020/canadian-courier-companies-suffer-ransomware-attack/"
+  ],
+  "rmc": [
+   "Global News",
+   "Student information, financial info published in suspected RMC data leak after cyber attack",
+   "Mis à jour le 20 août 2020",
+   "Article de presse",
+   "https://globalnews.ca/news/7283754/student-financial-rmc-data-leak-cyber-attack"
+  ]
+ }
+}

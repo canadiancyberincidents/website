@@ -1,0 +1,121 @@
+{
+ "group": "Mimori",
+ "reviewed": "2026-12-27",
+ "level": "Peu connu",
+ "thin": true,
+ "kind": "Groupe de vol de données et d’extorsion",
+ "lede": "Mimori est un nouveau groupe d’extorsion qui a commencé à nommer des victimes en octobre 2026.[[zh]] L’entreprise Atos a examiné des fichiers provenant d’une infrastructure qu’elle a liée au groupe et a jugé peu probable que les exploitants soient des débutants.[[atos]]",
+ "facts": [
+  [
+   "Première inscription",
+   "20 octobre 2026[[zh]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue. Des notes internes étaient en partie en russe[[atos]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Non confirmés[[atos]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Recueille des données à des fins d’extorsion[[atos]][[zh]]"
+  ]
+ ],
+ "statep": [
+  "Atos a trouvé du russe dans des notes internes et dans les résultats produits par des outils. Elle dit que cela laisse croire à des exploitants russophones, mais ne montre ni leur nationalité ni leur lieu, et elle n’a confirmé aucun lien avec un groupe connu.[[atos]] La langue n’est pas une preuve d’un lien avec un État."
+ ],
+ "findings": [
+  [
+   "Comment opère-t-il?",
+   "Il vise les serveurs centraux et les sauvegardes",
+   "Atos a trouvé des outils visant des systèmes de connexion, des serveurs VMware et des plateformes de sauvegarde, ainsi que des scripts qui envoient des données vers un stockage en ligne.[[atosb]]",
+   3
+  ],
+  [
+   "Comment entre-t-il?",
+   "Non confirmé",
+   "Une ébauche de demande de rançon affirme l’existence de failles dans des produits de VPN et de virtualisation. Atos a trouvé du code visant une faille de VMware vCenter, CVE-2026-59310, mais n’a pas pu démontrer que c’était le moyen d’accès.[[atos]]",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Aucun programme de chiffrement trouvé",
+   "Atos n’a trouvé aucun programme de chiffrement de Mimori. Elle a toutefois trouvé un script qui arrête des serveurs clés et renomme leurs fichiers de disque.[[atos]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "De grandes entreprises",
+   "Les inscriptions comprennent plusieurs cabinets d’avocats, sociétés financières et entreprises technologiques des États-Unis.[[zh]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Si les autres revendications sont vraies.</b> Les inscriptions sur un site de fuite ne sont pas des intrusions confirmées.[[zh]] Nous n’avons trouvé aucune victime nommée qui ait confirmé une attaque de Mimori."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "atos": [
+   "Atos Threat Research Center",
+   "Mimori ransomware: full research report",
+   "2026",
+   "Entreprise de recherche",
+   "https://www.atos.ai/sites/default/files/2026-10/atos-trc-mimori-ransomware_0.pdf"
+  ],
+  "atosb": [
+   "Atos Threat Research Center",
+   "Mimori ransomware is new. Its operators probably are not.",
+   "26 octobre 2026",
+   "Entreprise de recherche",
+   "https://www.atos.ai/en/news-insights/blog/TRC-mimori-ransomware-new-its-operators-probably-are-not"
+  ],
+  "zh": [
+   "ZeroHour",
+   "mimori: group profile",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://zerohour.day/group/mimori"
+  ]
+ }
+}

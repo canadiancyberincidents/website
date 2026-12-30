@@ -1,0 +1,149 @@
+{
+ "group": "Qiulong",
+ "reviewed": "2026-12-27",
+ "level": "Très peu connu",
+ "thin": true,
+ "kind": "Groupe d’extorsion qui visait des cliniques médicales",
+ "lede": "Qiulong a été actif pendant environ deux mois en 2024, surtout contre des cliniques de santé au Brésil. Il a publié des photos intimes et des dossiers médicaux de patients.[[rlive]][[istoe]][[tecno]]",
+ "facts": [
+  [
+   "Première inscription",
+   "Avril 2024[[rlive]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Inconnus[[istoe]]"
+  ],
+  [
+   "État actuel",
+   "Dernière inscription connue en juin 2024[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Une clinique liée à ses fuites a signalé une demande de cryptomonnaie[[istoe]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Comment fait-il pression sur les victimes?",
+   "Il expose des patients et des familles",
+   "Il a diffusé des photos de patients nus.[[istoe]] Ransomware.live dit qu’il a aussi publié des pièces d’identité de proches des victimes.[[rlive]]",
+   2
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Probablement",
+   "Un avocat représentant un chirurgien a décrit une attaque par rançongiciel.[[tecno]] Nous n’avons trouvé aucune étude technique de son logiciel.",
+   2
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "L’entreprise de sécurité ISH a dit n’avoir aucune autre information sur le groupe.[[tecno]]",
+   2
+  ],
+  [
+   "Qui vise-t-il?",
+   "Des cliniques de santé, presque toutes au Brésil",
+   "WatchGuard mentionne une seule organisation hors du Brésil, un fournisseur de soins de santé au Canada.[[wg]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "La police de deux États brésiliens a dit enquêter en 2024.[[istoe]] Nous n’avons trouvé aucune arrestation.",
+   2
+  ]
+ ],
+ "attacks": [
+  [
+   "Clinique de chirurgie plastique à Curitiba, Brésil",
+   "Décembre 2023",
+   "Confirmé par l’avocat de la clinique, qui a dit que les ordinateurs de celle-ci avaient été attaqués et qu’elle avait ensuite subi une extorsion. La clinique l’a signalé à la police et à l’autorité brésilienne de protection des données.[[istoe]]",
+   "Des articles de presse lient le cas à la fuite de Qiulong d’avril 2024.[[istoe]][[tecno]] Le chirurgien a dit que les photos qu’il avait vues n’étaient pas celles de ses patients.[[tecno]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Si la revendication canadienne est réelle.</b> Le groupe a dit avoir passé des semaines dans le réseau d’Indigo ENT Group, un fournisseur de soins de santé de Coquitlam, en Colombie-Britannique, et avoir pris des milliers de dossiers de patients.[[indigo]] Nous n’avons trouvé aucune déclaration publique de la clinique ou d’un organisme de réglementation qui le confirme.",
+  "<b>Comment il entre.</b> ISH a dit qu’on ne savait pas clairement comment les attaques au Brésil s’étaient produites.[[istoe]]",
+  "<b>S’il a disparu.</b> Aucune nouvelle inscription n’est parue depuis juin 2024.[[rlive]] Il a peut-être cessé ses activités ou changé de nom."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "rlive": [
+   "Ransomware.live",
+   "Qiulong: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/qiulong"
+  ],
+  "istoe": [
+   "IstoÉ",
+   "Hackers invadem sistema de clínicas de cirurgia plástica e vazam fotos de pacientes nus (in Portuguese)",
+   "30 avril 2024, mis à jour le 3 mai 2024",
+   "Article de presse",
+   "https://istoe.com.br/hackers-invadem-sistema-de-clinicas-de-cirurgia-plastica-e-vazam-fotos-de-pacientes-nus/"
+  ],
+  "tecno": [
+   "Tecnoblog",
+   "Clínicas brasileiras sofrem vazamento de fotos de pacientes nus (in Portuguese)",
+   "29 avril 2024",
+   "Article de presse",
+   "https://tecnoblog.net/noticias/clinicas-brasileiras-sofrem-vazamento-de-fotos-de-pacientes-nus/"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Qiulong: ransomware tracker entry",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://www.watchguard.com/es/wgrd-red-cell/ransomware-tracker/qiulong"
+  ],
+  "indigo": [
+   "Ransomware.live",
+   "Listing for www.indigoent.ca",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/d3d3LmluZGlnb2VudC5jYUBxaXVsb25n"
+  ]
+ }
+}

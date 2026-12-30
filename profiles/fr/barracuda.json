@@ -1,0 +1,169 @@
+{
+ "group": "Barracuda",
+ "reviewed": "2026-12-27",
+ "level": "Nouveau, en partie documenté",
+ "thin": true,
+ "kind": "Groupe de rançongiciel et de vol de données apparu en 2026",
+ "lede": "Un groupe à site de fuite qui a commencé à publier des noms de victimes en août 2026.[[rnews]] Il n’a aucun lien avec Barracuda Networks, l’entreprise de sécurité au nom semblable.[[bn]][[cypro]] Le comté de Rocky View, en Alberta, a signalé en décembre 2026 une attaque par rançongiciel, que le groupe a revendiquée.[[cjwe]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Première inscription le 6 août 2026[[rnews]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Non établis"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Demande de l’argent et met en vente des données volées[[bn]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il met généralement les données volées en vente avant de les diffuser gratuitement.[[bn]] Il aurait demandé 150 000 dollars américains pour des données qui, selon lui, proviennent de South Portland, au Maine.[[bn]]",
+   2
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "C’est ce qu’il dit",
+   "Sa demande de rançon dit que les données sont à la fois copiées et chiffrées.[[bn]] Le comté de Rocky View a signalé une attaque par rançongiciel; le groupe l’a revendiquée.[[cjwe]]",
+   2
+  ],
+  [
+   "Comment entre-t-il?",
+   "Non établi",
+   "Nous n’avons trouvé aucun compte rendu solide d’un enquêteur sur la façon dont il s’introduit dans les systèmes.",
+   0
+  ],
+  [
+   "Est-il lié à Barracuda Networks?",
+   "Non",
+   "BreachNews et CyPro rapportent que le groupe n’a aucun lien avec l’entreprise.[[bn]][[cypro]]",
+   2
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Aucune source que nous avons lue n’établit un lieu.",
+   0
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "attacks": [
+  [
+   "Comté de Rocky View, Alberta",
+   "Décembre 2026",
+   "Confirmé. Le comté a dit qu’il se remettait d’une attaque par rançongiciel commencée le 13 décembre.[[cjwe]]",
+   "Le groupe a revendiqué l’attaque et environ 1,5 million de fichiers. Le comté n’avait pas confirmé ce qui avait été consulté.[[cjwe]]"
+  ],
+  [
+   "Femern Link Contractors, Danemark",
+   "Octobre 2026",
+   "Confirmé. Le maître d’ouvrage du projet de tunnel a dit que de l’information, y compris des données personnelles, avait été volée.[[cypro]]",
+   "Le groupe a inscrit l’entrepreneur. Son récit de l’attaque n’est pas vérifié.[[cypro]]"
+  ],
+  [
+   "Micro-Comm, États-Unis",
+   "Juillet 2026",
+   "Confirmé. L’entreprise a signalé avoir découvert une cyberattaque.[[micro]]",
+   "Le groupe a revendiqué l’attaque et publié des fichiers qu’il disait volés.[[micro]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Son ancienneté.</b> Un fournisseur dit qu’il est apparu à la fin de 2024, sans montrer pourquoi.[[galaxy]] Le site de suivi que nous avons consulté fait remonter sa première inscription à août 2026.[[rnews]]",
+  "<b>Si les données revendiquées sont réelles ou complètes.</b> Le nombre et la taille des fichiers viennent du groupe, et les victimes ne les ont généralement pas confirmés.[[bn]][[cjwe]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "rnews": [
+   "Ransomnews",
+   "Barracuda: victims, status, activity",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://ransomnews.com/ransomtracker/group/barracuda/"
+  ],
+  "bn": [
+   "BreachNews",
+   "Barracuda Ransomware Group Claims Theft of South Portland Police Files and Crime Scene Photos",
+   "30 novembre 2026",
+   "Article de presse",
+   "https://breachnews.com/ransomware/south-portland-barracuda-leak-site-claim/"
+  ],
+  "cypro": [
+   "CyPro",
+   "Barracuda ransomware claim targets FLC",
+   "28 octobre 2026",
+   "Blogue d’un fournisseur de sécurité",
+   "https://cypro.co.uk/insights/cyber-bulletins/barracuda-ransomware-claim-targets-flc/"
+  ],
+  "cjwe": [
+   "CJWE",
+   "Rocky View County hit by ransomware attack, services still disrupted",
+   "21 décembre 2026",
+   "Article de presse",
+   "https://cjwe.ca/2026/12/21/rocky-view-county-hit-by-ransomware-attack-services-still-disrupted/"
+  ],
+  "micro": [
+   "Ransomnews",
+   "Micro-Comm hack is separate from the US water attacks",
+   "1er septembre 2026",
+   "Article de presse",
+   "https://ransomnews.com/micro-comm-water-plc-attacks-2026/"
+  ],
+  "galaxy": [
+   "GalaxyWarden",
+   "Micro-Comm Inc. Listed by Barracuda Ransomware Group",
+   "Août 2026",
+   "Blogue d’un fournisseur de sécurité",
+   "https://www.galaxywarden.com/blog/breach/micro-comm-inc-barracuda-2026-08"
+  ]
+ }
+}

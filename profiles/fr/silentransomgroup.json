@@ -1,0 +1,264 @@
+{
+ "group": "SilentRansomGroup",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de vol de données et d’extorsion",
+ "lede": "S’écrit habituellement Silent Ransom Group. Il téléphone ou écrit par courriel à des employés en se faisant passer pour le soutien informatique, vole des fichiers et exige un paiement, habituellement sans rien verrouiller. Le FBI dit qu’il se concentre sur les cabinets d’avocats américains depuis le printemps 2023.[[fbi26]]",
+ "facts": [
+  [
+   "Première apparition",
+   "2022[[fbi25]]"
+  ],
+  [
+   "Autres noms",
+   "Luna Moth, Chatty Spider, UNC3753[[fbi26]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Appels téléphoniques où il se fait passer pour le soutien informatique; parfois une visite en personne[[fbi26]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Cabinets d’avocats et autres services professionnels[[fbi26]][[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Le FBI dit qu’il utilise des données volées à des fins d’extorsion[[fbi26]]"
+  ]
+ ],
+ "statep": [
+  "Nous n’avons trouvé aucun rapport de gouvernement ou de recherche liant ce groupe à un État. C’est une lacune dans ce qui est publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Comment entre-t-il?",
+   "Il demande aux employés de le laisser entrer",
+   "Un appelant qui prétend être des TI demande un accès à distance à l’ordinateur. Des courriels antérieurs utilisaient de fausses factures d’abonnement pour amener les gens à téléphoner.[[fbi26]]",
+   4
+  ],
+  [
+   "Envoie-t-il vraiment des gens dans les bureaux?",
+   "Oui, selon le FBI",
+   "Si l’accès à distance échoue, quelqu’un peut se présenter sur place et brancher un support de stockage.[[fbi26]] Google croit que les visites qu’elle a observées sont probablement liées à ce groupe, mais ne l’a pas confirmé officiellement.[[gtig]]",
+   4
+  ],
+  [
+   "À quelle vitesse agit-il?",
+   "Souvent en moins d’un jour ouvrable",
+   "Dans des cas récents, Google a vu la recherche de données commencer moins d’une heure après le contact.[[gtig]]",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Habituellement non",
+   "Il a utilisé le rançongiciel LockBit en 2022, puis est passé au vol seul.[[gtig]]",
+   3
+  ],
+  [
+   "Est-il issu de Conti?",
+   "Une entreprise le dit",
+   "AdvIntel a dit en 2022 que d’anciens membres de Conti l’avaient formé.[[bleep]] Unit 42 a dit à l’époque ne pas pouvoir confirmer le lien.[[unit]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Les employés savent-ils comment notre véritable équipe des TI communiquera avec eux, et comment le vérifier?",
+   "Le FBI recommande une politique claire sur la façon dont les TI communiquent avec les employés et s’identifient auprès d’eux.[[fbi26]]"
+  ],
+  [
+   "La réception arrêterait-elle un « technicien » que personne n’a demandé?",
+   "Google recommande de vérifier les pièces d’identité, de faire correspondre les visites à des bons de travail et d’accompagner le personnel de service.[[gtig]]"
+  ],
+  [
+   "Quelqu’un peut-il brancher une clé USB dans un ordinateur qui contient des dossiers de clients?",
+   "Le FBI recommande de bloquer les supports externes sur les appareils contenant des données sensibles.[[fbi26]]"
+  ],
+  [
+   "Bloquons-nous les outils d’assistance à distance que nous n’utilisons pas?",
+   "Le groupe s’appuie sur des outils ordinaires comme AnyDesk, Zoho Assist et Quick Assist, qui ne sont pas nuisibles en soi.[[fbi26]]"
+  ],
+  [
+   "Remarquerions-nous quelqu’un qui cherche et télécharge rapidement de nombreux dossiers de clients?",
+   "Google recommande des alertes pour les recherches rapides et les téléchargements massifs dans les systèmes de gestion de documents.[[gtig]]"
+  ]
+ ],
+ "technote": "Les numéros de techniques MITRE ATT&CK proviennent du rapport de Google de juin 2026 sur ce groupe.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1566.004",
+   "Spearphishing Voice",
+   "Appels où il se fait passer pour le centre d’assistance des TI.[[gtig]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1219",
+   "Remote Access Software",
+   "Outils courants d’assistance et de partage d’écran.[[gtig]][[fbi26]]"
+  ],
+  [
+   "Vol de données",
+   "T1005",
+   "Data from Local System",
+   "Fichiers recherchés et recueillis dans les systèmes de la victime.[[gtig]]"
+  ],
+  [
+   "Vol de données",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "Fichiers transférés vers un stockage infonuagique grand public comme OneDrive ou Google Drive.[[gtig]][[fbi26]]"
+  ],
+  [
+   "Vol de données",
+   "T1052.001",
+   "Exfiltration over USB",
+   "Fichiers copiés sur un support de stockage par une personne présente dans le bureau.[[gtig]][[fbi26]]"
+  ]
+ ],
+ "events": [
+  [
+   "2022",
+   "Le groupe devient actif, au moyen de fausses factures d’abonnement.[[gtig]][[unit]]"
+  ],
+  [
+   "Printemps 2023",
+   "Il commence à se concentrer sur les cabinets d’avocats américains.[[fbi26]]"
+  ],
+  [
+   "Mars 2025",
+   "Il se met à se faire passer pour le centre d’assistance des TI de l’entreprise visée.[[gtig]]"
+  ],
+  [
+   "Mai 2025",
+   "Le FBI met en garde les cabinets d’avocats.[[fbi25]]"
+  ],
+  [
+   "Janvier à mai 2026",
+   "Google voit des dizaines d’organisations américaines des secteurs juridique, financier et des services professionnels être visées.[[gtig]]"
+  ],
+  [
+   "Mai 2026",
+   "Un deuxième avertissement du FBI décrit des visites en personne.[[fbi26]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Jones Day, États-Unis",
+   "Signalé en avril 2026",
+   "Confirmé. Le cabinet d’avocats a dit que d’anciens dossiers de 10 clients avaient été consultés après un incident d’hameçonnage.[[jones]]",
+   "Le groupe a revendiqué l’attaque.[[jones]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Les attaques de 2026 contre des cabinets d’avocats canadiens.</b> McCarthy Tétrault et BLG ont confirmé des atteintes à leurs données en octobre 2026, sans nommer d’attaquant.[[mccarthy]][[blg]] Les méthodes semblent similaires, mais nous n’avons trouvé aucune source qui en attribue la responsabilité à ce groupe. L’alerte du Centre pour la cybersécurité n’en nomme aucun.[[cccs]]",
+  "<b>La revendication visant McCague Borlack.</b> Nous n’avons trouvé aucune déclaration publique du cabinet d’avocats torontois confirmant une attaque.",
+  "<b>Qui le dirige.</b> Nous n’avons trouvé aucun rapport nommant ses membres ou le lieu où il se trouve."
+ ],
+ "sources": {
+  "fbi26": [
+   "FBI",
+   "Silent Ransom Group Impersonating IT Personnel through Social Engineering (PDF)",
+   "26 mai 2026",
+   "Gouvernement",
+   "https://www.ic3.gov/CSA/2026/260526.pdf"
+  ],
+  "fbi25": [
+   "FBI",
+   "Silent Ransom Group Targeting Law Firms (PDF)",
+   "23 mai 2025",
+   "Gouvernement",
+   "https://ic3.gov/CSA/2025/250523.pdf"
+  ],
+  "cccs": [
+   "Centre canadien pour la cybersécurité",
+   "AL26-028: Ongoing help desk voice phishing campaign targeting Canadian organizations",
+   "28 octobre 2026",
+   "Gouvernement",
+   "https://cyber.gc.ca/en/alerts-advisories/al26-028-ongoing-help-desk-voice-phishing-campaign-targeting-canadian-organizations"
+  ],
+  "gtig": [
+   "Mandiant et Google Threat Intelligence Group",
+   "Seeking Counsel: Ongoing Targeted Campaign Against US Law Firms",
+   "5 juin 2026",
+   "Entreprise de recherche",
+   "https://cloud.google.com/blog/topics/threat-intelligence/targeted-campaign-us-law-firms"
+  ],
+  "unit": [
+   "Palo Alto Networks Unit 42",
+   "Threat Assessment: Luna Moth Callback Phishing Campaign",
+   "21 novembre 2022",
+   "Entreprise de recherche",
+   "https://unit42.paloaltonetworks.com/luna-moth-callback-phishing/"
+  ],
+  "bleep": [
+   "BleepingComputer, citant AdvIntel",
+   "Conti extortion gangs behind surge of BazarCall phishing attacks",
+   "10 août 2022",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/conti-extortion-gangs-behind-surge-of-bazarcall-phishing-attacks/"
+  ],
+  "jones": [
+   "Legal Cheek",
+   "Jones Day confirms cyber attack after hackers access client files",
+   "7 avril 2026",
+   "Article de presse",
+   "https://www.legalcheek.com/2026/04/jones-day-confirms-cyber-attack-after-hackers-access-client-files/"
+  ],
+  "mccarthy": [
+   "McCarthy Tétrault",
+   "Statement from McCarthy Tétrault",
+   "29 octobre 2026",
+   "Avis de la victime",
+   "https://www.mccarthy.ca/en/news-and-announcements/statement-from-mccarthy-tetrault-10-29-2026"
+  ],
+  "blg": [
+   "Borden Ladner Gervais",
+   "BLG statement",
+   "Octobre 2026",
+   "Avis de la victime",
+   "https://www.blg.com/en/about-us/news/2026/10/blg-statement"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "SilentRansomGroup: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/SilentRansomGroup"
+  ]
+ }
+}

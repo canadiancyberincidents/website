@@ -1,0 +1,135 @@
+{
+ "group": "PixelLeaks",
+ "reviewed": "2026-12-27",
+ "level": "Très peu connu",
+ "thin": true,
+ "kind": "Nouveau groupe d’extorsion de données",
+ "lede": "PixelLeaks est un groupe d’extorsion de données apparu en novembre 2026. Il inscrit des organisations sur un site de fuite avec des échéances. L’entreprise de sécurité CyberXTRON a vu des revendications de vol de données, mais aucun logiciel de chiffrement ni demande de rançon.[[cx]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Novembre 2026[[cx]][[wg]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Inconnus"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "part",
+   "Un site d’extorsion avec des échéances; aucun montant de rançon observé[[cx]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Que fait-il?",
+   "Il menace de publier des données",
+   "Il annonce des divulgations à venir avec des échéances. CyberXTRON l’a vu publier une archive quelques heures après la fin d’un délai.[[cx]]",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Non observé",
+   "CyberXTRON n’a trouvé ni outil de chiffrement ni demande de rançon.[[cx]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "CyberXTRON dit qu’on ne sait pas qui le dirige.[[cx]]",
+   3
+  ],
+  [
+   "Comment entre-t-il?",
+   "Inconnu",
+   "CyberXTRON n’a observé aucun moyen d’accès.[[cx]] Un site de suivi lui associe des techniques, dont le chiffrement, sans en montrer de preuves.[[soc]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "De nombreux secteurs et pays",
+   "La technologie et les services financiers arrivent en tête de ses inscriptions, et les États-Unis et l’Inde sont les pays les plus souvent inscrits.[[rlive]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Si les revendications sont réelles.</b> CyberXTRON dit qu’elles proviennent du site du groupe lui-même et ne sont pas vérifiées, et que beaucoup des premières inscriptions ne nommaient pas l’organisation.[[cx]]",
+  "<b>S’il est lié à un autre groupe.</b> Les sources que nous avons lues ne signalent aucun lien."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "cx": [
+   "CyberXTRON",
+   "PixelLeaks ransomware reveals growing leak activity",
+   "11 novembre 2026",
+   "Recherches d’une entreprise de sécurité",
+   "https://cyberxtron.com/resources/blogs/pixelleaks-ransomware-reveals-growing-leak-activity-8312"
+  ],
+  "wg": [
+   "WatchGuard",
+   "PixelLeaks: ransomware tracker entry",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/pixelleaks"
+  ],
+  "soc": [
+   "SOCRadar",
+   "PixelLeaks: group profile",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://ransomware.socradar.io/groups/pixelleaks"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "PixelLeaks: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/pixelleaks"
+  ]
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "group": "Iah6477",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "thin": true,
+ "kind": "Groupe d’extorsion de données, connu sous le nom de Cinder",
+ "lede": "Iah6477 est l’étiquette que des sites de suivi donnent au site de fuite d’un groupe appelé Cinder. Elle vient du début de l’adresse du site.[[cx]] Le groupe vole des données et menace de les publier.[[rp]]",
+ "facts": [
+  [
+   "Première inscription",
+   "20 août 2026[[rp]]"
+  ],
+  [
+   "Autres noms",
+   "Cinder; Iah647[[rp]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Non confirmés pour ce groupe"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Inscrit des organisations avec un compte à rebours et offre leurs données en téléchargement si elles ne paient pas[[rp]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Verrouille-t-il des systèmes?",
+   "Aucun outil de chiffrement connu",
+   "Red Piranha décrit une extorsion de données, sans programme de chiffrement ni demande de rançon connus.[[rp]]",
+   3
+  ],
+  [
+   "Comment entre-t-il?",
+   "Peut-être par des appels de personnes se faisant passer pour le soutien des TI",
+   "Red Piranha dit qu’il n’existe aucun rapport d’incident propre à Cinder. Elle lui applique des méthodes observées dans un ensemble plus large d’attaquants : de faux appels du centre d’assistance et de fausses pages de connexion à Microsoft 365.[[rp]]",
+   3
+  ],
+  [
+   "Est-ce un changement de nom?",
+   "Peut-être d’un groupe appelé Pink",
+   "Red Piranha rapporte que c’est l’évaluation d’Arctic Wolf, avec une confiance modérée.[[rp]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Surtout des organisations américaines",
+   "Red Piranha dit que la fabrication et la production alimentaire arrivent en tête.[[rp]]",
+   3
+  ],
+  [
+   "Les revendications sont-elles vraies?",
+   "Non confirmé",
+   "À la mi-octobre, Red Piranha n’avait trouvé aucune confirmation d’une victime, d’un organisme de réglementation ou de la police, et n’avait pas vérifié les volumes de données revendiqués.[[rp]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Quelle entreprise est « rogers-group ».</b> Un site de suivi des sites de fuite l’identifie comme Rogers Group, une entreprise de matériaux de construction du Tennessee, et n’a pas vérifié la revendication du groupe.[[bsr]] Il ne faut pas la confondre avec Rogers Communications, l’entreprise canadienne de télécommunications. Nous n’avons rien trouvé qui montre que l’inscription concerne une organisation canadienne.",
+  "<b>Qui le dirige.</b> Nous n’avons trouvé ni lieu ni exploitant nommé."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "cx": [
+   "CyberXTron",
+   "Cinder ransomware and the extortion pipeline",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de sécurité",
+   "https://cyberxtron.com/resources/blogs/cinder-ransomware-and-the-extortion-pipeline-8184"
+  ],
+  "rp": [
+   "Red Piranha",
+   "Threat Intelligence Report, October 13 to 19, 2026",
+   "Octobre 2026",
+   "Entreprise de sécurité",
+   "https://www.redpiranha.net/news/threat-intelligence-report-oct-13-oct-19-2026"
+  ],
+  "bsr": [
+   "Breachsense",
+   "Rogers Group listing",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.breachsense.com/breaches/rogers-group-data-breach/"
+  ]
+ }
+}

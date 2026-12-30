@@ -1,0 +1,201 @@
+{
+ "group": "IMNCrew",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "thin": true,
+ "kind": "Groupe de rançongiciel et de vol de données, silencieux depuis 2025",
+ "lede": "IMNCrew, ou IMN Crew, a été repéré pour la première fois en mars 2025. Il a commencé par voler des données et s’est mis plus tard à verrouiller aussi des fichiers.[[srm]] L’essentiel de ce que l’on sait vient d’une seule entreprise, S-RM. Les sites de suivi ne montrent aucune nouvelle inscription depuis septembre 2025.[[bs]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Fin mars 2025[[srm]]"
+  ],
+  [
+   "Autres noms",
+   "IMN Crew[[srm]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Pare-feu, VPN et autres systèmes exposés à Internet[[srm]]"
+  ],
+  [
+   "État actuel",
+   "Aucune nouvelle inscription depuis septembre 2025[[bs]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "S-RM juge qu’il est probablement motivé par l’argent. Il exige un paiement en cryptomonnaie[[srm]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "S-RM dit qu’il exige de la cryptomonnaie, notamment des bitcoins, et menace de publier ce qu’il a pris.[[srm]]",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Oui, sous Windows",
+   "S-RM n’a vu que des appareils Windows touchés, et croit que le logiciel a probablement été créé avec l’outil divulgué d’un autre groupe.[[srm]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Ses messages sont polis, et S-RM dit que leur auteur se fait peut-être passer pour une personne britannique ou américaine.[[srm]] Cela ne montre pas où il se trouve.",
+   3
+  ],
+  [
+   "Est-ce un ancien groupe sous un nouveau nom?",
+   "Peut-être, non confirmé",
+   "Dans un cas, des commandes contenaient « moisha », le nom d’un groupe d’extorsion de 2022. S-RM n’a pas pu confirmer de lien.[[srm]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "De plus petites organisations",
+   "Les cinq premières victimes étaient de petite ou de moyenne taille, ou comptaient moins de 1 000 employés. S-RM croit qu’il cherche des systèmes exposés, et non des cibles particulières.[[srm]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Nos pare-feu et nos VPN sont-ils corrigés et fermés à tout ce qui n’en a pas besoin?",
+   "S-RM dit que le groupe entre par des systèmes exposés à Internet.[[srm]]"
+  ],
+  [
+   "Remarquerions-nous quelqu’un qui passe d’un ordinateur à l’autre par bureau à distance?",
+   "C’est ainsi que S-RM l’a vu se propager après avoir récupéré des mots de passe enregistrés.[[srm]]"
+  ],
+  [
+   "Remarquerions-nous un outil de sauvegarde que nous n’avons pas installé?",
+   "Le groupe a utilisé Restic, un programme de sauvegarde légitime, pour copier des données vers l’extérieur.[[srm]]"
+  ]
+ ],
+ "technote": "S-RM n’a pas cité de numéros de techniques. Nous avons établi la correspondance entre sa description et les codes MITRE ATT&CK. Cette description repose sur un petit nombre de cas du début.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1190, T1133",
+   "Exploit Public-Facing Application, External Remote Services",
+   "Pare-feu, VPN et systèmes semblables exposés à Internet.[[srm]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1555",
+   "Credentials from Password Stores",
+   "Mots de passe enregistrés récupérés avec LaZagne.[[srm]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1021.001",
+   "Remote Desktop Protocol",
+   "Bureau à distance utilisé pour atteindre d’autres ordinateurs.[[srm]]"
+  ],
+  [
+   "Vol de données",
+   "T1560",
+   "Archive Collected Data",
+   "Fichiers réunis dans des archives zip. Restic a servi à envoyer des données à l’extérieur.[[srm]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Fichiers Windows verrouillés après la prise de données.[[srm]]"
+  ]
+ ],
+ "events": [
+  [
+   "Mars 2025",
+   "Le groupe est repéré pour la première fois.[[srm]]"
+  ],
+  [
+   "Avril 2025",
+   "Il ouvre un site de fuite vers le 15 avril. S-RM compte cinq victimes nommées.[[srm]]"
+  ],
+  [
+   "Septembre 2025",
+   "Sa dernière inscription sur les sites de suivi nomme Jansen Furniture.[[jan]][[bs]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Si sa revendication canadienne est bien canadienne.</b> Ransomware.live indique que Jansen Furniture est canadienne.[[jan]] Breachsense l’inscrit aux Pays-Bas,[[bs]] et la page de contact de l’entreprise donne un numéro de téléphone avec l’indicatif de pays néerlandais.[[jc]] Nous n’avons trouvé aucune déclaration de l’entreprise au sujet d’une attaque.",
+  "<b>S’il a disparu.</b> Un site de fuite silencieux ne le prouve pas. Des groupes peuvent revenir ou changer de nom.",
+  "<b>S’il tient parole.</b> S-RM n’a pas pu dire s’il respecte les ententes.[[srm]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "srm": [
+   "S-RM",
+   "Ransomware in focus: Meet IMN Crew",
+   "24 avril 2025",
+   "Entreprise de recherche",
+   "https://www.s-rminform.com/latest-thinking/ransomware-in-focus-meet-imn-crew"
+  ],
+  "bs": [
+   "Breachsense",
+   "IMNCrew: victims named",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.breachsense.com/ransomware-groups/imncrew/"
+  ],
+  "jan": [
+   "Ransomware.live",
+   "Listing for Jansen Furniture",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/SmFuc2VuZnVybml0dXJlLmNvbUBJTU5DcmV3"
+  ],
+  "jc": [
+   "Jansen Furniture",
+   "Contact page",
+   "Consulté le 27 décembre 2026",
+   "Site Web de l’entreprise",
+   "https://jansenfurniture.com/contact/"
+  ]
+ }
+}

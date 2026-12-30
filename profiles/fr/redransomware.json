@@ -1,0 +1,210 @@
+{
+ "group": "Redransomware",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Groupe de rançongiciel, aussi appelé Red CryptoApp",
+ "lede": "Un petit groupe qui a verrouillé des systèmes et publié des données volées au premier semestre de 2024 sur un site de fuite intitulé « Wall of Shame » (mur de la honte).[[net]][[rlive]] Les sites de suivi ne montrent rien de nouveau de sa part depuis juin 2024.[[rlive]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Début de 2024; un chercheur voit des signes d’activité dès décembre 2023[[net]]"
+  ],
+  [
+   "Autres noms",
+   "Red Ransomware, Red CryptoApp[[socr]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Non connus de façon fiable[[proven]]"
+  ],
+  [
+   "État actuel",
+   "Semble inactif depuis juin 2024[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Sa page de négociation affichait à une victime une demande de 5 millions de dollars américains[[net]]"
+  ]
+ ],
+ "statep": [
+  "Nous n’avons trouvé aucun rapport de gouvernement ou de recherche liant ce groupe à un État. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Est-ce un ancien groupe sous un nouveau nom?",
+   "Non établi",
+   "Une partie de sa demande de rançon correspond à une demande utilisée par le groupe Maze en 2020. Le chercheur de Netenrich a dit qu’il faut plus de preuves avant de parler d’un groupe dérivé.[[net]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Proven Data, une entreprise d’intervention en cas d’incident, dit qu’il n’y a aucune information publique fiable sur son origine.[[proven]]",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Les victimes étaient dirigées vers une page de clavardage privée affichant la demande, une échéance et une adresse bitcoin.[[net]]",
+   3
+  ],
+  [
+   "Comment fonctionne-t-il?",
+   "Il verrouille des fichiers et menace de publier des données",
+   "Un échantillon testé par PCrisk a chiffré des fichiers et laissé une note disant que des données privées avaient été téléchargées.[[pcrisk]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Surtout les États-Unis, dans de nombreux secteurs",
+   "Les logiciels et la fabrication ressortaient parmi ses premières victimes. Le Canada, le Danemark, l’Inde, l’Italie, Singapour et l’Espagne figuraient aussi dans la liste.[[net]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Pourrions-nous nous rétablir sans payer?",
+   "PCrisk n’indique aucun outil de déchiffrement gratuit pour ce rançongiciel,[[pcrisk]] et Proven Data n’en connaît aucun qui soit public et fiable.[[proven]]"
+  ],
+  [
+   "Si nous devions arrêter des systèmes, pourrions-nous continuer à travailler?",
+   "Targus, une entreprise dont le groupe a ensuite revendiqué l’attaque, a vu ses activités interrompues par les mesures qu’elle a prises pour contenir une intrusion.[[sec]][[sc]]"
+  ],
+  [
+   "Savons-nous quelles données notre fournisseur de TI détient pour nous?",
+   "La seule organisation canadienne que les sites de suivi montrent pour ce groupe est décrite comme un fournisseur de services de TI complets.[[k2]] Cette revendication n’est pas vérifiée.[[k2]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK, que nous avons fait correspondre à ce qu’ont rapporté des chercheurs. La façon dont le groupe entre, se déplace et prend des données n’a pas été publiée.",
+ "tech": [
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Les fichiers sont chiffrés et reçoivent une nouvelle extension qui porte le nom du groupe.[[pcrisk]][[net]]"
+  ]
+ ],
+ "events": [
+  [
+   "Février 2024",
+   "Une demande de rançon est datée du 18 février, et les attaques commencent probablement vers ce moment.[[net]]"
+  ],
+  [
+   "Mars 2024",
+   "Son site de fuite apparaît avec les données de 11 victimes.[[net]]"
+  ],
+  [
+   "Avril 2024",
+   "Il revendique une attaque contre Targus, un fabricant d’accessoires mobiles.[[sc]]"
+  ],
+  [
+   "Juin 2024",
+   "Sa dernière inscription connue.[[rlive]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Targus, États-Unis",
+   "Avril 2024",
+   "Confirmé. La société mère, B. Riley Financial, a dit à l’autorité américaine des valeurs mobilières avoir découvert le 5 avril qu’un intrus avait obtenu l’accès à certains systèmes de fichiers de Targus.[[sec]]",
+   "Le groupe a publié le nom de Targus sur son site de fuite. Le document déposé par l’entreprise ne nomme aucun attaquant, et la société mère n’avait pas commenté la revendication au moment de l’article.[[sec]][[sc]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Comment il entre.</b> SOCRadar mentionne l’hameçonnage et des failles logicielles,[[socr]] mais Proven Data dit que ses moyens d’accès ne sont pas connus de façon fiable.[[proven]]",
+  "<b>Les revendications canadiennes.</b> Nous n’avons trouvé aucune déclaration publique de K2 Systems confirmant une attaque. Ransomware.live dit ne pas vérifier ces inscriptions.[[k2]]",
+  "<b>S’il a disparu.</b> Il est silencieux depuis juin 2024.[[rlive]] Des groupes comme celui-ci peuvent revenir ou changer de nom."
+ ],
+ "sources": {
+  "net": [
+   "Netenrich",
+   "Red CryptoApp: a new ransomware threat group",
+   "3 avril 2024, mis à jour le 31 juillet 2025",
+   "Entreprise de recherche",
+   "https://netenrich.com/blog/red-cryptoapp-ransomware-new-threat-group"
+  ],
+  "socr": [
+   "SOCRadar",
+   "Dark Web Profile: Red Ransomware",
+   "Avril 2024, mis à jour en 2026",
+   "Entreprise de recherche",
+   "https://socradar.io/blog/dark-web-profile-red-ransomware/"
+  ],
+  "proven": [
+   "Proven Data",
+   "Red Ransomware: How RedCryptoApp Attacks, Encrypts Data, and Extorts Organizations",
+   "Consulté le 27 décembre 2026",
+   "Entreprise d’intervention en cas d’incident",
+   "https://www.provendata.com/blog/red-ransomware"
+  ],
+  "pcrisk": [
+   "PCrisk",
+   "REDCryptoApp ransomware: removal and decryption options",
+   "28 mars 2024",
+   "Site Web de sécurité",
+   "https://www.pcrisk.com/removal-guides/29510-redcryptoapp-ransomware"
+  ],
+  "sec": [
+   "B. Riley Financial, document déposé auprès de la SEC des États-Unis",
+   "Form 8-K on the Targus incident",
+   "8 avril 2024",
+   "Document déposé par l’entreprise",
+   "https://www.sec.gov/Archives/edgar/data/1464790/000121390024031252/ea0203500-8k_briley.htm"
+  ],
+  "sc": [
+   "SC Media",
+   "Red Ransomware takes credit for Targus attack",
+   "22 avril 2024",
+   "Article de presse",
+   "https://scworld.com/brief/red-ransomware-takes-credit-for-targus-attack"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Redransomware: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/redransomware"
+  ],
+  "k2": [
+   "Ransomware.live",
+   "Listing for K2systems.ca",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/SzJzeXN0ZW1zLmNhQHJlZHJhbnNvbXdhcmU"
+  ]
+ }
+}

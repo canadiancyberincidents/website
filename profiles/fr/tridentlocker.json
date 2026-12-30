@@ -1,0 +1,197 @@
+{
+ "group": "Tridentlocker",
+ "reviewed": "2026-12-27",
+ "level": "Très peu connu",
+ "thin": true,
+ "kind": "Groupe de rançongiciel et d’extorsion",
+ "lede": "Tridentlocker s’est fait remarquer en novembre 2025 et a rapidement revendiqué des attaques contre le service postal belge et un fournisseur du gouvernement américain.[[rec]] Les deux ont confirmé un incident.[[rec]][[dic]] Nous n’avons trouvé aucune étude détaillée du groupe lui-même.",
+ "facts": [
+  [
+   "Première apparition",
+   "Novembre 2025[[rec]][[wg]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Une faille d’un logiciel de transfert de fichiers, dans un cas connu[[hj]]"
+  ],
+  [
+   "État actuel",
+   "Aucune nouvelle inscription depuis le 4 septembre 2026[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "part",
+   "Des sites de suivi font état d’extorsion; on ne savait pas clairement si bpost avait reçu une demande de rançon[[wg]][[itd]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Comment entre-t-il?",
+   "Une faille logicielle, dans un cas",
+   "Sedgwick a dit que l’intrus avait utilisé une faille de son logiciel de transfert de fichiers et atteint un serveur.[[hj]] Nous n’avons rien trouvé de semblable publié sur ses autres revendications.",
+   2
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Oui, dans un cas connu",
+   "Sedgwick a restauré des données verrouillées à partir d’une sauvegarde.[[hj]] WatchGuard classe aussi le groupe parmi ceux qui verrouillent des fichiers.[[wg]]",
+   2
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Aucune source consultée ne donne de lieu.",
+   0
+  ],
+  [
+   "Que veut-il?",
+   "Probablement de l’argent",
+   "Il publie des fichiers volés sur un site de fuite.[[dic]] Nous n’avons trouvé aucune demande de rançon publiée.",
+   2
+  ],
+  [
+   "Qui vise-t-il?",
+   "Surtout les États-Unis et le Royaume-Uni",
+   "La technologie et les services professionnels arrivent en tête de ses quelques inscriptions.[[rlive]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Notre logiciel de transfert de fichiers est-il corrigé, et les anciennes données en sont-elles retirées?",
+   "L’intrusion chez Sedgwick a commencé par une faille dans ce type de logiciel, et le serveur contenait des renseignements personnels et de santé.[[hj]]"
+  ],
+  [
+   "Ce serveur est-il isolé de tout le reste, avec une sauvegarde?",
+   "Sedgwick a dit que son système était isolé du reste de l’entreprise,[[rec]] et elle a restauré ses données le lendemain.[[hj]]"
+  ],
+  [
+   "Savons-nous quels fournisseurs détiennent les données de nos clients?",
+   "La fuite de bpost touchait une plateforme d’échange exploitée par un fournisseur externe.[[dic]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Sedgwick Government Solutions, États-Unis",
+   "Novembre et décembre 2025",
+   "Confirmé. L’intrus est entré pour la première fois le 16 novembre et a été détecté le 4 décembre. Des renseignements personnels et de santé se trouvaient sur le serveur.[[hj]]",
+   "Le groupe a revendiqué l’attaque la veille du jour de l’An et dit avoir pris 3,4 Go.[[rec]]"
+  ],
+  [
+   "bpost, Belgique",
+   "Décembre 2025",
+   "Confirmé. Une fuite de données limitée dans un service, sans lien avec les lettres ou les colis.[[dic]]",
+   "Le groupe a publié environ 30 Go qui, selon lui, provenaient de bpost.[[dic]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Les revendications canadiennes.</b> Nous n’avons trouvé aucune déclaration publique de GuestTek ou de Calmec confirmant une attaque. Ces inscriptions sont à considérer comme des revendications.",
+  "<b>Ses méthodes habituelles.</b> Malpedia, un catalogue de recherche, dit qu’il utilise des mots de passe volés, l’hameçonnage et des logiciels non corrigés.[[mal]] La seule référence qu’il cite ne décrit pas ces méthodes; nous ne les considérons donc pas comme établies.",
+  "<b>Une attaque ultérieure contre bpost.</b> bpost a signalé un autre vol de données en décembre 2026. L’article que nous avons lu ne nomme pas l’auteur.[[itd2]] Il ne faut pas présumer qu’il s’agit de ce groupe.",
+  "<b>S’il est encore actif.</b> Ransomware.live a relevé que son site de fuite était hors ligne pendant tout le mois précédant sa vérification de novembre 2026.[[rlive]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "rec": [
+   "The Record",
+   "Sedgwick confirms cyber incident affecting its major federal contractor subsidiary",
+   "2 janvier 2026",
+   "Article de presse",
+   "https://therecord.media/sedgwick-cyber-incident-ransomware"
+  ],
+  "hj": [
+   "The HIPAA Journal",
+   "Managed Care Advisors / Sedgwick Notify Patients of Ransomware Attack",
+   "18 février 2026",
+   "Article de presse",
+   "https://www.hipaajournal.com/managed-care-advisors-sedgwick-data-breach/"
+  ],
+  "dic": [
+   "Dutch IT Channel",
+   "Datalek bij Belgische postdienst (in Dutch)",
+   "2 décembre 2025",
+   "Article de presse",
+   "https://www.dutchitchannel.nl/news/719414/datalek-bij-belgische-postdienst"
+  ],
+  "itd": [
+   "ITdaily",
+   "bpost potentially victim of ransomware attack",
+   "Consulté le 27 décembre 2026",
+   "Article de presse",
+   "https://itdaily.com/news/security/bpost-ransomware"
+  ],
+  "itd2": [
+   "ITdaily",
+   "Identity card data of 292,000 bpost customers stolen",
+   "23 décembre 2026",
+   "Article de presse",
+   "https://itdaily.com/news/security/bpost-cyberattack-eid-data-stolen/"
+  ],
+  "mal": [
+   "Malpedia",
+   "TridentLocker",
+   "Consulté le 27 décembre 2026",
+   "Catalogue de recherche",
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/tridentlocker"
+  ],
+  "wg": [
+   "WatchGuard",
+   "TridentLocker: ransomware tracker entry",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/tridentlocker"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "TridentLocker: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/tridentlocker"
+  ]
+ }
+}

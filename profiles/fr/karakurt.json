@@ -1,0 +1,190 @@
+{
+ "group": "Karakurt",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe d’extorsion par vol de données",
+ "lede": "Une marque criminelle qui volait des données et menaçait de les publier ou de les vendre aux enchères si elle n’était pas payée.[[cisa]] Le département américain de la Justice dit que c’était l’un de plusieurs noms utilisés par une organisation dirigée par d’anciens chefs du groupe de rançongiciel Conti.[[dojopa]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Juin 2021[[insbiz]]"
+  ],
+  [
+   "Autres noms",
+   "TommyLeaks, SchoolBoys Ransomware[[dojoh]]"
+  ],
+  [
+   "Base probable",
+   "Des membres de l’organisation élargie étaient russes ou basés en Russie, selon des autorités américaines[[dojopa]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Identifiants achetés ou volés, appareils SonicWall et Fortinet désuets, hameçonnage[[cisa]]"
+  ],
+  [
+   "État actuel",
+   "Un négociateur a été condamné en mai 2026;[[dojoh]] un site de suivi dit le groupe inactif[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : de la corruption est alléguée, pas un contrôle étatique",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "part",
+   "L’organisation élargie a versé des pots-de-vin pour éviter le service militaire à des membres, selon des autorités américaines[[dojopa]]"
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Extorsion contre rançon, selon des organismes américains[[cisa]]"
+  ]
+ ],
+ "statep": [
+  "Le département américain de la Justice dit que parmi les membres de l’organisation élargie figuraient d’anciens policiers russes, et que des membres utilisaient des bases de données du gouvernement russe.[[dojopa]] Il ne dit pas que la Russie dirigeait Karakurt."
+ ],
+ "findings": [
+  [
+   "Qu’a-t-il fait?",
+   "Il a volé des données et exigé un paiement pour les garder privées",
+   "Des organismes américains ont dit que les victimes n’avaient signalé aucun chiffrement de fichiers. Les demandes allaient de 25 000 dollars américains à 13 millions de dollars américains.[[cisa]]",
+   4
+  ],
+  [
+   "Qui était derrière?",
+   "Une organisation dirigée par d’anciens chefs de Conti",
+   "Le département de la Justice dit que la même organisation utilisait aussi les noms Conti, Royal et Akira, entre autres.[[dojopa]] Des chercheurs avaient lié Karakurt à Conti en avril 2022.[[arctic]]",
+   4
+  ],
+  [
+   "Comment faisait-il pression sur les victimes?",
+   "En communiquant directement avec des gens",
+   "Des employés, des partenaires d’affaires et des clients recevaient des courriels et des appels accompagnés d’échantillons de données volées.[[cisa]]",
+   4
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Un négociateur a été reconnu coupable",
+   "Un négociateur a été condamné aux États-Unis à 102 mois de prison.[[dojoh]]",
+   4
+  ],
+  [
+   "Quelle a été l’ampleur des dommages?",
+   "Au moins des dizaines de millions de dollars",
+   "Des procureurs américains citent au moins 53 victimes et plus de 56 millions de dollars américains de pertes réelles pendant la période où le négociateur était avec le groupe.[[dojoh]]",
+   4
+  ]
+ ],
+ "events": [
+  [
+   "Juin 2021",
+   "Les premiers signes du groupe apparaissent.[[insbiz]]"
+  ],
+  [
+   "Décembre 2021",
+   "Il inscrit plusieurs organisations canadiennes dans un même lot de revendications.[[insbiz]]"
+  ],
+  [
+   "Avril 2022",
+   "Les recherches d’Arctic Wolf font état de liens avec Conti.[[arctic]]"
+  ],
+  [
+   "Juin 2022",
+   "Des organismes américains publient une mise en garde conjointe.[[cisa]]"
+  ],
+  [
+   "Mai 2026",
+   "Un négociateur de Karakurt est condamné.[[dojoh]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Weldco-Beales Manufacturing, Alberta",
+   "Signalé au début de 2022",
+   "Confirmé. L’entreprise d’Edmonton a reconnu une intrusion et a dit qu’elle ne croyait pas que des données avaient été prises, mais qu’elle ne pouvait le prouver ni dans un sens ni dans l’autre.[[itwc]]",
+   "Karakurt l’a inscrite parmi ses victimes.[[itwc]]"
+  ],
+  [
+   "Tourisme Montréal, Québec",
+   "Décembre 2021",
+   "Confirmé. L’organisme a signalé un cyberincident et a engagé des experts en sécurité.[[insbiz]]",
+   "Karakurt l’a revendiqué plus tard ce mois-là. La déclaration de l’organisme, telle que rapportée, ne disait pas comment il avait été compromis.[[insbiz]]"
+  ]
+ ],
+ "unknown": [
+  "<b>S’il est encore en activité.</b> Ransomware.live le dit inactif.[[rlive]] Nous n’avons trouvé aucune déclaration officielle selon laquelle il a cessé ses activités.",
+  "<b>S’il a déjà verrouillé des fichiers.</b> L’avis américain de 2022 disait que les victimes n’avaient signalé aucun chiffrement,[[cisa]] tandis que l’organisation élargie utilisait des demandes de rançon sous plusieurs noms de marque.[[dojopa]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Avis des victimes",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "cisa": [
+   "FBI, CISA, département du Trésor des États-Unis et FinCEN",
+   "Karakurt Data Extortion Group (PDF)",
+   "1er juin 2022",
+   "Gouvernement",
+   "https://ic3.gov/CSA/2023/231212.pdf"
+  ],
+  "dojopa": [
+   "Département de la Justice des États-Unis",
+   "Member of Prolific Russian Ransomware Group Sentenced to Prison",
+   "4 mai 2026",
+   "Gouvernement",
+   "https://www.justice.gov/opa/pr/member-prolific-russian-ransomware-group-sentenced-prison"
+  ],
+  "dojoh": [
+   "Bureau du procureur des États-Unis, district sud de l’Ohio",
+   "Global ransomware group negotiator involved in $56 million in cyberattacks sentenced to 8.5 years",
+   "4 mai 2026",
+   "Gouvernement",
+   "https://www.justice.gov/usao-sdoh/pr/global-ransomware-group-negotiator-involved-56-million-cyberattacks-sentenced-85-years"
+  ],
+  "arctic": [
+   "Arctic Wolf",
+   "The Karakurt Web: Threat Intel and Blockchain Analysis Reveals Extension of Conti Business Model",
+   "15 avril 2022",
+   "Entreprise de recherche",
+   "https://arcticwolf.com/resources/blog/karakurt-web/"
+  ],
+  "insbiz": [
+   "Insurance Business Canada",
+   "New hacking group Karakurt attacks six Canadian organizations",
+   "10 janvier 2022",
+   "Article de presse",
+   "https://insurancebusinessmag.com/ca/news/cyber/new-hacking-group-karakurt-attacks-six-canadian-organizations-321491.aspx"
+  ],
+  "itwc": [
+   "IT World Canada",
+   "Canadian heavy equipment maker confirms cyber attack by Karakurt",
+   "2022",
+   "Article de presse",
+   "https://www.itworldcanada.com/article/canadian-heavy-equipment-maker-confirms-cyber-attack-by-karakurt/469984"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Karakurt: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/karakurt"
+  ]
+ }
+}

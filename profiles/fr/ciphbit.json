@@ -1,0 +1,123 @@
+{
+ "group": "Ciphbit",
+ "reviewed": "2026-12-27",
+ "level": "Très peu connu",
+ "thin": true,
+ "kind": "Groupe de rançongiciel et de fuite de données",
+ "lede": "Peu de choses ont été publiées sur CiphBit. Des sites de suivi des fuites décrivent un groupe qui vole des données, chiffre des fichiers et menace de publier ce qu’il a pris.[[rlook]][[rlive]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Avril 2023[[rlook]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Non établis"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Double extorsion, selon la description des sites de suivi[[rlook]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Que fait-il?",
+   "Il chiffre et menace de divulguer",
+   "Les sites de suivi décrivent une double extorsion au moyen d’un site de fuite.[[rlook]][[rlive]]",
+   2
+  ],
+  [
+   "Est-il loué à des affiliés?",
+   "Signalé, non démontré",
+   "Ransomware.live parle d’un rançongiciel-service.[[rlive]] Nous n’avons trouvé aucune recherche d’une entreprise de sécurité montrant comment travaillent des affiliés.",
+   2
+  ],
+  [
+   "Qui vise-t-il?",
+   "Les services professionnels et la fabrication en tête",
+   "Ses inscriptions se trouvent surtout en Amérique du Nord et en Europe. Ce sont des revendications.[[rlive]]",
+   2
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Druva note que l’exploitant n’a pas été identifié publiquement.[[druva]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Les détails techniques.</b> Druva dit que l’extension de fichier, la méthode de chiffrement et la demande de rançon n’ont pas été décrites publiquement.[[druva]]",
+  "<b>Si ses revendications sont exactes.</b> Nos recherches n’ont donné aucune victime confirmant publiquement une attaque de CiphBit."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Avis des victimes",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "rlook": [
+   "RansomLook",
+   "Ciphbit",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomlook.io/group/ciphbit"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Ciphbit: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/ciphbit"
+  ],
+  "druva": [
+   "Druva",
+   "Ciphbit Ransomware",
+   "Consulté le 27 décembre 2026",
+   "Page d’un fournisseur de sécurité",
+   "https://www.druva.com/reconx-labs/knowledge-base/ciphbit"
+  ]
+ }
+}

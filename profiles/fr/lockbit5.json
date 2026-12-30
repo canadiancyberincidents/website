@@ -1,0 +1,368 @@
+{
+ "group": "Lockbit5",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Relance de LockBit après le démantèlement policier",
+ "lede": "LockBit 5.0 n’est pas un nouveau gang. C’est la version que LockBit a annoncée en septembre 2025, après que la police eut perturbé ses activités en 2024.[[trend]] Ses règles publiées permettent aux partenaires d’attaquer des hôpitaux, des gouvernements et des centrales électriques.[[ssc]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Septembre 2025[[trend]]"
+  ],
+  [
+   "Autres noms",
+   "LockBit. L’une de ses versions compilées s’appelle ChuongDong[[flare]]"
+  ],
+  [
+   "Base probable",
+   "Russie, selon ce que le Trésor américain a dit de LockBit en 2024[[tre]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Systèmes non corrigés, mots de passe devinés, hameçonnage, mots de passe volés[[hal]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Services aux entreprises, puis fabrication[[hal]]"
+  ],
+  [
+   "État actuel",
+   "Relancé après le démantèlement policier de 2024[[trend]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : les États-Unis ont dit que LockBit opérait librement depuis la Russie",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "part",
+   "Le Trésor américain a dit que la Russie offre un « safe harbor » (refuge) aux cybercriminels et que des groupes comme LockBit sont libres de lancer des attaques depuis ce pays. C’était en 2024, avant la version 5.0[[tre]]"
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Les partenaires gardent 80 % de chaque rançon selon ses règles publiées[[ssc]]"
+  ]
+ ],
+ "statep": [
+  "LockBit 5.0 s’arrête s’il détecte des paramètres de langue russe ou un emplacement en Russie. Trend Micro dit que c’est courant chez les groupes de rançongiciel d’Europe de l’Est.[[trend]] Cela ne démontre pas un lien avec un État.",
+  "Ses règles interdisent aussi les attaques dans les États postsoviétiques, dont l’Ukraine, la Géorgie et les pays baltes.[[ssc]] Nous n’avons trouvé aucune source qui lie la version 5.0 à un gouvernement."
+ ],
+ "findings": [
+  [
+   "Est-ce vraiment LockBit?",
+   "Oui, selon des chercheurs",
+   "Trend Micro a trouvé du code en commun avec LockBit 4.0 et a qualifié la version 5.0 d’évolution, et non d’imitation.[[trend]] Halcyon dit que le même administrateur a dirigé la relance.[[hal]]",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Russie, selon des déclarations américaines antérieures",
+   "Le Trésor américain a dit de LockBit en 2024 qu’il était « Russia-based » (basé en Russie).[[tre]] Nous n’avons trouvé aucune déclaration gouvernementale sur la version 5.0 elle-même.",
+   4
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "Il vole des données, verrouille des systèmes et menace de publier. Ses demandes de rançon donnent un délai de 30 jours.[[cp]]",
+   3
+  ],
+  [
+   "Comment gagne-t-il de l’argent?",
+   "Il loue un rançongiciel",
+   "Les partenaires gardent 80 % et se chargent de la négociation. Les nouveaux partenaires peuvent s’inscrire eux-mêmes.[[ssc]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Tous les secteurs, selon ses propres règles",
+   "Ses règles n’épargnent aucun secteur.[[ssc]] Les États-Unis représentaient 21 % de ses inscriptions au début de 2026, contre plus de la moitié pour LockBit par le passé. Check Point dit qu’il semble éviter les pays qui le poursuivent, mais la question de savoir si c’est délibéré reste ouverte.[[cpq]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucune arrestation trouvée pour la version 5.0",
+   "Son chef présumé, Dmitry Khoroshev, a été accusé en 2024.[[doj]] Halcyon dit que l’administrateur de LockBit a échappé à l’arrestation.[[hal]] D’autres membres de LockBit ont été pris pour des versions antérieures, dont un homme de l’Ontario condamné en 2024.[[recv]]",
+   4
+  ]
+ ],
+ "checks": [
+  [
+   "Si nous étions touchés, savons-nous s’il serait légal de payer?",
+   "Un district scolaire du Minnesota a dit qu’il ne pouvait pas légalement payer parce que LockBit est visé par des sanctions.[[delano]] Les États-Unis, le Royaume-Uni et l’Australie ont sanctionné son chef présumé en 2024.[[ncam]] Obtenez un avis juridique canadien avant d’en avoir besoin."
+  ],
+  [
+   "Nos serveurs VMware ESXi sont-ils bien protégés et sauvegardés séparément?",
+   "LockBit 5.0 a une version conçue pour ESXi. Un seul hôte compromis peut exposer de nombreuses machines virtuelles à la fois.[[trend]]"
+  ],
+  [
+   "Nos pare-feu et nos appareils d’accès à distance sont-ils corrigés, et leurs pages d’administration sont-elles inaccessibles depuis Internet?",
+   "SecurityScorecard a vu des appareils FortiGate, NetScaler et Cisco ASA chez les victimes visibles. L’entreprise n’a pu les faire correspondre qu’en partie aux moyens d’accès signalés.[[ssc]]"
+  ],
+  [
+   "Les journaux de sécurité sont-ils copiés à un endroit où un attaquant ne peut pas les effacer?",
+   "LockBit 5.0 bloque le suivi des événements de Windows et efface tous les journaux d’événements lorsqu’il a terminé.[[trend]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Évitement de certaines cibles",
+   "T1614.001",
+   "System Language Discovery",
+   "S’arrête sur les ordinateurs réglés en russe ou dans d’autres langues de l’ancienne région soviétique.[[hal]]"
+  ],
+  [
+   "Dissimulation",
+   "T1562.006",
+   "Indicator Blocking",
+   "Modifie une fonction de Windows pour que le suivi des événements n’enregistre rien.[[hal]][[trend]]"
+  ],
+  [
+   "Dissimulation",
+   "T1562.001",
+   "Disable or Modify Tools",
+   "Arrête les services de sécurité et de sauvegarde avant de verrouiller les fichiers.[[hal]]"
+  ],
+  [
+   "Dissimulation",
+   "T1070.001",
+   "Clear Windows Event Logs",
+   "Efface tous les journaux d’événements après avoir verrouillé les fichiers.[[hal]][[trend]]"
+  ],
+  [
+   "Dissimulation",
+   "T1070.004",
+   "File Deletion",
+   "La version Windows se supprime elle-même après son exécution.[[hal]][[acro]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Verrouille les systèmes Windows, Linux et ESXi. Les fichiers reçoivent une extension aléatoire de 16 caractères.[[trend]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Supprime les clichés instantanés de Windows, qui servent à la récupération.[[hal]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK énumérés dans le profil de LockBit 5.0 de Halcyon. Ils décrivent le rançongiciel lui-même. Halcyon dit que les études de cas détaillées sur la façon dont les partenaires de la version 5.0 s’introduisent dans les réseaux sont limitées.[[hal]]",
+ "events": [
+  [
+   "Février 2024",
+   "La police saisit les systèmes de LockBit lors de l’opération Cronos.[[ncaf]]"
+  ],
+  [
+   "Février 2025",
+   "LockBit 4.0 est lancé.[[deep]] Halcyon dit qu’il a suscité peu d’activité.[[hal]]"
+  ],
+  [
+   "Mai 2025",
+   "Le panneau de contrôle de LockBit est piraté et ses messages de négociation sont divulgués.[[bchack]]"
+  ],
+  [
+   "Septembre 2025",
+   "LockBit annonce la version 5.0 sur un forum criminel. Il dit que les partenaires peuvent attaquer des infrastructures essentielles, dont des centrales nucléaires.[[rq]]"
+  ],
+  [
+   "Octobre 2025",
+   "ReliaQuest signale une alliance avec les gangs Qilin et DragonForce. L’entreprise n’avait vu aucune attaque conjointe.[[cso]]"
+  ],
+  [
+   "Décembre 2025",
+   "Un chercheur dévoile l’adresse d’un serveur qui héberge des sites de LockBit. Le serveur est bientôt hors ligne.[[acro]]"
+  ],
+  [
+   "Début de 2026",
+   "Check Point compte 163 victimes inscrites de janvier à mars, ce qui le place au quatrième rang des groupes.[[cpq]]"
+  ],
+  [
+   "Du milieu à la fin de 2026",
+   "Les revendications remontent en juin, puis chutent de plus de 40 % au troisième trimestre, selon Halcyon.[[hal]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Mt. Spokane Pediatrics, États-Unis",
+   "Janvier 2026",
+   "Confirmé. Des renseignements sur des patients ont été volés, ce qui touche 32 021 personnes. L’avis ne mentionne pas de rançongiciel.[[spok]]",
+   "Le groupe a publié son nom sur son site de fuite le 3 janvier 2026.[[spok]]"
+  ],
+  [
+   "Alcorn School District, États-Unis",
+   "Mars 2026",
+   "Le district a seulement confirmé une activité suspecte qui a perturbé certains systèmes. En date du 11 mars, il n’avait pas reconnu la revendication de LockBit.[[alcorn]]",
+   "Le groupe a publié son nom sur son site de fuite. Comparitech n’a pas pu vérifier la revendication.[[alcorn]]"
+  ],
+  [
+   "Delano Public Schools, États-Unis",
+   "Mai 2026",
+   "Confirmé. Les cours ont été annulés le lendemain de la découverte de l’attaque. LockBit a exigé 1,2 million de dollars américains. Le district a dit qu’il n’avait pas payé et qu’il était convaincu que les données des élèves et du personnel n’avaient pas été compromises.[[delano]]",
+   "Le district a lui-même nommé LockBit.[[delano]]"
+  ]
+ ],
+ "unknown": [
+  "<b>S’il a touché une organisation canadienne.</b> Une revendication sur son site de fuite n’est pas une preuve. Nous n’avons trouvé aucune confirmation publique d’une attaque au Canada par la version 5.0.",
+  "<b>Combien de revendications sont réelles.</b> Au 10 juin 2026, Comparitech avait constaté que 20 des 165 attaques revendiquées par LockBit en 2026 avaient été confirmées par les victimes.[[delano]] Les autres sont peut-être vraies mais non signalées, ou fausses.",
+  "<b>Ce qu’il en coûte pour se joindre à lui.</b> Check Point et SonicWall ont fait état de frais ou d’un dépôt d’environ 500 dollars américains en 2025.[[cp]][[sw]] L’analyse de SecurityScorecard de 2026 dit que l’adhésion est gratuite.[[ssc]] Les conditions ont peut-être changé.",
+  "<b>Si l’alliance a une portée réelle.</b> ReliaQuest a signalé une coalition avec Qilin et DragonForce, mais n’avait vu ni site de fuite commun ni signe d’attaques conjointes.[[cso]]"
+ ],
+ "sources": {
+  "trend": [
+   "Trend Micro",
+   "New LockBit 5.0 Targets Windows, Linux, ESXi",
+   "25 septembre 2025",
+   "Entreprise de recherche",
+   "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/lockbit-5-targets-windows-linux-esxi"
+  ],
+  "ssc": [
+   "SecurityScorecard",
+   "Inside the 2026 RaaS Rulebooks",
+   "4 décembre 2026",
+   "Entreprise de recherche",
+   "https://securityscorecard.com/resources/research/inside-the-2026-raas-rulebooks/"
+  ],
+  "flare": [
+   "Flare",
+   "Inside LockBit 5.0: Analyzing the Ransomware Group’s Latest Affiliate Panel and Encryption Variants",
+   "16 janvier 2026",
+   "Entreprise de recherche",
+   "https://flare.io/learn/resources/blog/inside-lockbit-5-0/"
+  ],
+  "tre": [
+   "Département du Trésor des États-Unis",
+   "United States Sanctions Senior Leader of the LockBit Ransomware Group",
+   "7 mai 2024",
+   "Gouvernement",
+   "https://home.treasury.gov/news/press-releases/jy2326"
+  ],
+  "hal": [
+   "Halcyon",
+   "LockBit (5.0) threat profile",
+   "5 novembre 2026",
+   "Entreprise de recherche",
+   "https://www.halcyon.ai/threat-group/lockbit"
+  ],
+  "cp": [
+   "Check Point Research",
+   "LockBit Returns, and It Already Has Victims",
+   "23 octobre 2025",
+   "Entreprise de recherche",
+   "https://blog.checkpoint.com/research/lockbit-returns-and-it-already-has-victims/"
+  ],
+  "cpq": [
+   "Check Point Research",
+   "The State of Ransomware: Q1 2026",
+   "11 mai 2026",
+   "Entreprise de recherche",
+   "https://research.checkpoint.com/2026/the-state-of-ransomware-q1-2026/"
+  ],
+  "doj": [
+   "Département de la Justice des États-Unis",
+   "U.S. Charges Russian National with Developing and Operating LockBit Ransomware",
+   "7 mai 2024",
+   "Gouvernement",
+   "https://www.justice.gov/opa/pr/us-charges-russian-national-developing-and-operating-lockbit-ransomware"
+  ],
+  "recv": [
+   "The Record",
+   "LockBit administrator sentenced to almost four years in prison after guilty plea",
+   "13 mars 2024",
+   "Article de presse",
+   "https://therecord.media/lockbit-administrator-mikhail-vasiliev-sentenced-canada"
+  ],
+  "delano": [
+   "Comparitech",
+   "Cybercriminals give Delano Public Schools two weeks to pay ransom",
+   "10 juin 2026",
+   "Article de presse",
+   "https://www.comparitech.com/news/cybercriminals-give-delano-public-schools-two-weeks-to-pay-ransom/"
+  ],
+  "ncam": [
+   "National Crime Agency du Royaume-Uni",
+   "LockBit leader unmasked and sanctioned",
+   "7 mai 2024",
+   "Police",
+   "https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanctioned"
+  ],
+  "acro": [
+   "Acronis Threat Research Unit",
+   "LockBit strikes with new 5.0 version, targeting Windows, Linux and ESXi systems",
+   "12 février 2026",
+   "Entreprise de recherche",
+   "https://www.acronis.com/en/tru/posts/lockbit-strikes-with-new-50-version-targeting-windows-linux-and-esxi-systems/"
+  ],
+  "ncaf": [
+   "National Crime Agency du Royaume-Uni",
+   "International investigation disrupts the world’s most harmful cyber crime group",
+   "20 février 2024",
+   "Police",
+   "https://www.nationalcrimeagency.gov.uk/news/nca-leads-international-investigation-targeting-worlds-most-harmful-ransomware-group"
+  ],
+  "deep": [
+   "Deep Instinct",
+   "RaaS Evolved: LockBit 3.0 vs LockBit 4.0",
+   "25 mars 2025",
+   "Entreprise de recherche",
+   "https://www.deepinstinct.com/blog/raas-evolved-lockbit-3-0-vs-lockbit-4-0"
+  ],
+  "bchack": [
+   "BleepingComputer",
+   "LockBit ransomware gang hacked, victim negotiations exposed",
+   "7 mai 2025",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/lockbit-ransomware-gang-hacked-victim-negotiations-exposed/"
+  ],
+  "rq": [
+   "ReliaQuest",
+   "Ransomware and Cyber Extortion in Q3 2025",
+   "8 octobre 2025",
+   "Entreprise de recherche",
+   "https://reliaquest.com/blog/threat-spotlight-ransomware-and-cyber-extortion-in-q3-2025"
+  ],
+  "cso": [
+   "CSO Online, citant ReliaQuest",
+   "LockBit, DragonForce, and Qilin form a “cartel” to dictate ransomware market conditions",
+   "9 octobre 2025",
+   "Article de presse",
+   "https://www.csoonline.com/article/4070290/lockbit-dragonforce-and-qilin-form-a-cartel-to-dictate-ransomware-market-conditions.html"
+  ],
+  "spok": [
+   "The HIPAA Journal",
+   "Mt. Spokane Pediatrics Data Breach Affects 32,000 Patients",
+   "13 mai 2026",
+   "Article de presse",
+   "https://www.hipaajournal.com/mt-spokane-pediatrics-cornerstone-care-center-michigan-medicine-data-breaches/"
+  ],
+  "alcorn": [
+   "Comparitech",
+   "Cybercriminals say they hacked Alcorn School District, demand ransom",
+   "11 mars 2026",
+   "Article de presse",
+   "https://www.comparitech.com/news/cybercriminals-say-they-hacked-alcorn-school-district-demand-ransom"
+  ],
+  "sw": [
+   "SonicWall",
+   "LockBit 5.0: Understanding the Latest Developments in Ransomware Threats",
+   "24 octobre 2025",
+   "Entreprise de recherche",
+   "https://www.sonicwall.com/blog/lockbit-5-0-understanding-the-latest-developments-in-ransomware-threats"
+  ]
+ }
+}

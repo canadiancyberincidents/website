@@ -1,0 +1,129 @@
+{
+ "group": "Curious Worm",
+ "reviewed": "2026-12-27",
+ "level": "Très peu connu",
+ "thin": true,
+ "kind": "Groupe d’extorsion par fuite de données",
+ "lede": "Curious Worm est un nouveau site de fuite qui a attiré l’attention en novembre 2026, surtout pour des revendications visant des organisations de santé.[[cx]] On ne sait pas qui le dirige ni comment il obtient des données.",
+ "facts": [
+  [
+   "Première inscription",
+   "Octobre ou novembre 2026; les sites de suivi divergent[[wg]][[cx]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Inconnus[[cx]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "part",
+   "Publie des données revendiquées sur un site de fuite; aucune demande de rançon n’a été signalée[[cx]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Les revendications sont-elles vraies?",
+   "Une intrusion confirmée, mais pas le lien",
+   "InterDent, une entreprise dentaire des États-Unis inscrite par le groupe, a confirmé que des données avaient été copiées de son réseau à la fin d’octobre et au début de novembre 2026. Elle n’a pas nommé les attaquants ni confirmé la quantité revendiquée par le groupe.[[wl]]",
+   2
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Non observé",
+   "CyberXtron n’a trouvé ni logiciel de chiffrement, ni demande de rançon, ni site de négociation.[[cx]]",
+   3
+  ],
+  [
+   "Est-ce un groupe plus ancien sous un nouveau nom?",
+   "Non établi",
+   "CyberXtron a relevé une victime que le groupe Lynx avait revendiquée plus tôt, et n’accorde qu’une faible confiance à tout lien avec Lynx ou d’autres groupes.[[cx]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Surtout la santé",
+   "Sept des neuf premières victimes étudiées par CyberXtron étaient liées à la santé.[[cx]] CYFIRMA a aussi constaté que la santé aux États-Unis était la cible la plus fréquente.[[cy]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>À quel pays se rattache une revendication dite canadienne.</b> Ce site présente sacheminc.com comme canadien. CyberXtron a étudié une inscription visant le fabricant de produits chimiques SACHEM et a jugé que les neuf victimes de ce lot étaient toutes établies aux États-Unis.[[cx]]",
+  "<b>Quand il a commencé.</b> WatchGuard date des entrées à partir du 21 octobre 2026.[[wg]] CyberXtron a vu le site de fuite publier pour la première fois le 11 novembre.[[cx]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "cx": [
+   "CyberXtron",
+   "Emerging Curious Worm ransomware surfaces targeting hospitals and professional services",
+   "14 novembre 2026",
+   "Entreprise de recherche",
+   "https://cyberxtron.com/resources/blogs/emerging-curious-worm-ransomware-surfaces-targeting-hospitals-and-professional-services-8329"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Ransomware tracker: Curious Worm",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’une entreprise de sécurité",
+   "https://www.watchguard.com/wgrd-red-cell/ransomware-tracker/curious-worm"
+  ],
+  "cy": [
+   "CYFIRMA",
+   "Ransom Watch: tracking ransomware, November 2026",
+   "2026",
+   "Entreprise de recherche",
+   "https://www.cyfirma.com/research/ransom-watch-tracking-ransomware-november-2026/"
+  ],
+  "wl": [
+   "Wasteland",
+   "InterDent: Curious Worm claims 850 GB stolen from dental support firm",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des incidents",
+   "https://wasteland.me/intel/interdent-curious-worm-data-breach"
+  ]
+ }
+}

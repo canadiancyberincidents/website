@@ -1,0 +1,143 @@
+{
+ "group": "Inception",
+ "reviewed": "2026-12-27",
+ "level": "Nouveau, en partie documenté",
+ "thin": true,
+ "kind": "Nouveau groupe d’extorsion de données",
+ "lede": "Inception est un site de fuite servant à l’extorsion de données, apparu en novembre 2026, qui a nommé de grandes entreprises.[[bn]] Ce n’est pas le groupe d’espionnage Inception, beaucoup plus ancien et aussi appelé Cloud Atlas, qui n’a que le nom en commun.[[dc]]",
+ "facts": [
+  [
+   "Première inscription",
+   "Mi-novembre 2026[[bn]]"
+  ],
+  [
+   "Autres noms",
+   "Lié par Okta à l’activité qu’elle suit sous le nom O-UNC-053[[thn]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Appels téléphoniques qui amènent le personnel à livrer ses accès[[thn]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Menace de publier des données volées à des fins d’extorsion[[thn]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Qui est derrière?",
+   "Lié à une équipe d’hameçonnage vocal",
+   "Okta dit que l’équipe qu’elle suit sous le nom O-UNC-053 a très probablement changé de marque, de ShinyHunters à Inception, mais ne peut pas dire si l’équipe exploite le site ou y est associée comme partenaire.[[bn]] Inception nie être ShinyHunters.[[bn]]",
+   3
+  ],
+  [
+   "Comment entre-t-il?",
+   "Par hameçonnage vocal",
+   "Selon Okta, des personnes au téléphone dirigent le personnel vers de fausses pages de connexion et captent les mots de passe et les codes à usage unique, puis accèdent aux services infonuagiques connectés. Les clés d’accès (passkeys) et les méthodes semblables résistent à cette trousse d’hameçonnage.[[thn]]",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Décrit comme du vol, pas comme un rançongiciel",
+   "Une entreprise le décrit comme un groupe d’extorsion de données plutôt que comme un gang de rançongiciel traditionnel, avec des délais de 24 à 48 heures.[[dc]]",
+   3
+  ],
+  [
+   "Les revendications sont-elles vraies?",
+   "Non confirmées",
+   "Okta n’a pas pu valider les données publiées.[[bn]] En date du 12 décembre, BreachNews n’avait trouvé aucune confirmation de la part de plusieurs entreprises de restauration et sociétés pharmaceutiques inscrites.[[bn2]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>La revendication visant Restaurant Brands International.</b> Le groupe dit avoir pris environ 234 Go, y compris des données sur environ 126 000 clients américains de Burger King.[[rl]] Restaurant Brands, qui possède aussi Tim Hortons, n’avait publié aucune déclaration au moment où les articles que nous avons lus ont été écrits, et la revendication n’est pas vérifiée.[[wl]]",
+  "<b>Où se trouvent ses exploitants.</b> Nous n’avons trouvé aucun lieu."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "bn": [
+   "BreachNews",
+   "INCEPTION leak site claims AMD, PepsiCo and Cigna as Okta links it to former ShinyHunters vishing crew",
+   "Novembre 2026",
+   "Article de presse",
+   "https://breachnews.com/breaches/inception-extortion-leak-site-okta-shinyhunters-vishing/"
+  ],
+  "dc": [
+   "DC CyberTech",
+   "Inside Inception: profiling the emerging data-extortion group",
+   "Décembre 2026",
+   "Entreprise de sécurité",
+   "https://www.dccybertech.com/post/inside-inception-profiling-the-emerging-data-extortion-group-targeting-global-enterprises"
+  ],
+  "thn": [
+   "The Hacker News",
+   "Okta links ShinyHunters-associated vishing group to new INCEPTION data leak site",
+   "Novembre 2026",
+   "Article de presse",
+   "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html"
+  ],
+  "bn2": [
+   "BreachNews",
+   "Inception lists Taco Bell, KFC, AstraZeneca and AbbVie",
+   "Mis à jour le 12 décembre 2026",
+   "Article de presse",
+   "https://breachnews.com/breaches/taco-bell-kfc-astrazeneca-abbvie-inception-leak-site-claim/"
+  ],
+  "rl": [
+   "Ransomware.live",
+   "Listing for Restaurant Brands International",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/UmVzdGF1cmFudCBCcmFuZHMgSW50ZXJuYXRpb25hbCwgSW5jLkBJbmNlcHRpb24"
+  ],
+  "wl": [
+   "Wasteland",
+   "Restaurant Brands International: Inception extortion group claims 800,000 stolen files",
+   "Consulté le 27 décembre 2026",
+   "Site de renseignement sur les menaces",
+   "https://wasteland.me/intel/restaurant-brands-international-inception-ransomware"
+  ]
+ }
+}

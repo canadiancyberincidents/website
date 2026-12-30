@@ -1,0 +1,279 @@
+{
+ "group": "Nokoyawa",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Groupe de location de rançongiciel",
+ "lede": "Nokoyawa est apparu en février 2022 et a plus tard permis à des partenaires d’utiliser son rançongiciel contre une part de la rançon. Son site de fuite a fermé en octobre 2023.[[gib]] Lui et un autre groupe, Snatch, ont tous deux revendiqué l’attaque de 2023 contre l’Association des infirmières et infirmiers du Canada.[[cna]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Février 2022[[gib]][[s1]]"
+  ],
+  [
+   "Lié à",
+   "Karma et Nemty, des familles de rançongiciels plus anciennes[[s1]]"
+  ],
+  [
+   "Base probable",
+   "Non établie; son recruteur est russophone[[bfarn]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Pièces jointes envoyées par courriel; accès déjà obtenus fournis aux partenaires[[dfir]][[intel]][[gib]]"
+  ],
+  [
+   "État actuel",
+   "Site de fuite fermé depuis octobre 2023[[gib]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Les partenaires et les organisateurs se partagent chaque rançon[[gib]]"
+  ]
+ ],
+ "statep": [
+  "Nous n’avons trouvé aucun rapport de gouvernement ou de recherche liant Nokoyawa à un État. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien. Parler russe n’est pas la même chose que travailler pour la Russie."
+ ],
+ "findings": [
+  [
+   "Est-ce un nouveau groupe ou un ancien?",
+   "Bâti sur un rançongiciel plus ancien",
+   "SentinelLabs dit qu’il est issu de Karma, aussi appelé Nemty.[[s1]] Trend Micro avait évoqué un lien avec le groupe Hive,[[trend]] ce que SentinelLabs conteste.[[s1]]",
+   3
+  ],
+  [
+   "Qui le dirigeait?",
+   "Un recruteur connu sous le nom de farnetwork",
+   "Group-IB dit que ce personnage gérait le programme et avait travaillé avec plusieurs familles de rançongiciels antérieures.[[gib]] Farnetwork a dit à des chercheurs ne pas avoir écrit Nokoyawa.[[bfarn]] Son vrai nom n’est pas public.",
+   3
+  ],
+  [
+   "Où est-il basé?",
+   "Non établi",
+   "Le recruteur est décrit comme russophone.[[bfarn]] Un site de suivi indique la Russie comme pays d’origine sans dire pourquoi.[[wg]]",
+   2
+  ],
+  [
+   "Comment gagnait-il de l’argent?",
+   "Les partenaires partageaient la rançon",
+   "Le partenaire gardait 65 %, le propriétaire du réseau d’accès 20 % et le propriétaire du rançongiciel 15 %.[[gib]]",
+   3
+  ],
+  [
+   "Qui visait-il?",
+   "De nombreux secteurs",
+   "Kaspersky a vu des attaques contre des entreprises du commerce de détail, de l’énergie, de la fabrication, de la santé et du logiciel.[[kasp]] Ses règles interdisaient les cibles du secteur de la santé,[[gib]] pourtant la santé arrive en tête de ses revendications selon un site de suivi.[[rmob]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Bloquons-nous les pièces jointes que les criminels utilisent, ou les ouvrons-nous de façon sûre?",
+   "Une attaque a commencé par un fichier de page Web envoyé par courriel, qui menait à un téléchargement caché.[[dfir]] Une autre a commencé par un fichier Excel contenant des macros.[[intel]]"
+  ],
+  [
+   "Pourrions-nous repérer et arrêter une attaque pendant la nuit?",
+   "Dans un cas, le rançongiciel a été lancé un peu plus de 12 heures après la première infection.[[dfir]]"
+  ],
+  [
+   "Les mises à jour de sécurité de Windows sont-elles installées rapidement?",
+   "Kaspersky a vu des attaquants utiliser une faille Windows, CVE-2023-28252, avant l’existence d’un correctif. Microsoft l’a corrigée en avril 2023.[[kasp]]"
+  ],
+  [
+   "Vérifions-nous si des mots de passe du personnel ont été volés par des logiciels malveillants?",
+   "Le recruteur mettait les nouveaux partenaires à l’épreuve avec des identifiants d’entreprises tirés d’un marché de mots de passe volés.[[bfarn]]"
+  ]
+ ],
+ "tech": [
+  [
+   "Accès initial",
+   "T1566.001",
+   "Spearphishing Attachment",
+   "Fichiers envoyés par courriel qui installaient IcedID, un programme servant à ouvrir la porte à d’autres attaquants.[[dfir]][[intel]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1068",
+   "Exploitation for Privilege Escalation",
+   "Une faille Windows, CVE-2023-28252, utilisée avant d’être corrigée.[[kasp]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1003.001",
+   "LSASS Memory",
+   "Mots de passe copiés depuis la mémoire d’un ordinateur.[[dfir]][[intel]]"
+  ],
+  [
+   "Déplacement",
+   "T1021.001, T1047",
+   "Remote Desktop Protocol, Windows Management Instrumentation",
+   "Utilisé pour passer d’un ordinateur à l’autre et propager le rançongiciel.[[dfir]][[intel]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Fichiers verrouillés dans tout le réseau.[[dfir]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Copies de sauvegarde de Windows supprimées.[[intel]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK. La plupart sont donnés par The DFIR Report; nous avons nous-mêmes associé la faille Windows et les sauvegardes supprimées à leurs codes. Les partenaires travaillent différemment; aucune attaque ne comportera donc toutes ces lignes.",
+ "events": [
+  [
+   "Février 2022",
+   "Les premiers échantillons sont observés.[[s1]][[gib]]"
+  ],
+  [
+   "Septembre 2022",
+   "Une version réécrite dans le langage de programmation Rust apparaît.[[gib]]"
+  ],
+  [
+   "Février 2023",
+   "Kaspersky voit des attaquants tenter d’utiliser une faille Windows alors inconnue.[[kasp]]"
+  ],
+  [
+   "Mai 2023",
+   "Un nouveau site de fuite apparaît.[[gib]] Il inscrit l’Association des infirmières et infirmiers du Canada.[[rmob]]"
+  ],
+  [
+   "Juin 2023",
+   "Le recruteur annonce la fin du recrutement et dit prendre sa retraite.[[gib]]"
+  ],
+  [
+   "Octobre 2023",
+   "Le site de fuite cesse de fonctionner.[[gib]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Association des infirmières et infirmiers du Canada",
+   "Avril 2023",
+   "Confirmé. L’association a signalé un incident le 3 avril; il a touché certains systèmes, mais pas ses activités.[[cna]]",
+   "Nokoyawa et Snatch l’ont tous deux revendiqué en mai. Snatch a publié 37 Go en septembre.[[cna]] Cela ne tranche pas la question de l’auteur."
+  ],
+  [
+   "Tampa General Hospital, États-Unis",
+   "Mai 2023",
+   "Confirmé. Environ 1,2 million de patients touchés. L’hôpital a dit avoir empêché le chiffrement.[[tampa]]",
+   "Snatch l’a inscrit en premier, puis Nokoyawa. Aucun des deux n’a fourni de preuve, et l’hôpital n’a pas nommé d’attaquant.[[tampa]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Son lien avec Snatch.</b> Les deux groupes ont inscrit les deux mêmes victimes ci-dessus.[[cna]][[tampa]] DataBreaches.net n’a pas pu établir s’ils avaient travaillé ensemble.[[tampa]]",
+  "<b>La revendication visant Canaropa.</b> Nous n’avons trouvé aucune déclaration publique de l’entreprise. Cette inscription est à considérer comme une revendication.",
+  "<b>S’il est revenu.</b> Group-IB s’attendait à ce que le recruteur revienne sous un autre nom.[[gib]] Nos sources ne montrent pas que cela s’est produit."
+ ],
+ "sources": {
+  "gib": [
+   "Group-IB",
+   "Ransomware manager: Investigation into farnetwork, a threat actor linked to five strains of ransomware",
+   "8 novembre 2023",
+   "Entreprise de recherche",
+   "https://www.group-ib.com/blog/farnetwork/"
+  ],
+  "s1": [
+   "SentinelLabs",
+   "Nokoyawa Ransomware: New Karma/Nemty Variant Wears Thin Disguise",
+   "Avril 2022",
+   "Entreprise de recherche",
+   "https://www.sentinelone.com/labs/nokoyawa-ransomware-new-karma-nemty-variant-wears-thin-disguise/"
+  ],
+  "trend": [
+   "Trend Micro",
+   "Nokoyawa Ransomware Possibly Related to Hive",
+   "9 mars 2022",
+   "Entreprise de recherche",
+   "https://www.trendmicro.com/en_us/research/22/c/nokoyawa-ransomware-possibly-related-to-hive-.html"
+  ],
+  "kasp": [
+   "Kaspersky",
+   "Nokoyawa ransomware attacks with Windows zero-day",
+   "11 avril 2023",
+   "Entreprise de recherche",
+   "https://securelist.com/nokoyawa-ransomware-attacks-with-windows-zero-day/109483/"
+  ],
+  "dfir": [
+   "The DFIR Report",
+   "HTML Smuggling Leads to Domain Wide Ransomware",
+   "28 août 2023",
+   "Entreprise de recherche",
+   "https://thedfirreport.com/2023/08/28/html-smuggling-leads-to-domain-wide-ransomware/"
+  ],
+  "intel": [
+   "Intel 471",
+   "Nokoyawa Ransomware Uncovered: Its Evolution and Impact",
+   "24 mai 2023",
+   "Entreprise de recherche",
+   "https://intel471.com/blog/nokoyawa-ransomware-uncovered-its-evolution-and-impact"
+  ],
+  "bfarn": [
+   "BleepingComputer, citant Group-IB",
+   "Russian-speaking threat actor “farnetwork” linked to 5 ransomware gangs",
+   "8 novembre 2023",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/russian-speaking-threat-actor-farnetwork-linked-to-5-ransomware-gangs/"
+  ],
+  "cna": [
+   "The Record",
+   "Canadian Nurses Association confirms data theft after group dumps stolen info",
+   "11 septembre 2023",
+   "Article de presse",
+   "https://therecord.media/cna-confirms-data-incident"
+  ],
+  "tampa": [
+   "DataBreaches.net",
+   "Tampa General Hospital confirms cybersecurity incident; 1.2 million patients being notified",
+   "19 juillet 2023",
+   "Article de presse",
+   "https://databreaches.net/2023/07/19/tampa-general-hospital-confirms-cybersecurity-incident-1-2-million-patients-being-notified"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Ransomware tracker: Nokoyawa",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’une entreprise de sécurité",
+   "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/nokoyawa"
+  ],
+  "rmob": [
+   "Ransomware.live",
+   "Nokoyawa: list of victims",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://m.ransomware.live/group/nokoyawa"
+  ]
+ }
+}

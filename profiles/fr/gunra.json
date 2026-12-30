@@ -1,0 +1,317 @@
+{
+ "group": "Gunra",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de location de rançongiciel",
+ "lede": "Un groupe criminel qui vole des données, verrouille des systèmes et, depuis le début de 2026, loue son rançongiciel à d’autres. Des organismes américains et sud-coréens ont publié une mise en garde conjointe à son sujet en août 2026.[[csa]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Avril 2025[[csa]]"
+  ],
+  [
+   "Autres noms",
+   "Golden Community, un pseudonyme relevé par le FBI[[csa]]"
+  ],
+  [
+   "Lié à",
+   "Semble fondé sur le code divulgué de Conti, ou fortement influencé par celui-ci[[csa]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue[[s2w]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Pare-feu Fortinet non corrigés, VPN mal protégés[[csa]]"
+  ],
+  [
+   "Secteur le plus touché",
+   "Fabrication, environ 27 % des inscriptions[[rlive]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : un lien technique possible avec la Corée du Nord, question non tranchée",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   "Aucune source ne le dit. AhnLab a trouvé des outils et des serveurs en commun avec des pirates de l’État nord-coréen, cause inconnue[[record]]"
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "L’avis conjoint qualifie ses membres de « financially motivated cybercriminals » (cybercriminels motivés par l’argent)[[csa]]"
+  ]
+ ],
+ "statep": [
+  "En juillet 2026, l’entreprise sud-coréenne AhnLab a dit que Gunra et un groupe de pirates soutenu par un État avaient frappé des cibles sud-coréennes en parallèle, en utilisant les mêmes failles logicielles et certains des mêmes outils et serveurs.[[record]] Selon des articles de presse, ce groupe étatique est Lazarus, de la Corée du Nord, mais CyberScoop souligne que le rapport d’AhnLab ne le nomme pas explicitement.[[scoop]] AhnLab a dit que les deux semblent être distincts, avec des objectifs différents.[[thn]]",
+  "Ces points communs pourraient indiquer une coopération, une infrastructure partagée ou un même fournisseur d’accès.[[record]] L’avis américain et sud-coréen publié 11 jours plus tard ne mentionne pas la Corée du Nord.[[csa]]"
+ ],
+ "findings": [
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "S2W a constaté qu’il était surtout actif pendant les heures de bureau en Asie, mais a dit que l’échantillon était trop petit pour nommer un pays.[[s2w]]",
+   3
+  ],
+  [
+   "Que veut-il?",
+   "De l’argent",
+   "L’avis dit que les premières demandes étaient généralement très élevées, dans les dizaines de millions de dollars américains.[[csa]]",
+   4
+  ],
+  [
+   "Comment gagne-t-il de l’argent?",
+   "Il loue un rançongiciel",
+   "Un programme officiel de partenaires a commencé en janvier 2026. Le groupe recrute aussi des spécialistes des tests de sécurité pour s’introduire dans des systèmes contre une part des profits.[[csa]]",
+   4
+  ],
+  [
+   "Est-ce Conti sous un nouveau nom?",
+   "Non établi",
+   "Son rançongiciel semble s’inspirer du code de Conti divulgué en 2022.[[csa]] N’importe qui aurait pu utiliser ce code.",
+   4
+  ],
+  [
+   "Qui vise-t-il?",
+   "De nombreux secteurs, dans de nombreuses régions",
+   "L’avis mentionne entre autres la santé, la finance, la fabrication et les gouvernements.[[csa]] La Corée du Sud et le Brésil sont les pays les plus souvent inscrits selon un site de suivi.[[rlive]]",
+   4
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Nos pare-feu Fortinet sont-ils corrigés contre les failles CVE-2024-55591 et CVE-2025-24472?",
+   "Le FBI a vu Gunra utiliser les deux failles, qui permettent à des attaquants d’entrer et de créer un compte d’administrateur durable.[[csa]]"
+  ],
+  [
+   "Des comptes de VPN ou de pare-feu utilisent-ils encore des mots de passe par défaut?",
+   "Dans un cas, des attaquants ont utilisé un compte d’administrateur par défaut sur un VPN qui ne limitait pas le nombre de tentatives.[[csa]]"
+  ],
+  [
+   "Remarquerions-nous une modification de notre système de connexion lui-même?",
+   "Chez une victime, des attaquants ont modifié le serveur de connexion pour qu’un code à usage unique de leur choix fonctionne toujours.[[csa]]"
+  ],
+  [
+   "Vérifions-nous s’il existe des comptes d’administrateur que personne ne reconnaît?",
+   "L’avis recommande d’examiner les serveurs, les postes de travail et Active Directory pour les repérer.[[csa]]"
+  ],
+  [
+   "Les sauvegardes sont-elles conservées dans un endroit séparé et déconnecté?",
+   "L’avis recommande plusieurs copies dans un lieu physiquement séparé.[[csa]]"
+  ]
+ ],
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK énumérés dans l’avis conjoint. Il s’agit d’une sélection. Des partenaires différents peuvent travailler différemment.",
+ "tech": [
+  [
+   "Accès initial",
+   "T1190",
+   "Exploit Public-Facing Application",
+   "Failles de pare-feu Fortinet et de passerelles VPN.[[csa]]"
+  ],
+  [
+   "Accès initial",
+   "T1078.001",
+   "Default Accounts",
+   "Un compte d’administrateur par défaut sur un VPN.[[csa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1556.006",
+   "Multi-Factor Authentication",
+   "Un serveur de connexion modifié pour que les attaquants puissent toujours réussir la deuxième vérification.[[csa]]"
+  ],
+  [
+   "Prise de contrôle",
+   "T1003.003",
+   "NTDS",
+   "Mots de passe tirés de la base de données du domaine Windows.[[csa]]"
+  ],
+  [
+   "Propagation",
+   "T1021.001",
+   "Remote Desktop Protocol",
+   "Passage d’un ordinateur à l’autre par bureau à distance.[[csa]]"
+  ],
+  [
+   "Vol de données",
+   "T1530",
+   "Data from Cloud Storage",
+   "Fichiers extraits de OneDrive et de SharePoint.[[csa]]"
+  ],
+  [
+   "Vol de données",
+   "T1567, T1048",
+   "Exfiltration Over Web Service, Exfiltration Over Alternative Protocol",
+   "Archives envoyées au service de stockage Mega, ou à l’extérieur par FTP.[[csa]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1486",
+   "Data Encrypted for Impact",
+   "Versions pour Windows et Linux.[[csa]]"
+  ],
+  [
+   "Verrouillage des systèmes",
+   "T1490",
+   "Inhibit System Recovery",
+   "Copies de sauvegarde intégrées supprimées.[[csa]]"
+  ]
+ ],
+ "events": [
+  [
+   "Avril 2025",
+   "Le FBI observe Gunra pour la première fois.[[csa]]"
+  ],
+  [
+   "Juillet 2025",
+   "Trend Micro décrit une version Linux, signe que le groupe élargit ses cibles.[[trend]] SGI Seoul Guarantee, un assureur sud-coréen, est touché par un rançongiciel.[[sgi]]"
+  ],
+  [
+   "Janvier 2026",
+   "Il lance un programme officiel pour partenaires.[[csa]]"
+  ],
+  [
+   "Juillet 2026",
+   "AhnLab signale des points communs avec des pirates liés au groupe nord-coréen Lazarus.[[record]]"
+  ],
+  [
+   "10 août 2026",
+   "Le FBI, la CISA, d’autres organismes américains et la police sud-coréenne publient un avis conjoint.[[csa]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "SGI Seoul Guarantee, Corée du Sud",
+   "Juillet 2025",
+   "Confirmé. Un rançongiciel a perturbé ses garanties de prêts et de forfaits de téléphonie.[[sgi]]",
+   "Gunra aurait revendiqué l’attaque en août et dit avoir pris 13,2 To. L’assureur a dit n’avoir aucune preuve d’une fuite importante.[[sgi2]]"
+  ],
+  [
+   "American Hospital Dubai, Émirats arabes unis",
+   "Revendiqué au milieu de 2025",
+   "Non confirmé. L’hôpital n’a pas répondu à Semafor ni à DataBreaches.net.[[semafor]][[dubai]]",
+   "Gunra a affirmé avoir pris 450 millions de dossiers de patients.[[dubai]] Trend Micro dit que le groupe aurait publié environ 40 To provenant d’un hôpital de Dubaï.[[trend]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Ce que signifient les points communs avec la Corée du Nord.</b> AhnLab a jugé un lien technique hautement probable, mais a dit qu’une enquête plus poussée est nécessaire.[[record]]",
+  "<b>Si les fichiers verrouillés peuvent être récupérés.</b> L’avis mentionne la constatation d’un chercheur selon laquelle une version Linux avait des clés de chiffrement faibles, ce qui peut permettre à certaines victimes de récupérer des fichiers.[[csa]] Cela ne s’applique peut-être pas aux autres versions.",
+  "<b>Qui est derrière chaque attaque.</b> S2W dit que les partenaires peuvent utiliser leurs propres noms de marque; de nouveaux « groupes » peuvent donc se révéler être des clients de Gunra.[[s2w]]",
+  "<b>Les revendications canadiennes.</b> Nous n’avons trouvé aucune déclaration publique de MG Chemicals ou d’ACCS Le Groupe confirmant une attaque. Le site de suivi dit que ces revendications ne sont pas vérifiées.[[mg]][[accs]]"
+ ],
+ "sources": {
+  "csa": [
+   "FBI, CISA, NSA et des partenaires, avec l’Agence nationale de police de Corée",
+   "#StopRansomware: Gunra Ransomware (PDF)",
+   "10 août 2026",
+   "Gouvernement",
+   "https://www.ic3.gov/CSA/2026/260810.pdf"
+  ],
+  "s2w": [
+   "S2W",
+   "Inside the Ecosystem & Operations: Gunra Ransomware Group",
+   "13 mai 2026",
+   "Entreprise de recherche",
+   "https://s2w.inc/en/resource/detail/1057"
+  ],
+  "record": [
+   "The Record, citant AhnLab",
+   "North Korea’s Lazarus Group sharing tools with ransomware hackers, South Korean agencies warn",
+   "30 juillet 2026",
+   "Article de presse",
+   "https://therecord.media/north-korea-hackers-ransomware"
+  ],
+  "thn": [
+   "The Hacker News",
+   "Gunra Ransomware Exploits Fortinet FortiOS, FortiProxy Flaws to Breach Networks",
+   "11 août 2026",
+   "Article de presse",
+   "https://thehackernews.com/2026/08/gunra-ransomware-exploits-fortinet-and.html"
+  ],
+  "scoop": [
+   "CyberScoop",
+   "U.S., South Korean government agencies caution to be on lookout for Gunra ransomware gang",
+   "10 août 2026",
+   "Article de presse",
+   "https://cyberscoop.com/?p=90176"
+  ],
+  "trend": [
+   "Trend Micro",
+   "Gunra Ransomware Group Unveils Efficient Linux Variant",
+   "29 juillet 2025",
+   "Entreprise de recherche",
+   "https://www.trendaisecurity.com/en-gb/resources-insights/trendai-security-blog/gunra-ransomware-linux-variant"
+  ],
+  "sgi": [
+   "Asia Business Daily",
+   "SGI Seoul Guarantee Confirms Ransomware Attack",
+   "15 juillet 2025",
+   "Article de presse",
+   "https://view.asiae.co.kr/en/article/2025071518383881049"
+  ],
+  "sgi2": [
+   "Asia Business Daily",
+   "“No Contact Received from Hacker Group”",
+   "5 août 2025",
+   "Article de presse",
+   "https://view.asiae.co.kr/en/article/2025080519112082830"
+  ],
+  "semafor": [
+   "Semafor",
+   "Millions of Dubai patient records hacked",
+   "11 juin 2025",
+   "Article de presse",
+   "https://www.semafor.com/article/06/11/2025/millions-of-dubai-patient-records-hacked"
+  ],
+  "dubai": [
+   "DataBreaches.net",
+   "Ransomware group Gunra claims to have exfiltrated 450 million patient records from American Hospital Dubai",
+   "Mis à jour le 17 juin 2025",
+   "Article de presse",
+   "https://databreaches.net/2025/06/04/ransomware-group-gunra-claims-to-have-exfiltrated-450-million-patient-records-from-american-hospital-dubai"
+  ],
+  "mg": [
+   "Ransomware.live",
+   "Listing for MG Chemicals",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/TUcgQ2hlbWljYWxzQGd1bnJh"
+  ],
+  "accs": [
+   "Ransomware.live",
+   "Listing for ACCS Le Groupe",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/QUNDUyBMZSBHcm91cGVAZ3VucmE"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Gunra leak-site postings",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/gunra"
+  ]
+ }
+}

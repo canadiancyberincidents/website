@@ -1,0 +1,204 @@
+{
+ "group": "Weyhro",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "thin": true,
+ "kind": "Groupe d’extorsion de données, plus tard lié à la vente d’outils de piratage",
+ "lede": "Weyhro a ouvert un site de fuite au début de 2025 et a nommé des victimes jusqu’en août de cette année-là.[[bs]] En décembre 2025, un vendeur utilisant le même nom a offert un outil servant à contrôler des ordinateurs piratés. Des chercheurs pensent qu’il s’agit du même exploitant.[[sl]]",
+ "facts": [
+  [
+   "Première apparition",
+   "2024 sur un forum criminel; site de fuite au début de 2025[[cyb]][[bs]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Inconnus"
+  ],
+  [
+   "État actuel",
+   "Aucune nouvelle inscription depuis août 2025[[bs]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "part",
+   "WatchGuard indique qu’il extorque des victimes, et un vendeur du même nom fait payer des outils de piratage[[wg]][[sl]]"
+  ]
+ ],
+ "statep": [
+  "Le vendeur interdit l’utilisation de l’outil dans la Communauté des États indépendants, un groupe d’anciens pays soviétiques.[[sl]] Cela ne démontre pas de lien avec un gouvernement. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Que fait-il?",
+   "Il vole des données et menace de les publier",
+   "WatchGuard le classe comme un courtier en données qui pratique l’extorsion directe et la double extorsion.[[wg]]",
+   2
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Non établi",
+   "Les médias et les sites de suivi parlent souvent de rançongiciel.[[sl]][[rlive]] Nous n’avons trouvé aucune étude publiée d’un programme qui verrouille des fichiers.",
+   2
+  ],
+  [
+   "S’est-il tourné vers la vente d’outils?",
+   "Probablement",
+   "SecurityLab rapporte que des chercheurs ont lié le vendeur de décembre 2025 au groupe en raison de la chronologie et d’une infrastructure commune.[[sl]] Nous n’avons pas pu ouvrir la recherche originale.",
+   2
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Il a été actif sur les forums criminels XSS et Exploit.[[cyb]] Cela n’indique pas de lieu.",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Surtout les États-Unis",
+   "La fabrication est le secteur le plus courant parmi les victimes qu’il a nommées.[[rlive]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "2024",
+   "Le nom apparaît pour la première fois sur le forum XSS.[[cyb]]"
+  ],
+  [
+   "Décembre 2024 à février 2025",
+   "Dates données pour les attaques contre ses cinq premières victimes nommées, en Italie, au Canada et aux États-Unis.[[cyb]]"
+  ],
+  [
+   "Mars 2025",
+   "Des sites de suivi relèvent ses premières inscriptions.[[bs]]"
+  ],
+  [
+   "Août 2025",
+   "Ses dernières inscriptions paraissent.[[bs]]"
+  ],
+  [
+   "Décembre 2025",
+   "Un vendeur appelé Weyhro annonce un outil de piratage par abonnement.[[sl]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Community Services of Missouri, États-Unis",
+   "Juillet 2025",
+   "Confirmé. L’organisation a signalé un incident de sécurité touchant un serveur qui contenait des noms et des numéros de sécurité sociale américains de clients.[[csm]]",
+   "Weyhro l’a revendiqué en août 2025.[[claim]] L’avis de l’organisation ne nomme aucun attaquant.[[csm]]"
+  ],
+  [
+   "Adriatic Glass & Mirrors, Canada",
+   "Mai 2025",
+   "Non confirmé. Nous n’avons trouvé aucune déclaration publique de l’entreprise.",
+   "Weyhro a inscrit son nom le 31 mai 2025. Le site de suivi ne dit pas quelles données étaient en cause et n’a pas vérifié la revendication.[[adr]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Combien de victimes canadiennes il a revendiquées.</b> WatchGuard mentionne aussi une entreprise canadienne de technologies de l’information, en février 2025.[[wg]] Un autre site de suivi situe aux États-Unis l’entreprise qu’il inscrit à cette date.[[rlive]]",
+  "<b>S’il extorque encore des victimes.</b> Les sites de suivi ne montrent aucune nouvelle inscription depuis août 2025,[[bs]] mais le nom était utilisé sur un forum criminel en décembre de la même année.[[sl]]",
+  "<b>Qui le dirige.</b> Nous n’avons trouvé aucun rapport nommant ses exploitants."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "bs": [
+   "Breachsense",
+   "Weyhro: victims named",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.breachsense.com/ransomware-groups/weyhro/"
+  ],
+  "sl": [
+   "SecurityLab.ru, au sujet d’une recherche de Lumma Labs",
+   "Report on the Weyhro C2 hacking tool (in Russian)",
+   "15 décembre 2025",
+   "Article de presse",
+   "https://www.securitylab.ru/news/567228.php"
+  ],
+  "cyb": [
+   "Cyble",
+   "Ransomware Attack Levels Remain High as Major Change Looms",
+   "4 avril 2025",
+   "Entreprise de recherche",
+   "https://cyble.com/blog/ransomware-attack-levels-remain-high-as-major-change-looms/"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Weyhro: ransomware tracker entry",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’un fournisseur de sécurité",
+   "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/weyhro"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Weyhro: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/weyhro"
+  ],
+  "csm": [
+   "Community Services of Missouri, par l’entremise d’ACCESS Newswire",
+   "Notice of Data Breach",
+   "6 octobre 2025",
+   "Avis de la victime",
+   "https://markets.financialcontent.com/worldnow.ktul/article/accwirecq-2025-10-6-notice-of-data-breach"
+  ],
+  "claim": [
+   "Claim Depot",
+   "Community Services of Missouri data breach",
+   "10 octobre 2025",
+   "Site d’actualité juridique",
+   "https://www.claimdepot.com/data-breach/community-services-of-missouri-2025"
+  ],
+  "adr": [
+   "Ransomware.live",
+   "Listing for Adriatic Glass & Mirrors",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/QWRyaWF0aWMgR2xhc3MgJiBNaXJyb3JzQHdleWhybw"
+  ]
+ }
+}

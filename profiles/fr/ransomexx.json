@@ -1,0 +1,196 @@
+{
+ "group": "Ransomexx",
+ "reviewed": "2026-12-27",
+ "level": "Bien documenté",
+ "kind": "Groupe de rançongiciel",
+ "lede": "RansomEXX est un rançongiciel utilisé pour voler des données, verrouiller des systèmes et exiger un paiement. Il a commencé sous le nom de Defray et a touché des gouvernements, des fabricants et des transports en commun, y compris au Canada.[[unit42]][[trend]][[stm]]",
+ "facts": [
+  [
+   "Première apparition",
+   "2018 sous le nom de Defray777; le Defray antérieur date de 2017[[unit42]]"
+  ],
+  [
+   "Autres noms",
+   "Defray777, Ransom X, Target777[[unit42]]"
+  ],
+  [
+   "Noms des attaquants",
+   "Gold Dupont, Sprite Spider[[unit42]]; Hive0091, DefrayX[[thn]]"
+  ],
+  [
+   "Base probable",
+   "Non établie"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Trend Micro le décrit comme un rançongiciel-service, loué à des criminels[[trend]]"
+  ]
+ ],
+ "statep": [
+  "Nous n’avons trouvé aucune source liant RansomEXX à un gouvernement. C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Que veut-il?",
+   "De l’argent, par l’extorsion",
+   "Ses exploitants ont lancé un site de fuite en 2020 pour publier les données des victimes qui ne payaient pas.[[trend]]",
+   3
+  ],
+  [
+   "Quels systèmes peut-il verrouiller?",
+   "Windows et Linux",
+   "Une version Linux est apparue en 2020, capable de toucher les serveurs VMware ESXi qui font fonctionner de nombreuses machines virtuelles.[[unit42]] Des chercheurs d’IBM ont plus tard décrit une réécriture en langage Rust.[[thn]]",
+   3
+  ],
+  [
+   "Comment entre-t-il?",
+   "Attaques ciblées et peu nombreuses",
+   "Unit 42 l’a vu déployé avec d’autres outils d’attaque, dont Vatet, PyXie et Cobalt Strike. Des campagnes antérieures de Defray utilisaient l’hameçonnage ciblé.[[unit42]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "De nombreux secteurs, plusieurs pays",
+   "En 2020, il a visé la santé, l’éducation, la fabrication, le gouvernement et la technologie, y compris au Canada.[[unit42]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "2018",
+   "La version Defray777 est active.[[unit42]]"
+  ],
+  [
+   "2020",
+   "Le nom RansomEXX s’impose, un site de fuite ouvre et une version Linux apparaît.[[trend]]"
+  ],
+  [
+   "Août 2021",
+   "Gigabyte, un fabricant taïwanais de matériel informatique, confirme une cyberattaque. BleepingComputer l’a liée à RansomEXX; l’entreprise n’avait pas officiellement nommé de groupe.[[gigabyte]]"
+  ],
+  [
+   "Novembre 2022",
+   "Des chercheurs d’IBM signalent RansomExx2, réécrit en Rust.[[thn]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Société de transport de Montréal",
+   "Octobre 2020",
+   "Confirmé. La STM a refusé de payer une rançon de 2,8 millions de dollars américains.[[global]] Elle a dit plus tard que des renseignements personnels limités de certains employés et clients avaient été pris et que la restauration des serveurs avait coûté environ 2 millions de dollars.[[stm]]",
+   "La STM a dit que l’attaque avait utilisé une variante très sophistiquée du virus RansomExx.[[stm]] Cela identifie le logiciel malveillant, pas ceux qui l’ont utilisé."
+  ],
+  [
+   "BRP (Bombardier Produits récréatifs), Québec",
+   "Août 2022",
+   "Confirmé. BRP a suspendu ses activités,[[brp1]] et a dit plus tard que des renseignements sur certains employés et fournisseurs avaient été divulgués.[[brp2]]",
+   "RansomEXX a revendiqué l’attaque. SC Media a rapporté que BRP avait confirmé l’authenticité des documents divulgués et évoqué une attaque de la chaîne d’approvisionnement.[[scmag]] Les communiqués de BRP que nous avons lus ne nomment aucun groupe.[[brp1]][[brp2]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Qui le dirige.</b> Des entreprises de sécurité donnent plusieurs noms aux attaquants, mais nous n’avons trouvé ni accusations ni identités confirmées.[[unit42]][[thn]]",
+  "<b>Autres revendications canadiennes.</b> Nos recherches n’ont donné aucun avis public de Wallace & Carey. Une inscription est une affirmation, pas la preuve d’une attaque."
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications",
+  "Avis des victimes elles-mêmes"
+ ],
+ "sources": {
+  "unit42": [
+   "Palo Alto Networks Unit 42",
+   "Threat Assessment: Defray777 Ransomware",
+   "17 mars 2021; mis à jour le 6 juin 2024",
+   "Entreprise de recherche",
+   "https://unit42.paloaltonetworks.com/ransomware-threat-assessments/8/"
+  ],
+  "trend": [
+   "TrendAI Research (Trend Micro)",
+   "Ransomware Spotlight: RansomEXX",
+   "17 mai 2022",
+   "Entreprise de recherche",
+   "https://www.trendaisecurity.com/de/resources-insights/research/ransomware-spotlight-ransomexx"
+  ],
+  "thn": [
+   "The Hacker News",
+   "New RansomExx ransomware variant rewritten in Rust",
+   "24 novembre 2022",
+   "Article de presse",
+   "https://thehackernews.com/2022/11/new-ransomexx-ransomware-variant.html"
+  ],
+  "gigabyte": [
+   "BleepingComputer",
+   "Computer hardware giant GIGABYTE hit by RansomEXX ransomware",
+   "6 août 2021",
+   "Article de presse",
+   "https://www.bleepingcomputer.com/news/security/computer-hardware-giant-gigabyte-hit-by-ransomexx-ransomware/"
+  ],
+  "stm": [
+   "Société de transport de Montréal",
+   "The STM completes its cyber attack investigation (French page)",
+   "2020",
+   "Avis de la victime",
+   "https://www.stm.info/fr/node/20748"
+  ],
+  "global": [
+   "Global News",
+   "Hacker behind Montreal transit cyberattack seeks ransom",
+   "29 octobre 2020",
+   "Article de presse",
+   "https://globalnews.ca/news/7431526/hacker-montreal-transit-cyberattack-seeks-ransom"
+  ],
+  "brp1": [
+   "BRP",
+   "BRP reports cyberattack",
+   "9 août 2022",
+   "Avis de la victime",
+   "https://ir.brp.com/news-releases/news-release-details/brp-reports-cyberattack"
+  ],
+  "brp2": [
+   "BRP",
+   "BRP provides information on data leak",
+   "23 août 2022",
+   "Avis de la victime",
+   "https://news.brp.com/news-releases/news-release-details/brp-provides-information-data-leak"
+  ],
+  "scmag": [
+   "SC Media",
+   "Bombardier Recreational Products hit by RansomEXX ransomware attack",
+   "25 août 2022",
+   "Article de presse",
+   "https://www.scworld.com/brief/bombardier-recreational-products-hit-by-ransomexx-ransomware-attack"
+  ]
+ }
+}

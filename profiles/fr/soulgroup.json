@@ -1,0 +1,136 @@
+{
+ "group": "SoulGroup",
+ "reviewed": "2026-12-27",
+ "level": "Très peu connu",
+ "thin": true,
+ "kind": "Groupe d’extorsion; a peut-être republié les victimes d’un autre groupe",
+ "lede": "SoulGroup, aussi inscrit sous le nom Soul Group, est apparu à la fin de 2026. Une entreprise de sécurité soupçonne que bon nombre de ses premières inscriptions ont été republiées à partir d’un autre groupe.[[cy]] On ne sait pas qui le dirige.",
+ "facts": [
+  [
+   "Première inscription",
+   "Début de novembre 2026[[cy]][[bs]]"
+  ],
+  [
+   "Autres noms",
+   "Soul Group, Soul[[wg]][[bs]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue[[zh]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Inconnus"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "part",
+   "Décrit comme une opération d’extorsion, avec des montants indiqués par un site de suivi[[wg]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Les inscriptions correspondent-elles à ses propres attaques?",
+   "Douteux pour bon nombre d’entre elles",
+   "CYFIRMA a constaté que 18 des 31 premières victimes du groupe avaient été inscrites par le groupe Insomnia entre avril et septembre 2026. Elle accorde à ce soupçon une confiance modérée.[[cy]]",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Non établi",
+   "WatchGuard le classe comme un rançongiciel qui chiffre des fichiers, mais ne montre ni échantillon, ni demande de rançon, ni détail technique.[[wg]]",
+   3
+  ],
+  [
+   "Que demande-t-il?",
+   "Pas clair",
+   "WatchGuard indique des montants de 100 000 et de 180 000 dollars américains, sans les lier à une victime.[[wg]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "Aucune tendance claire",
+   "Les sites de suivi montrent surtout des victimes aux États-Unis, la fabrication et la santé étant fréquentes.[[bs]] Si beaucoup ont été republiées, cela en dit peu sur les choix du groupe lui-même.[[cy]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>Si la revendication canadienne est nouvelle ou republiée.</b> Le résumé de CYFIRMA que nous avons lu ne nomme pas les victimes republiées.[[cy]] SOCRadar traite l’inscription de SoulGroup qu’elle a examinée comme présumée et non vérifiée.[[soc]]",
+  "<b>Quand il a vraiment commencé.</b> WatchGuard parle d’octobre 2026 et date ses entrées du 31 octobre.[[wg]] CYFIRMA situe la première publication au 4 novembre.[[cy]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "cy": [
+   "CYFIRMA",
+   "Ransom Watch: tracking ransomware, November 2026",
+   "2026",
+   "Entreprise de recherche",
+   "https://www.cyfirma.com/research/ransom-watch-tracking-ransomware-november-2026/"
+  ],
+  "bs": [
+   "Breachsense",
+   "SoulGroup ransomware group",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.breachsense.com/ransomware-groups/soulgroup/"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Ransomware tracker: Soul Group",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi d’une entreprise de sécurité",
+   "https://www.watchguard.com/fr/wgrd-security-hub/ransomware-tracker/soul-group"
+  ],
+  "zh": [
+   "ZeroHour",
+   "soul: group profile",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://zerohour.day/group/soul"
+  ],
+  "soc": [
+   "SOCRadar",
+   "Egyptian Steel Company: alleged breach listed by SoulGroup",
+   "Consulté le 27 décembre 2026",
+   "Entreprise de sécurité",
+   "https://socradar.io/data-breach/egyptian-steel-company-soulgroup-ransomware-2026/"
+  ]
+ }
+}

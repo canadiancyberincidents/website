@@ -1,0 +1,193 @@
+{
+ "group": "Azur",
+ "reviewed": "2026-12-27",
+ "level": "Nouveau, en partie documenté",
+ "thin": true,
+ "kind": "Groupe de vol de données et d’extorsion, aussi appelé Azur Group",
+ "lede": "Azur est un groupe d’extorsion apparu en décembre 2026. Il a revendiqué un vol au gouvernement de l’Alberta.[[rn]] L’Alberta a confirmé que des données ont été volées et que certaines ont été publiées, mais la page de la province sur l’incident ne nomme aucun groupe.[[ab]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Décembre 2026[[rn]]"
+  ],
+  [
+   "Autres noms",
+   "Azur Group[[rlive]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Inconnus"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "part",
+   "Le groupe dit être motivé uniquement par l’argent et n’avoir aucun lien politique[[rlive]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "A-t-il piraté le gouvernement de l’Alberta?",
+   "Intrusion confirmée, groupe non nommé",
+   "L’Alberta dit que quelqu’un s’est introduit dans ses systèmes, a volé de l’information et en a publié une partie.[[ab]] Azur a inscrit la province le 12 décembre; les déclarations officielles que nous avons lues ne nomment pas Azur.[[rn]][[ab]]",
+   4
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Non observé",
+   "Ses inscriptions décrivent des données volées. Ransomnews n’a trouvé aucune mention de chiffrement.[[rn]]",
+   2
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Aucune source consultée ne donne de lieu.",
+   0
+  ],
+  [
+   "Comment entre-t-il?",
+   "Non établi",
+   "Des inscriptions décrites par Ransomnews nommaient différents services infonuagiques, mais c’est l’affirmation du groupe lui-même et elle ne dit rien de certain sur la façon dont il a obtenu l’accès.[[rn]]",
+   2
+  ],
+  [
+   "Qui vise-t-il?",
+   "Trop tôt pour le dire",
+   "Ses quelques inscriptions comprennent des organismes gouvernementaux, un détaillant, une entreprise de technologie et une organisation de santé, aux États-Unis et au Canada. Il dit exclure les écoles et la santé, bien qu’une inscription soit classée dans la santé.[[rlive]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "8 décembre 2026",
+   "Des sites de suivi relèvent le groupe pour la première fois.[[rn]][[bn]]"
+  ],
+  [
+   "12 décembre 2026",
+   "Un incident est signalé au gouvernement de l’Alberta.[[ab]] Le même jour, Azur inscrit la province.[[rn]]"
+  ],
+  [
+   "14 décembre 2026",
+   "Le ministre de la Technologie de l’Alberta dit qu’aucune preuve ne confirme que des renseignements d’Albertains ont été compromis.[[bnn]]"
+  ],
+  [
+   "16 et 17 décembre 2026",
+   "La province dit que certains renseignements personnels d’Albertains ont été consultés.[[rec]]"
+  ],
+  [
+   "Du 19 au 23 décembre 2026",
+   "L’Alberta annonce une protection du crédit, puis des améliorations de la sécurité des services gouvernementaux.[[ab]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Gouvernement de l’Alberta",
+   "Décembre 2026",
+   "Confirmé par la province : de l’information a été volée et une partie a été publiée. Elle peut comprendre des noms, des adresses, des dates de naissance, des numéros d’assurance maladie et des numéros d’assurance sociale, pour un maximum d’environ 350 000 personnes.[[ab]]",
+   "Azur a revendiqué le vol, disant avoir pris 523 Go.[[bnn]] La province ne confirme ni le volume avancé par le groupe ni sa responsabilité.[[rn]]"
+  ],
+  [
+   "Relias et Nurse.com",
+   "Décembre 2026",
+   "Revendication seulement. Azur a inscrit l’entreprise le 14 décembre.[[rlv]] BreachNews a rapporté que l’inscription a ensuite été retirée.[[bn]]",
+   "L’affirmation du groupe lui-même. BreachNews n’a signalé aucune déclaration publique de Relias en date du 23 décembre.[[bn]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Qui est derrière.</b> Ransomware.live dit qu’un identifiant de messagerie utilisé par Azur a été vu auparavant sur un site utilisant le nom Lapsus$; les deux pourraient donc être liés.[[rlive]] Ce n’est pas une preuve qu’il s’agit des mêmes personnes.",
+  "<b>Comment on a accédé aux systèmes de l’Alberta.</b> La page de la province sur l’incident ne le dit pas.[[ab]]",
+  "<b>Ce qu’il advient des données.</b> Le groupe dit que les données volées finissent par être vendues ou publiées.[[rlive]] L’Alberta dit que certaines ont déjà été publiées.[[ab]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "ab": [
+   "Gouvernement de l’Alberta",
+   "Cybersecurity incident",
+   "Mis à jour en décembre 2026",
+   "Déclaration du gouvernement",
+   "https://www.alberta.ca/cybersecurity-incident"
+  ],
+  "rn": [
+   "Ransomnews",
+   "Alberta confirms breach involving residents’ personal data",
+   "Mis à jour le 20 décembre 2026",
+   "Article de presse",
+   "https://ransomnews.com/alberta-government-azur-group-claim-2026/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Azur: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/azur"
+  ],
+  "bnn": [
+   "BNN Bloomberg",
+   "Alberta says there is no evidence of government data breach despite online claims",
+   "14 décembre 2026",
+   "Article de presse",
+   "https://www.bnnbloomberg.ca/business/politics/2026/12/14/no-evidence-of-data-breach-alberta-minister-responds-to-government-data-theft-claims/"
+  ],
+  "rec": [
+   "The Record",
+   "Alberta says residents’ data accessed in cyberattack",
+   "17 décembre 2026",
+   "Article de presse",
+   "https://therecord.media/canada-alberta-cyberattack-data"
+  ],
+  "bn": [
+   "BreachNews",
+   "Azur Group claims Relias and Nurse.com data breach",
+   "Mis à jour le 23 décembre 2026",
+   "Article de presse",
+   "https://breachnews.com/breaches/relias-nurse-com-azur-group-data-breach-claim/"
+  ],
+  "rlv": [
+   "Ransomware.live",
+   "Relias.com / Nurse.com: claim by Azur",
+   "14 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/UmVsaWFzLmNvbSAvIE51cnNlLmNvbUBhenVy"
+  ]
+ }
+}

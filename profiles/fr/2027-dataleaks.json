@@ -1,0 +1,121 @@
+{
+ "group": "2027 Dataleaks",
+ "reviewed": "2026-12-27",
+ "level": "Nouveau, en partie documenté",
+ "thin": true,
+ "kind": "Nouveau groupe d’extorsion par vol de données",
+ "lede": "2027 Dataleaks est un groupe d’extorsion par vol de données qui a commencé à inscrire des organisations le 6 décembre 2026. Son nom ne signifie pas qu’il a un lien avec l’année 2027.[[cx]] Certaines organisations qu’il a nommées ont confirmé des incidents.[[cx]]",
+ "facts": [
+  [
+   "Première inscription",
+   "6 décembre 2026[[cx]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom confirmé"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Appels téléphoniques de personnes se faisant passer pour le soutien informatique[[cx]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Décrit comme de l’extorsion par vol de données avec compte à rebours[[cx]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Comment entre-t-il?",
+   "Surtout en persuadant le personnel de donner accès",
+   "CyberXTron dit que des appelants se faisant passer pour le soutien informatique persuadent des employés d’installer des outils d’accès à distance. L’entreprise mentionne aussi de faux contacts Microsoft Teams, des faiblesses d’applications Web et des comptes d’employés compromis.[[cx]]",
+   3
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Aucun chiffrement observé",
+   "CyberXTron n’a trouvé aucun outil de chiffrement. La pression vient des données volées et de comptes à rebours de 72 à 168 heures.[[cx]]",
+   3
+  ],
+  [
+   "Est-il lié à un groupe plus ancien?",
+   "Peut-être Silent Ransom Group",
+   "CyberXTron a constaté un hébergement commun ainsi que des méthodes et des cibles semblables. L’entreprise estime, avec une confiance modérée, qu’il s’agit d’une nouvelle marque de ce groupe ou d’une opération dirigée par des personnes qui lui sont étroitement liées. Aucun service de police ne l’a confirmé.[[cx]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "La santé et les services juridiques",
+   "Sur les 43 organisations inscrites au 14 décembre, la santé et les services juridiques formaient la majorité. Les États-Unis et l’Australie arrivaient en tête, et une organisation était au Canada.[[cx]]",
+   3
+  ],
+  [
+   "Les revendications sont-elles vraies?",
+   "Certains incidents confirmés, pas les chiffres",
+   "CyberXTron rapporte que plusieurs organisations de santé australiennes, dont Estia Health et Monash IVF, ont confirmé des incidents. L’entreprise dit aussi que certaines organisations nommées font état d’une exposition plus restreinte, et que certaines données publiées peuvent être anciennes ou recyclées.[[cx]]",
+   3
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>La revendication canadienne.</b> Nous n’avons trouvé aucune déclaration au sujet de la revendication visant Connective, inscrite par les sites de suivi sous le nom de Connective.ca; elle n’est donc pas vérifiée.",
+  "<b>Qui le dirige.</b> Le lien avec Silent Ransom Group est l’évaluation d’une seule entreprise.[[cx]] Ransomware.live considère le groupe comme nouveau et dit que ses revendications doivent être vérifiées de façon indépendante.[[rl]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "cx": [
+   "CyberXTron",
+   "2027 Dataleaks ransomware: victimology, TTPs and infrastructure",
+   "14 décembre 2026",
+   "Entreprise de sécurité",
+   "https://cyberxtron.com/resources/blogs/2027-dataleaks-ransomware-victimology-ttps-and-infrastructure-8489"
+  ],
+  "rl": [
+   "Ransomware.live",
+   "2027 Dataleaks group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/2027%20Dataleaks"
+  ]
+ }
+}

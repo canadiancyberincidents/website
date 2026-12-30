@@ -1,0 +1,182 @@
+{
+ "group": "Anubis",
+ "reviewed": "2026-12-27",
+ "level": "En partie documenté",
+ "kind": "Groupe de location de rançongiciel qui peut aussi détruire des fichiers",
+ "lede": "Un service criminel actif depuis décembre 2024. En plus de voler et de chiffrer des données, son logiciel comporte une option qui efface le contenu des fichiers pour qu’ils ne puissent pas être récupérés.[[trend]]",
+ "facts": [
+  [
+   "Première apparition",
+   "Décembre 2024[[trend]]"
+  ],
+  [
+   "Autres noms",
+   "Son premier logiciel s’appelait Sphinx[[trend]]"
+  ],
+  [
+   "Base probable",
+   "Inconnue; ses représentants ont publié des messages en russe[[trend]]"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Identifiants VPN, faille CitrixBleed 2, hameçonnage[[arctic]][[trend]]"
+  ]
+ ],
+ "stateh": "Liens avec un État : aucun signalé",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "yes",
+   "Programmes d’affiliation avec un partage des revenus négociable[[trend]]"
+  ]
+ ],
+ "statep": [
+  "Publier en russe sur des forums criminels ne démontre pas de lien avec un gouvernement, et les recherches que nous avons lues n’en signalent aucun.[[trend]]"
+ ],
+ "findings": [
+  [
+   "Qu’est-ce qui le rend inhabituel?",
+   "Un effaceur de fichiers intégré",
+   "Dans l’essai de Trend Micro, les fichiers effacés restaient affichés, mais étaient vidés jusqu’à zéro octet.[[trend]]",
+   3
+  ],
+  [
+   "Comment gagne-t-il de l’argent?",
+   "Plusieurs programmes d’affiliation",
+   "Trend Micro décrit des programmes de rançongiciel, d’extorsion de données et de vente d’accès.[[trend]]",
+   3
+  ],
+  [
+   "Comment entre-t-il?",
+   "Identifiants volés, Citrix non corrigé, hameçonnage",
+   "Arctic Wolf a vu l’utilisation de comptes VPN valides et de CitrixBleed 2 (CVE-2025-5777) en 2026.[[arctic]] Trend Micro avait signalé de l’hameçonnage ciblé en 2025.[[trend]]",
+   3
+  ],
+  [
+   "Que se passe-t-il à l’intérieur?",
+   "Des outils de gestion à distance, puis le vol de données",
+   "Arctic Wolf signale des outils à distance légitimes, le vol de mots de passe, la désactivation de défenses, la copie de données vers l’extérieur avec des outils de transfert infonuagique et le chiffrement de systèmes Windows et Linux.[[arctic]]",
+   3
+  ],
+  [
+   "Qui vise-t-il?",
+   "La santé arrive en tête de ses inscriptions",
+   "Suivent les services professionnels et la fabrication. Ce sont les affirmations du groupe lui-même.[[rlive]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "events": [
+  [
+   "Décembre 2024",
+   "Anubis apparaît, avec un logiciel d’abord créé sous le nom de Sphinx.[[trend]]"
+  ],
+  [
+   "Février 2025",
+   "Il annonce un nouvel ensemble de programmes d’affiliation.[[trend]]"
+  ],
+  [
+   "Juin 2025",
+   "Trend Micro signale l’effaceur.[[trend]]"
+  ],
+  [
+   "Juin 2026",
+   "Arctic Wolf décrit en détail des intrusions de plusieurs affiliés.[[arctic]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "Markham Stouffville Hospital, Ontario",
+   "Décembre 2025",
+   "Contesté. Oak Valley Health a dit que l’hôpital et sa fondation avaient été désignés à tort dans des signalements en ligne et qu’une organisation partenaire était la véritable cible.[[mshf]]",
+   "Anubis a inscrit l’hôpital.[[mclaim]] L’avis ne nomme ni groupe ni partenaire.[[mshf]]"
+  ],
+  [
+   "Singing River Health System, États-Unis",
+   "Décembre 2025",
+   "Confirmé. Le réseau de santé a signalé un accès non autorisé à des dossiers de patients touchant 53 888 personnes.[[hipaa]]",
+   "Anubis a revendiqué l’attaque. L’article ne dit pas que le réseau de santé a nommé un groupe.[[hipaa]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Même nom, choses différentes.</b> Un cheval de Troie bancaire pour Android s’appelle aussi Anubis. Rien ici ne porte sur lui.",
+  "<b>À quelle fréquence l’effaceur est utilisé.</b> Les sources que nous avons lues montrent ce qu’il peut faire, pas combien de fois des victimes ont perdu des fichiers de cette façon.[[trend]]",
+  "<b>Qui a réellement été touché dans l’inscription de Markham.</b> Oak Valley Health n’a pas nommé l’organisation partenaire.[[mshf]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Avis des victimes",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "trend": [
+   "Trend Micro",
+   "Anubis: A Closer Look at an Emerging Ransomware",
+   "13 juin 2025",
+   "Entreprise de recherche",
+   "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/anubis-a-closer-look-at-an-emerging-ransomware"
+  ],
+  "arctic": [
+   "Arctic Wolf",
+   "From CitrixBleed 2 to Cloudflared: The Tools and Techniques Behind Anubis Ransomware Attacks",
+   "30 juin 2026",
+   "Entreprise de recherche",
+   "https://arcticwolf.com/?p=133342"
+  ],
+  "mshf": [
+   "Markham Stouffville Hospital Foundation",
+   "Cyber security incident",
+   "17 décembre 2025",
+   "Avis de la victime",
+   "https://www.mshf.on.ca/news-releases/cyber-security-incident"
+  ],
+  "mclaim": [
+   "Ransomware.live",
+   "Listing for Markham Stouffville Hospital",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/TWFya2hhbSBTdG91ZmZ2aWxsZSBIb3NwaXRhbEBhbnViaXM"
+  ],
+  "hipaa": [
+   "HIPAA Journal",
+   "Singing River Health System: 54K individuals affected by December cyberattack",
+   "3 juin 2026",
+   "Article de presse",
+   "https://www.hipaajournal.com/singing-river-health-system-54k-individuals-affected-by-december-cyberattack/"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Anubis: group page",
+   "Consulté le 27 décembre 2026",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/anubis"
+  ]
+ }
+}
