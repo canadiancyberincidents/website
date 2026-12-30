@@ -154,7 +154,7 @@ If you correct the date or name of an incident, its address changes. To keep the
 "facts": {"people": "About 60,000 people", "data": ["contact", "dob", "health"], "other": "donation history", "attack": "ransomware"}
 ```
 
-Every part is optional. Leave out what the sources don't say: the page then shows "Not reported". An entry without `facts` has not been reviewed yet. If none of the sources can be opened, use `"facts": {"unread": true}` and nothing else: the page then shows no key facts, and the entry is not tried again. The codes for `data` and `attack` are listed in `assets/views.js`. Use `["none"]` only when the organization says no personal data was taken, and `unspecified` when it says only "personal information". What a criminal group claims to hold does not count.
+Every part is optional. Leave out what the sources don't say: the page then shows "Not reported". An entry without `facts` has not been reviewed yet. If none of the sources can be opened, use `"facts": {"unread": true}` and nothing else: the page then shows no key facts, and the entry is not tried again. The codes for `data` and `attack` are listed in `assets/views.js`. Use `["none"]` only when the organization says no personal data was taken, or that it has found no evidence or indication that any was, even if its investigation is still under way; correct it if the organization later says otherwise. Use `unspecified` when it says only "personal information". What a criminal group claims to hold does not count.
 
 ### Responses to claims
 
