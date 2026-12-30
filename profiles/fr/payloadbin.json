@@ -3,7 +3,7 @@
  "reviewed": "2026-12-27",
  "level": "En partie documenté",
  "kind": "Site de fuite du gang Babuk, et non le rançongiciel d’Evil Corp",
- "lede": "Deux choses différentes portent ce nom. Payload.bin était un site de fuite lancé par le gang Babuk en mai 2021.[[sophos]][[db]] PayloadBIN était un rançongiciel que des chercheurs ont relié à un autre gang, Evil Corp, qui semble avoir emprunté le nom.[[tp]][[bis]] Les revendications présentées ici semblent provenir du site de fuite.",
+ "lede": "Deux choses différentes portent ce nom. Payload.bin est le nom que le gang Babuk a donné à son site de fuite en mai 2021.[[sophos]][[db]] PayloadBIN était un rançongiciel que des chercheurs ont relié à un autre gang, Evil Corp, qui semble avoir emprunté le nom.[[tp]][[bis]] Les revendications présentées ici semblent provenir du site de fuite.",
  "facts": [
   [
    "Première apparition",

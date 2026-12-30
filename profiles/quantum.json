@@ -59,31 +59,31 @@
  ],
  "findings": [
   [
-   "What does it want?",
+   "What did it want?",
    "Money",
    "Intel 471 reported ransom demands from US$150,000 to several million.[[intel]]",
    3
   ],
   [
-   "Is it new or a rebrand?",
+   "Was it new or a rebrand?",
    "A rebrand of MountLocker",
    "Intel 471 and reporting by BleepingComputer both say so.[[intel]][[callback]]",
    3
   ],
   [
-   "Is it linked to Conti?",
+   "Was it linked to Conti?",
    "Researchers say yes",
    "AdvIntel reported that a Conti team took over Quantum as Conti shut down in April 2022.[[callback]] This is a private firm’s assessment.",
    3
   ],
   [
-   "How fast can it move?",
+   "How fast could it move?",
    "Under four hours",
    "In one case studied, encryption began 3 hours and 44 minutes after the first infection.[[dfir]]",
    3
   ],
   [
-   "Does it steal data?",
+   "Did it steal data?",
    "Yes, in later campaigns",
    "Reporting on AdvIntel’s research says Quantum typically stole data and encrypted systems.[[callback]]",
    3

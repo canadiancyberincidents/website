@@ -108,7 +108,7 @@
    "TransLink a dû envoyer 57 820 lettres à 38 958 personnes.[[castanet]]"
   ]
  ],
- "technote": "Les codes sont des numéros de techniques MITRE ATT&CK. Ceux qui concernent la prise de contrôle, la dissimulation et le chiffrement proviennent de la fiche de MITRE sur Egregor; nous avons associé les autres à la description du FBI. Le FBI a averti que les méthodes variaient d’une attaque à l’autre.",
+ "technote": "Les codes sont des numéros de techniques MITRE ATT&CK. Ceux qui concernent l’exploration, le contournement de la détection et le verrouillage des systèmes proviennent de la fiche de MITRE sur Egregor; nous avons associé les autres à la description du FBI. Le FBI a averti que les méthodes variaient d’une attaque à l’autre.",
  "tech": [
   [
    "Accès initial",

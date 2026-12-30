@@ -108,7 +108,7 @@
    "TransLink had to send 57,820 letters to 38,958 people.[[castanet]]"
   ]
  ],
- "technote": "Codes are MITRE ATT&CK technique numbers. Those for control, hiding and encryption come from MITRE’s Egregor entry; we matched the rest to the FBI’s description. The FBI warned that methods varied between attacks.",
+ "technote": "Codes are MITRE ATT&CK technique numbers. Those for looking around, avoiding detection and locking systems come from MITRE’s Egregor entry; we matched the rest to the FBI’s description. The FBI warned that methods varied between attacks.",
  "tech": [
   [
    "Getting in",

@@ -3,7 +3,7 @@
  "reviewed": "2026-12-27",
  "level": "Partly documented",
  "kind": "Leak site from the Babuk gang, not the Evil Corp ransomware",
- "lede": "Two different things share this name. Payload.bin was a leak site launched by the Babuk gang in May 2021.[[sophos]][[db]] PayloadBIN was a ransomware program that researchers traced to another gang, Evil Corp, which appears to have borrowed the name.[[tp]][[bis]] The claims listed here appear to come from the leak site.",
+ "lede": "Two different things share this name. Payload.bin was the name the Babuk gang gave its leak site in May 2021.[[sophos]][[db]] PayloadBIN was a ransomware program that researchers traced to another gang, Evil Corp, which appears to have borrowed the name.[[tp]][[bis]] The claims listed here appear to come from the leak site.",
  "facts": [
   [
    "First seen",

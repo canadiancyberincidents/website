@@ -59,31 +59,31 @@
  ],
  "findings": [
   [
-   "Que veut-il?",
+   "Que voulait-il?",
    "De l’argent",
    "Intel 471 a signalé des demandes de rançon allant de 150 000 dollars américains à plusieurs millions.[[intel]]",
    3
   ],
   [
-   "Est-il nouveau ou s’agit-il d’un changement de nom?",
+   "Était-il nouveau ou s’agissait-il d’un changement de nom?",
    "Un changement de nom de MountLocker",
    "Intel 471 et un article de BleepingComputer le disent tous deux.[[intel]][[callback]]",
    3
   ],
   [
-   "Est-il lié à Conti?",
+   "Était-il lié à Conti?",
    "Des chercheurs disent que oui",
    "AdvIntel a rapporté qu’une équipe de Conti avait pris le contrôle de Quantum au moment où Conti fermait, en avril 2022.[[callback]] C’est l’évaluation d’une entreprise privée.",
    3
   ],
   [
-   "À quelle vitesse peut-il agir?",
+   "À quelle vitesse pouvait-il agir?",
    "En moins de quatre heures",
    "Dans un cas étudié, le chiffrement a commencé 3 heures et 44 minutes après la première infection.[[dfir]]",
    3
   ],
   [
-   "Vole-t-il des données?",
+   "Volait-il des données?",
    "Oui, dans des campagnes ultérieures",
    "Un article sur les recherches d’AdvIntel dit que Quantum volait habituellement des données et chiffrait des systèmes.[[callback]]",
    3
