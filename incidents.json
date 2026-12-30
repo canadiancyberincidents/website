@@ -706,7 +706,11 @@
      "url": "https://support.freshbooks.com/hc/en-us/articles/51288418846861-December-2026-Incident-Frequently-Asked-Questions-FAQ"
     }
    ],
-   "facts": {}
+   "facts": {
+    "data": [
+     "none"
+    ]
+   }
   },
   {
    "date": "2026-12-17",
