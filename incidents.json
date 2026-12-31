@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-31",
- "last_added": "2026-12-31T18:22:05-05:00",
+ "last_added": "2026-12-31T18:27:01-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
@@ -209,6 +209,26 @@
   },
   {
    "date": "2026-12-27",
+   "org": "Sports Experts",
+   "title": "Sports Experts website offline after reported incident at a supplier shared with the SQDC",
+   "title_fr": "Le site web de Sports Experts hors service après un incident signalé chez un fournisseur commun avec la SQDC",
+   "summary": "La Presse links the outage to a cybersecurity incident at a technology supplier; the retailer has cited only technical difficulties. Stores remain open.",
+   "summary_fr": "La Presse attribue la panne à un incident de cybersécurité chez un fournisseur technologique; le détaillant n’a évoqué que des difficultés techniques. Les magasins restent ouverts.",
+   "sector": "Retail",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "La Presse",
+     "url": "https://www.lapresse.ca/affaires/techno/2026-12-30/incident-de-cybersecurite-chez-un-tiers/les-sites-de-la-sqdc-et-de-sports-experts-mis-hors-service.php"
+    }
+   ],
+   "facts": {
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2026-12-27",
    "org": "Société québécoise du cannabis (SQDC)",
    "title": "Quebec cannabis retailer's website offline after incident at a technology supplier",
    "title_fr": "Le site web de la SQDC hors service après un incident chez un fournisseur technologique",
@@ -225,6 +245,10 @@
     {
      "name": "StratCann",
      "url": "https://stratcann.com/news/quebecs-cannabis-website-down-due-to-cybersecurity-incident/"
+    },
+    {
+     "name": "La Presse",
+     "url": "https://www.lapresse.ca/affaires/techno/2026-12-30/incident-de-cybersecurite-chez-un-tiers/les-sites-de-la-sqdc-et-de-sports-experts-mis-hors-service.php"
     }
    ],
    "facts": {
