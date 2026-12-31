@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-31",
- "last_added": "2026-12-31T18:13:07-05:00",
+ "last_added": "2026-12-31T18:22:05-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
@@ -128,6 +128,26 @@
     }
    ],
    "same_as": "2026-12-14 Moneris"
+  },
+  {
+   "date": "2026-12-29",
+   "org": "City of Winnipeg",
+   "title": "Hacker used a Winnipeg city official's email account in 2024 to try to scam developers",
+   "title_fr": "Un pirate a utilisé le compte courriel d’une fonctionnaire de Winnipeg en 2024 pour tenter d’escroquer des promoteurs",
+   "summary": "Police court documents say the December 2024 intruder emailed land developers false payment details and hid their messages from the official. She knew of no payments made.",
+   "summary_fr": "Selon des documents judiciaires de la police, l’intrus a envoyé en décembre 2024 de fausses coordonnées de paiement à des promoteurs immobiliers et caché leurs messages à la fonctionnaire. À la connaissance de celle-ci, aucun paiement n’a été fait.",
+   "sector": "Municipal",
+   "province": "MB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CBC News via Yahoo News Canada",
+     "url": "https://ca.news.yahoo.com/hacker-used-city-winnipeg-email-100000988.html"
+    }
+   ],
+   "facts": {
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-12-29",
@@ -1425,6 +1445,24 @@
     ],
     "attack": "unauthorized"
    }
+  },
+  {
+   "date": "2026-12-10",
+   "org": "EducationPlannerBC",
+   "title": "B.C. privacy commissioner's office is handling the EducationPlannerBC breach",
+   "title_fr": "Le commissariat à la protection de la vie privée de la Colombie-Britannique traite le dossier de la fuite chez EducationPlannerBC",
+   "summary": "The office was notified on November 6 and has assigned an investigator to the file. People whose information was involved can complain to the post-secondary education ministry.",
+   "summary_fr": "Le commissariat a été avisé le 6 novembre et a confié le dossier à un enquêteur. Les personnes dont les renseignements sont en cause peuvent porter plainte auprès du ministère responsable de l’enseignement postsecondaire.",
+   "sector": "Education",
+   "province": "BC",
+   "status": "notice",
+   "sources": [
+    {
+     "name": "Office of the Information and Privacy Commissioner for B.C.",
+     "url": "https://oipc.bc.ca/media/19587/2026-12-10-an-educationplannerbcfinal.pdf"
+    }
+   ],
+   "same_as": "2026-11-03 EducationPlannerBC"
   },
   {
    "date": "2026-12-10",
