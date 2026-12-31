@@ -1,10 +1,32 @@
 {
- "updated": "2026-12-30",
- "last_added": "2026-12-30T18:15:15-05:00",
+ "updated": "2026-12-31",
+ "last_added": "2026-12-31T06:11:16-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
  "incidents": [
+  {
+   "date": "2026-12-31",
+   "org": "Canada Revenue Agency / GCKey",
+   "title": "Claims for 2020 federal account breach settlement close Feb. 3, 2027",
+   "title_fr": "Règlement sur les fuites de comptes fédéraux de 2020 : les réclamations prennent fin le 3 février 2027",
+   "summary": "The $8.7 million class action settlement pays up to $80 for lost time, up to $200 in fraud cases and up to $5,000 for eligible expenses; the government denies wrongdoing.",
+   "summary_fr": "Le règlement de 8,7 millions de dollars de l’action collective prévoit jusqu’à 80 $ pour le temps perdu, jusqu’à 200 $ en cas de fraude et jusqu’à 5 000 $ pour les dépenses admissibles; le gouvernement nie toute faute.",
+   "sector": "Government",
+   "province": "",
+   "status": "update",
+   "sources": [
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/12210273/government-of-canada-cyber-attack-settlement/"
+    },
+    {
+     "name": "Notice of settlement approval (class counsel)",
+     "url": "https://rplelaw.com/wp-content/uploads/2026/02/CRA_Notice-Settlement-Approval-EN.pdf"
+    }
+   ],
+   "same_as": "2020-08-15 Canada Revenue Agency / GCKey"
+  },
   {
    "date": "2026-12-30",
    "org": "Government of Alberta",
