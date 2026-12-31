@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-31",
- "last_added": "2026-12-31T10:31:53-05:00",
+ "last_added": "2026-12-31T10:37:07-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
@@ -3586,6 +3586,28 @@
     "other_fr": "formulaires soumis au service de soutien à l’apprentissage",
     "attack": "unauthorized"
    }
+  },
+  {
+   "date": "2026-08-08",
+   "org": "Brainhunter Systems",
+   "title": "Toronto staffing firm Brainhunter's systems knocked out by cyber incident",
+   "title_fr": "Un cyberincident met hors service des systèmes de Brainhunter, une firme de recrutement de Toronto",
+   "summary": "Its Indian parent, Digitide, disclosed the incident after an anonymous source claimed access to a subsidiary's data. Systems, including those of its Mindwire unit, were largely restored by Sept. 30.",
+   "summary_fr": "Sa société mère indienne, Digitide, a divulgué l’incident après qu’une source anonyme a affirmé avoir eu accès aux données d’une filiale. Les systèmes, y compris ceux de sa filiale Mindwire, étaient en grande partie rétablis le 30 septembre.",
+   "sector": "Professional services",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Digitide filing (BSE)",
+     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c61c63a4-4d67-427f-b6bc-432f12c3a789.pdf"
+    },
+    {
+     "name": "Digitide filing (BSE)",
+     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/be48924e-f01c-4603-86fa-e9dba1e328d5.pdf"
+    }
+   ],
+   "facts": {}
   },
   {
    "date": "2026-08-06",
@@ -20172,7 +20194,17 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/dark%20project"
     }
-   ]
+   ],
+   "related": "2026-08-08 Brainhunter Systems",
+   "response": {
+    "status": "confirmed",
+    "note": "Its parent company confirmed an August cyber incident that made some systems unavailable; it did not name the group.",
+    "note_fr": "Sa société mère a confirmé un cyberincident survenu en août qui a rendu certains systèmes inaccessibles; elle n’a pas nommé le groupe.",
+    "source": {
+     "name": "Digitide filing (BSE)",
+     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/be48924e-f01c-4603-86fa-e9dba1e328d5.pdf"
+    }
+   }
   },
   {
    "date": "2026-08-05",
