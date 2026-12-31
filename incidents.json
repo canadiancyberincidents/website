@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-31",
- "last_added": "2026-12-31T09:16:42-05:00",
+ "last_added": "2026-12-31T10:04:36-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
@@ -84,6 +84,24 @@
     }
    ],
    "same_as": "2026-12-14 Moneris"
+  },
+  {
+   "date": "2026-12-29",
+   "org": "Imperial Oil (Esso / Mobil)",
+   "title": "Esso and Mobil gift cards working again",
+   "title_fr": "Les cartes-cadeaux Esso et Mobil fonctionnent de nouveau",
+   "summary": "The outside provider's systems were independently checked before the restart; Imperial says it still sees no sign that payment information or contact details were compromised.",
+   "summary_fr": "Les systèmes du fournisseur externe ont été vérifiés de façon indépendante avant la reprise; l’Impériale dit que rien n’indique toujours que des données de paiement ou des coordonnées ont été compromises.",
+   "sector": "Energy",
+   "province": "AB",
+   "status": "update",
+   "sources": [
+    {
+     "name": "Imperial (in French)",
+     "url": "https://www.imperialoil.ca/fr-ca/what-we-do/products-and-services/esso-and-mobil-stations/important-update-regarding-esso-and-mobil-gift-cards"
+    }
+   ],
+   "same_as": "2026-12-17 Imperial Oil (Esso / Mobil)"
   },
   {
    "date": "2026-12-29",
@@ -1962,6 +1980,28 @@
     ],
     "attack": "unauthorized"
    }
+  },
+  {
+   "date": "2026-11-23",
+   "org": "Bell Canada",
+   "title": "Virgin Plus and Lucky Mobile customers also warned after Bell breach",
+   "title_fr": "Des clients de Virgin Plus et de Lucky Mobile aussi avisés après la fuite chez Bell",
+   "summary": "Names, contact details, account numbers and last-payment details may have been accessed on Nov. 17; card and bank account information was not affected, the company says.",
+   "summary_fr": "Des noms, des coordonnées, des numéros de compte et des détails du dernier paiement ont peut-être été consultés le 17 novembre; les données de cartes et de comptes bancaires n’ont pas été touchées, selon l’entreprise.",
+   "sector": "Telecom",
+   "province": "QC",
+   "status": "update",
+   "sources": [
+    {
+     "name": "Virgin Plus",
+     "url": "https://www.virginplus.ca/en/support/cyber-security.html"
+    },
+    {
+     "name": "iPhone in Canada",
+     "url": "https://www.iphoneincanada.ca/2026/11/23/bell-mts-email-hack-virgin-plus-data-breach/"
+    }
+   ],
+   "same_as": "2026-11-17 Bell Canada"
   },
   {
    "date": "2026-11-23",
