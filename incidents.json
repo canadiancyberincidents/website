@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-31",
- "last_added": "2026-12-31T10:11:44-05:00",
+ "last_added": "2026-12-31T10:28:42-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
@@ -120,6 +120,29 @@
     }
    ],
    "same_as": "2026-12-21 Canadian Blood Services"
+  },
+  {
+   "date": "2026-12-27",
+   "org": "Workers Compensation Board of Manitoba",
+   "title": "Manitoba's Workers Compensation Board hit by cyberattack; personal data believed accessed",
+   "title_fr": "La Commission des accidents du travail du Manitoba victime d’une cyberattaque; des données personnelles auraient été consultées",
+   "summary": "Services were taken offline and police notified; the board has not yet said whose information is involved. The staff union was told some employee information may be compromised.",
+   "summary_fr": "Des services ont été mis hors ligne et la police a été avisée; la Commission n’a pas encore précisé quelles personnes sont touchées. Le syndicat du personnel a été informé que des renseignements d’employés sont peut-être compromis.",
+   "sector": "Government",
+   "province": "MB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Winnipeg Free Press",
+     "url": "https://www.winnipegfreepress.com/breakingnews/2026/12/30/workers-compensation-board-hit-by-cyberattack-personal-data-believed-compromised"
+    }
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-12-26",
@@ -17235,7 +17258,17 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/id/V29ya2VycyBDb21wZW5zYXRpb24gQm9hcmQgb2YgTWFuaXRvYmFAV2FzcA"
     }
-   ]
+   ],
+   "related": "2026-12-27 Workers Compensation Board of Manitoba",
+   "response": {
+    "status": "confirmed",
+    "note": "The board confirmed a cyberattack detected on December 27 and believes personal information is involved; it did not name the group.",
+    "note_fr": "La Commission a confirmé une cyberattaque détectée le 27 décembre et croit que des renseignements personnels sont en cause; elle n’a pas nommé le groupe.",
+    "source": {
+     "name": "Winnipeg Free Press",
+     "url": "https://www.winnipegfreepress.com/breakingnews/2026/12/30/workers-compensation-board-hit-by-cyberattack-personal-data-believed-compromised"
+    }
+   }
   },
   {
    "date": "2026-12-27",
