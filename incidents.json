@@ -221,6 +221,10 @@
     {
      "name": "La Presse",
      "url": "https://www.lapresse.ca/affaires/techno/2026-12-30/incident-de-cybersecurite-chez-un-tiers/les-sites-de-la-sqdc-et-de-sports-experts-mis-hors-service.php"
+    },
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2310510/sqdc-cybersecurite-panne-web"
     }
    ],
    "facts": {
@@ -249,6 +253,10 @@
     {
      "name": "La Presse",
      "url": "https://www.lapresse.ca/affaires/techno/2026-12-30/incident-de-cybersecurite-chez-un-tiers/les-sites-de-la-sqdc-et-de-sports-experts-mis-hors-service.php"
+    },
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2310510/sqdc-cybersecurite-panne-web"
     }
    ],
    "facts": {
