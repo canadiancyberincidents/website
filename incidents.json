@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-31",
- "last_added": "2026-12-31T06:11:16-05:00",
+ "last_added": "2026-12-31T09:16:42-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
@@ -897,6 +897,30 @@
   },
   {
    "date": "2026-12-16",
+   "org": "Valvo Electrical Supply",
+   "title": "Edmonton electrical supplier Valvo hit by ransomware",
+   "title_fr": "Un rançongiciel frappe Valvo, fournisseur de matériel électrique d’Edmonton",
+   "summary": "Email and server files were encrypted and the attackers phoned for three days; the company did not negotiate and says no customers' personal information was compromised.",
+   "summary_fr": "Les courriels et les fichiers du serveur ont été chiffrés et les pirates ont téléphoné pendant trois jours; l’entreprise n’a pas négocié et dit qu’aucun renseignement personnel de clients n’a été compromis.",
+   "sector": "Retail",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/sci-tech/article/what-its-like-to-experience-a-cyberattack-as-told-by-a-canadian-small-business-gm/"
+    },
+    {
+     "name": "BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/16/small-businesses-face-costly-cyberattacks-as-ai-makes-them-easy-targets/"
+    }
+   ],
+   "facts": {
+    "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2026-12-16",
    "org": "Xacte",
    "title": "Quebec medical billing platform Xacte offline after cybersecurity incident",
    "title_fr": "La plateforme québécoise de facturation médicale Xacte hors ligne après un incident de cybersécurité",
@@ -1008,6 +1032,32 @@
     }
    ],
    "same_as": "2026-03-10 Loblaw"
+  },
+  {
+   "date": "2026-12-14",
+   "org": "Avmax",
+   "title": "Avmax says employee, contractor and customer records were accessed",
+   "title_fr": "Avmax dit que des dossiers d’employés, d’entrepreneurs et de clients ont été consultés",
+   "summary": "The Calgary aviation company says the breach happened in November; anyone who received a T4 from it for 2016 to 2025 should assume that information was exposed.",
+   "summary_fr": "L’entreprise d’aviation de Calgary dit que la fuite a eu lieu en novembre; toute personne ayant reçu d’elle un T4 pour les années 2016 à 2025 devrait présumer que ces renseignements ont été exposés.",
+   "sector": "Transportation",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Avmax",
+     "url": "https://www.avmax.com/_files/ugd/82b8f8_704bb2567b4f4a1dbd23d1fadbed5bff.pdf"
+    }
+   ],
+   "facts": {
+    "data": [
+     "bank",
+     "id",
+     "work",
+     "card"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-12-14",
@@ -1518,6 +1568,35 @@
   },
   {
    "date": "2026-12-03",
+   "org": "Alcoa Canada",
+   "title": "Alcoa workers in Quebec told their social insurance numbers were exposed",
+   "title_fr": "Des travailleurs d’Alcoa au Québec apprennent que leur numéro d’assurance sociale a été exposé",
+   "summary": "Letters to employees and retirees say the intrusion was detected on March 25; Alcoa notified police and is offering 12 months of credit monitoring.",
+   "summary_fr": "Des lettres envoyées à des employés et à des retraités indiquent que l’intrusion a été détectée le 25 mars; Alcoa a avisé la police et offre 12 mois de surveillance du crédit.",
+   "sector": "Manufacturing",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Le Manic",
+     "url": "https://www.lemanic.ca/2026/12/04/fuite-de-donnees-chez-alcoa-une-personne-touchee-a-baie-comeau/"
+    },
+    {
+     "name": "IPCrime",
+     "url": "https://www.ipcrime.com/2026/12/03/alcoa-quebec-becancour-employee-retiree-sin-breach-notices"
+    }
+   ],
+   "facts": {
+    "people": "About 1,000 employees in Canada, according to a union president",
+    "people_fr": "Environ 1 000 employés au Canada, selon un président de syndicat",
+    "data": [
+     "sin"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2026-12-03",
    "org": "Les libraires (Coopérative des librairies indépendantes du Québec)",
    "title": "Les libraires says old customer invoices were accessed",
    "title_fr": "Les libraires dit que d’anciennes factures de clients ont été consultées",
@@ -1738,6 +1817,24 @@
     ],
     "attack": "login"
    }
+  },
+  {
+   "date": "2026-11-27",
+   "org": "Hi-View Resources",
+   "title": "Mining company Hi-View loses about $1.56 million to a fraudulent wire transfer",
+   "title_fr": "La société minière Hi-View perd environ 1,56 million de dollars dans un virement frauduleux",
+   "summary": "A third party used social engineering to redirect the payment; Vancouver police are investigating, and the company knows of no evidence that third-party data was compromised.",
+   "summary_fr": "Un tiers a eu recours à l’ingénierie sociale pour détourner le paiement; la police de Vancouver enquête, et l’entreprise dit n’avoir connaissance d’aucune preuve que des données de tiers ont été compromises.",
+   "sector": "Mining",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Hi-View Resources (TheNewswire)",
+     "url": "https://thenewswire.com/press-releases/1k1vFXomW-hi-view-resources-announces-cybersecurity-incident.html"
+    }
+   ],
+   "facts": {}
   },
   {
    "date": "2026-11-27",
@@ -2107,6 +2204,29 @@
    }
   },
   {
+   "date": "2026-11-11",
+   "org": "SAAQ",
+   "title": "Former SAAQ employee charged over alleged sale of personal information",
+   "title_fr": "Une ex-employée de la SAAQ accusée relativement à la vente présumée de renseignements personnels",
+   "summary": "Not a hack: the anti-corruption commissioner alleges data was taken from Quebec's auto insurance board databases. The board dismissed the employee in September 2025; two others are also charged.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : le commissaire à la lutte contre la corruption allègue que des données ont été prises dans les bases de la Société de l’assurance automobile du Québec. La SAAQ a congédié l’employée en septembre 2025; deux autres personnes sont aussi accusées.",
+   "sector": "Government",
+   "province": "QC",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Transport Routier",
+     "url": "https://www.transportroutier.ca/nouvelles/vol-de-donnees-importation-darmes-lupac-porte-des-accusations-contre-une-ex-employee-de-la-saaq/"
+    }
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "exposed"
+   }
+  },
+  {
    "date": "2026-11-10",
    "org": "Ville de Saint-Pascal",
    "title": "Saint-Pascal hit by cybersecurity incident",
@@ -2401,6 +2521,30 @@
   },
   {
    "date": "2026-10-27",
+   "org": "Collège Saint-Alexandre",
+   "title": "Intruder reaches student and parent details in Collège Saint-Alexandre email account",
+   "title_fr": "Un intrus accède à des renseignements d’élèves et de parents dans un compte de courriel du Collège Saint-Alexandre",
+   "summary": "An employee's account was briefly accessed on Oct. 26; it held some students' names, birth dates and file numbers and their parents' names. No fraud was known when parents were told.",
+   "summary_fr": "Le compte d’un membre du personnel a été consulté brièvement le 26 octobre; il contenait les noms, dates de naissance et numéros de dossier de certains élèves et les noms de leurs parents. Aucune fraude n’était connue au moment où les parents ont été avisés.",
+   "sector": "Education",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "TVA Gatineau",
+     "url": "https://tvagatineau.ca/incident-de-cybersecurite-au-college-saint-alexandre-des-renseignements-personnels-deleves-exposes/"
+    }
+   ],
+   "facts": {
+    "data": [
+     "dob",
+     "school"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2026-10-27",
    "org": "Crime Stoppers (via Navigate360)",
    "title": "Privacy Commissioner investigates the firm behind the Crime Stoppers tip platform",
    "title_fr": "Le commissaire à la protection de la vie privée enquête sur l’entreprise derrière la plateforme de signalement d’Échec au crime",
@@ -2416,6 +2560,28 @@
     }
    ],
    "same_as": "2026-10-18 Crime Stoppers (via Navigate360)"
+  },
+  {
+   "date": "2026-10-25",
+   "org": "Garden Valley School Division",
+   "title": "Garden Valley School Division takes systems offline after cybersecurity incident",
+   "title_fr": "La division scolaire Garden Valley met ses systèmes hors ligne après un incident de cybersécurité",
+   "summary": "Network disruptions began on Oct. 25 at the Winkler-area division; it brought in outside experts and had not said whether personal information was accessed.",
+   "summary_fr": "Les perturbations du réseau ont commencé le 25 octobre dans cette division de la région de Winkler; elle a fait appel à des experts externes et n’avait pas dit si des renseignements personnels ont été consultés.",
+   "sector": "Education",
+   "province": "MB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "PembinaValleyOnline",
+     "url": "https://pembinavalleyonline.com/articles/garden-valley-school-division-confirms-cybersecurity-incident"
+    },
+    {
+     "name": "CBC via Yahoo News Canada",
+     "url": "https://ca.news.yahoo.com/cybersecurity-incident-hits-garden-valley-150522389.html"
+    }
+   ],
+   "facts": {}
   },
   {
    "date": "2026-10-25",
@@ -2446,6 +2612,29 @@
      "id",
      "school",
      "work"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2026-10-23",
+   "org": "Lepointdevente.com",
+   "title": "Quebec ticketing site Lepointdevente.com goes offline after unauthorized activity",
+   "title_fr": "Le site de billetterie québécois Lepointdevente.com mis hors ligne après une activité non autorisée",
+   "summary": "The site was back late on Oct. 26; the company says some information about ticket buyers may have been accessed.",
+   "summary_fr": "Le site a été rétabli tard le 26 octobre; l’entreprise dit que certains renseignements sur des acheteurs de billets ont peut-être été consultés.",
+   "sector": "Technology",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Le Canal Auditif",
+     "url": "https://lecanalauditif.ca/actualites/lepointdevente-com-hors-ligne-depuis-vendredi/"
+    }
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
     ],
     "attack": "unauthorized"
    }
@@ -2548,6 +2737,26 @@
     }
    ],
    "same_as": "2026-03-10 Loblaw"
+  },
+  {
+   "date": "2026-10-22",
+   "org": "Intellect Design Arena (Canada)",
+   "title": "Email account at Intellect's Canadian subsidiary used to send fake payment instructions",
+   "title_fr": "Un compte de courriel de la filiale canadienne d’Intellect a servi à envoyer de fausses instructions de paiement",
+   "summary": "The Indian software company says one customer was targeted, no money left its own accounts and a police complaint was filed in Canada.",
+   "summary_fr": "L’entreprise indienne de logiciels dit qu’un seul client a été visé, qu’aucune somme n’a quitté ses propres comptes et qu’une plainte a été déposée à la police au Canada.",
+   "sector": "Technology",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "InvestyWise",
+     "url": "https://www.investywise.com/intellect-design-arena-cyber-security-incident/"
+    }
+   ],
+   "facts": {
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2026-10-22",
@@ -3500,6 +3709,67 @@
    }
   },
   {
+   "date": "2026-06-29",
+   "org": "Nissan",
+   "title": "Nissan says employee records, including in Canada, may have been stolen",
+   "title_fr": "Nissan dit que des dossiers d’employés, y compris au Canada, ont peut-être été volés",
+   "summary": "Attackers exploited a flaw in the Oracle PeopleSoft software Nissan uses for payroll and tax records; current and former employees in four countries are affected.",
+   "summary_fr": "Des pirates ont exploité une faille du logiciel Oracle PeopleSoft que Nissan utilise pour la paie et les dossiers fiscaux; des employés actuels et anciens de quatre pays sont touchés.",
+   "sector": "Manufacturing",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/nissan-discloses-employee-data-breach-linked-to-oracle-zero-day-attacks/"
+    },
+    {
+     "name": "Cyber Daily",
+     "url": "https://www.cyberdaily.au/security/13825-hacked-automotive-giant-nissan-discloses-multi-country-data-breach"
+    }
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "sin",
+     "bank",
+     "id"
+    ],
+    "other": "dependant and beneficiary details",
+    "other_fr": "renseignements sur les personnes à charge et les bénéficiaires",
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2026-06-26",
+   "org": "Workers Compensation Board of Manitoba",
+   "title": "Phone scam exposes data of about 300 Manitoba workers compensation clients",
+   "title_fr": "Une arnaque téléphonique expose les données d’environ 300 clients de la Commission des accidents du travail du Manitoba",
+   "summary": "An intruder gained access to one workstation and copied attachments stored on it; affected clients are being contacted and offered credit monitoring.",
+   "summary_fr": "Un intrus a eu accès à un poste de travail et a copié des pièces jointes qui y étaient enregistrées; les clients touchés sont avisés et se voient offrir une surveillance du crédit.",
+   "sector": "Government",
+   "province": "MB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Workers Compensation Board of Manitoba",
+     "url": "https://www.wcb.mb.ca/notice-cybersecurity-incident/"
+    }
+   ],
+   "facts": {
+    "people": "About 300 clients",
+    "people_fr": "Environ 300 clients",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "health",
+     "bank"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
    "date": "2026-06-23",
    "org": "Air Creebec",
    "title": "Air Creebec passenger, freight and staff data stolen and posted",
@@ -3555,6 +3825,26 @@
      "contact",
      "account"
     ],
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2026-06-18",
+   "org": "Peel District School Board",
+   "title": "Peel school board staff email accounts used to send scam offers to students",
+   "title_fr": "Des comptes de courriel du conseil scolaire de Peel servent à envoyer des offres frauduleuses aux élèves",
+   "summary": "A small number of accounts were compromised and used to advertise items such as vehicles; some community members made payments.",
+   "summary_fr": "Un petit nombre de comptes ont été compromis et ont servi à annoncer des articles comme des véhicules; certains membres de la communauté ont fait des paiements.",
+   "sector": "Education",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "insauga",
+     "url": "https://www.insauga.com/families-may-have-lost-money-in-cyberattack-on-major-ontario-school-board/"
+    }
+   ],
+   "facts": {
     "attack": "unauthorized"
    }
   },
@@ -3774,6 +4064,30 @@
      "contact",
      "school"
     ],
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2026-05-01",
+   "org": "Squareflo",
+   "title": "Hack of Regina web host Squareflo shuts down two music venues' websites",
+   "title_fr": "Le piratage de l’hébergeur Squareflo, à Regina, met hors service les sites de deux salles de spectacle",
+   "summary": "The Artesian and The Exchange lost their sites and online ticketing; The Artesian says its site held no sensitive information.",
+   "summary_fr": "The Artesian et The Exchange ont perdu leur site et leur billetterie en ligne; The Artesian dit que son site ne contenait aucun renseignement sensible.",
+   "sector": "Technology",
+   "province": "SK",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/regina/article/cyberattacks-affecting-local-entertainment-venues/"
+    },
+    {
+     "name": "Regina Leader-Post via Yahoo News Canada",
+     "url": "https://ca.news.yahoo.com/regina-entertainment-venues-affected-cyber-214906182.html"
+    }
+   ],
+   "facts": {
     "attack": "unauthorized"
    }
   },
@@ -4389,6 +4703,36 @@
    "facts": {}
   },
   {
+   "date": "2026-02-04",
+   "org": "Saskatchewan Health Authority",
+   "title": "Moose Jaw hospital worker looked up 98 people's records without authorization",
+   "title_fr": "Une employée de l’hôpital de Moose Jaw a consulté sans autorisation les dossiers de 98 personnes",
+   "summary": "Not a hack: the privacy commissioner found the emergency department clerk looked at records from July 2024 to May 2025. She was fired in July 2025.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : la commissaire à la vie privée a conclu que la commis du service des urgences avait consulté des dossiers de juillet 2024 à mai 2025. Elle a été congédiée en juillet 2025.",
+   "sector": "Health",
+   "province": "SK",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Saskatchewan Information and Privacy Commissioner",
+     "url": "https://oipc.sk.ca/assets/hipa-investigation_155-2025.pdf"
+    },
+    {
+     "name": "CKOM",
+     "url": "https://www.ckom.com/2026/02/04/health-care-worker-fired-for-snooping-at-moose-jaw-hospital/"
+    }
+   ],
+   "facts": {
+    "people": "98 people",
+    "people_fr": "98 personnes",
+    "data": [
+     "dob",
+     "health"
+    ],
+    "attack": "exposed"
+   }
+  },
+  {
    "date": "2026-01-29",
    "org": "City of Hamilton",
    "title": "Hamilton committee applications accidentally viewable on agenda portal",
@@ -4568,6 +4912,36 @@
      "account"
     ],
     "attack": "login"
+   }
+  },
+  {
+   "date": "2026-01-04",
+   "org": "Aurora College",
+   "title": "Aurora College suspends classes for a week after holiday cyberattack",
+   "title_fr": "Le Collège Aurora suspend ses cours pendant une semaine après une cyberattaque survenue durant les Fêtes",
+   "summary": "Servers, email, e-learning and student portals went down; classes were to resume on Jan. 12. The college said it had found no evidence of a data breach or ransomware.",
+   "summary_fr": "Les serveurs, le courriel, l’apprentissage en ligne et les portails étudiants sont tombés en panne; la reprise des cours était prévue le 12 janvier. Le collège a dit n’avoir trouvé aucune preuve de fuite de données ni de rançongiciel.",
+   "sector": "Education",
+   "province": "NT",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Cabin Radio",
+     "url": "https://cabinradio.ca/273959/news/education/aurora-college-suspends-classes-over-cyber-attack/"
+    },
+    {
+     "name": "Cabin Radio",
+     "url": "https://cabinradio.ca/274483/news/education/aurora-college-says-classes-will-resume-on-january-12/"
+    },
+    {
+     "name": "CBC via Yahoo News Canada",
+     "url": "https://ca.news.yahoo.com/aurora-college-suspends-classes-cyberattack-222322660.html"
+    }
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ]
    }
   },
   {
@@ -16845,7 +17219,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/id/QXZtYXggR3JvdXBAdGhlZ2VudGxlbWVu"
     }
-   ]
+   ],
+   "related": "2026-12-14 Avmax"
   },
   {
    "date": "2026-12-25",
@@ -17477,7 +17852,16 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/id/VG9yb250byBNZXRyb3BvbGl0YW4gVW5pdmVyc2l0eUBBb3Fpbg"
     }
-   ]
+   ],
+   "response": {
+    "status": "investigating",
+    "note": "The university said it was looking into a possible attack linked to Aoqin that appeared limited to its computer science environment.",
+    "note_fr": "L’université a dit examiner une possible attaque liée à Aoqin, qui semblait limitée à son environnement d’informatique.",
+    "source": {
+     "name": "The Eyeopener",
+     "url": "https://theeyeopener.com/2026/12/university-investigating-possible-cybersecurity-attack/"
+    }
+   }
   },
   {
    "date": "2026-12-02",
@@ -17750,7 +18134,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/id/VmFsdm8gRWxlY3RyaWNhbCBTdXBwbHkgTHRkQHBsYXk"
     }
-   ]
+   ],
+   "related": "2026-12-16 Valvo Electrical Supply"
   },
   {
    "date": "2026-11-23",
@@ -18232,7 +18617,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/id/R2FyZGVuIFZhbGxleSBTY2hvb2wgRGl2aXNpb25AaW50ZXJsb2Nr"
     }
-   ]
+   ],
+   "related": "2026-10-25 Garden Valley School Division"
   },
   {
    "date": "2026-11-10",
