@@ -151,9 +151,9 @@ footer :focus-visible{outline-color:#fcd34d}
 <li><b>Une revendication n’est pas une fuite.</b> Ne présentez pas les organisations qui y figurent comme ayant subi une fuite.</li>
 <li><b>Plusieurs valeurs.</b> Séparez-les par des virgules. Les codes, les noms dans les deux langues et les abréviations courantes fonctionnent, avec ou sans majuscules, accents, traits d’union ou points.</li>
 <li><b>Erreurs.</b> Un paramètre ou une valeur que l’API ne connaît pas donne une erreur qui indique ce qui est permis, dans les deux langues.</li>
-<li><b>À partir d’un programme.</b> Envoyez un en-tête User-Agent avec le nom de votre programme, car Cloudflare en bloque certains par défaut. La plupart des outils encodent eux-mêmes les accents. Si ce n’est pas le cas du vôtre, omettez-les : quebec fonctionne comme québec.</li>
+<li><b>Accents.</b> La plupart des outils les encodent eux-mêmes. Si ce n’est pas le cas du vôtre, omettez-les : quebec fonctionne comme québec.</li>
 <li><b>Fraîcheur des données.</b> La liste est normalement vérifiée deux fois par jour. Les programmes peuvent conserver une réponse pendant 15 minutes.</li>
-<li><b>Usage équitable.</b> Tous les utilisateurs partagent une limite quotidienne. Pour tout copier, <a class="lnk" href="/fr/data/">téléchargez plutôt les fichiers</a>. Si la limite est atteinte, l’API répond 429 jusqu’à minuit UTC.</li>
+<li><b>Limites.</b> Jusqu’à 10 demandes toutes les 10 secondes à partir d’une même adresse. Au-delà, l’API répond 429 et « Retry-After » indique combien de secondes attendre. Tous les utilisateurs partagent aussi une limite quotidienne; si elle est atteinte, l’API répond 429 jusqu’à minuit UTC. Pour tout copier, <a class="lnk" href="/fr/data/">téléchargez plutôt les fichiers</a>.</li>
 <li><b>Changements.</b> De nouveaux champs peuvent s’ajouter à la version 1, mais aucun ne sera renommé ni retiré. Un changement plus important serait une version 2, à une nouvelle adresse.</li>
 <li><b>Ce qu’elle couvre.</b> Seulement les signalements publics. Beaucoup d’incidents ne sont jamais rendus publics. Les noms des organisations, des groupes et des sources ne sont pas traduits.</li>
 <li><b>Vie privée.</b> Nous ne conservons aucune trace des recherches. Voir la <a class="lnk" href="/fr/privacy/">page sur la vie privée</a>.</li></ul></section></main>

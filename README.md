@@ -128,7 +128,7 @@ Months with fewer than three entries are marked `noindex` and left out of `sitem
 
 `/api/v1/` is answered by `tools/worker.mjs`, a Cloudflare Worker that runs `tools/api.mjs`. Every other address is a plain file and never reaches it. The Worker holds a copy of `data/canadian-cyber-incidents.json`, packed in at each push, so the API is always as current as the site and needs no step of its own.
 
-On Cloudflare's free plan, the API can answer 100,000 requests a day, each using at most 10 ms of processing. Past that it answers 429 until midnight UTC, and the pages keep working. Request logs are turned off in `wrangler.jsonc`, because the privacy page says searches are not kept.
+On Cloudflare's free plan, the API can answer 100,000 requests a day, each using at most 10 ms of processing. Past that it answers 429 until midnight UTC, and the pages keep working. Two rules in the Cloudflare dashboard, on canadiancyberincidents.com, also apply to addresses that start with `/api/v1/`: a rate limiting rule (10 requests every 10 seconds per IP address, then blocked for 10 seconds) and a configuration rule that turns off Browser Integrity Check, which would otherwise block the built-in downloaders of Python and Perl. Request logs are turned off in `wrangler.jsonc`, because the privacy page says searches are not kept.
 
 People build on these addresses. Add fields and filters freely, but never rename or remove one in `v1`: make a `v2` beside it.
 

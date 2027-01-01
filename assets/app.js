@@ -96,6 +96,7 @@ if($('api-form')){
     const me=++turn;stat.textContent=say('Loading…','Chargement…');
     try{
       const r=await fetch(a);let t=await r.text();if(me!==turn)return;
+      if(r.status===429){stat.textContent=say('Too many requests (status 429). Wait a few seconds and try again.','Trop de demandes (statut 429). Attendez quelques secondes et réessayez.');return}
       const kb=Math.max(1,Math.round(new Blob([t]).size/1024));let n='';
       if(/json/.test(r.headers.get('content-type'))){const j=JSON.parse(t);if(j.total!==undefined)n=say(`${j.total} found · `,`${j.total} ${j.total<2?'résultat':'résultats'} · `);t=JSON.stringify(j,null,2)}
       stat.textContent=`${n}${say('status','statut')} ${r.status} · ${kb} ${say('KB','ko')}`;
