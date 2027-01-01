@@ -25,6 +25,8 @@ const safe=u=>/^https:\/\//.test(u||'')?esc(u):'#';
 const ic=(n,c='')=>`<span data-icon="${n}" class="${c}" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.5"><use href="#${n}"/></svg></span>`;
 let D,ALL=[],MONTHS=[];
 let mail='canadiancyberincidents@gmail.com';
+/* For security problems with the site. Cloudflare forwards it to the address in incidents.json. Also in .well-known/security.txt. */
+export const SECURITY='security@canadiancyberincidents.com';
 /* Every email subject starts with where on the site it was sent from, e.g. "[FAQ] Correction request". */
 export const mailHref=(src='Footer',subj='Contact')=>`mailto:${mail}?subject=${encodeURIComponent('['+src+'] '+subj)}`;
 const mailLink=(src,subj)=>`<a class="lnk break-words" href="${esc(mailHref(src,subj))}">${esc(mail)}</a>`;
@@ -347,9 +349,10 @@ function faqView(){
     [T`How do I report an incident that is missing?`,T`Use <a class="lnk" href="/submit/">Submit a tip</a> or email us. A tip is added only if a public source confirms it.`],
     [T`Something is wrong. How do I get it corrected?`,T`Use the <a class="lnk" href="/corrections/">corrections page</a>. It has a short form and explains what we can change. Each leak-site claim has a \u201cCorrect this\u201d link that fills in part of the form.`],
     [T`My organization is named in a claim. What can I do?`,T`Publish a statement and send us the link. We show next to the claim whether you dispute it, confirm it or are looking into it, with a link to your words. See <a class="lnk" href="/corrections/">Corrections and responses</a>.`],
+    [T`How do I report a security problem with this website?`,T`Write to <a class="lnk break-words" href="mailto:${SECURITY}">${SECURITY}</a>. Say which address on this site has the problem and how to see it. Please don\u2019t send passwords or other people\u2019s information, and don\u2019t run tests that could slow the site down. We can\u2019t offer payment. This is only for the website itself: for a mistake in the list, use the <a class="lnk" href="/corrections/">corrections page</a>.`,'security'],
     [T`Does listing an organization mean it did something wrong?`,T`No. Being attacked, or named by a criminal group, does not by itself mean an organization was careless or broke the law.`]];
   return `<h1 class="h1">${T`Frequently asked questions`}</h1><p class="sub">${T`How the list is put together and how to read it.`}</p>
-  <div class="grid items-start gap-3 lg:grid-cols-2 lg:gap-4">${qa.map(([a,b],n)=>`<details class="card group p-4 sm:px-5" ${n?'':'open'}><summary class="flex cursor-pointer list-none items-center justify-between gap-3 text-[17px] font-bold [&::-webkit-details-marker]:hidden">${a}${ic('ChevronDownIcon','transition group-open:rotate-180')}</summary><p class="mt-3 text-slate-600 dark:text-slate-400">${b}</p></details>`).join('')}</div>`;
+  <div class="grid items-start gap-3 lg:grid-cols-2 lg:gap-4">${qa.map(([a,b,id],n)=>`<details ${id?`id="${id}" `:''}class="card group scroll-mt-24 p-4 sm:px-5" ${n?'':'open'}><summary class="flex cursor-pointer list-none items-center justify-between gap-3 text-[17px] font-bold [&::-webkit-details-marker]:hidden">${a}${ic('ChevronDownIcon','transition group-open:rotate-180')}</summary><p class="mt-3 text-slate-600 dark:text-slate-400">${b}</p></details>`).join('')}</div>`;
 }
 /* Privacy */
 function privacyView(){
@@ -361,7 +364,7 @@ function privacyView(){
   ${sec(T`Analytics`,T`<p>We use Cloudflare Web Analytics to count visits and see which pages are read. It does not use cookies or local storage, and it does not track or fingerprint individual visitors by IP address or browser details. We see only totals, such as page views and the countries and referring sites they come from, never who you are.</p>`)}
   ${sec(T`If you use the API`,T`<p>The <a class="lnk" href="/api/">API</a> has no accounts or keys. What you search for is sent to Cloudflare as part of the address, which is how it can answer. We have turned off the logs that would record it, so we don’t see or keep searches. Cloudflare still handles each request as described above.</p><p>The search box on this site is different: what you type there stays in your browser.</p>`)}
   ${sec(T`If you send a tip or ask for a correction`,T`<p>The tip and correction forms do not store anything on this site. They open your own email app with the message filled in, addressed to us, and nothing is sent until you press Send there. It therefore reaches us as an ordinary email (see below).</p><p>Tips and correction requests are used only to check, add and correct entries. Checking may be done with the help of an AI assistant. Your name and email address are never published in the list. Please do not send passwords, stolen data or personal details about other people.</p>`)}
-  ${sec(T`If you email us`,T`<p>Our address is a Gmail account, so your message is handled by Google under its own privacy policy. We receive your email address and whatever you write, and use them only to reply and to handle your request.</p>`)}
+  ${sec(T`If you email us`,T`<p>Our address is a Gmail account, so your message is handled by Google under its own privacy policy. Messages to an address at canadiancyberincidents.com pass through Cloudflare first, which forwards them there. We receive your email address and whatever you write, and use them only to reply and to handle your request.</p>`)}
   ${sec(T`Stored in your browser`,T`<p>If you use the light or dark mode button, your choice is saved in your browser\u2019s local storage. Nothing else is stored, and clearing your browser data removes it.</p>`)}
   ${sec(T`Links to other sites`,T`<p>Links to sources take you to other websites with their own policies.</p>`)}
   ${sec(T`About the incidents listed`,T`<p>Entries are drawn from public sources and are about organizations. The site does not publish stolen data or link to download it.</p>`)}

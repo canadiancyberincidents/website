@@ -1,0 +1,6 @@
+Contact: mailto:security@canadiancyberincidents.com
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: en, fr
+Canonical: https://canadiancyberincidents.com/.well-known/security.txt
+Policy: https://canadiancyberincidents.com/faq/#security
+Policy: https://canadiancyberincidents.com/fr/faq/#security

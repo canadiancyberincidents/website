@@ -108,6 +108,10 @@ if($('api-form')){
   run();
 }
 
+/* A link to one question on the FAQ page, such as /faq/#security, opens it. */
+const openAsked=()=>{const d=/^#[\w-]+$/.test(location.hash)&&$(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}};
+addEventListener('hashchange',openAsked);openAsked();
+
 /* Map page: this adds the switch between totals and rates, and the label that follows the pointer. */
 function mapTip(){
   const map=$('map'),tip=$('tip');if(!map||!tip)return;

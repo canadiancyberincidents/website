@@ -91,6 +91,7 @@ The site is static files, with no build step on the host. Only the API runs code
 | `groups/` | Generated: one subdirectory per leak group. Don't edit by hand. |
 | `profiles/` | The written group profiles, one JSON file per group, named after its page, plus `figures.json` (generated: latest victim and listing counts). |
 | `sitemap.xml`, `404.html` | Generated. Don't edit by hand. |
+| `.well-known/` | Generated: `security.txt`, which says how to report a security problem with the site. The build script renews its expiry date about twice a year by itself. Commit it when it changes. |
 | `_headers` | Security headers. The script hash in it is filled in by the build script. |
 | `robots.txt` | Points search engines to the sitemap. |
 | `favicon.*`, `apple-touch-icon.png`, `assets/share.png` | Site icons, and the picture shown when a link is shared. |
@@ -284,6 +285,7 @@ Every push to the main branch deploys automatically. Cloudflare Web Analytics is
 ## Reporting an incident or a correction
 
 - Use **Submit a tip** on the site, or email **canadiancyberincidents@gmail.com**.
+- For a security problem with the website itself, email **security@canadiancyberincidents.com**.
 - For a correction, include the organization, the date of the entry, what is wrong and, if possible, a public source showing the correct information.
 - Please don't send passwords, stolen data or personal details about other people.
 

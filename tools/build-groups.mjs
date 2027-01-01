@@ -1,5 +1,5 @@
 /* Writes every page of the site from incidents.json and tools/template.html: index.html, years/, year/, month/, province/, sectors/, sector/, incident/, search/, stats/,
-   submit/, corrections/, faq/, privacy/, data/, api/, feeds/, exposed/, groups/ and map/, plus feed.xml, updated.json, sitemap.xml, 404.html and the inline script's hash in _headers.
+   submit/, corrections/, faq/, privacy/, data/, api/, feeds/, .well-known/security.txt, exposed/, groups/ and map/, plus feed.xml, updated.json, sitemap.xml, 404.html and the inline script's hash in _headers.
    Everything is written twice: in English, and in French under fr/ (see "French" in README.md). tools/languages.json turns the French site on or off.
    Run after changing incidents.json, the template, assets/views.js or a profile:   node tools/build-groups.mjs
    Check that everything is up to date without writing:                             node tools/build-groups.mjs --check */
@@ -150,6 +150,11 @@ const history=track(data,EN.views,JSON.parse(readFileSync(HISTORY,'utf8')),new D
 files.set('data/history.json',history.text);
 files.set(EN.JSON_FILE,EN.jsonFile(data,ROOT,EN,FR,history.info));
 for(const [f,t] of Object.entries(EN.csvFiles(data,EN.views,ROOT,FR,history.info)))files.set(f,t);
+/* .well-known/security.txt: how to report a security problem with the site (RFC 9116). It has to carry an expiry date less than a year away. The date is kept until six months are left, then set to 11 months from today. */
+const SECTXT='.well-known/security.txt',oldTxt=existsSync(join(root,SECTXT))?readFileSync(join(root,SECTXT),'utf8'):'',expiry=(oldTxt.match(/^Expires: (.+)$/m)||[])[1];
+const inMonths=n=>{const d=new Date();d.setUTCMonth(d.getUTCMonth()+n,1);d.setUTCHours(0,0,0,0);return d};
+const expires=expiry&&new Date(expiry)>inMonths(6)?expiry:inMonths(11).toISOString().replace('.000Z','Z');
+files.set(SECTXT,`Contact: mailto:${EN.views.SECURITY}\nExpires: ${expires}\nPreferred-Languages: en, fr\nCanonical: ${ROOT}/${SECTXT}\nPolicy: ${ROOT}/faq/#security\nPolicy: ${ROOT}/fr/faq/#security\n`);
 files.set('updated.json',JSON.stringify({text:updates.en,...(french?{fr:updates.fr}:{})})+'\n');
 files.set('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
