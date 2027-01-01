@@ -1,12 +1,12 @@
 {
  "about": {
-  "name": {"en":"Canadian cyber incidents","fr":"Cyberincidents au Canada"},
+  "name": {"en":"Canadian Cyber Incidents","fr":"Cyberincidents au Canada"},
   "url": {"en":"https://canadiancyberincidents.com/","fr":"https://canadiancyberincidents.com/fr/"},
   "description_of_fields": {"en":"https://canadiancyberincidents.com/data/","fr":"https://canadiancyberincidents.com/fr/data/"},
   "format_version": 1,
   "updated": "2027-01-01",
   "last_added": "2027-01-01T06:18:41-05:00",
-  "licence": {"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0/","credit":{"en":"Source: Canadian cyber incidents, https://canadiancyberincidents.com/data/ (CC BY 4.0)","fr":"Source : Cyberincidents au Canada, https://canadiancyberincidents.com/fr/data/ (CC BY 4.0)"}},
+  "licence": {"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0/","credit":{"en":"Source: Canadian Cyber Incidents, https://canadiancyberincidents.com/data/ (CC BY 4.0)","fr":"Source : Cyberincidents au Canada, https://canadiancyberincidents.com/fr/data/ (CC BY 4.0)"}},
   "counts": {"incident_entries":620,"incidents":539,"claims":1514},
   "coverage": {"en":"Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.","fr":"Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues."},
   "warning": {"en":"Leak-site claims are what criminal groups say. They are not confirmed breaches.","fr":"Les revendications sont ce qu’affirment des groupes criminels. Ce ne sont pas des fuites confirmées."}

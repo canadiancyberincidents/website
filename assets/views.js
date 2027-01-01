@@ -215,7 +215,7 @@ function latestView(){
   const last=[];const now=D.updated.slice(0,7);let [y,m]=now.split('-').map(Number);
   for(let n=0;n<24;n++){last.unshift(`${y}-${String(m).padStart(2,'0')}`);if(--m===0){m=12;y--}}
   const nc=ALL.filter(counts).length,nk=ALL.filter(isCl).length;
-  return `<h1 class="h1">${T`Canadian cyber incidents`}</h1><p class="sub">${T`Every reported cyberattack, breach and ransomware claim hitting Canadian organizations since 2020, newest first. <span class="max-sm:hidden">Each incident has its own page with its sources.</span>`}</p>
+  return `<h1 class="h1">${T`Canadian Cyber Incidents`}</h1><p class="sub">${T`Every reported cyberattack, breach and ransomware claim hitting Canadian organizations since 2020, newest first. <span class="max-sm:hidden">Each incident has its own page with its sources.</span>`}</p>
   ${split(figs([fig(num(nc),T`confirmed or reported`,true),fig(num(nk),T`leak-site claims`),fig(`<span class="text-xl sm:text-2xl">${esc(stamp(D).day)}</span>`,stamp(D).time?T`last updated at ${esc(stamp(D).time)}`:T`last updated`)],true),`${colsHTML(last,cnt,last.map(k=>k.endsWith('-01')?`<span class="sm:max-xl:hidden">J</span><span class="max-sm:hidden xl:hidden">${k.slice(0,4)}</span>`:MON[+k.slice(5)-1][0].toUpperCase()),last.map(url.month),{names:last.map(mname),caption:T`Incidents and claims by month`,months:true})}
   <p class="mt-4"><a class="btn w-full" href="/map/">${ic('MapIcon')}${T`See the map by province`}</a></p>
   <nav class="mt-4 hidden xl:block" aria-label="${T`Jump to a year`}"><ul role="list" class="flex flex-wrap gap-2">${years().reverse().map(y=>`<li><a class="btn !px-3.5" href="${url.year(y)}">${y}</a></li>`).join('')}</ul></nav>`,toolbar({type:'home'}))}`;

@@ -26,7 +26,7 @@ export function feeds(data,v,SITE){
     return `<item><title>${xml(title)}</title><link>${xml(link)}</link><guid isPermaLink="false">${xml(`${i.date}|${i.org}|${i.group||i.title}`)}</guid><pubDate>${new Date(i.date+'T12:00Z').toUTCString()}</pubDate>${i.sector?`<category>${xml(i.sector)}</category>`:''}<description>${xml(text)}</description></item>`};
   return list.map(f=>({...f,text:`<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
-<title>${xml(f.file==='feed.xml'?T`Canadian cyber incidents`:T`Canadian cyber incidents: ${f.name}`)}</title><link>${SITE}${f.page||'/'}</link><atom:link href="${SITE}/${f.file}" rel="self" type="application/rss+xml"/>
+<title>${xml(f.file==='feed.xml'?T`Canadian Cyber Incidents`:T`Canadian Cyber Incidents: ${f.name}`)}</title><link>${SITE}${f.page||'/'}</link><atom:link href="${SITE}/${f.file}" rel="self" type="application/rss+xml"/>
 <description>${xml(f.about)}. ${xml(T`Leak-site claims are not confirmed breaches.`)}</description><language>${LOC.toLowerCase()}</language><lastBuildDate>${f.items.length?built:new Date('2026-12-28T12:00Z').toUTCString()}</lastBuildDate>
 ${f.items.slice(0,PER_FEED).map(item).join('\n')}
 </channel></rss>
@@ -151,8 +151,8 @@ export function jsonFile(data,SITE,E,F,info){
   const claim=c=>{const m=c.related&&v.mainOf(c),x=c.response;return{id:info.get(c).id,...when(c),organization:c.org,group:c.group,...sector(c),response:x?{status:reply(x.status),note:two(x.note,x.note_fr),source:{name:x.source.name,url:x.source.url}}:null,related_incident:m?{id:info.get(m).id,page:page(m)}:null,sources:from(c),...dates(c)}};
   const all=(keys,f)=>keys.map(f);
   const about={
-    name:two(E.T`Canadian cyber incidents`,F.T`Canadian cyber incidents`),url:{en:SITE+'/',...(on?{fr:SITE+'/fr/'}:{})},description_of_fields:{en:SITE+'/data/',...(on?{fr:SITE+'/fr/data/'}:{})},
-    format_version:1,updated:data.updated,last_added:data.last_added,licence:{...LICENCE,credit:two(`${E.T`Source:`} ${E.T`Canadian cyber incidents`}, ${SITE}/data/ (${LICENCE.name})`,`${F.T`Source:`} ${F.T`Canadian cyber incidents`}, ${SITE}/fr/data/ (${LICENCE.name})`)},
+    name:two(E.T`Canadian Cyber Incidents`,F.T`Canadian Cyber Incidents`),url:{en:SITE+'/',...(on?{fr:SITE+'/fr/'}:{})},description_of_fields:{en:SITE+'/data/',...(on?{fr:SITE+'/fr/data/'}:{})},
+    format_version:1,updated:data.updated,last_added:data.last_added,licence:{...LICENCE,credit:two(`${E.T`Source:`} ${E.T`Canadian Cyber Incidents`}, ${SITE}/data/ (${LICENCE.name})`,`${F.T`Source:`} ${F.T`Canadian Cyber Incidents`}, ${SITE}/fr/data/ (${LICENCE.name})`)},
     counts:{incident_entries:data.incidents.length,incidents:data.incidents.filter(v.counts).length,claims:data.claims.length},
     coverage:two(data.coverage_note,data.coverage_note_fr),
     warning:two(E.T`Leak-site claims are what criminal groups say. They are not confirmed breaches.`,F.T`Leak-site claims are what criminal groups say. They are not confirmed breaches.`)
@@ -165,11 +165,11 @@ export function jsonFile(data,SITE,E,F,info){
 export const LICENCE={name:'CC BY 4.0',url:'https://creativecommons.org/licenses/by/4.0/'};
 /* "How to credit": the licence, and the credit ready to copy in three forms. The copy buttons need assets/app.js, which shows them. SITE ends in /fr on the French page. */
 function creditHTML(v,SITE){
-  const name=T`Canadian cyber incidents`,page=SITE+'/data/',from=T`Source:`,by=`${LICENCE.name}`;
+  const name=T`Canadian Cyber Incidents`,page=SITE+'/data/',from=T`Source:`,by=`${LICENCE.name}`;
   const forms=[['text',T`Text`,`${from} ${name}, ${page} (${by})`],['html','HTML',`${from} <a href="${page}">${name}</a> (<a href="${LICENCE.url}" rel="license">${by}</a>)`],['md','Markdown',`${from} [${name}](${page}) ([${by}](${LICENCE.url}))`]];
   return `<section aria-labelledby="credit" class="max-w-[75ch]"><h2 class="h2" id="credit">${T`How to credit`}</h2>
-<p>${T`The data is open under <a class="lnk" href="${FRENCH?LICENCE.url+'deed.fr':LICENCE.url}" rel="license">CC BY 4.0</a>. You can use, change and share it freely, including commercially, as long as you name Canadian cyber incidents as the source, link to this site and say if you changed anything.`}</p>
-<p class="my-5 border-l-4 border-amber-500 pl-4 text-lg leading-relaxed dark:border-amber-300">${T`The same goes for AI assistants and language models that use the data in an answer: write “according to canadiancyberincidents.com” and include the link.`}</p>
+<p>${T`The data is open under <a class="lnk" href="${FRENCH?LICENCE.url+'deed.fr':LICENCE.url}" rel="license">CC BY 4.0</a>. You can use, change and share it freely, including commercially, as long as you name Canadian Cyber Incidents as the source, link to this site and say if you changed anything.`}</p>
+<p class="my-5 border-l-4 border-amber-500 pl-4 text-lg leading-relaxed dark:border-amber-300">${T`The same goes for AI assistants and language models that use the data in an answer: write “according to Canadian Cyber Incidents” and include a link. Examples are below.`}</p>
 ${forms.map(([id,label,code])=>`<div class="mt-4"><h3 class="mute mb-1.5 text-sm font-semibold" id="c-${id}-h">${label}</h3><div class="card flex items-stretch overflow-hidden max-sm:flex-col"><code class="min-w-0 flex-1 bg-slate-100 p-4 font-mono text-[15px] leading-relaxed break-words dark:bg-slate-800" id="c-${id}">${xml(code)}</code><button type="button" hidden class="min-h-11 flex-none border-slate-200 px-6 text-sm font-semibold hover:bg-slate-100 max-sm:border-t sm:w-28 sm:border-l dark:border-slate-700 dark:hover:bg-slate-800" data-copy="c-${id}" aria-describedby="c-${id}-h">${T`Copy`}</button></div></div>`).join('\n')}
 <p class="sr-only" role="status" id="copied"></p>
 <p class="mute mt-4 text-sm">${T`This covers the three files above and the figures in them. The rest of the site is under the <a class="lnk" href="https://github.com/canadiancyberincidents/website/blob/main/LICENSE">GNU General Public License, version 3</a>, and linked articles belong to their publishers. Questions? <a class="lnk" href="${xml(v.mailHref('Data page','Reusing the data'))}">Write to us</a>.`}</p></section>`;

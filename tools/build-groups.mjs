@@ -42,7 +42,7 @@ function build({lang,T,views,profileHTML,mapHTML,exposedPages,feeds,feedsPage,da
 const fr=lang==='fr',PRE=fr?'fr/':'',SITE=ROOT+(fr?'/fr':'');
 views.init(data,french);
 const added=(data.last_added||data.updated).slice(0,10),u=views.stamp(data),updatedText=u.time?T`Last updated: ${u.day} at ${u.time}`:T`Last updated: ${u.day}`;
-const HOME=T`Canadian cyber incidents`,PLACEHOLDER=/<p class="empty min-h-screen" role="status">[^<]*<\/p>/;
+const HOME=T`Canadian Cyber Incidents`,PLACEHOLDER=/<p class="empty min-h-screen" role="status">[^<]*<\/p>/;
 const other={otherLang:fr?'en':'fr',otherName:fr?'English':'Français',otherShort:fr?'EN':'FR',lang:fr?'fr-CA':'en'};
 const words=(french?template:template.replace(/ *<!--lang-->.*<!--\/lang-->\n/,'')).replace(/<!--\/?lang-->/g,'').replace(/\{\{(.*?)\}\}/g,(m,k)=>k==='otherUrl'?m:other[k]||T(k));
 const base=swap(swap(swap(words,/data-mail href="#"/,`href="${esc(views.mailHref())}"`),/data-mailtext><\/span>/,`>${esc(data.contact_email)}</span>`),/id="note"><\/p>/,`id="note">${esc((fr?data.coverage_note_fr:data.coverage_note)||'')}${fr?' '+T`Some headlines, summaries and group profiles are in English only for now.`:''}</p>`);
@@ -55,7 +55,7 @@ const homeData=desc=>{
   return ld({'@graph':[
     {'@type':'Organization',...org,name:HOME,url:SITE+'/',logo:ROOT+'/apple-touch-icon.png',email:data.contact_email},
     {'@type':'WebSite','@id':SITE+'/#website',name:HOME,url:SITE+'/',inLanguage:fr?'fr-CA':'en-CA',publisher:org},
-    {'@type':'Dataset','@id':SITE+'/#dataset',name:T`Canadian cyber incidents since 2020`,url:SITE+'/',creator:org,license:EN.LICENCE.url,isAccessibleForFree:true,inLanguage:fr?'fr-CA':'en-CA',
+    {'@type':'Dataset','@id':SITE+'/#dataset',name:T`Canadian Cyber Incidents since 2020`,url:SITE+'/',creator:org,license:EN.LICENCE.url,isAccessibleForFree:true,inLanguage:fr?'fr-CA':'en-CA',
       description:desc+' '+T`Leak-site claims are listed separately from confirmed or reported incidents and are not confirmed breaches.`,
       temporalCoverage:'2020-01-01/..',spatialCoverage:{'@type':'Place',name:'Canada'},dateModified:data.last_added||data.updated,
       keywords:[T`cyberattack`,T`data breach`,T`ransomware`,'Canada'],
