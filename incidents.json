@@ -1,10 +1,36 @@
 {
- "updated": "2026-12-31",
- "last_added": "2026-12-31T18:27:01-05:00",
+ "updated": "2027-01-01",
+ "last_added": "2027-01-01T06:18:41-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
  "incidents": [
+  {
+   "date": "2026-12-31",
+   "org": "University of Windsor",
+   "title": "University of Windsor investigates claims that personal information was accessed and disclosed",
+   "title_fr": "L’Université de Windsor enquête sur des allégations d’accès à des renseignements personnels et de divulgation de ceux-ci",
+   "summary": "Outside experts and law enforcement are involved and the claims are not yet validated; the UWinsite Student system is offline as a precaution until further notice.",
+   "summary_fr": "Des experts externes et les forces de l’ordre participent à l’enquête et les allégations ne sont pas encore validées; le système UWinsite Student est hors ligne par précaution jusqu’à nouvel ordre.",
+   "sector": "Education",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "University of Windsor",
+     "url": "https://www.uwindsor.ca/news/2026-12-31/university-investigating-claims-unauthorized-access"
+    },
+    {
+     "name": "University of Windsor campus alert",
+     "url": "https://www.uwindsor.ca/publicaffairs/403/campus-alerts"
+    },
+    {
+     "name": "windsoriteDOTca",
+     "url": "https://windsorite.ca/2026/12/uwindsor-investigating-potential-cybersecurity-incident/"
+    }
+   ],
+   "facts": {}
+  },
   {
    "date": "2026-12-31",
    "org": "Government of Alberta",
@@ -17432,6 +17458,20 @@
   }
  ],
  "claims": [
+  {
+   "date": "2027-01-01",
+   "org": "Rogers",
+   "group": "Blackledger",
+   "sector": "Technology",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/Um9nZXJzQEJsYWNrbGVkZ2Vy"
+    }
+   ],
+   "related": "2026-12-26 Rogers"
+  },
   {
    "date": "2026-12-28",
    "org": "Viewit",

@@ -1,0 +1,157 @@
+{
+ "group": "Blackledger",
+ "reviewed": "2027-01-01",
+ "level": "Très peu connu",
+ "thin": true,
+ "kind": "Nouveau groupe qui affirme voler des données",
+ "lede": "Blackledger est apparu sur les sites de suivi des revendications à la toute fin de 2026. Il n’y a pas assez d’information publique pour dire qui le dirige, où il est basé ou s’il a mené les attaques qu’il revendique.[[look]][[mallory]]",
+ "facts": [
+  [
+   "Première inscription",
+   "31 décembre 2026[[look]]"
+  ],
+  [
+   "Autres noms",
+   "Aucun autre nom trouvé"
+  ],
+  [
+   "Base probable",
+   "Inconnue"
+  ],
+  [
+   "Moyens d’accès courants",
+   "Inconnus"
+  ]
+ ],
+ "stateh": "Liens avec un État : rien de publié dans un sens ou dans l’autre",
+ "state": [
+  [
+   "Dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Payé ou dirigé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Protégé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Utilisé par un État",
+   "none",
+   ""
+  ],
+  [
+   "Criminel, à but lucratif",
+   "part",
+   "Fixe des dates limites avant de publier des données, mais nous n’avons trouvé aucune demande de rançon publiée[[dachser]][[ceva]]"
+  ]
+ ],
+ "statep": [
+  "C’est une lacune dans ce qui a été publié, pas une preuve qu’il n’y a aucun lien."
+ ],
+ "findings": [
+  [
+   "Est-ce vraiment un nouveau groupe?",
+   "Il semble nouveau",
+   "Les sites de suivi ne montrent rien de lui avant le 31 décembre 2026.[[look]] Ransomware.live parle d’un groupe émergent dont les affirmations exigent de la prudence jusqu’à une vérification indépendante.[[rlive]] Aucune source consultée ne le relie à un groupe plus ancien.",
+   2
+  ],
+  [
+   "Où est-il basé?",
+   "Inconnu",
+   "Aucune source consultée ne donne de lieu ni de langue.",
+   0
+  ],
+  [
+   "Que veut-il?",
+   "Non établi",
+   "Certaines inscriptions fixent au 5 janvier 2027 la date limite avant la publication des données.[[dachser]][[ceva]] Celle qui nomme Rogers porte la mention que les données ont déjà été diffusées.[[rogers]] Nous n’avons trouvé ni montant de rançon ni déclaration du groupe sur ses objectifs.",
+   2
+  ],
+  [
+   "Verrouille-t-il des systèmes?",
+   "Non observé",
+   "Les inscriptions consultées décrivent des données copiées et ne mentionnent pas de fichiers verrouillés.[[rogers]][[dachser]][[ceva]]",
+   2
+  ],
+  [
+   "Qui vise-t-il?",
+   "Trop tôt pour le dire",
+   "Trois de ses cinq premières inscriptions concernent le transport, et les cinq se trouvent dans cinq pays différents.[[rlive]]",
+   2
+  ],
+  [
+   "Quelqu’un a-t-il été arrêté?",
+   "Aucun signalement trouvé",
+   "",
+   0
+  ]
+ ],
+ "unknown": [
+  "<b>S’il est à l’origine de la fuite chez Rogers.</b> Rogers a confirmé qu’un intrus a accédé à un système interne, ce qui a été découvert le 20 décembre 2026, mais les articles consultés disent que l’attaquant est inconnu et ne donnent aucun nombre de clients.[[radar]] Le groupe donne la même date et revendique beaucoup plus de données que ce que Rogers a décrit.[[rogers]] Nous n’avons trouvé aucune vérification indépendante de cette affirmation.",
+  "<b>Si toutes ses revendications sont bien les siennes.</b> Ransomware.live signale l’inscription de CEVA Logistics comme un doublon possible d’une autre, tout en précisant qu’une même organisation peut être revendiquée plus d’une fois.[[ceva]]",
+  "<b>Ses façons de faire.</b> Mallory, une entreprise de sécurité, dit qu’il n’existe aucune information corroborée sur son histoire, ses méthodes ou ses motivations.[[mallory]]"
+ ],
+ "looked": [
+  "Avis de gouvernements et de services de police",
+  "Recherches d’entreprises de sécurité",
+  "Articles de presse",
+  "Sites de suivi des revendications"
+ ],
+ "sources": {
+  "look": [
+   "RansomLook",
+   "Blackledger",
+   "Consulté le 1er janvier 2027",
+   "Site de suivi des revendications",
+   "https://www.ransomlook.io/group/blackledger"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Blackledger: statistics",
+   "Consulté le 1er janvier 2027",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/group/Blackledger"
+  ],
+  "rogers": [
+   "Ransomware.live",
+   "Listing for Rogers",
+   "Consulté le 1er janvier 2027",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/Um9nZXJzQEJsYWNrbGVkZ2Vy"
+  ],
+  "dachser": [
+   "Ransomware.live",
+   "Listing for Dachser",
+   "Consulté le 1er janvier 2027",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/RGFjaHNlckBCbGFja2xlZGdlcg"
+  ],
+  "ceva": [
+   "Ransomware.live",
+   "Listing for CEVA Logistics",
+   "Consulté le 1er janvier 2027",
+   "Site de suivi des revendications",
+   "https://www.ransomware.live/id/Q0VWQSBMb2dpc3RpY3NAQmxhY2tsZWRnZXI"
+  ],
+  "mallory": [
+   "Mallory",
+   "Blackledger",
+   "Consulté le 1er janvier 2027",
+   "Entreprise de sécurité",
+   "https://mallory.ai/actors/01a2cf13-5ddc-70bd-96b8-71a768f13953"
+  ],
+  "radar": [
+   "TechRadar",
+   "Rogers TV and Internet customers affected by major data breach",
+   "28 décembre 2026",
+   "Article de presse",
+   "https://www.techradar.com/pro/security/rogers-tv-and-internet-customers-affected-by-major-data-breach"
+  ]
+ }
+}
