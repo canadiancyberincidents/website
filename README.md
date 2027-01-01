@@ -15,7 +15,7 @@ Live site: **https://canadiancyberincidents.com**
 - **Stats**: totals and charts by year, sector, province and ransomware group.
 - **Leak groups**: a list of every group at `/groups/`, and a page for each one (such as `/groups/qilin/`) with its claims, dates, sectors and the reported incidents that name it. Groups we have researched also have a written profile: possible state ties, motives, targets, methods, history and open questions, with numbered sources. Group names across the site link to these pages.
 - **If your data was exposed**: steps for each type of information, from official Canadian sources, with the incidents where it was involved (`/exposed/`).
-- **Follow and download**: RSS feeds for everything, confirmed incidents, claims, each province and each sector (`/feeds/`), and spreadsheet files with both languages in them (`/data/`).
+- **Follow and download**: RSS feeds for everything, confirmed incidents, claims, each province and each sector (`/feeds/`), and spreadsheet and JSON files with both languages in them (`/data/`).
 - **Submit a tip**: a form that opens the visitor's email app with a pre-filled tip.
 - **Corrections**: the corrections policy, a form that opens a pre-filled email, and the public responses to claims found so far.
 - **FAQ** and **Privacy** pages.
@@ -74,14 +74,14 @@ The site is static files, with no build step on the host and no server code:
 | `tools/languages.json` | Turns the French site on (`true`) or off (`false`). |
 | `assets/app.js` | What runs in the browser: filters, search, the tip form, the map switch and the light/dark button. |
 | `index.html`, `years/`, `year/`, `month/`, `province/`, `sectors/`, `sector/`, `incident/`, `search/`, `stats/`, `submit/`, `corrections/`, `faq/`, `privacy/`, `data/`, `feeds/`, `exposed/` | Generated: the pages. Don't edit by hand. |
-| `feed.xml`, `feeds/*.xml`, `data/*.csv` | Generated: RSS feeds and spreadsheet files. Don't edit by hand. |
+| `feed.xml`, `feeds/*.xml`, `data/*.csv`, `data/canadian-cyber-incidents.json` | Generated: RSS feeds, spreadsheets and the JSON download. Don't edit by hand. |
 | `data/history.json` | Generated: the fixed ID of every entry and the days it was added and last changed. Commit it with the rest of `data/`. It can't be made again from `incidents.json`, so never delete it. |
-| `tools/exports.mjs` | Writes the feeds, the spreadsheets and the pages about them. |
+| `tools/exports.mjs` | Writes the feeds, the spreadsheets, the JSON download and the pages about them. |
 | `tools/history.mjs` | Gives new entries an ID and keeps `data/history.json` up to date. |
 | `updated.json` | Generated: the "Last updated" text, so that not every page changes with every entry. |
 | `assets/site.css` | Generated: the compiled styles. Don't edit by hand. |
 | `tools/site.css` | The Tailwind CSS source for `assets/site.css`. |
-| `incidents.json` | All the data. |
+| `incidents.json` | All the data: the one file to edit. The site's own search and filters also read it. People who want the data should use the files in `data/`. |
 | `map/` | Generated: the map page, with its numbers. Don't edit by hand. |
 | `groups/` | Generated: one subdirectory per leak group. Don't edit by hand. |
 | `profiles/` | The written group profiles, one JSON file per group, named after its page, plus `figures.json` (generated: latest victim and listing counts). |
@@ -160,9 +160,11 @@ Every part is optional. Leave out what the sources don't say: the page then show
 
 The spreadsheet also has the number of people as plain numbers, `people_min` and `people_max`. The build script reads them from `people` when it gives one number of people ("About 60,000 people", "Up to 364 clients"). When the phrase has several, the script prints a note and leaves them empty: add `"people_count": [smallest, largest]` after `people_fr`, with `null` for an end that isn't known, such as `[19000, 19000]` for "About 18,500 residents and 500 staff members" or `[33800, null]` for "At least 30,000 employees and about 3,800 job applicants". When it changes, change `people` too. It counts people only, not accounts or records.
 
-### Spreadsheets
+### Files to download
 
 `data/incidents.csv` and `data/claims.csv` are written by the build script with the pages, and `/data/` describes every column. Both languages are in one file: French is in the columns whose names end in `_fr`. An entry's `id` never changes once given, unless the date or organization of an incident does, because that also changes its page address. `added` and `last_changed` are Toronto dates that the script sets by itself.
+
+`data/canadian-cyber-incidents.json` has the same facts for programmers, written at the same time. Its parts are `about`, `codes` (every fixed code with its name in both languages), `incidents` and `claims`. Text is `{"en", "fr"}`, a fixed code is `{"code", "en", "fr"}`, and what isn't known is `null`. If a field is ever renamed or removed, raise `format_version` in `tools/exports.mjs`; adding one doesn't need it.
 
 ### Responses to claims
 

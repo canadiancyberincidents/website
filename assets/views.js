@@ -12,7 +12,7 @@ const label=l=>FRENCH?T.label(l):l;
 export const own=(o,k)=>FRENCH&&o[k+'_fr']||o[k];
 export const txt=(o,k)=>FRENCH&&o[k]&&!o[k+'_fr']?`<span lang="en">${esc(o[k])}</span>`:esc(own(o,k));
 /* Links inside the site lead to the French pages. Files both languages share keep their address. */
-export const local=h=>FRENCH?h.replace(/href="\/(?!fr\/|assets\/|incidents\.json|favicon|apple-touch|data\/[\w-]+\.csv)/g,'href="/fr/'):h;
+export const local=h=>FRENCH?h.replace(/href="\/(?!fr\/|assets\/|incidents\.json|favicon|apple-touch|data\/[\w-]+\.(?:csv|json))/g,'href="/fr/'):h;
 const MON=T`Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec`.split(' ');
 const MONL=T`January February March April May June July August September October November December`.split(' ');
 const PROV_EN={AB:'Alberta',BC:'British Columbia',MB:'Manitoba',NB:'New Brunswick',NL:'Newfoundland and Labrador',NS:'Nova Scotia',NT:'Northwest Territories',NU:'Nunavut',ON:'Ontario',PE:'Prince Edward Island',QC:'Quebec',SK:'Saskatchewan',YT:'Yukon'};

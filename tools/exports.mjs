@@ -130,12 +130,43 @@ export const CLAIM_COLS=(v,SITE,F,info)=>{
 ]};
 /* One file for both languages: text in French is in the columns whose names end in _fr. */
 export const csvFiles=(data,v,SITE,F,info)=>({'data/incidents.csv':csv(INCIDENT_COLS(v,SITE,F,info),data.incidents),'data/claims.csv':csv(CLAIM_COLS(v,SITE,F,info),data.claims)});
+/* Everything in one JSON file, for programmers: the same facts as the spreadsheets, in both languages, with lists kept as lists. Text is {en, fr}; a fixed code comes with its name in both.
+   E and F: everything loaded in English and in French. While the French site is turned off, "fr" is left out. One entry per line, so that a new entry changes only a few lines. */
+export const JSON_FILE='data/canadian-cyber-incidents.json';
+export function jsonFile(data,SITE,E,F,info){
+  const v=E.views,w=F.views,on=v.french;
+  const two=(en,fr)=>en?{en,...(on?{fr:fr||null}:{})}:null;
+  const code=(c,en,fr)=>c?{code:c,...two(en,fr)}:null;
+  const page=i=>({en:SITE+v.incidentUrl(i),...(on?{fr:SITE+'/fr'+v.incidentUrl(i)}:{})});
+  const sector=i=>({sector:two(i.sector,F.T.label(i.sector||'')),sector_group:code(v.sectorOf(i.sector),v.sectorName(v.sectorOf(i.sector)),w.sectorName(v.sectorOf(i.sector)))});
+  const status=s=>code(s,E.statusText(s),F.statusText(s)),kind=c=>code(c,v.DATA[c],w.DATA[c]),how=c=>code(c,v.ATTACK[c],w.ATTACK[c]),place=p=>code(p,v.PROV[p],w.PROV[p]),reply=s=>code(s,v.replyText(s),w.replyText(s));
+  const dates=i=>({added:info.get(i).added,last_changed:info.get(i).changed});
+  const when=i=>({date:i.date,date_precision:i.approx?'month':'day'}),from=i=>i.sources.map(({name,url})=>({name,url}));
+  const facts=i=>{
+    if(!v.hasFacts(i))return null;
+    const f=i.facts,[min,max]=peopleRange(f)||[null,null];
+    return{people:f.people?{...two(f.people,f.people_fr),min,max}:null,data:(f.data||[]).map(kind),other_data:two(f.other,f.other_fr),attack:how(f.attack)};
+  };
+  const incident=i=>{const m=v.mainOf(i);return{id:info.get(i).id,parent_id:m===i?null:info.get(m).id,...when(i),organization:i.org,title:two(i.title,i.title_fr),summary:two(i.summary,i.summary_fr),...sector(i),province:place(i.province),status:status(i.status),counted:v.counts(i),page:page(m),facts:facts(i),sources:from(i),...dates(i)}};
+  const claim=c=>{const m=c.related&&v.mainOf(c),x=c.response;return{id:info.get(c).id,...when(c),organization:c.org,group:c.group,...sector(c),response:x?{status:reply(x.status),note:two(x.note,x.note_fr),source:{name:x.source.name,url:x.source.url}}:null,related_incident:m?{id:info.get(m).id,page:page(m)}:null,sources:from(c),...dates(c)}};
+  const all=(keys,f)=>keys.map(f);
+  const about={
+    name:two(E.T`Canadian cyber incidents`,F.T`Canadian cyber incidents`),url:{en:SITE+'/',...(on?{fr:SITE+'/fr/'}:{})},description_of_fields:{en:SITE+'/data/',...(on?{fr:SITE+'/fr/data/'}:{})},
+    format_version:1,updated:data.updated,last_added:data.last_added,licence:{name:'GPL-3.0',url:'https://www.gnu.org/licenses/gpl-3.0.html'},
+    counts:{incident_entries:data.incidents.length,incidents:data.incidents.filter(v.counts).length,claims:data.claims.length},
+    coverage:two(data.coverage_note,data.coverage_note_fr),
+    warning:two(E.T`Leak-site claims are what criminal groups say. They are not confirmed breaches.`,F.T`Leak-site claims are what criminal groups say. They are not confirmed breaches.`)
+  };
+  const codes={status:all(['confirmed','affects','accidental','update','notice'],status),data:all(Object.keys(v.DATA),kind),attack:all(Object.keys(v.ATTACK),how),response:all(['disputed','investigating','confirmed','false'],reply),sector_group:all(v.SECTORS.map(s=>s[0]),k=>code(k,v.sectorName(k),w.sectorName(k))),province:all(Object.keys(v.PROV),place)};
+  const lines=o=>Object.entries(o).map(([k,x])=>`  ${JSON.stringify(k)}: ${JSON.stringify(x)}`).join(',\n'),rows=l=>l.map(x=>'  '+JSON.stringify(x)).join(',\n');
+  return`{\n "about": {\n${lines(about)}\n },\n "codes": {\n${lines(codes)}\n },\n "incidents": [\n${rows(data.incidents.map(incident))}\n ],\n "claims": [\n${rows(data.claims.map(claim))}\n ]\n}\n`;
+}
 export function dataPage(data,v,SITE){
   const n=x=>x.toLocaleString(LOC),day=v.stamp(data).day;
   const dl=(href,name,about)=>`<li class="card flex flex-col p-4 sm:p-5"><b class="text-lg leading-snug font-extrabold">${name}</b><span class="mute mt-1 mb-4 text-[15px]">${about}</span><a class="btn btn-pri mt-auto self-start" href="${href}" download>${T`Download<span class="sr-only"> ${name}</span>`}</a></li>`;
   const table=(id,h,cols)=>`<section aria-labelledby="${id}"><h2 class="h2" id="${id}">${h}</h2><dl class="card divide-y divide-slate-200 px-4 sm:px-5 dark:divide-slate-800">${cols.map(([c,,d])=>`<div class="py-2.5 sm:grid sm:grid-cols-[11rem_minmax(0,1fr)] sm:gap-4"><dt class="font-mono text-[15px] font-semibold">${c}</dt><dd class="mute">${d}</dd></div>`).join('')}</dl></section>`;
   return `<h1 class="h1">${T`Download the data`}</h1><p class="sub">${T`The whole list, as files you can open in a spreadsheet or use in your own analysis. Updated ${day}.`}</p>
-<ul role="list" class="grid gap-3 md:grid-cols-3">${dl('/data/incidents.csv',T`Incidents (CSV)`,T`${n(data.incidents.length)} entries about ${n(data.incidents.filter(v.counts).length)} incidents, for Excel, Numbers or Google Sheets.`)}${dl('/data/claims.csv',T`Leak-site claims (CSV)`,T`${n(data.claims.length)} unverified claims by ransomware and extortion groups.`)}${dl('/incidents.json',T`Everything (JSON)`,T`Both lists in one file, for programmers. The project’s README describes the format.`)}</ul>
+<ul role="list" class="grid gap-3 md:grid-cols-3">${dl('/data/incidents.csv',T`Incidents (CSV)`,T`${n(data.incidents.length)} entries about ${n(data.incidents.filter(v.counts).length)} incidents, for Excel, Numbers or Google Sheets.`)}${dl('/data/claims.csv',T`Leak-site claims (CSV)`,T`${n(data.claims.length)} unverified claims by ransomware and extortion groups.`)}${dl('/'+JSON_FILE,T`Everything (JSON)`,v.french?T`Both lists in one file, in English and French, for programmers.`:T`Both lists in one file, for programmers.`)}</ul>
 <section class="mt-8 max-w-[75ch]"><h2 class="h2 !mt-0">${T`Before you use it`}</h2><ul class="list-disc space-y-2 pl-5">
 <li>${T`<b>Count incidents, not rows.</b> Updates and further reports have their own rows. Keep only the rows where “counted” is “yes”, and you get our totals.`}</li>
 ${v.french?`<li>${T`<b>Both languages are in the same files.</b> Text in French is in the columns whose names end in “_fr”. Organization, group and source names are not translated.`}</li>\n`:''}<li>${T`<b>Keep claims apart from incidents.</b> A claim is what a criminal group says. It can be exaggerated, outdated or false. Please don’t describe the organizations in it as breached.`}</li>
@@ -146,5 +177,13 @@ ${v.french?`<li>${T`<b>Both languages are in the same files.</b> Text in French 
 <h2 class="h2">${T`How to credit it`}</h2><p>${T`Canadian cyber incidents, canadiancyberincidents.com, data updated ${day}.`}</p>
 <p class="mt-3">${T`You are welcome to quote figures and link to pages with that credit. The data and the rest of the site are licensed under the <a class="lnk" href="https://github.com/canadiancyberincidents/website/blob/main/LICENSE">GNU General Public License, version 3</a>. You can use, change and share them. If you share a copy or a changed version, it must stay under the same licence. Linked articles belong to their publishers. Questions? <a class="lnk" href="${xml(v.mailHref('Data page','Reusing the data'))}">Write to us</a>.`}</p></section>
 ${table('cols-i',T`Columns in the incidents file`,INCIDENT_COLS(v,SITE))}
-${table('cols-c',T`Columns in the claims file`,CLAIM_COLS(v,SITE))}`;
+${table('cols-c',T`Columns in the claims file`,CLAIM_COLS(v,SITE))}
+${table('cols-j',T`What is in the JSON file`,[
+  ['about','',T`When the data was updated, totals, coverage and licence.`],
+  ['codes','',T`Every fixed code used for status, data, attack, response, sector and province, with its name.`],
+  ['incidents','',T`The same facts as the incidents file, one object per entry. “facts” is null when we have not reviewed the entry or could not open its sources; null or an empty list inside it means not reported.`],
+  ['claims','',T`The same facts as the claims file. Keep them apart from incidents.`],
+  ...(v.french?[['en, fr','',T`Text comes in both languages, side by side. “fr” is null when there is no French yet.`]]:[]),
+  ['min, max','',T`Under people: the same numbers as people_min and people_max. null means no figure.`]
+])}`;
 }

@@ -59,7 +59,7 @@ const homeData=desc=>{
       description:desc+' '+T`Leak-site claims are listed separately from confirmed or reported incidents and are not confirmed breaches.`,
       temporalCoverage:'2020-01-01/..',spatialCoverage:{'@type':'Place',name:'Canada'},dateModified:data.last_added||data.updated,
       keywords:[T`cyberattack`,T`data breach`,T`ransomware`,'Canada'],
-      distribution:[['application/json','/incidents.json'],['text/csv','/data/incidents.csv'],['text/csv','/data/claims.csv']].map(([encodingFormat,u])=>({'@type':'DataDownload',encodingFormat,contentUrl:ROOT+u}))}]});
+      distribution:[['application/json','/data/canadian-cyber-incidents.json'],['text/csv','/data/incidents.csv'],['text/csv','/data/claims.csv']].map(([encodingFormat,u])=>({'@type':'DataDownload',encodingFormat,contentUrl:ROOT+u}))}]});
 };
 
 /* title and desc are left out for the home page, which keeps the template's own. */
@@ -142,11 +142,12 @@ const updates={};
 build(EN);const enCount=urls.length;
 /* The French site: checked every time, kept only when it is turned on. */
 const enFiles=new Map(files);build(FR);if(!french){files.clear();for(const [f,t] of enFiles)files.set(f,t);urls.length=enCount}
-/* The spreadsheets need both languages, so they come after both. data/history.json keeps IDs and dates the same from one run to the next. */
+/* The spreadsheets and the JSON file need both languages, so they come after both. data/history.json keeps IDs and dates the same from one run to the next. */
 const HISTORY=join(root,'data','history.json');
 if(!existsSync(HISTORY))throw Error('data/history.json is missing. It holds the ID and dates of every entry and cannot be made again from incidents.json: restore it with git checkout -- data/history.json');
 const history=track(data,EN.views,JSON.parse(readFileSync(HISTORY,'utf8')),new Date().toLocaleDateString('en-CA',{timeZone:'America/Toronto'}));
 files.set('data/history.json',history.text);
+files.set(EN.JSON_FILE,EN.jsonFile(data,ROOT,EN,FR,history.info));
 for(const [f,t] of Object.entries(EN.csvFiles(data,EN.views,ROOT,FR,history.info)))files.set(f,t);
 files.set('updated.json',JSON.stringify({text:updates.en,...(french?{fr:updates.fr}:{})})+'\n');
 files.set('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>
