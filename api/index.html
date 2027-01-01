@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>API for Canadian cyber incidents | Canadian Cyber Incidents</title>
+<link rel="canonical" href="https://canadiancyberincidents.com/api/">
+<link rel="alternate" hreflang="en-CA" href="https://canadiancyberincidents.com/api/">
+<link rel="alternate" hreflang="fr-CA" href="https://canadiancyberincidents.com/fr/api/">
+<link rel="alternate" hreflang="x-default" href="https://canadiancyberincidents.com/api/">
+<meta property="og:site_name" content="Canadian Cyber Incidents">
+<meta property="og:title" content="API for Canadian cyber incidents | Canadian Cyber Incidents">
+<meta property="og:url" content="https://canadiancyberincidents.com/api/">
+<meta property="og:type" content="website">
+<meta name="description" content="Free API to search Canadian cyberattacks, data breaches and ransomware claims since 2020, in English and French, as JSON, Markdown or CSV.">
+<meta property="og:description" content="Free API to search Canadian cyberattacks, data breaches and ransomware claims since 2020, in English and French, as JSON, Markdown or CSV.">
+<meta property="og:image" content="https://canadiancyberincidents.com/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Canadian Cyber Incidents: cyberattacks, data breaches and ransomware claims since 2020">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script>
+/* Links from before each view had its own page, such as /#year-2026. */
+if(location.pathname==='/'&&location.hash){
+  const h=location.hash.slice(1),m=h.match(/^(year|month|province)-([\w-]+)$/),P={AB:'alberta',BC:'british-columbia',MB:'manitoba',NB:'new-brunswick',NL:'newfoundland-and-labrador',NS:'nova-scotia',NT:'northwest-territories',NU:'nunavut',ON:'ontario',PE:'prince-edward-island',QC:'quebec',SK:'saskatchewan',YT:'yukon'};
+  /* January 2021 has no entries, so no page. */
+  const to=h==='month-2021-01'?'/year/2021/':m?`/${m[1]}/${m[1]==='province'?P[m[2]]:m[2]}/`:/^(years|stats|submit|faq|privacy)$/.test(h)?`/${h}/`:'';
+  if(to&&!to.includes('undefined'))location.replace(to);
+}
+/* Theme: saved choice, then the viewer's theme, then the device setting, else light. Runs before paint. */
+(()=>{
+  const root=document.documentElement,mq=matchMedia('(prefers-color-scheme: dark)');
+  let saved=null;try{saved=localStorage.getItem('theme')}catch(e){}
+  const apply=()=>{
+    const host=root.getAttribute('data-theme');
+    const t=saved||(host==='dark'||host==='light'?host:(mq.matches?'dark':'light'));
+    root.classList.toggle('dark',t==='dark');
+    root.style.colorScheme=t;
+    const b=document.getElementById('theme');
+    if(b){const l=root.lang.startsWith('fr')?'Passer au mode '+(t==='dark'?'clair':'sombre'):'Switch to '+(t==='dark'?'light':'dark')+' mode';b.setAttribute('aria-label',l);b.title=l}
+  };
+  apply();
+  mq.addEventListener('change',apply);
+  new MutationObserver(apply).observe(root,{attributes:true,attributeFilter:['data-theme']});
+  addEventListener('DOMContentLoaded',()=>{
+    apply();
+    document.getElementById('theme').addEventListener('click',()=>{
+      saved=root.classList.contains('dark')?'light':'dark';
+      try{localStorage.setItem('theme',saved)}catch(e){}
+      apply();
+    });
+  });
+})();
+</script>
+<link rel="alternate" type="application/rss+xml" title="Canadian Cyber Incidents" href="/feed.xml">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+/* Unlayered so these win over the host page's default body styles. */
+*{min-width:0}
+html{scroll-padding-top:1rem}
+body{margin:0;background:#f8fafc;color:#0f172a;font:1rem/1.55 var(--font-sans,system-ui,sans-serif);overflow-x:clip}
+.dark body{background:#020617;color:#e2e8f0}
+[data-icon]{display:inline-block;flex:none;width:1.25rem;height:1.25rem}
+[data-icon] svg{display:block;width:100%;height:100%}
+footer :focus-visible{outline-color:#fcd34d}
+/* Keep focused items clear of the sticky header and filter bar. */
+@media (min-width:48rem) and (min-height:37.5rem){html{scroll-padding-top:11rem}}
+/* Large desktop monitors: scale the whole page up a step. */
+@media (min-width:120rem){html{font-size:112.5%}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Windows high-contrast mode drops backgrounds, so mark state and draw bars another way. */
+@media (forced-colors:active){[aria-current=page],[aria-pressed=true]{outline:3px solid Highlight;outline-offset:-3px}.bar{forced-color-adjust:none}}
+@media print{header nav,#theme,#skip,[role=search],footer nav,#top{display:none!important}.card{box-shadow:none;break-inside:avoid}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Canadian Cyber Incidents","item":"https://canadiancyberincidents.com/"},{"@type":"ListItem","position":2,"name":"API","item":"https://canadiancyberincidents.com/api/"}]}</script>
+</head>
+<body>
+<!-- Heroicons 2.2.0 (MIT, Tailwind Labs), 24/outline. Used as <svg><use href="#Name"/></svg>. -->
+<svg width="0" height="0" style="position:absolute" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+<symbol id="ShieldExclamationIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m0-10.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.75c0 5.592 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.57-.598-3.75h-.152c-3.196 0-6.1-1.25-8.25-3.286Zm0 13.036h.008v.008H12v-.008Z"/></symbol>
+<symbol id="SunIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z"/></symbol>
+<symbol id="MoonIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z"/></symbol>
+<symbol id="NewspaperIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 7.5h1.5m-1.5 3h1.5m-7.5 3h7.5m-7.5 3h7.5m3-9h3.375c.621 0 1.125.504 1.125 1.125V18a2.25 2.25 0 0 1-2.25 2.25M16.5 7.5V18a2.25 2.25 0 0 0 2.25 2.25M16.5 7.5V4.875c0-.621-.504-1.125-1.125-1.125H4.125C3.504 3.75 3 4.254 3 4.875V18a2.25 2.25 0 0 0 2.25 2.25h13.5M6 7.5h3v3H6v-3Z"/></symbol>
+<symbol id="CalendarDaysIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5m-9-6h.008v.008H12v-.008ZM12 15h.008v.008H12V15Zm0 2.25h.008v.008H12v-.008ZM9.75 15h.008v.008H9.75V15Zm0 2.25h.008v.008H9.75v-.008ZM7.5 15h.008v.008H7.5V15Zm0 2.25h.008v.008H7.5v-.008Zm6.75-4.5h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V15Zm0 2.25h.008v.008h-.008v-.008Zm2.25-4.5h.008v.008H16.5v-.008Zm0 2.25h.008v.008H16.5V15Z"/></symbol>
+<symbol id="ChartBarIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z"/></symbol>
+<symbol id="MapIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 6.75V15m6-6v8.25m.503 3.498 4.875-2.437c.381-.19.622-.58.622-1.006V4.82c0-.836-.88-1.38-1.628-1.006l-3.869 1.934c-.317.159-.69.159-1.006 0L9.503 3.252a1.125 1.125 0 0 0-1.006 0L3.622 5.689C3.24 5.88 3 6.27 3 6.695V19.18c0 .836.88 1.38 1.628 1.006l3.869-1.934c.317-.159.69-.159 1.006 0l4.994 2.497c.317.158.69.158 1.006 0Z"/></symbol>
+<symbol id="BuildingOffice2Icon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 3.75h.008v.008h-.008v-.008Zm0 3h.008v.008h-.008v-.008Zm0 3h.008v.008h-.008v-.008Z"/></symbol>
+<symbol id="UserGroupIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 0 0 3.741-.479 3 3 0 0 0-4.682-2.72m.94 3.198.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0 1 12 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 0 1 6 18.719m12 0a5.971 5.971 0 0 0-.941-3.197m0 0A5.995 5.995 0 0 0 12 12.75a5.995 5.995 0 0 0-5.058 2.772m0 0a3 3 0 0 0-4.681 2.72 8.986 8.986 0 0 0 3.74.477m.94-3.197a5.971 5.971 0 0 0-.94 3.197M15 6.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm6 3a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Zm-13.5 0a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Z"/></symbol>
+<symbol id="EnvelopeIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"/></symbol>
+<symbol id="QuestionMarkCircleIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 5.25h.008v.008H12v-.008Z"/></symbol>
+<symbol id="ShieldCheckIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z"/></symbol>
+<symbol id="PencilSquareIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m16.862 4.487 1.687-1.688a1.875 1.875 0 1 1 2.652 2.652L10.582 16.07a4.5 4.5 0 0 1-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 0 1 1.13-1.897l8.932-8.931Zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0 1 15.75 21H5.25A2.25 2.25 0 0 1 3 18.75V8.25A2.25 2.25 0 0 1 5.25 6H10"/></symbol>
+<symbol id="MagnifyingGlassIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"/></symbol>
+<symbol id="ArrowLeftIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"/></symbol>
+<symbol id="ArrowRightIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></symbol>
+<symbol id="ChevronDownIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5"/></symbol>
+<symbol id="ArrowUpIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5 12 3m0 0 7.5 7.5M12 3v18"/></symbol>
+</svg>
+<a id="skip" href="#view" class="btn btn-pri sr-only focus:not-sr-only focus:!fixed focus:top-2 focus:left-2 focus:z-50 focus:!px-6 focus:!py-2.5">Skip to main content</a>
+<div class="flex min-h-screen flex-col">
+<header class="z-20 border-b border-slate-200 bg-white dock:sticky dock:top-0 dark:border-slate-800 dark:bg-slate-900">
+  <div class="wrap flex flex-wrap items-center gap-x-3 gap-y-2 py-2.5 max-[24rem]:gap-x-1.5 md:h-16 md:flex-nowrap md:py-0">
+    <a class="flex min-h-11 flex-1 items-center gap-2.5 no-underline" href="/">
+      <span class="grid size-10 flex-none place-items-center rounded-xl bg-amber-300 text-slate-900 max-[24rem]:hidden md:max-lg:hidden"><span data-icon="ShieldExclamationIcon" class="!size-6"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#ShieldExclamationIcon"/></svg></span></span>
+      <span class="leading-tight"><span class="block text-base font-extrabold tracking-tight sm:text-lg md:max-lg:text-[15px]">Canadian Cyber Incidents</span><span class="mute hidden text-[13px] lg:block" id="head-upd" data-live="1">Breaches and ransomware since 2020</span></span>
+    </a>
+    <nav class="order-last w-full md:order-none md:w-auto" aria-label="Main menu">
+      <ul class="flex justify-between gap-0.5" role="list">
+        <li class="flex-auto md:flex-none"><a href="/" id="n-latest" class="navl"><span data-icon="NewspaperIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#NewspaperIcon"/></svg></span>Latest</a></li>
+        <li class="flex-auto md:flex-none"><a href="/years/" id="n-years" class="navl"><span data-icon="CalendarDaysIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#CalendarDaysIcon"/></svg></span>Years</a></li>
+        <li class="flex-auto md:flex-none"><a href="/map/" id="n-map" class="navl"><span data-icon="MapIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#MapIcon"/></svg></span>Map</a></li>
+        <li class="flex-auto md:flex-none"><a href="/sectors/" id="n-sectors" class="navl"><span data-icon="BuildingOffice2Icon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#BuildingOffice2Icon"/></svg></span>Sectors</a></li>
+        <li class="flex-auto md:flex-none"><a href="/groups/" id="n-groups" class="navl"><span data-icon="UserGroupIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#UserGroupIcon"/></svg></span>Groups</a></li>
+        <li class="flex-auto md:flex-none"><a href="/stats/" id="n-stats" class="navl"><span data-icon="ChartBarIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#ChartBarIcon"/></svg></span>Stats</a></li>
+      </ul>
+    </nav>
+    <a href="/search/" id="n-search" class="btn size-11 flex-none !px-0 aria-[current=page]:border-slate-900 aria-[current=page]:bg-slate-900 aria-[current=page]:text-white dark:aria-[current=page]:border-amber-300 dark:aria-[current=page]:bg-amber-300 dark:aria-[current=page]:text-slate-900" title="Search"><span data-icon="MagnifyingGlassIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#MagnifyingGlassIcon"/></svg></span><span class="sr-only">Search</span></a>
+    <button type="button" id="theme" class="btn size-11 flex-none !px-0" aria-label="Switch color theme">
+      <span data-icon="MoonIcon" class="dark:!hidden"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#MoonIcon"/></svg></span><span data-icon="SunIcon" class="!hidden dark:!inline-block"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#SunIcon"/></svg></span>
+    </button>
+    <a href="/fr/api/" id="lang" lang="fr" hreflang="fr" translate="no" class="btn flex-none !px-3 max-xl:w-11 max-xl:!px-0"><span class="max-xl:hidden">Français</span><abbr class="no-underline xl:hidden" title="Français">FR</abbr></a>
+  </div>
+</header>
+
+<main class="wrap flex-1 pb-12 outline-none" id="view" tabindex="-1"><h1 class="h1">API</h1><p class="sub">Search every incident and leak-site claim on this site from your own program. Free, with no key and no sign-in, in English and French.</p>
+<section aria-labelledby="try" class="card p-4 sm:p-5"><h2 class="text-lg font-extrabold" id="try">Try it</h2>
+<ul role="list" class="mt-3 flex flex-wrap gap-2"><li><a class="btn" href="/api/v1/incidents?province=ON&amp;from=2026-12-01" data-try>Ontario, since December</a></li><li><a class="btn" href="/api/v1/incidents?sector=health&amp;attack=ransomware" data-try>Ransomware in health care</a></li><li><a class="btn" href="/api/v1/incidents?province=quebec&amp;lang=fr&amp;format=md" data-try>Quebec, in French</a></li><li><a class="btn" href="/api/v1/claims?group=qilin&amp;limit=20" data-try>Claims by Qilin</a></li><li><a class="btn" href="/api/v1/incidents/rogers-2026-12-26" data-try>One incident</a></li><li><a class="btn" href="/api/v1/stats?from=2026-01-01&amp;to=2026-12-31" data-try>Totals for 2026</a></li></ul>
+<form id="api-form" hidden class="mt-3 flex gap-2 max-sm:flex-col"><input class="field min-w-0 flex-1 font-mono text-[15px]" id="api-addr" aria-label="API address" value="/api/v1/incidents?province=ON&amp;from=2026-12-01" spellcheck="false" autocapitalize="off" autocomplete="off"><button class="btn btn-pri">Run</button></form>
+<p class="mute mt-3 min-h-6 text-sm" id="api-stat" role="status" hidden></p><pre class="mt-1 h-96 overflow-auto rounded-lg bg-slate-950 p-4 font-mono text-[14px] leading-relaxed break-words whitespace-pre-wrap text-slate-200" id="api-out" tabindex="0" aria-label="Answer" hidden></pre></section>
+<section aria-labelledby="incidents"><h2 class="h2" id="incidents">Search incidents</h2><p><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">GET /api/v1/incidents</code></p><p class="mt-2 max-w-[75ch]">Confirmed and reported incidents, newest first, with their updates. “total” counts entries; “total_incidents” counts each incident once.</p>
+<dl class="card mt-4 divide-y divide-slate-200 px-4 sm:px-5 dark:divide-slate-800"><div class="py-2.5 sm:grid sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-4"><dt class="font-mono text-[15px] font-semibold">q</dt><dd class="mute">Words in the organization, headline, summary, response or id, in either language. Every word must match. Capitals and accents are ignored.</dd></div><div class="py-2.5 sm:grid sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-4"><dt class="font-mono text-[15px] font-semibold">from, to</dt><dd class="mute">First and last date, written YYYY-MM-DD.</dd></div><div class="py-2.5 sm:grid sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-4"><dt class="font-mono text-[15px] font-semibold">changed_since</dt><dd class="mute">Only entries added or changed on or after this date. Useful for keeping a copy current.</dd></div><div class="py-2.5 sm:grid sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-4"><dt class="font-mono text-[15px] font-semibold">province</dt><dd class="mute">Code, name or short form in either language, such as ON, Ontario, Ont. or quebec.</dd></div><div class="py-2.5 sm:grid sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-4"><dt class="font-mono text-[15px] font-semibold">sector</dt><dd class="mute"><span class="mt-1.5 flex flex-wrap gap-x-4 gap-y-1.5"><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">health</code> Health</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">education</code> Education</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">government</code> Government</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">retail</code> Retail</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">technology</code> Technology, telecom and media</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">finance</code> Finance and insurance</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">manufacturing</code> Manufacturing and construction</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">transportation</code> Transportation</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">energy</code> Energy, utilities and mining</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">professional</code> Professional and legal services</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">agriculture</code> Agriculture and food</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">hospitality</code> Hospitality</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">community</code> Non-profits and social services</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">other</code> Other sectors</span></span></dd></div><div class="py-2.5 sm:grid sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-4"><dt class="font-mono text-[15px] font-semibold">status</dt><dd class="mute"><span class="mt-1.5 flex flex-wrap gap-x-4 gap-y-1.5"><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">confirmed</code> Confirmed or reported</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">affects</code> Affects Canadians</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">accidental</code> Accidental or improper exposure</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">update</code> Update</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">notice</code> Government notice</span></span></dd></div><div class="py-2.5 sm:grid sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-4"><dt class="font-mono text-[15px] font-semibold">data</dt><dd class="mute"><span class="mt-1.5 flex flex-wrap gap-x-4 gap-y-1.5"><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">contact</code> Contact details</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">dob</code> Dates of birth</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">sin</code> Social insurance numbers</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">health</code> Health information</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">bank</code> Banking, income or tax details</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">card</code> Payment card details</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">password</code> Passwords or security answers</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">id</code> Identity documents or numbers</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">work</code> Employment records</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">school</code> Student records</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">account</code> Account or order details</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">unspecified</code> Personal information, type not given</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">none</code> None, according to the organization</span></span></dd></div><div class="py-2.5 sm:grid sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-4"><dt class="font-mono text-[15px] font-semibold">attack</dt><dd class="mute"><span class="mt-1.5 flex flex-wrap gap-x-4 gap-y-1.5"><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">ransomware</code> Ransomware or file encryption</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">supplier</code> Through a supplier</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">login</code> Stolen or misused login</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">unauthorized</code> Unauthorized access</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">exposed</code> Exposed or shared without permission, not a hack</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">hijack</code> Social media account hijacked</span></span></dd></div><div class="py-2.5 sm:grid sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-4"><dt class="font-mono text-[15px] font-semibold">counted</dt><dd class="mute">yes leaves out updates, notices and further reports. no gives only those.</dd></div><div class="py-2.5 sm:grid sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-4"><dt class="font-mono text-[15px] font-semibold">lang</dt><dd class="mute">both (the default), en or fr. Markdown is in English unless you ask for fr.</dd></div><div class="py-2.5 sm:grid sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-4"><dt class="font-mono text-[15px] font-semibold">limit, offset</dt><dd class="mute">How many entries to return, from 1 to 500 (100 if you don’t say), and how many to skip. “next” in the answer is the address of the next page.</dd></div><div class="py-2.5 sm:grid sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-4"><dt class="font-mono text-[15px] font-semibold">format</dt><dd class="mute">json (the default), md for Markdown or csv for a spreadsheet.</dd></div></dl>
+<h3 class="mt-4 mb-1.5 font-bold">Examples</h3><ul role="list" class="space-y-1"><li><a class="lnk inline-block py-1 font-mono text-[15px] break-words" href="/api/v1/incidents?q=hospital&amp;from=2024-01-01" data-try>/api/v1/incidents?q=hospital&amp;from=2024-01-01</a></li><li><a class="lnk inline-block py-1 font-mono text-[15px] break-words" href="/api/v1/incidents?province=QC,ON&amp;data=sin&amp;counted=yes" data-try>/api/v1/incidents?province=QC,ON&amp;data=sin&amp;counted=yes</a></li><li><a class="lnk inline-block py-1 font-mono text-[15px] break-words" href="/api/v1/incidents?changed_since=2027-01-01" data-try>/api/v1/incidents?changed_since=2027-01-01</a></li><li><a class="lnk inline-block py-1 font-mono text-[15px] break-words" href="/api/v1/incidents?sector=health&amp;lang=en" data-try>/api/v1/incidents?sector=health&amp;lang=en</a></li></ul></section>
+<section aria-labelledby="claims"><h2 class="h2" id="claims">Search leak-site claims</h2><p><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">GET /api/v1/claims</code></p><p class="mt-2 max-w-[75ch]">What ransomware and extortion groups say. These are not confirmed breaches, so they are never mixed with incidents.</p>
+<dl class="card mt-4 divide-y divide-slate-200 px-4 sm:px-5 dark:divide-slate-800"><div class="py-2.5 sm:grid sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-4"><dt class="font-mono text-[15px] font-semibold">q</dt><dd class="mute">Words in the organization, headline, summary, response or id, in either language. Every word must match. Capitals and accents are ignored.</dd></div><div class="py-2.5 sm:grid sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-4"><dt class="font-mono text-[15px] font-semibold">from, to</dt><dd class="mute">First and last date, written YYYY-MM-DD.</dd></div><div class="py-2.5 sm:grid sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-4"><dt class="font-mono text-[15px] font-semibold">changed_since</dt><dd class="mute">Only entries added or changed on or after this date. Useful for keeping a copy current.</dd></div><div class="py-2.5 sm:grid sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-4"><dt class="font-mono text-[15px] font-semibold">group</dt><dd class="mute">Name of the group, such as qilin. The list of codes has every group.</dd></div><div class="py-2.5 sm:grid sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-4"><dt class="font-mono text-[15px] font-semibold">sector</dt><dd class="mute"><span class="mt-1.5 flex flex-wrap gap-x-4 gap-y-1.5"><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">health</code> Health</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">education</code> Education</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">government</code> Government</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">retail</code> Retail</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">technology</code> Technology, telecom and media</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">finance</code> Finance and insurance</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">manufacturing</code> Manufacturing and construction</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">transportation</code> Transportation</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">energy</code> Energy, utilities and mining</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">professional</code> Professional and legal services</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">agriculture</code> Agriculture and food</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">hospitality</code> Hospitality</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">community</code> Non-profits and social services</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">other</code> Other sectors</span></span></dd></div><div class="py-2.5 sm:grid sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-4"><dt class="font-mono text-[15px] font-semibold">response</dt><dd class="mute">What the organization said:<span class="mt-1.5 flex flex-wrap gap-x-4 gap-y-1.5"><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">disputed</code> Disputed by the organization</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">investigating</code> Organization investigating</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">confirmed</code> Confirmed by the organization</span><span><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">false</code> Found to be false</span></span></dd></div><div class="py-2.5 sm:grid sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-4"><dt class="font-mono text-[15px] font-semibold">lang</dt><dd class="mute">both (the default), en or fr. Markdown is in English unless you ask for fr.</dd></div><div class="py-2.5 sm:grid sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-4"><dt class="font-mono text-[15px] font-semibold">limit, offset</dt><dd class="mute">How many entries to return, from 1 to 500 (100 if you don’t say), and how many to skip. “next” in the answer is the address of the next page.</dd></div><div class="py-2.5 sm:grid sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-4"><dt class="font-mono text-[15px] font-semibold">format</dt><dd class="mute">json (the default), md for Markdown or csv for a spreadsheet.</dd></div></dl>
+<h3 class="mt-4 mb-1.5 font-bold">Examples</h3><ul role="list" class="space-y-1"><li><a class="lnk inline-block py-1 font-mono text-[15px] break-words" href="/api/v1/claims?group=akira,qilin&amp;from=2026-06-01" data-try>/api/v1/claims?group=akira,qilin&amp;from=2026-06-01</a></li><li><a class="lnk inline-block py-1 font-mono text-[15px] break-words" href="/api/v1/claims?response=confirmed&amp;lang=en" data-try>/api/v1/claims?response=confirmed&amp;lang=en</a></li></ul></section>
+<section aria-labelledby="one"><h2 class="h2" id="one">Get one incident</h2><p><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">GET /api/v1/incidents/{id}</code></p><p class="mt-2 max-w-[75ch]">One incident by its id, with its updates and the claims that may be about it. claims/{id} gives one claim. Only lang can be added.</p>
+
+<h3 class="mt-4 mb-1.5 font-bold">Example</h3><ul role="list" class="space-y-1"><li><a class="lnk inline-block py-1 font-mono text-[15px] break-words" href="/api/v1/incidents/rogers-2026-12-26?lang=en" data-try>/api/v1/incidents/rogers-2026-12-26?lang=en</a></li></ul></section>
+<section aria-labelledby="stats"><h2 class="h2" id="stats">Get totals</h2><p><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">GET /api/v1/stats</code></p><p class="mt-2 max-w-[75ch]">Number of incidents by year, province, sector, type of data and type of attack. Takes the same filters as incidents, except limit, offset and format.</p>
+
+<h3 class="mt-4 mb-1.5 font-bold">Examples</h3><ul role="list" class="space-y-1"><li><a class="lnk inline-block py-1 font-mono text-[15px] break-words" href="/api/v1/stats?province=AB" data-try>/api/v1/stats?province=AB</a></li><li><a class="lnk inline-block py-1 font-mono text-[15px] break-words" href="/api/v1/stats?sector=education&amp;from=2025-01-01&amp;lang=en" data-try>/api/v1/stats?sector=education&amp;from=2025-01-01&amp;lang=en</a></li></ul></section>
+<section aria-labelledby="codes"><h2 class="h2" id="codes">List the codes</h2><p><code class="rounded bg-slate-200 px-1.5 py-0.5 font-mono text-[14px] break-words dark:bg-slate-800">GET /api/v1/codes</code></p><p class="mt-2 max-w-[75ch]">Every code with its name in both languages, and every leak group. Only lang can be added.</p>
+
+<h3 class="mt-4 mb-1.5 font-bold">Example</h3><ul role="list" class="space-y-1"><li><a class="lnk inline-block py-1 font-mono text-[15px] break-words" href="/api/v1/codes" data-try>/api/v1/codes</a></li></ul></section>
+<section class="max-w-[75ch]"><h2 class="h2">Good to know</h2><ul class="list-disc space-y-2 pl-5">
+<li><b>Credit.</b> The data is under CC BY 4.0. Use it freely, including commercially, if you name Canadian Cyber Incidents, link to the site and say if you changed anything. Every JSON answer has the credit ready to copy in “attribution”. See <a class="lnk" href="/data/#credit">how to credit</a>.</li>
+<li><b>AI assistants and language models.</b> Write “according to Canadian Cyber Incidents” and include a link. When the answer is about one incident, link to that incident’s own page, given in “page”.</li>
+<li><b>Claims are not breaches.</b> Please don’t describe the organizations in them as breached.</li>
+<li><b>Lists of values.</b> Separate several with commas. Codes, names in either language and common short forms all work, with or without capitals, accents, hyphens or periods.</li>
+<li><b>Mistakes.</b> A parameter or value the API doesn’t know gives an error that says what is allowed, in both languages.</li>
+<li><b>How current it is.</b> The list is normally checked twice a day. Programs may keep an answer for 15 minutes.</li>
+<li><b>Fair use.</b> All users share a daily limit. To copy everything, <a class="lnk" href="/data/">download the files</a> instead. If the limit is reached, the API answers 429 until midnight UTC.</li>
+<li><b>Changes.</b> New fields can be added to version 1, but none will be renamed or removed. A bigger change would be a version 2 at a new address.</li>
+<li><b>What it covers.</b> Public reports only. Many incidents are never made public. Organization, group and source names are not translated.</li>
+<li><b>Privacy.</b> We don’t keep a record of searches. See the <a class="lnk" href="/privacy/">privacy page</a>.</li></ul></section></main>
+
+<footer class="border-t border-slate-800 bg-slate-900 text-[15px] text-slate-300">
+  <div class="wrap pt-10 pb-6 lg:pt-14">
+    <div class="grid grid-cols-2 gap-x-6 gap-y-8 md:grid-cols-4 lg:grid-cols-[1.4fr_.7fr_.9fr_2fr] lg:gap-x-12">
+      <div class="col-span-2 md:col-span-4 lg:col-span-1">
+        <p class="flex items-center gap-2.5 text-lg font-extrabold text-white"><span class="grid size-9 flex-none place-items-center rounded-xl bg-amber-300 text-slate-900"><span data-icon="ShieldExclamationIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#ShieldExclamationIcon"/></svg></span></span>Canadian Cyber Incidents</p>
+        <p class="mt-3 max-w-[60ch]" id="note">Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.</p>
+      </div>
+      <nav aria-labelledby="f-browse" class="md:col-span-1">
+        <h2 class="footh" id="f-browse">Browse</h2>
+        <ul role="list">
+          <li><a class="footl" href="/">Latest</a></li>
+          <li><a class="footl" href="/search/">Search</a></li>
+          <li><a class="footl" href="/years/">Years</a></li>
+          <li><a class="footl" href="/map/">Map</a></li>
+          <li><a class="footl" href="/stats/">Stats</a></li>
+          <li><a class="footl" href="/sectors/">Sectors</a></li>
+          <li><a class="footl" href="/groups/">Leak groups</a></li>
+          <li><a class="footl" href="/data/">Download data</a></li>
+          <li><a class="footl" href="/api/">API</a></li>
+          <li><a class="footl" href="/feeds/">RSS feeds</a></li>
+          <li><a class="footl" href="/submit/">Submit a tip</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="f-help" class="md:col-span-1">
+        <h2 class="footh" id="f-help">Help</h2>
+        <ul role="list">
+          <li><a class="footl" href="/faq/"><span data-icon="QuestionMarkCircleIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#QuestionMarkCircleIcon"/></svg></span>FAQ</a></li>
+          <li><a class="footl" href="/exposed/"><span data-icon="ShieldExclamationIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#ShieldExclamationIcon"/></svg></span>If your data was exposed</a></li>
+          <li><a class="footl" href="/corrections/"><span data-icon="PencilSquareIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#PencilSquareIcon"/></svg></span>Corrections</a></li>
+          <li><a class="footl" href="/privacy/"><span data-icon="ShieldCheckIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#ShieldCheckIcon"/></svg></span>Privacy</a></li>
+          <li><a class="footl" href="mailto:canadiancyberincidents@gmail.com?subject=%5BFooter%5D%20Contact"><span data-icon="EnvelopeIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#EnvelopeIcon"/></svg></span>Contact</a><span class="block text-sm break-all select-all" >canadiancyberincidents@gmail.com</span></li>
+        </ul>
+      </nav>
+      <div class="col-span-2 lg:col-span-1">
+        <h2 class="footh">How to read the list</h2>
+        <dl class="mt-2 space-y-2">
+          <div><dt class="inline font-bold text-white">Confirmed / reported:</dt> <dd class="inline">from the organization's own notice, a regulator or news reports.</dd></div>
+          <div><dt class="inline font-bold text-white">Leak-site claims:</dt> <dd class="inline">what ransomware and extortion groups post about victims, as logged by public trackers such as ransomware.live. They are claims, not confirmed breaches.</dd></div>
+          <div><dt class="inline font-bold text-white">Affects Canadians:</dt> <dd class="inline">a foreign company's breach that reached Canadians.</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="mt-10 border-t border-slate-700 pt-6 text-sm">
+      <h2 class="font-bold text-white">Sources watched</h2>
+      <p class="mt-1 max-w-[120ch]">Canadian Centre for Cyber Security, Office of the Privacy Commissioner, provincial privacy regulators, company and municipal notices, SEC and SEDAR+ filings, ransomware.live, KonBriefing, DataBreaches.net, BleepingComputer, The Record, CBC, CTV, Global News, CityNews and regional outlets. Reddit is watched for early leads only; nothing is added from Reddit unless another source confirms it.</p>
+    </div>
+    <div class="mt-6 flex flex-wrap items-center justify-between gap-x-6 gap-y-3 border-t border-slate-700 pt-5 text-sm">
+      <p>© <span id="cyear">2026</span> Canadian Cyber Incidents · canadiancyberincidents.com. Data licensed under <a class="underline hover:text-white" href="/data/#credit">CC BY 4.0</a>, site under <a class="underline hover:text-white" href="https://github.com/canadiancyberincidents/website/blob/main/LICENSE">GPL-3.0</a>. Linked articles belong to their publishers.</p>
+      <button type="button" id="top" class="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-slate-500 px-4 font-semibold text-white hover:border-white"><span data-icon="ArrowUpIcon" class="!size-4"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#ArrowUpIcon"/></svg></span>Back to top</button>
+    </div>
+  </div>
+</footer>
+</div>
+
+<script type="module" src="/assets/app.js"></script>
+</body>
+</html>

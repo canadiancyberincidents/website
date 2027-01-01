@@ -16,6 +16,7 @@ Live site: **https://canadiancyberincidents.com**
 - **Leak groups**: a list of every group at `/groups/`, and a page for each one (such as `/groups/qilin/`) with its claims, dates, sectors and the reported incidents that name it. Groups we have researched also have a written profile: possible state ties, motives, targets, methods, history and open questions, with numbered sources. Group names across the site link to these pages.
 - **If your data was exposed**: steps for each type of information, from official Canadian sources, with the incidents where it was involved (`/exposed/`).
 - **Follow and download**: RSS feeds for everything, confirmed incidents, claims, each province and each sector (`/feeds/`), and spreadsheet and JSON files with both languages in them (`/data/`).
+- **API** (`/api/`): a free, read-only API to search the incidents and claims from another program, in English and French, as JSON, Markdown or CSV. The page describes it and has a console to try it.
 - **Submit a tip**: a form that opens the visitor's email app with a pre-filled tip.
 - **Corrections**: the corrections policy, a form that opens a pre-filled email, and the public responses to claims found so far.
 - **FAQ** and **Privacy** pages.
@@ -63,7 +64,7 @@ Terms and style: Canadian French, plain and neutral, with *vous*. Ransomware is 
 
 ## How it's built
 
-The site is static files, with no build step on the host and no server code:
+The site is static files, with no build step on the host. Only the API runs code on the server:
 
 | File | Purpose |
 |---|---|
@@ -76,6 +77,10 @@ The site is static files, with no build step on the host and no server code:
 | `index.html`, `years/`, `year/`, `month/`, `province/`, `sectors/`, `sector/`, `incident/`, `search/`, `stats/`, `submit/`, `corrections/`, `faq/`, `privacy/`, `data/`, `feeds/`, `exposed/` | Generated: the pages. Don't edit by hand. |
 | `feed.xml`, `feeds/*.xml`, `data/*.csv`, `data/canadian-cyber-incidents.json` | Generated: RSS feeds, spreadsheets and the JSON download. Don't edit by hand. |
 | `data/history.json` | Generated: the fixed ID of every entry and the days it was added and last changed. Commit it with the rest of `data/`. It can't be made again from `incidents.json`, so never delete it. |
+| `api/` | Generated: the page that describes the API. Don't edit by hand. |
+| `tools/api.mjs`, `tools/worker.mjs` | The API itself, which runs on Cloudflare. The only code that runs on the server. |
+| `tools/api.test.mjs` | Checks the API: `node tools/api.test.mjs`. Run it after changing `tools/api.mjs`. |
+| `tools/api-page.mjs` | Writes the page about the API. |
 | `tools/exports.mjs` | Writes the feeds, the spreadsheets, the JSON download and the pages about them. |
 | `tools/history.mjs` | Gives new entries an ID and keeps `data/history.json` up to date. |
 | `updated.json` | Generated: the "Last updated" text, so that not every page changes with every entry. |
@@ -89,7 +94,7 @@ The site is static files, with no build step on the host and no server code:
 | `_headers` | Security headers. The script hash in it is filled in by the build script. |
 | `robots.txt` | Points search engines to the sitemap. |
 | `favicon.*`, `apple-touch-icon.png`, `assets/share.png` | Site icons, and the picture shown when a link is shared. |
-| `wrangler.jsonc`, `.assetsignore` | Cloudflare settings, and the files it should not publish. |
+| `wrangler.jsonc`, `.assetsignore` | Cloudflare settings, including which addresses run the API, and the files it should not publish. |
 | `tools/build-groups.mjs` | Writes every generated page and file above. |
 | `tools/map.mjs` | Turns the data into the HTML of the map page. |
 | `tools/provinces.json` | Province and territory outlines, simplified from [Natural Earth](https://www.naturalearthdata.com/) (public domain). |
@@ -114,10 +119,18 @@ Add `--check` to see whether anything is out of date. **The site does not show a
 | `/province/ontario/` | One for each province and territory |
 | `/sectors/`, `/sector/health/` | By sector |
 | `/incident/pointclickcare-2026-12-25/` | One per incident |
-| `/map/`, `/search/`, `/stats/`, `/submit/`, `/corrections/`, `/faq/`, `/privacy/`, `/data/`, `/feeds/` | |
+| `/map/`, `/search/`, `/stats/`, `/submit/`, `/corrections/`, `/faq/`, `/privacy/`, `/data/`, `/api/`, `/feeds/` | |
 | `/groups/`, `/groups/qilin/` | Leak groups |
 
 Months with fewer than three entries are marked `noindex` and left out of `sitemap.xml`. Pages carry [schema.org](https://schema.org) data: the home page describes the site and the dataset, the others their place in the site.
+
+### API
+
+`/api/v1/` is answered by `tools/worker.mjs`, a Cloudflare Worker that runs `tools/api.mjs`. Every other address is a plain file and never reaches it. The Worker holds a copy of `data/canadian-cyber-incidents.json`, packed in at each push, so the API is always as current as the site and needs no step of its own.
+
+On Cloudflare's free plan, the API can answer 100,000 requests a day, each using at most 10 ms of processing. Past that it answers 429 until midnight UTC, and the pages keep working. Request logs are turned off in `wrangler.jsonc`, because the privacy page says searches are not kept.
+
+People build on these addresses. Add fields and filters freely, but never rename or remove one in `v1`: make a `v2` beside it.
 
 ### Styles
 

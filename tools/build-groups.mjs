@@ -1,5 +1,5 @@
 /* Writes every page of the site from incidents.json and tools/template.html: index.html, years/, year/, month/, province/, sectors/, sector/, incident/, search/, stats/,
-   submit/, corrections/, faq/, privacy/, data/, feeds/, exposed/, groups/ and map/, plus feed.xml, updated.json, sitemap.xml, 404.html and the inline script's hash in _headers.
+   submit/, corrections/, faq/, privacy/, data/, api/, feeds/, exposed/, groups/ and map/, plus feed.xml, updated.json, sitemap.xml, 404.html and the inline script's hash in _headers.
    Everything is written twice: in English, and in French under fr/ (see "French" in README.md). tools/languages.json turns the French site on or off.
    Run after changing incidents.json, the template, assets/views.js or a profile:   node tools/build-groups.mjs
    Check that everything is up to date without writing:                             node tools/build-groups.mjs --check */
@@ -17,8 +17,8 @@ const french=JSON.parse(readFileSync(join(root,'tools','languages.json'),'utf8')
 const text=(f,lang)=>import('data:text/javascript;base64,'+Buffer.from(readFileSync(join(root,'assets',f),'utf8')+`\n/* ${lang} */`).toString('base64'));
 async function load(lang){
   delete globalThis.T;if(lang==='fr')await text('fr.js',lang);
-  const [views,profile,map,exposed,exports]=await Promise.all([text('views.js',lang),...['profile','map','exposed','exports'].map(f=>import(`./${f}.mjs?${lang}`))]);
-  return{lang,T:globalThis.T||((s,...v)=>s.raw?s.reduce((a,b,n)=>a+v[n-1]+b):s),views,...profile,...map,...exposed,...exports};
+  const [views,profile,map,exposed,exports,apidoc]=await Promise.all([text('views.js',lang),...['profile','map','exposed','exports','api-page'].map(f=>import(`./${f}.mjs?${lang}`))]);
+  return{lang,T:globalThis.T||((s,...v)=>s.raw?s.reduce((a,b,n)=>a+v[n-1]+b):s),views,...profile,...map,...exposed,...exports,...apidoc};
 }
 const EN=await load('en'),FR=await load('fr');
 const {slug}=EN.views;
@@ -38,7 +38,7 @@ function profileOf(s,fr){
   return q;
 }
 const swap=(h,re,to)=>{if(!re.test(h))throw Error(`template.html: ${re} not found`);return h.replace(re,()=>to)};
-function build({lang,T,views,profileHTML,mapHTML,exposedPages,feeds,feedsPage,dataPage}){
+function build({lang,T,views,profileHTML,mapHTML,exposedPages,feeds,feedsPage,dataPage,apiPage,statusText}){
 const fr=lang==='fr',PRE=fr?'fr/':'',SITE=ROOT+(fr?'/fr':'');
 views.init(data,french);
 const added=(data.last_added||data.updated).slice(0,10),u=views.stamp(data),updatedText=u.time?T`Last updated: ${u.day} at ${u.time}`:T`Last updated: ${u.day}`;
@@ -112,7 +112,8 @@ const rss=feeds(data,views,SITE);
 for(const f of rss)put(f.file,f.text);
 put('feeds/index.html',page({title:T`RSS feeds of Canadian cyber incidents`,path:'/feeds/',desc:T`Follow Canadian cyberattacks and data breaches by RSS: everything, confirmed incidents only, or one province or sector.`,crumbs:[[T`RSS feeds`,'/feeds/']],html:feedsPage(rss)}));
 put('data/index.html',page({title:T`Download Canadian cyber incident data`,path:'/data/',desc:T`Canadian cyberattacks, data breaches and ransomware claims since 2020 as spreadsheet and JSON files, with a description of every column.`,crumbs:[[T`Data`,'/data/']],html:dataPage(data,views,SITE)}));
-urls.push([SITE+'/feeds/',''],[SITE+'/data/',added]);
+put('api/index.html',page({title:T`API for Canadian cyber incidents`,path:'/api/',desc:T`Free API to search Canadian cyberattacks, data breaches and ransomware claims since 2020, in English and French, as JSON, Markdown or CSV.`,crumbs:[[T`API`,'/api/']],html:apiPage(views,statusText)}));
+urls.push([SITE+'/feeds/',''],[SITE+'/data/',added],[SITE+'/api/','']);
 updates[lang]=updatedText;
 const figures=existsSync(join(root,'profiles','figures.json'))?JSON.parse(readFileSync(join(root,'profiles','figures.json'),'utf8')):{groups:{}};
 const withProfile=(...a)=>views.local(profiled(...a)).replace(/(<a href=")\/fr(\/[^"]*" id="lang")/,'$1$2'),profiled=(h,s,g)=>{

@@ -6,6 +6,7 @@
 @source "./profile.mjs";
 @source "./map.mjs";
 @source "./exports.mjs";
+@source "./api-page.mjs";
 @source "./exposed.mjs";
 @custom-variant dark (&:where(.dark, .dark *));
 /* dock: room for sticky bars (tablet and up, and not a phone on its side) */

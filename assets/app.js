@@ -87,6 +87,26 @@ document.querySelectorAll('[data-copy]').forEach(b=>{
   });
 });
 
+/* API page: runs an address and shows the answer. Without this, the examples are plain links to it. */
+if($('api-form')){
+  const out=$('api-out'),stat=$('api-stat');let turn=0;
+  for(const e of [$('api-form'),out,stat])e.hidden=false;
+  const run=async()=>{
+    let a=$('api-addr').value.trim().replace(/^(GET\s+)?(https?:\/\/[^/]+)?/i,'');if(!a.startsWith('/api/v1/')){stat.textContent=say('The address must start with /api/v1/','L’adresse doit commencer par /api/v1/');return}
+    const me=++turn;stat.textContent=say('Loading…','Chargement…');
+    try{
+      const r=await fetch(a);let t=await r.text();if(me!==turn)return;
+      const kb=Math.max(1,Math.round(new Blob([t]).size/1024));let n='';
+      if(/json/.test(r.headers.get('content-type'))){const j=JSON.parse(t);if(j.total!==undefined)n=say(`${j.total} found · `,`${j.total} ${j.total<2?'résultat':'résultats'} · `);t=JSON.stringify(j,null,2)}
+      stat.textContent=`${n}${say('status','statut')} ${r.status} · ${kb} ${say('KB','ko')}`;
+      out.textContent=t.length>20000?t.slice(0,20000)+'\n\n'+say('… Shortened here. Open the address to see everything.','… Abrégé ici. Ouvrez l’adresse pour tout voir.'):t;out.scrollTop=0;
+    }catch(e){if(me===turn)stat.textContent=say('No answer. Check your connection and try again.','Aucune réponse. Vérifiez votre connexion et réessayez.')}
+  };
+  $('api-form').addEventListener('submit',e=>{e.preventDefault();run()});
+  document.querySelectorAll('[data-try]').forEach(l=>l.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();$('api-addr').value=decodeURI(l.getAttribute('href'));run();$('try').scrollIntoView({block:'nearest'})}));
+  run();
+}
+
 /* Map page: this adds the switch between totals and rates, and the label that follows the pointer. */
 function mapTip(){
   const map=$('map'),tip=$('tip');if(!map||!tip)return;
