@@ -1,6 +1,7 @@
 {
  "incidents": {
   "university-of-windsor-2026-12-31": {"key":"2026-12-31|University of Windsor|","title":"984e5bccea04","added":"2027-01-01","changed":"2027-01-01","hash":"c973f482c736"},
+  "government-of-alberta-2026-12-31-update-2": {"key":"2026-12-31|Government of Alberta|","title":"569225885459","added":"2027-01-01","changed":"2027-01-01","hash":"69538232c9be"},
   "government-of-alberta-2026-12-31-update": {"key":"2026-12-31|Government of Alberta|","title":"eae5f02833a0","added":"2026-12-31","changed":"2026-12-31","hash":"730f9a5b72a9"},
   "workers-compensation-board-of-manitoba-2026-12-31-update": {"key":"2026-12-31|Workers Compensation Board of Manitoba|","title":"cdbaa38150fb","added":"2026-12-31","changed":"2026-12-31","hash":"b0fd0afe6533"},
   "canada-revenue-agency-gckey-2026-12-31-update": {"key":"2026-12-31|Canada Revenue Agency / GCKey|","title":"f1020538e073","added":"2026-12-31","changed":"2026-12-31","hash":"74852d75ed3b"},

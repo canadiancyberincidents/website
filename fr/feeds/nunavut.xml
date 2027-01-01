@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>Cyberincidents au Canada : Nunavut</title><link>https://canadiancyberincidents.com/fr/province/nunavut/</link><atom:link href="https://canadiancyberincidents.com/fr/feeds/nunavut.xml" rel="self" type="application/rss+xml"/>
-<description>Incidents : Nunavut. Les revendications ne sont pas des fuites confirmées.</description><language>fr-ca</language><lastBuildDate>Fri, 01 Jan 2027 22:26:54 GMT</lastBuildDate>
+<description>Incidents : Nunavut. Les revendications ne sont pas des fuites confirmées.</description><language>fr-ca</language><lastBuildDate>Fri, 01 Jan 2027 23:10:35 GMT</lastBuildDate>
 <item><title>Un cyberincident touche la Société d’énergie Qulliq, au Nunavut</title><link>https://canadiancyberincidents.com/fr/incident/qulliq-energy-corporation-2023-01-15/</link><guid isPermaLink="false">2023-01-15|Qulliq Energy Corporation|Cyber incident hits Nunavut power utility Qulliq Energy</guid><pubDate>Sun, 15 Jan 2023 12:00:00 GMT</pubDate><category>Energy</category><description>Des systèmes de bureau sont tombés en panne, mais les centrales ont continué de fonctionner; aucun indice que des données de clients aient été compromises. Organisation : Qulliq Energy Corporation. Sources : Qulliq Energy Corporation, Nunatsiaq News, Yahoo News.</description></item>
 </channel></rss>
