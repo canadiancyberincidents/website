@@ -602,7 +602,7 @@
    ],
    "facts": {
     "data": [
-     "unspecified"
+     "contact"
     ],
     "attack": "supplier"
    }
@@ -2539,9 +2539,15 @@
     {
      "name": "CambridgeToday",
      "url": "https://www.cambridgetoday.ca/local-news/data-breach-prompts-warning-to-regions-website-users-13129471"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/kitchener/article/region-of-waterloo-says-names-and-email-addresses-may-have-been-accessed-in-data-breach/"
     }
    ],
    "facts": {
+    "people": "About 18,500 residents and 500 staff members",
+    "people_fr": "Environ 18 500 résidents et 500 membres du personnel",
     "data": [
      "contact"
     ],
