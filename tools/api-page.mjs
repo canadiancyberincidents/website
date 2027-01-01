@@ -39,6 +39,7 @@ ${params?`<dl class="card mt-4 divide-y divide-slate-200 px-4 sm:px-5 dark:divid
 <li>${T`<b>Claims are not breaches.</b> Please don’t describe the organizations in them as breached.`}</li>
 <li>${T`<b>Lists of values.</b> Separate several with commas. Codes, names in either language and common short forms all work, with or without capitals, accents, hyphens or periods.`}</li>
 <li>${T`<b>Mistakes.</b> A parameter or value the API doesn’t know gives an error that says what is allowed, in both languages.`}</li>
+<li>${T`<b>From a program.</b> Send a User-Agent header with the name of your program, because Cloudflare blocks some default ones. Most tools encode accents by themselves. If yours doesn’t, leave them out: quebec works like québec.`}</li>
 <li>${T`<b>How current it is.</b> The list is normally checked twice a day. Programs may keep an answer for 15 minutes.`}</li>
 <li>${T`<b>Fair use.</b> All users share a daily limit. To copy everything, <a class="lnk" href="/data/">download the files</a> instead. If the limit is reached, the API answers 429 until midnight UTC.`}</li>
 <li>${T`<b>Changes.</b> New fields can be added to version 1, but none will be renamed or removed. A bigger change would be a version 2 at a new address.`}</li>
