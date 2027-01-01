@@ -4,6 +4,7 @@
 /LICENSE
 /tools
 /profiles
+/data/history.json
 /wrangler.jsonc
 .git
 .wrangler

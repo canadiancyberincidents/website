@@ -151,6 +151,7 @@ export const badFrench=()=>ALL.filter(i=>{
   return pairs.some(([o,k])=>o[k+'_fr']&&!o[k])||(i.title_fr&&pairs.some(([o,k])=>o[k]&&!o[k+'_fr']));
 }).map(keyOf);
 export const badReplies=()=>ALL.filter(c=>c.response&&(!isCl(c)||!REPLY[c.response.status]||!c.response.note||!/^https:\/\//.test(c.response.source?.url||''))).map(keyOf);
+export const replyText=s=>REPLY[s]?REPLY[s][0]:'';
 const badge=([t,c],cls='')=>`<span class="inline-block rounded px-1.5 text-[13px] font-bold ${c} ${cls}">${t}</span>`;
 const reply=(c,note)=>c.response?` ${badge(REPLY[c.response.status])}${note?` ${txt(c.response,'note')}`:''} <a class="lnk" href="${safe(c.response.source.url)}">${note?esc(c.response.source.name):T`response<span class="sr-only"> from ${esc(c.org)}</span>`}</a>`:'';
 /* Opens the correction form with the organization and date filled in. */

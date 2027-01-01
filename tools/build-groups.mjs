@@ -7,6 +7,7 @@ import {readFileSync,writeFileSync,mkdirSync,readdirSync,existsSync,rmSync} from
 import {fileURLToPath} from 'node:url';
 import {join,dirname} from 'node:path';
 import {createHash} from 'node:crypto';
+import {track} from './history.mjs';
 
 const root=join(dirname(fileURLToPath(import.meta.url)),'..'),check=process.argv.includes('--check');
 const ROOT='https://canadiancyberincidents.com';
@@ -37,7 +38,7 @@ function profileOf(s,fr){
   return q;
 }
 const swap=(h,re,to)=>{if(!re.test(h))throw Error(`template.html: ${re} not found`);return h.replace(re,()=>to)};
-function build({lang,T,views,profileHTML,mapHTML,exposedPages,feeds,feedsPage,csvFiles,dataPage}){
+function build({lang,T,views,profileHTML,mapHTML,exposedPages,feeds,feedsPage,dataPage}){
 const fr=lang==='fr',PRE=fr?'fr/':'',SITE=ROOT+(fr?'/fr':'');
 views.init(data,french);
 const added=(data.last_added||data.updated).slice(0,10),u=views.stamp(data),updatedText=u.time?T`Last updated: ${u.day} at ${u.time}`:T`Last updated: ${u.day}`;
@@ -106,10 +107,9 @@ for(const p of views.pages()){
 }
 /* What to do if your data was exposed, and the incidents by type of data. */
 for(const p of exposedPages(data,views)){put(p.path.slice(1)+'index.html',page(p));urls.push([SITE+p.path,p.lastmod])}
-/* RSS feeds and spreadsheets, with the pages that explain them. */
+/* RSS feeds, and the pages that explain them and the spreadsheets. */
 const rss=feeds(data,views,SITE);
 for(const f of rss)put(f.file,f.text);
-if(!fr)for(const [f,t] of Object.entries(csvFiles(data,views,SITE)))put(f,t);
 put('feeds/index.html',page({title:T`RSS feeds of Canadian cyber incidents`,path:'/feeds/',desc:T`Follow Canadian cyberattacks and data breaches by RSS: everything, confirmed incidents only, or one province or sector.`,crumbs:[[T`RSS feeds`,'/feeds/']],html:feedsPage(rss)}));
 put('data/index.html',page({title:T`Download Canadian cyber incident data`,path:'/data/',desc:T`Canadian cyberattacks, data breaches and ransomware claims since 2020 as spreadsheet and JSON files, with a description of every column.`,crumbs:[[T`Data`,'/data/']],html:dataPage(data,views,SITE)}));
 urls.push([SITE+'/feeds/',''],[SITE+'/data/',added]);
@@ -142,6 +142,12 @@ const updates={};
 build(EN);const enCount=urls.length;
 /* The French site: checked every time, kept only when it is turned on. */
 const enFiles=new Map(files);build(FR);if(!french){files.clear();for(const [f,t] of enFiles)files.set(f,t);urls.length=enCount}
+/* The spreadsheets need both languages, so they come after both. data/history.json keeps IDs and dates the same from one run to the next. */
+const HISTORY=join(root,'data','history.json');
+if(!existsSync(HISTORY))throw Error('data/history.json is missing. It holds the ID and dates of every entry and cannot be made again from incidents.json: restore it with git checkout -- data/history.json');
+const history=track(data,EN.views,JSON.parse(readFileSync(HISTORY,'utf8')),new Date().toLocaleDateString('en-CA',{timeZone:'America/Toronto'}));
+files.set('data/history.json',history.text);
+for(const [f,t] of Object.entries(EN.csvFiles(data,EN.views,ROOT,FR,history.info)))files.set(f,t);
 files.set('updated.json',JSON.stringify({text:updates.en,...(french?{fr:updates.fr}:{})})+'\n');
 files.set('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -167,6 +173,10 @@ const replies=views.badReplies();
 if(replies.length)throw Error(`incidents.json: a "response" needs a status (disputed, false, investigating or confirmed), a note and an https source. Check: ${replies.join('; ')}`);
 const facts=views.badFacts();
 if(facts.length)throw Error(`incidents.json: "facts" has a data or attack code that views.js does not list, or "none" beside other data. Check: ${facts.join('; ')}`);
+const counts=EN.badCounts(data.incidents);
+if(counts.length)throw Error(`incidents.json: "people_count" must be [smallest, largest], whole numbers or null, beside "people". Check: ${counts.join('; ')}`);
+const unread=EN.unreadCounts(data.incidents);
+if(unread.length)console.warn(`Note: people_min and people_max in data/incidents.csv are empty for ${unread.join('; ')}. To fill them, add "people_count": [smallest, largest] after "people_fr" in its facts (see "Facts about an incident" in README.md).`);
 const unlisted=views.newSectors();
 if(unlisted.length)console.warn(`Note: no sector page lists ${unlisted.map(l=>`"${l}"`).join(', ')}, so those entries are under "Other sectors". Add the label to SECTORS in assets/views.js.`);
 const changed=[...files].filter(([f,h])=>!existsSync(join(root,f))||readFileSync(join(root,f),'utf8')!==h).map(([f])=>f);

@@ -2293,6 +2293,10 @@
    "facts": {
     "people": "Fewer than 3,600 customers and 4,300 employees of financial institutions",
     "people_fr": "Moins de 3 600 clients et 4 300 employés d’institutions financières",
+    "people_count": [
+     null,
+     7900
+    ],
     "data": [
      "contact",
      "card"
@@ -2548,6 +2552,10 @@
    "facts": {
     "people": "About 18,500 residents and 500 staff members",
     "people_fr": "Environ 18 500 résidents et 500 membres du personnel",
+    "people_count": [
+     19000,
+     19000
+    ],
     "data": [
      "contact"
     ],
@@ -5869,6 +5877,10 @@
    "facts": {
     "people": "Up to 4,000 current and former employees, according to media reports; no figure given for residents",
     "people_fr": "Jusqu’à 4 000 employés actuels et anciens, selon les médias; aucun chiffre fourni pour les résidents",
+    "people_count": [
+     null,
+     null
+    ],
     "data": [
      "dob",
      "sin",
@@ -6392,6 +6404,10 @@
    "facts": {
     "people": "More than five million current and former customers and employees",
     "people_fr": "Plus de cinq millions de clients et d’employés, actuels et anciens",
+    "people_count": [
+     5000000,
+     null
+    ],
     "data": [
      "contact",
      "dob",
@@ -7403,6 +7419,10 @@
    "facts": {
     "people": "About 70,000 students, plus staff",
     "people_fr": "Environ 70 000 élèves, ainsi que des employés",
+    "people_count": [
+     70000,
+     null
+    ],
     "data": [
      "contact",
      "dob",
@@ -7475,6 +7495,10 @@
    "facts": {
     "people": "35,000 students, 3,500 parents and guardians and 3,200 employees, current and former",
     "people_fr": "35 000 élèves, 3 500 parents et tuteurs et 3 200 employés, actuels et anciens",
+    "people_count": [
+     41700,
+     41700
+    ],
     "data": [
      "contact",
      "dob",
@@ -7634,6 +7658,10 @@
    "facts": {
     "people": "About 271,000 students and 14,400 teachers",
     "people_fr": "Environ 271 000 élèves et 14 400 enseignants",
+    "people_count": [
+     285400,
+     285400
+    ],
     "data": [
      "contact",
      "dob",
@@ -7771,6 +7799,10 @@
    "facts": {
     "people": "About 80,000 people in one group of files, and tens of thousands in others",
     "people_fr": "Environ 80 000 personnes dans un groupe de fichiers, et des dizaines de milliers dans d’autres",
+    "people_count": [
+     80000,
+     null
+    ],
     "data": [
      "dob",
      "sin",
@@ -10054,6 +10086,10 @@
    "facts": {
     "people": "About 8,000 current and former staff, 1,900 of their beneficiaries and dependents, and up to 4,100 customers, donors and others",
     "people_fr": "Environ 8 000 employés actuels et anciens, 1 900 de leurs bénéficiaires et personnes à charge, et jusqu’à 4 100 clients, donateurs et autres",
+    "people_count": [
+     9900,
+     14000
+    ],
     "data": [
      "contact",
      "dob",
@@ -10192,6 +10228,10 @@
    "facts": {
     "people": "About 267,000 patients at Bluewater Health, and about 15,000 to 102,000 at each of five other providers",
     "people_fr": "Environ 267 000 patients à Bluewater Health, et environ 15 000 à 102 000 chez chacun de cinq autres fournisseurs de soins",
+    "people_count": [
+     267000,
+     null
+    ],
     "data": [
      "contact",
      "dob",
@@ -11636,6 +11676,10 @@
    "facts": {
     "people": "At least 30,000 employees and about 3,800 job applicants",
     "people_fr": "Au moins 30 000 employés et environ 3 800 candidats à un emploi",
+    "people_count": [
+     33800,
+     null
+    ],
     "data": [
      "contact",
      "sin",
@@ -11756,6 +11800,10 @@
    "facts": {
     "people": "About 4,000 employees and just over 100 patients",
     "people_fr": "Environ 4 000 employés et un peu plus de 100 patients",
+    "people_count": [
+     4100,
+     null
+    ],
     "data": [
      "contact",
      "sin",
@@ -13712,6 +13760,10 @@
    "facts": {
     "people": "About 70,000 students, and all current and former employees since 1970",
     "people_fr": "Environ 70 000 élèves, et tous les employés actuels et anciens depuis 1970",
+    "people_count": [
+     70000,
+     null
+    ],
     "data": [
      "dob",
      "sin",
@@ -16287,6 +16339,10 @@
    "facts": {
     "people": "24 employees and 72 customers",
     "people_fr": "24 employés et 72 clients",
+    "people_count": [
+     96,
+     96
+    ],
     "data": [
      "contact"
     ],
@@ -16563,6 +16619,10 @@
    "facts": {
     "people": "About 34,000 people at the CRA and 14,000 at Employment and Social Development Canada",
     "people_fr": "Environ 34 000 personnes à l’ARC et 14 000 à Emploi et Développement social Canada",
+    "people_count": [
+     48000,
+     48000
+    ],
     "data": [
      "contact",
      "dob",
@@ -16887,6 +16947,10 @@
    "facts": {
     "people": "About 902 current and former employees, plus about 175 to 250 employees of clients",
     "people_fr": "Environ 902 employés actuels et anciens, et environ 175 à 250 employés de clients",
+    "people_count": [
+     1077,
+     1152
+    ],
     "data": [
      "contact",
      "dob",
@@ -17198,6 +17262,10 @@
    "facts": {
     "people": "About 900 customers and 300 former customers, plus about 50 judged at risk of harm",
     "people_fr": "Environ 900 clients et 300 anciens clients, et une cinquantaine jugés à risque de préjudice",
+    "people_count": [
+     1200,
+     1250
+    ],
     "data": [
      "account",
      "contact"

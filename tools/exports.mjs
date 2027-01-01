@@ -43,35 +43,93 @@ ${groups.map(g=>`<section><h2 class="h2">${g}</h2><ul role="list" class="grid ga
 /* Spreadsheets run a cell that starts with one of these as a formula, so a quote mark is put in front. The mark at the start of the file makes Excel read accents correctly. */
 const cell=s=>{const t=String(s??'').replace(/^([=+\-@\t\r])/,"'$1");return /[",\n\r]/.test(t)?`"${t.replace(/"/g,'""')}"`:t};
 const csv=(cols,rows)=>'\ufeff'+[cols.map(c=>c[0]),...rows.map(r=>cols.map(c=>c[1](r)))].map(r=>r.map(cell).join(',')).join('\r\n')+'\r\n';
-export const INCIDENT_COLS=(v,SITE)=>[
-  ['date',i=>i.approx?i.date.slice(0,7):i.date,T`Day discovered or first publicly reported. Only the month when the day is unknown.`],
+/* The status of an entry in words, for the French columns. */
+export const statusText=s=>({confirmed:T`Confirmed or reported`,affects:T`Affects Canadians`,accidental:T`Accidental or improper exposure`,update:T`Update`,notice:T`Government notice`})[s]||s;
+/* people_min and people_max, worked out from "people" in an entry's facts. Only a phrase that gives one number of people is read: "About 60,000 people", "Up to 364 clients".
+   "people_count" in the facts, [smallest, largest] with null for an unknown end, is for phrases with several numbers, and comes first. null: no numbers. undefined: a person has to look. */
+const NOT_PEOPLE=/\b(accounts?|records?|files?|households?|breaches|organizations|merchants)\b|%/i;
+export function peopleRange(f){
+  if(!f?.people)return null;
+  if(f.people_count)return f.people_count;
+  const s=f.people.replace(/\(.*?\)/g,''),n=s.match(/\d[\d,.]*\d|\d/g)||[];
+  if(!n.length||NOT_PEOPLE.test(s))return null;
+  const m=s.match(/^(About|Some|Nearly|Up to about|Up to|More than|At least|Just over|Fewer than|Under)?\s*(\d[\d,]*(?:\.\d+)?)( million)?(?= )/);
+  if(n.length>1||!m)return;
+  const x=Math.round(Number(m[2].replace(/,/g,''))*(m[3]?1e6:1)),w=m[1]||'';
+  return/^(Up to|Fewer|Under)/.test(w)?[null,x]:/^(More|At least|Just over)/.test(w)||/\bno total given\b/.test(s)?[x,null]:[x,x];
+}
+export const badCounts=list=>list.filter(i=>{const c=i.facts?.people_count;return c!==undefined&&!(i.facts.people&&Array.isArray(c)&&c.length===2&&c.every(n=>n===null||Number.isInteger(n)&&n>=0)&&!(c[0]!==null&&c[1]!==null&&c[0]>c[1]))}).map(i=>`${i.date} ${i.org}`);
+export const unreadCounts=list=>list.filter(i=>peopleRange(i.facts)===undefined).map(i=>`${i.date} ${i.org} ("${i.facts.people}")`);
+
+/* Columns: [name, value, description]. v: views.js in English. F: everything loaded in French, for the values in the _fr columns. info: IDs and dates from tools/history.mjs.
+   French columns are left out while the French site is turned off. The descriptions are also used on the page, which only needs the first and the last. */
+const fr=(v,cols)=>v.french?cols:[];
+const date=i=>i.date,precision=i=>i.approx?'month':'day';
+const dated=info=>[
+  ['added',i=>info.get(i).added,T`Day the entry was added to this list.`],
+  ['last_changed',i=>info.get(i).changed,T`Day anything in the entry last changed, in either language. The same as “added” if nothing has.`]
+];
+const sectors=(v,F,about)=>[
+  ['sector',i=>i.sector,about],
+  ...fr(v,[['sector_fr',i=>F.T.label(i.sector||''),T`The same in French.`]]),
+  ['sector_page',i=>v.sectorName(v.sectorOf(i.sector)),T`The broader sector used in our totals.`],
+  ...fr(v,[['sector_page_fr',i=>F.views.sectorName(v.sectorOf(i.sector)),T`The same in French.`]])
+];
+const exposed=(f,v,k)=>[...(f.data||[]).map(c=>v.DATA[c]),...(f[k]?[f[k][0].toUpperCase()+f[k].slice(1)]:[])].join('; ');
+export const INCIDENT_COLS=(v,SITE,F,info)=>[
+  ['id',i=>info.get(i).id,T`Fixed identifier of the entry. Use it to match entries between downloads.`],
+  ['parent_id',i=>{const m=v.mainOf(i);return m===i?'':info.get(m).id},T`For an update, notice or further report: the id of the incident it is about.`],
+  ['date',date,T`Day discovered or first publicly reported.`],
+  ['date_precision',precision,T`day, or month when only the month is known. The day in “date” is then always 15.`],
   ['organization',i=>i.org,T`Organization affected.`],
   ['title',i=>i.title,T`Short headline, in our words.`],
+  ...fr(v,[['title_fr',i=>i.title_fr,T`French headline. Empty when it has not been translated yet.`]]),
   ['summary',i=>i.summary,T`One line of detail. Empty when we have only the headline.`],
-  ...(v.french?[['title_fr',i=>i.title_fr,T`French headline. Empty when it has not been translated yet.`],['summary_fr',i=>i.summary_fr,T`French line of detail. Empty when it has not been translated yet.`]]:[]),
-  ['sector',i=>i.sector,T`Sector label.`],
-  ['sector_page',i=>v.sectorName(v.sectorOf(i.sector)),T`The broader sector used in our totals.`],
+  ...fr(v,[['summary_fr',i=>i.summary_fr,T`French line of detail. Empty when it has not been translated yet.`]]),
+  ...sectors(v,F,T`Sector label.`),
   ['province',i=>i.province,T`Two-letter code. Empty for national or foreign organizations.`],
   ['status',i=>i.status,T`confirmed, affects (foreign company, Canadians affected), accidental, update or notice.`],
+  ...fr(v,[['status_fr',i=>F.statusText(i.status),T`The status in French words.`]]),
   ['counted',i=>v.counts(i)?'yes':'no',T`Whether the entry adds to our totals. Updates, notices and further reports do not.`],
   ['incident_page',i=>SITE+v.incidentUrl(v.mainOf(i)),T`Address of the incident’s page. Entries about the same incident share it.`],
+  ...fr(v,[['incident_page_fr',i=>SITE+'/fr'+v.incidentUrl(v.mainOf(i)),T`Address of the same page in French.`]]),
   ['people_affected',i=>v.hasFacts(i)?i.facts.people||'not reported':'',T`How many people, as reported. Empty for entries we have not reviewed yet.`],
-  ['data_exposed',i=>v.hasFacts(i)?v.dataText(i.facts).join('; ')||'not reported':'',T`Kinds of information that were or may have been exposed.`],
+  ...fr(v,[['people_affected_fr',i=>v.hasFacts(i)?i.facts.people?i.facts.people_fr:'non précisé':'',T`The same in French.`]]),
+  ['people_min',i=>peopleRange(i.facts)?.[0],T`Smallest number of people in that phrase, as a plain number. Empty when it gives none, or counts something else, such as accounts.`],
+  ['people_max',i=>peopleRange(i.facts)?.[1],T`Largest number of people in that phrase. The same as people_min for a single figure, and empty after “more than” or “at least”.`],
+  ['data_exposed',i=>v.hasFacts(i)?exposed(i.facts,v,'other')||'not reported':'',T`Kinds of information that were or may have been exposed.`],
+  ...fr(v,[['data_exposed_fr',i=>v.hasFacts(i)?exposed(i.facts,F.views,'other_fr')||'non précisé':'',T`The same in French.`]]),
+  ['data_codes',i=>v.hasFacts(i)?(i.facts.data||[]).join('; '):'',T`The same as short fixed codes, for filtering: ${Object.keys(v.DATA).join(', ')}. Details outside these kinds are only in the text.`],
   ['how',i=>v.hasFacts(i)?v.ATTACK[i.facts.attack]||'not reported':'',T`How it happened, as reported.`],
-  ['sources',i=>i.sources.map(s=>s.url).join(' '),T`Links to the sources, separated by spaces.`]
+  ...fr(v,[['how_fr',i=>v.hasFacts(i)?F.views.ATTACK[i.facts.attack]||'non précisé':'',T`The same in French.`]]),
+  ['attack_code',i=>v.hasFacts(i)?i.facts.attack:'',T`The same as a short fixed code: ${Object.keys(v.ATTACK).join(', ')}.`],
+  ['sources',i=>i.sources.map(s=>s.url).join(' '),T`Links to the sources, separated by spaces.`],
+  ['source_names',i=>i.sources.map(s=>s.name).join('; '),T`Names of the sources, in the same order, separated by semicolons.`],
+  ...dated(info)
 ];
-export const CLAIM_COLS=(v,SITE)=>[
-  ['date',c=>c.date,T`Day a tracker first saw the claim. Some early dates are approximate.`],
+export const CLAIM_COLS=(v,SITE,F,info)=>{
+  const main=c=>c.related&&v.mainOf(c);
+  return[
+  ['id',c=>info.get(c).id,T`Fixed identifier of the entry. Use it to match entries between downloads.`],
+  ['date',date,T`Day a tracker first saw the claim. Some early dates are approximate.`],
+  ['date_precision',precision,T`day, or month when only the month is known. The day in “date” is then always 15.`],
   ['organization',c=>c.org,T`Organization named, as the group or tracker wrote it.`],
   ['group',c=>c.group,T`Ransomware or extortion group making the claim.`],
-  ['sector',c=>c.sector,T`The tracker’s sector label.`],
-  ['sector_page',c=>v.sectorName(v.sectorOf(c.sector)),T`The broader sector used in our totals.`],
+  ...sectors(v,F,T`The tracker’s sector label.`),
   ['response',c=>c.response?.status,T`What the organization has said in public, if we found it: disputed, investigating or confirmed; or false.`],
+  ...fr(v,[['response_fr',c=>c.response?F.views.replyText(c.response.status):'',T`The response in French words.`]]),
+  ['response_note',c=>c.response?.note,T`What the organization said, in one line, in our words.`],
+  ...fr(v,[['response_note_fr',c=>c.response?.note_fr,T`The same in French.`]]),
   ['response_source',c=>c.response?.source.url,T`Link to that response.`],
-  ['related_incident',c=>{const m=c.related&&v.mainOf(c);return m?SITE+v.incidentUrl(m):''},T`Page of a reported incident the claim may be about.`],
-  ['source',c=>c.sources[0].url,T`Link to the tracker or report.`]
-];
-export const csvFiles=(data,v,SITE)=>({'data/incidents.csv':csv(INCIDENT_COLS(v,SITE),data.incidents),'data/claims.csv':csv(CLAIM_COLS(v,SITE),data.claims)});
+  ['related_incident_id',c=>main(c)?info.get(main(c)).id:'',T`The id, in the incidents file, of a reported incident the claim may be about.`],
+  ['related_incident',c=>main(c)?SITE+v.incidentUrl(main(c)):'',T`Page of a reported incident the claim may be about.`],
+  ...fr(v,[['related_incident_fr',c=>main(c)?SITE+'/fr'+v.incidentUrl(main(c)):'',T`Address of the same page in French.`]]),
+  ['source',c=>c.sources[0].url,T`Link to the tracker or report.`],
+  ['source_name',c=>c.sources[0].name,T`Name of the tracker or publisher.`],
+  ...dated(info)
+]};
+/* One file for both languages: text in French is in the columns whose names end in _fr. */
+export const csvFiles=(data,v,SITE,F,info)=>({'data/incidents.csv':csv(INCIDENT_COLS(v,SITE,F,info),data.incidents),'data/claims.csv':csv(CLAIM_COLS(v,SITE,F,info),data.claims)});
 export function dataPage(data,v,SITE){
   const n=x=>x.toLocaleString(LOC),day=v.stamp(data).day;
   const dl=(href,name,about)=>`<li class="card flex flex-col p-4 sm:p-5"><b class="text-lg leading-snug font-extrabold">${name}</b><span class="mute mt-1 mb-4 text-[15px]">${about}</span><a class="btn btn-pri mt-auto self-start" href="${href}" download>${T`Download<span class="sr-only"> ${name}</span>`}</a></li>`;
@@ -80,10 +138,11 @@ export function dataPage(data,v,SITE){
 <ul role="list" class="grid gap-3 md:grid-cols-3">${dl('/data/incidents.csv',T`Incidents (CSV)`,T`${n(data.incidents.length)} entries about ${n(data.incidents.filter(v.counts).length)} incidents, for Excel, Numbers or Google Sheets.`)}${dl('/data/claims.csv',T`Leak-site claims (CSV)`,T`${n(data.claims.length)} unverified claims by ransomware and extortion groups.`)}${dl('/incidents.json',T`Everything (JSON)`,T`Both lists in one file, for programmers. The project’s README describes the format.`)}</ul>
 <section class="mt-8 max-w-[75ch]"><h2 class="h2 !mt-0">${T`Before you use it`}</h2><ul class="list-disc space-y-2 pl-5">
 <li>${T`<b>Count incidents, not rows.</b> Updates and further reports have their own rows. Keep only the rows where “counted” is “yes”, and you get our totals.`}</li>
-<li>${T`<b>Keep claims apart from incidents.</b> A claim is what a criminal group says. It can be exaggerated, outdated or false. Please don’t describe the organizations in it as breached.`}</li>
+${v.french?`<li>${T`<b>Both languages are in the same files.</b> Text in French is in the columns whose names end in “_fr”. Organization, group and source names are not translated.`}</li>\n`:''}<li>${T`<b>Keep claims apart from incidents.</b> A claim is what a criminal group says. It can be exaggerated, outdated or false. Please don’t describe the organizations in it as breached.`}</li>
 <li>${T`<b>Be careful with trends.</b> Many incidents are never made public. This list was started in December 2026, and coverage of earlier years is thinner.`}</li>
 <li>${T`<b>Three columns are still being filled in.</b> People affected, data exposed and how it happened have been reviewed for ${n(v.reviewed().length)} of ${n(data.incidents.filter(v.counts).length)} incidents so far, newest first. An empty cell means not reviewed, or that we could not open the sources; “not reported” means the sources don’t say.`}</li>
-<li>${T`<b>Entries can change.</b> We correct mistakes, so note the date you downloaded the file. If you find an error, please <a class="lnk" href="/corrections/">tell us</a>.`}</li></ul>
+<li>${T`<b>Don’t simply add up people.</b> “people_min” and “people_max” only put the reported phrase into numbers. One person can be in several incidents, some figures include people outside Canada, and many incidents have no figure.`}</li>
+<li>${T`<b>Entries can change.</b> We correct mistakes, so note the date you downloaded the file. “last_changed” shows which entries are different since then. If you find an error, please <a class="lnk" href="/corrections/">tell us</a>.`}</li></ul>
 <h2 class="h2">${T`How to credit it`}</h2><p>${T`Canadian cyber incidents, canadiancyberincidents.com, data updated ${day}.`}</p>
 <p class="mt-3">${T`You are welcome to quote figures and link to pages with that credit. The data and the rest of the site are licensed under the <a class="lnk" href="https://github.com/canadiancyberincidents/website/blob/main/LICENSE">GNU General Public License, version 3</a>. You can use, change and share them. If you share a copy or a changed version, it must stay under the same licence. Linked articles belong to their publishers. Questions? <a class="lnk" href="${xml(v.mailHref('Data page','Reusing the data'))}">Write to us</a>.`}</p></section>
 ${table('cols-i',T`Columns in the incidents file`,INCIDENT_COLS(v,SITE))}
