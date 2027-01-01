@@ -1,0 +1,273 @@
+{
+ "group": "Leaknet",
+ "reviewed": "2027-01-01",
+ "level": "Partly documented",
+ "kind": "Data theft and extortion group",
+ "lede": "Leaknet steals data and threatens to publish it. It has been active since November 2024.[[wg]][[thn]] Most of what is known about its methods comes from one security firm, ReliaQuest.[[rq]]",
+ "facts": [
+  [
+   "First seen",
+   "November 2024[[wg]]"
+  ],
+  [
+   "Also called",
+   "No other names found"
+  ],
+  [
+   "Likely base",
+   "Not known"
+  ],
+  [
+   "Common ways in",
+   "Fake verification pages on hacked websites. Earlier, access bought from other criminals[[rq]]"
+  ],
+  [
+   "Most-hit country",
+   "United States, 30 of 45 listings[[rlive]]"
+  ]
+ ],
+ "stateh": "State ties: none reported",
+ "state": [
+  [
+   "Run by a state",
+   "none",
+   ""
+  ],
+  [
+   "Paid or directed by a state",
+   "none",
+   ""
+  ],
+  [
+   "Sheltered by a state",
+   "none",
+   ""
+  ],
+  [
+   "Used by a state",
+   "none",
+   ""
+  ],
+  [
+   "Criminal, for profit",
+   "yes",
+   "Mallory, a threat intelligence platform, lists its motive as financial[[mallory]]"
+  ]
+ ],
+ "statep": [
+  "No source we read says Leaknet works for or with a state. This is a gap in what is published, not proof that there is no link.",
+  "JUMPSEC says Leaknet and MuddyWater, a hacking group it ties to Iran, used the same shared attack platform. It credits ReliaQuest for the Leaknet part. Using the same platform does not show that the two work together.[[jump]]"
+ ],
+ "findings": [
+  [
+   "Where is it based?",
+   "Not known",
+   "No source we read gives a location or language.",
+   0
+  ],
+  [
+   "What does it want?",
+   "Money",
+   "Mallory lists its motive as financial.[[mallory]] The group has described itself as a “digital watchdog” for internet freedom and transparency.[[thn]]",
+   3
+  ],
+  [
+   "Does it lock systems?",
+   "Not clearly established",
+   "The Cloud Security Alliance found no confirmed encryption attack tied to the group in public reports.[[csa]] ReliaQuest says its attack chain leads to encryption, but does not analyze it.[[rq]]",
+   3
+  ],
+  [
+   "How does it get in?",
+   "It tricks people into running a command",
+   "ReliaQuest has high confidence that Leaknet uses fake verification pages placed on hacked but genuine websites.[[rq]] The Cloud Security Alliance says this has not been confirmed.[[csa]]",
+   3
+  ],
+  [
+   "Who does it go after?",
+   "No single target",
+   "ReliaQuest says the fake pages do not target specific people or companies.[[rq]] On one tracker, manufacturing leads with 9 of 45 listings.[[rlive]]",
+   3
+  ],
+  [
+   "Has anyone been caught?",
+   "No report found",
+   "",
+   0
+  ]
+ ],
+ "checks": [
+  [
+   "Would staff know never to paste a command into the Windows Run box because a website asks them to?",
+   "The fake verification page tells visitors to run a command that installs the attackers’ tool.[[rq]]"
+  ],
+  [
+   "Would we notice the Deno program running on a computer that should not have it?",
+   "Leaknet uses Deno, a genuine developer tool, to run its code in memory.[[rq]]"
+  ],
+  [
+   "Who can use PsExec to run programs on other computers?",
+   "ReliaQuest saw it used to move between machines in every confirmed Leaknet case.[[rq]]"
+  ],
+  [
+   "Would we spot unusual transfers to Amazon S3 storage?",
+   "The group uses it to store its tools and send out stolen data.[[rq]]"
+  ]
+ ],
+ "technote": "Codes are MITRE ATT&CK technique numbers. Those for data theft come from Mallory, the rest from ReliaQuest.[[mallory]][[rq]] The other reports we read on these methods repeat ReliaQuest’s findings.",
+ "tech": [
+  [
+   "Getting in",
+   "T1189, T1204.004",
+   "Drive-by Compromise, Malicious Copy and Paste",
+   "Fake Cloudflare checks on hacked websites ask visitors to run a command.[[rq]]"
+  ],
+  [
+   "Getting in",
+   "T1218.007",
+   "Msiexec",
+   "The command uses a Windows installer tool to download and start the loader.[[rq]]"
+  ],
+  [
+   "Taking control",
+   "T1059.007, T1620",
+   "JavaScript, Reflective Code Loading",
+   "Code run in memory through the genuine Deno program.[[rq]]"
+  ],
+  [
+   "Taking control",
+   "T1574.001",
+   "DLL",
+   "A malicious file loaded by a genuine Java program.[[rq]]"
+  ],
+  [
+   "Spreading",
+   "T1021.002",
+   "SMB/Windows Admin Shares",
+   "PsExec used to reach other computers.[[rq]]"
+  ],
+  [
+   "Stealing data",
+   "T1567.002",
+   "Exfiltration to Cloud Storage",
+   "Data sent to Amazon S3 storage.[[rq]][[mallory]]"
+  ]
+ ],
+ "events": [
+  [
+   "November 2024",
+   "WatchGuard’s earliest recorded victim.[[wg]]"
+  ],
+  [
+   "August 2025",
+   "Red Piranha sees the leak site active, with new posts and two file servers.[[rp]]"
+  ],
+  [
+   "March 2026",
+   "ReliaQuest reports a move from buying access to running its own fake verification pages. It counts about three victims a month.[[rq]]"
+  ],
+  [
+   "July 2026",
+   "The group claims to hold 11 terabytes of data from New York’s public hospital system.[[hack]]"
+  ]
+ ],
+ "attacks": [
+  [
+   "NYC Health + Hospitals, United States",
+   "November 2025 to February 2026",
+   "Confirmed. At least 1.8 million people affected. The hospital system blames a break-in at an unnamed vendor.[[mwb]]",
+   "The group claimed it in July 2026 and says more than 12 million people are involved, which is unverified. The hospital system had not publicly addressed the claim.[[hack]]"
+  ]
+ ],
+ "unknown": [
+  "<b>Whether the Canadian claim is true.</b> We found no public statement from Congebec about it. Ransomware.live lists it as a claim by the group.[[site]]",
+  "<b>How long it has been posting.</b> WatchGuard and The Hacker News give November 2024.[[wg]][[thn]] The Cloud Security Alliance says the group was first identified in August 2025.[[csa]]",
+  "<b>Whether it uses Microsoft Teams messages to get in.</b> ReliaQuest saw a similar attack start that way, but could not say who was behind it.[[rq]]",
+  "<b>Whether it works alone.</b> No source we read says if it rents out tools or shares profits with partners."
+ ],
+ "looked": [
+  "Government and police notices",
+  "Research by security firms",
+  "News reports",
+  "Leak-site trackers"
+ ],
+ "sources": {
+  "rq": [
+   "ReliaQuest",
+   "Casting a Wider Net: ClickFix, Deno, and LeakNet’s Scaling Threat",
+   "March 17, 2026",
+   "Research firm",
+   "https://reliaquest.com/blog/threat-spotlight-casting-a-wider-net-clickfix-deno-and-leaknets-scaling-threat/"
+  ],
+  "wg": [
+   "WatchGuard",
+   "Ransomware: LeakNet",
+   "August 2025",
+   "Research firm",
+   "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/leaknet"
+  ],
+  "rp": [
+   "Red Piranha",
+   "Threat Intelligence Report, August 19 to 25, 2025",
+   "August 2025",
+   "Research firm",
+   "https://www.redpiranha.net/news/threat-intelligence-report-august-19-august-25-2025"
+  ],
+  "csa": [
+   "Cloud Security Alliance",
+   "LeakNet Extortion: ClickFix and Deno Runtime Loader TTPs",
+   "March 17, 2026",
+   "Research group",
+   "https://labs.cloudsecurityalliance.org/research/csa-research-note-leaknet-ransomware-clickfix-deno-loader-20/"
+  ],
+  "jump": [
+   "JUMPSEC",
+   "ChainShell: MuddyWater’s Russian MaaS Link",
+   "Updated November 16, 2026",
+   "Research firm",
+   "https://www.jumpsec.com/guides/chainshell-muddywater-russian-criminal-infrastructure/"
+  ],
+  "mallory": [
+   "Mallory",
+   "LeakNet",
+   "Updated December 2026",
+   "Threat intelligence platform",
+   "https://mallory.ai/actors/019cfdb2-d5dc-73c5-ab2c-eac9127cad6d"
+  ],
+  "thn": [
+   "The Hacker News",
+   "LeakNet Ransomware Uses ClickFix via Hacked Sites, Deploys Deno In-Memory Loader",
+   "March 17, 2026",
+   "News report",
+   "https://thehackernews.com/2026/03/leaknet-ransomware-uses-clickfix-via.html"
+  ],
+  "hack": [
+   "Hackread",
+   "LeakNet Claims 11TB of Data Stolen in NYC Health + Hospitals Breach",
+   "July 30, 2026",
+   "News report",
+   "https://hackread.com/leaknet-11tb-stolen-nyc-health-hospitals-data-breach/"
+  ],
+  "mwb": [
+   "Malwarebytes",
+   "Biometrics, diagnoses, and bank details exposed in major healthcare breach",
+   "May 19, 2026",
+   "News report",
+   "https://www.malwarebytes.com/blog/news/2026/05/biometrics-diagnoses-and-bank-details-exposed-in-major-healthcare-breach"
+  ],
+  "rlive": [
+   "Ransomware.live",
+   "Leaknet: statistics",
+   "Checked January 1, 2027",
+   "Leak-site tracker",
+   "https://www.ransomware.live/group/leaknet"
+  ],
+  "site": [
+   "Ransomware.live",
+   "Listing for congebec.com",
+   "Checked January 1, 2027",
+   "Leak-site tracker",
+   "https://www.ransomware.live/id/Y29uZ2ViZWMuY29tQExlYWtuZXQ"
+  ]
+ }
+}

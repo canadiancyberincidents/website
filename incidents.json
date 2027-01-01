@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-01",
- "last_added": "2027-01-01T06:18:41-05:00",
+ "last_added": "2027-01-01T17:26:54-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
@@ -27763,6 +27763,19 @@
     {
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/qilin"
+    }
+   ]
+  },
+  {
+   "date": "2025-06-02",
+   "org": "congebec.com",
+   "group": "Leaknet",
+   "sector": "Transportation",
+   "status": "claimed",
+   "sources": [
+    {
+     "name": "ransomware.live",
+     "url": "https://www.ransomware.live/id/Y29uZ2ViZWMuY29tQExlYWtuZXQ"
     }
    ]
   },
