@@ -38,7 +38,7 @@ function profileOf(s,fr){
   return q;
 }
 const swap=(h,re,to)=>{if(!re.test(h))throw Error(`template.html: ${re} not found`);return h.replace(re,()=>to)};
-function build({lang,T,views,profileHTML,mapHTML,exposedPages,feeds,feedsPage,dataPage,apiPage,statusText}){
+function build({lang,T,views,profileHTML,long,mapHTML,exposedPages,feeds,feedsPage,dataPage,apiPage,statusText}){
 const fr=lang==='fr',PRE=fr?'fr/':'',SITE=ROOT+(fr?'/fr':'');
 views.init(data,french);
 const added=(data.last_added||data.updated).slice(0,10),u=views.stamp(data),updatedText=u.time?T`Last updated: ${u.day} at ${u.time}`:T`Last updated: ${u.day}`;
@@ -118,7 +118,7 @@ updates[lang]=updatedText;
 const figures=existsSync(join(root,'profiles','figures.json'))?JSON.parse(readFileSync(join(root,'profiles','figures.json'),'utf8')):{groups:{}};
 const withProfile=(...a)=>views.local(profiled(...a)).replace(/(<a href=")\/fr(\/[^"]*" id="lang")/,'$1$2'),profiled=(h,s,g)=>{
   const f=join(root,'profiles',s+'.json');if(!existsSync(f))return swap(h,PLACEHOLDER,views.groupView(g).html);
-  const p=profileOf(s,fr),live={fig:figures.groups[s],checked:figures.checked,url:figures.source,ca:data.claims.filter(c=>c.group===g).length,caLatest:latest.get(s)};p.reviewedText=new Date(p.reviewed+'T12:00Z').toLocaleDateString(fr?'fr-CA':'en-CA',{dateStyle:'long',timeZone:'UTC'});
+  const p=profileOf(s,fr),live={fig:figures.groups[s],checked:figures.checked,url:figures.source,ca:data.claims.filter(c=>c.group===g).length,caLatest:latest.get(s)};p.reviewedText=long(p.reviewed);
   const back=`<nav aria-label="${T`Leak groups`}"><a class="btn" href="/groups/"><span data-icon="ArrowLeftIcon" class="!size-4" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.5"><use href="#ArrowLeftIcon"/></svg></span>${T`All groups`}</a></nav>`;
   const ca=views.groupView(g,true);let body=profileHTML(p,back,g,live);
   if(!p.thin)body=swap(body,/<div id="ca-charts"><\/div>/,`<div id="ca-charts">${ca.charts}</div>`);

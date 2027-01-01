@@ -6,7 +6,8 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 const FRENCH=!!globalThis.T,T=globalThis.T||((s,...v)=>s.raw?s.reduce((a,b,n)=>a+v[n-1]+b):s);
 const LOC=FRENCH?'fr-CA':'en-CA',one=n=>FRENCH?n<2:n===1;
 const EVID=[[T`No source`,T`no source found`],[T`Unverified`,T`one unverified claim or report`],[T`Reported`,T`press reports or leak-site trackers`],[T`Researched`,T`a security firm’s own findings`],[T`Official`,T`a government or police statement`]];
-const long=d=>new Date(d+'T12:00Z').toLocaleDateString(LOC,{dateStyle:'long',timeZone:'UTC'});
+/* French writes the first of the month as 1er. */
+export const long=d=>{const t=new Date(d+'T12:00Z').toLocaleDateString(LOC,{dateStyle:'long',timeZone:'UTC'});return FRENCH?t.replace(/^1(?=\s)/,'1er'):t};
 /* The tracker's own pages disagree by a few percent on large totals, so those are rounded. */
 const about=n=>n>=1000?T`About ${(Math.round(n/100)*100).toLocaleString(LOC)}`:n>=100?T`About ${Math.round(n/10)*10}`:String(n);
 /* live: {fig,checked,url,ca,caLatest}. Figures that change by themselves: from profiles/figures.json (tools/update-figures.mjs) and incidents.json. */
