@@ -76,6 +76,17 @@ if($('fix')&&location.hash){
   try{const [org,date]=decodeURIComponent(location.hash.slice(1)).split('|');$('f-org').value=org;if(/^\d{4}-\d\d-\d\d$/.test(date))$('f-date').value=date}catch(e){}
 }
 
+/* Data page: the copy buttons beside the credit. If the browser refuses, the text is selected instead, ready to copy by hand. */
+document.querySelectorAll('[data-copy]').forEach(b=>{
+  const label=b.textContent;let timer;b.hidden=false;
+  const tell=(short,long)=>{b.textContent=short;$('copied').textContent=long;clearTimeout(timer);timer=setTimeout(()=>{b.textContent=label;$('copied').textContent=''},3000)};
+  b.addEventListener('click',async()=>{
+    const code=$(b.dataset.copy);
+    try{await navigator.clipboard.writeText(code.textContent);tell(say('Copied','Copié'),say('Credit copied.','Mention copiée.'))}
+    catch(e){getSelection().selectAllChildren(code);tell(say('Selected','Sélectionné'),say('The text is selected. Copy it with your keyboard or menu.','Le texte est sélectionné. Copiez-le avec le clavier ou le menu.'))}
+  });
+});
+
 /* Map page: this adds the switch between totals and rates, and the label that follows the pointer. */
 function mapTip(){
   const map=$('map'),tip=$('tip');if(!map||!tip)return;

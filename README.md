@@ -282,4 +282,7 @@ Being attacked, or being named by a criminal group, does not by itself mean an o
 
 ## License
 
-Everything in this repository, including the data, is licensed under the [GNU General Public License v3.0](LICENSE).
+- **The data** (`incidents.json` and the files in `data/`) is licensed under [Creative Commons Attribution 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You can use, change and share it, including commercially, if you name Canadian cyber incidents as the source, link to https://canadiancyberincidents.com/data/ and say if you changed anything.
+- **Everything else** in this repository, such as the code, the pages and the group profiles, is licensed under the [GNU General Public License v3.0](LICENSE).
+
+The linked articles belong to their publishers.
