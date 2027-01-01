@@ -673,7 +673,7 @@ const D={
 "Confirmed or reported":"Confirmé ou signalé",
 "Fixed identifier of the entry. Use it to match entries between downloads.":"Identifiant fixe de l’entrée. Il sert à faire correspondre les entrées d’un téléchargement à l’autre.",
 "For an update, notice or further report: the id of the incident it is about.":"Pour une mise à jour, un avis ou un autre signalement\u00a0: l’id de l’incident concerné.",
-"day, or month when only the month is known. The day in “date” is then always 15.":"day (jour), ou month (mois) quand seul le mois est connu. Le jour dans «\u00a0date\u00a0» est alors toujours le 15.",
+"day, or month when only the month is known. The day in “date” is then only a placeholder.":"day (jour), ou month (mois) quand seul le mois est connu. Le jour dans «\u00a0date\u00a0» n’est alors qu’une valeur de remplacement.",
 "The same in French.":"La même information en français.",
 "The status in French words.":"Le statut en français.",
 "Address of the same page in French.":"Adresse de la même page en français.",

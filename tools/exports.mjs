@@ -80,7 +80,7 @@ export const INCIDENT_COLS=(v,SITE,F,info)=>[
   ['id',i=>info.get(i).id,T`Fixed identifier of the entry. Use it to match entries between downloads.`],
   ['parent_id',i=>{const m=v.mainOf(i);return m===i?'':info.get(m).id},T`For an update, notice or further report: the id of the incident it is about.`],
   ['date',date,T`Day discovered or first publicly reported.`],
-  ['date_precision',precision,T`day, or month when only the month is known. The day in “date” is then always 15.`],
+  ['date_precision',precision,T`day, or month when only the month is known. The day in “date” is then only a placeholder.`],
   ['organization',i=>i.org,T`Organization affected.`],
   ['title',i=>i.title,T`Short headline, in our words.`],
   ...fr(v,[['title_fr',i=>i.title_fr,T`French headline. Empty when it has not been translated yet.`]]),
@@ -112,7 +112,7 @@ export const CLAIM_COLS=(v,SITE,F,info)=>{
   return[
   ['id',c=>info.get(c).id,T`Fixed identifier of the entry. Use it to match entries between downloads.`],
   ['date',date,T`Day a tracker first saw the claim. Some early dates are approximate.`],
-  ['date_precision',precision,T`day, or month when only the month is known. The day in “date” is then always 15.`],
+  ['date_precision',precision,T`day, or month when only the month is known. The day in “date” is then only a placeholder.`],
   ['organization',c=>c.org,T`Organization named, as the group or tracker wrote it.`],
   ['group',c=>c.group,T`Ransomware or extortion group making the claim.`],
   ...sectors(v,F,T`The tracker’s sector label.`),
