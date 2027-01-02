@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-02",
- "last_added": "2027-01-02T06:16:25-05:00",
+ "last_added": "2027-01-02T11:07:54-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
@@ -1528,14 +1528,18 @@
   {
    "date": "2026-12-11",
    "org": "CMHA Manitoba and Winnipeg",
-   "title": "CMHA Manitoba investigating unauthorized system access",
-   "title_fr": "CMHA Manitoba enquête sur un accès non autorisé à ses systèmes",
-   "summary": "Clients were told that details of the mental-health support they received were accessed.",
-   "summary_fr": "Des clients ont appris que des détails sur le soutien en santé mentale qu’ils ont reçu ont été consultés.",
+   "title": "CMHA Manitoba says some clients' personal information was copied",
+   "title_fr": "CMHA Manitoba dit que des renseignements personnels de certains clients ont été copiés",
+   "summary": "Unauthorized access was found on Aug. 13 and clients were told on Dec. 10; the information may show the supports they received.",
+   "summary_fr": "L’accès non autorisé a été découvert le 13 août et les clients ont été avisés le 10 décembre; les renseignements peuvent révéler le soutien qu’ils ont reçu.",
    "sector": "Health",
    "province": "MB",
    "status": "confirmed",
    "sources": [
+    {
+     "name": "CBC News via Yahoo News Canada",
+     "url": "https://ca.news.yahoo.com/hackers-breach-private-records-canadian-164156883.html"
+    },
     {
      "name": "CBC",
      "url": "https://www.cbc.ca/news/canada/manitoba/cmha-manitoba-cybersecurity-incident-9.7457116"
@@ -1547,7 +1551,8 @@
    ],
    "facts": {
     "data": [
-     "health"
+     "health",
+     "unspecified"
     ],
     "attack": "unauthorized"
    }
@@ -5268,6 +5273,41 @@
      "unspecified"
     ],
     "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2026-01-14",
+   "org": "CIUSSS du Centre-Sud-de-l'Île-de-Montréal",
+   "title": "Montreal health agency shared 45,000 employees' bank details internally by mistake",
+   "title_fr": "Un CIUSSS de Montréal a transmis par erreur à l’interne les données bancaires de 45 000 employés",
+   "summary": "Not a hack: a payroll spreadsheet went to fewer than 100 unauthorized staff members between April 2019 and December 2025. A class action has been proposed.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : un fichier Excel de la paie a été transmis à moins de 100 employés non autorisés entre avril 2019 et décembre 2025. Une action collective a été proposée.",
+   "sector": "Health",
+   "province": "QC",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Le Devoir",
+     "url": "https://www.ledevoir.com/actualites/sante/948435/erreur-aiguillage-donnees-bancaires-45-000-employes-ciusss-centre-sud-montreal"
+    },
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/nouvelle/2221151/ciusss-centre-sud-donnees-bancaires-excel"
+    },
+    {
+     "name": "La Presse",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-01-20/fuite-de-donnees-pour-40-000-employes/demande-d-action-collective-contre-le-ciusss-centre-sud.php"
+    }
+   ],
+   "facts": {
+    "people": "About 45,000 current and former employees",
+    "people_fr": "Environ 45 000 employés et ex-employés",
+    "data": [
+     "bank"
+    ],
+    "other": "names and employee numbers",
+    "other_fr": "noms et numéros d’employé",
+    "attack": "exposed"
    }
   },
   {
