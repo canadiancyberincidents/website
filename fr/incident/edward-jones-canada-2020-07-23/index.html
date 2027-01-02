@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Edward Jones (Canada) : cyberincident, juillet 2020</title>
+<link rel="canonical" href="https://canadiancyberincidents.com/fr/incident/edward-jones-canada-2020-07-23/">
+<link rel="alternate" hreflang="en-CA" href="https://canadiancyberincidents.com/incident/edward-jones-canada-2020-07-23/">
+<link rel="alternate" hreflang="fr-CA" href="https://canadiancyberincidents.com/fr/incident/edward-jones-canada-2020-07-23/">
+<link rel="alternate" hreflang="x-default" href="https://canadiancyberincidents.com/incident/edward-jones-canada-2020-07-23/">
+<meta property="og:site_name" content="Cyberincidents au Canada">
+<meta property="og:title" content="Edward Jones (Canada) : cyberincident, juillet 2020">
+<meta property="og:url" content="https://canadiancyberincidents.com/fr/incident/edward-jones-canada-2020-07-23/">
+<meta property="og:type" content="website">
+<meta name="description" content="Une fuite chez un fournisseur d’Edward Jones (Canada) touche environ 10 725 personnes. Un rançongiciel a frappé M.J. Brunner, une société qui travaillait pour son fournisseur de placements SEI. Parmi les personnes touchées, 2 107 étaient en Alberta. Chronologie et sources.">
+<meta property="og:description" content="Une fuite chez un fournisseur d’Edward Jones (Canada) touche environ 10 725 personnes. Un rançongiciel a frappé M.J. Brunner, une société qui travaillait pour son fournisseur de placements SEI. Parmi les personnes touchées, 2 107 étaient en Alberta. Chronologie et sources.">
+<meta property="og:image" content="https://canadiancyberincidents.com/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cyberincidents au Canada : cyberattaques, fuites de données et revendications de rançongiciel depuis 2020">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script>
+/* Links from before each view had its own page, such as /#year-2026. */
+if(location.pathname==='/'&&location.hash){
+  const h=location.hash.slice(1),m=h.match(/^(year|month|province)-([\w-]+)$/),P={AB:'alberta',BC:'british-columbia',MB:'manitoba',NB:'new-brunswick',NL:'newfoundland-and-labrador',NS:'nova-scotia',NT:'northwest-territories',NU:'nunavut',ON:'ontario',PE:'prince-edward-island',QC:'quebec',SK:'saskatchewan',YT:'yukon'};
+  /* January 2021 has no entries, so no page. */
+  const to=h==='month-2021-01'?'/year/2021/':m?`/${m[1]}/${m[1]==='province'?P[m[2]]:m[2]}/`:/^(years|stats|submit|faq|privacy)$/.test(h)?`/${h}/`:'';
+  if(to&&!to.includes('undefined'))location.replace(to);
+}
+/* Theme: saved choice, then the viewer's theme, then the device setting, else light. Runs before paint. */
+(()=>{
+  const root=document.documentElement,mq=matchMedia('(prefers-color-scheme: dark)');
+  let saved=null;try{saved=localStorage.getItem('theme')}catch(e){}
+  const apply=()=>{
+    const host=root.getAttribute('data-theme');
+    const t=saved||(host==='dark'||host==='light'?host:(mq.matches?'dark':'light'));
+    root.classList.toggle('dark',t==='dark');
+    root.style.colorScheme=t;
+    const b=document.getElementById('theme');
+    if(b){const l=root.lang.startsWith('fr')?'Passer au mode '+(t==='dark'?'clair':'sombre'):'Switch to '+(t==='dark'?'light':'dark')+' mode';b.setAttribute('aria-label',l);b.title=l}
+  };
+  apply();
+  mq.addEventListener('change',apply);
+  new MutationObserver(apply).observe(root,{attributes:true,attributeFilter:['data-theme']});
+  addEventListener('DOMContentLoaded',()=>{
+    apply();
+    document.getElementById('theme').addEventListener('click',()=>{
+      saved=root.classList.contains('dark')?'light':'dark';
+      try{localStorage.setItem('theme',saved)}catch(e){}
+      apply();
+    });
+  });
+})();
+</script>
+<link rel="alternate" type="application/rss+xml" title="Cyberincidents au Canada" href="/fr/feed.xml">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+/* Unlayered so these win over the host page's default body styles. */
+*{min-width:0}
+html{scroll-padding-top:1rem}
+body{margin:0;background:#f8fafc;color:#0f172a;font:1rem/1.55 var(--font-sans,system-ui,sans-serif);overflow-x:clip}
+.dark body{background:#020617;color:#e2e8f0}
+[data-icon]{display:inline-block;flex:none;width:1.25rem;height:1.25rem}
+[data-icon] svg{display:block;width:100%;height:100%}
+footer :focus-visible{outline-color:#fcd34d}
+/* Keep focused items clear of the sticky header and filter bar. */
+@media (min-width:48rem) and (min-height:37.5rem){html{scroll-padding-top:11rem}}
+/* Large desktop monitors: scale the whole page up a step. */
+@media (min-width:120rem){html{font-size:112.5%}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Windows high-contrast mode drops backgrounds, so mark state and draw bars another way. */
+@media (forced-colors:active){[aria-current=page],[aria-pressed=true]{outline:3px solid Highlight;outline-offset:-3px}.bar{forced-color-adjust:none}}
+@media print{header nav,#theme,#skip,[role=search],footer nav,#top{display:none!important}.card{box-shadow:none;break-inside:avoid}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyberincidents au Canada","item":"https://canadiancyberincidents.com/fr/"},{"@type":"ListItem","position":2,"name":"juillet 2020","item":"https://canadiancyberincidents.com/fr/month/2020-07/"},{"@type":"ListItem","position":3,"name":"Edward Jones (Canada)","item":"https://canadiancyberincidents.com/fr/incident/edward-jones-canada-2020-07-23/"}]}</script>
+</head>
+<body>
+<!-- Heroicons 2.2.0 (MIT, Tailwind Labs), 24/outline. Used as <svg><use href="#Name"/></svg>. -->
+<svg width="0" height="0" style="position:absolute" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+<symbol id="ShieldExclamationIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m0-10.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.75c0 5.592 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.57-.598-3.75h-.152c-3.196 0-6.1-1.25-8.25-3.286Zm0 13.036h.008v.008H12v-.008Z"/></symbol>
+<symbol id="SunIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z"/></symbol>
+<symbol id="MoonIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z"/></symbol>
+<symbol id="NewspaperIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 7.5h1.5m-1.5 3h1.5m-7.5 3h7.5m-7.5 3h7.5m3-9h3.375c.621 0 1.125.504 1.125 1.125V18a2.25 2.25 0 0 1-2.25 2.25M16.5 7.5V18a2.25 2.25 0 0 0 2.25 2.25M16.5 7.5V4.875c0-.621-.504-1.125-1.125-1.125H4.125C3.504 3.75 3 4.254 3 4.875V18a2.25 2.25 0 0 0 2.25 2.25h13.5M6 7.5h3v3H6v-3Z"/></symbol>
+<symbol id="CalendarDaysIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5m-9-6h.008v.008H12v-.008ZM12 15h.008v.008H12V15Zm0 2.25h.008v.008H12v-.008ZM9.75 15h.008v.008H9.75V15Zm0 2.25h.008v.008H9.75v-.008ZM7.5 15h.008v.008H7.5V15Zm0 2.25h.008v.008H7.5v-.008Zm6.75-4.5h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V15Zm0 2.25h.008v.008h-.008v-.008Zm2.25-4.5h.008v.008H16.5v-.008Zm0 2.25h.008v.008H16.5V15Z"/></symbol>
+<symbol id="ChartBarIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z"/></symbol>
+<symbol id="MapIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 6.75V15m6-6v8.25m.503 3.498 4.875-2.437c.381-.19.622-.58.622-1.006V4.82c0-.836-.88-1.38-1.628-1.006l-3.869 1.934c-.317.159-.69.159-1.006 0L9.503 3.252a1.125 1.125 0 0 0-1.006 0L3.622 5.689C3.24 5.88 3 6.27 3 6.695V19.18c0 .836.88 1.38 1.628 1.006l3.869-1.934c.317-.159.69-.159 1.006 0l4.994 2.497c.317.158.69.158 1.006 0Z"/></symbol>
+<symbol id="BuildingOffice2Icon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 3.75h.008v.008h-.008v-.008Zm0 3h.008v.008h-.008v-.008Zm0 3h.008v.008h-.008v-.008Z"/></symbol>
+<symbol id="UserGroupIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 0 0 3.741-.479 3 3 0 0 0-4.682-2.72m.94 3.198.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0 1 12 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 0 1 6 18.719m12 0a5.971 5.971 0 0 0-.941-3.197m0 0A5.995 5.995 0 0 0 12 12.75a5.995 5.995 0 0 0-5.058 2.772m0 0a3 3 0 0 0-4.681 2.72 8.986 8.986 0 0 0 3.74.477m.94-3.197a5.971 5.971 0 0 0-.94 3.197M15 6.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm6 3a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Zm-13.5 0a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Z"/></symbol>
+<symbol id="EnvelopeIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"/></symbol>
+<symbol id="QuestionMarkCircleIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 5.25h.008v.008H12v-.008Z"/></symbol>
+<symbol id="ShieldCheckIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z"/></symbol>
+<symbol id="PencilSquareIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m16.862 4.487 1.687-1.688a1.875 1.875 0 1 1 2.652 2.652L10.582 16.07a4.5 4.5 0 0 1-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 0 1 1.13-1.897l8.932-8.931Zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0 1 15.75 21H5.25A2.25 2.25 0 0 1 3 18.75V8.25A2.25 2.25 0 0 1 5.25 6H10"/></symbol>
+<symbol id="MagnifyingGlassIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"/></symbol>
+<symbol id="ArrowLeftIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"/></symbol>
+<symbol id="ArrowRightIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></symbol>
+<symbol id="ChevronDownIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5"/></symbol>
+<symbol id="ArrowUpIcon" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5 12 3m0 0 7.5 7.5M12 3v18"/></symbol>
+</svg>
+<a id="skip" href="#view" class="btn btn-pri sr-only focus:not-sr-only focus:!fixed focus:top-2 focus:left-2 focus:z-50 focus:!px-6 focus:!py-2.5">Passer au contenu principal</a>
+<div class="flex min-h-screen flex-col">
+<header class="z-20 border-b border-slate-200 bg-white dock:sticky dock:top-0 dark:border-slate-800 dark:bg-slate-900">
+  <div class="wrap flex flex-wrap items-center gap-x-3 gap-y-2 py-2.5 max-[24rem]:gap-x-1.5 md:h-16 md:flex-nowrap md:py-0">
+    <a class="flex min-h-11 flex-1 items-center gap-2.5 no-underline" href="/fr/">
+      <span class="grid size-10 flex-none place-items-center rounded-xl bg-amber-300 text-slate-900 max-[24rem]:hidden md:max-lg:hidden"><span data-icon="ShieldExclamationIcon" class="!size-6"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#ShieldExclamationIcon"/></svg></span></span>
+      <span class="leading-tight"><span class="block text-base font-extrabold tracking-tight sm:text-lg md:max-lg:text-[15px]">Cyberincidents au Canada</span><span class="mute hidden text-[13px] lg:block" id="head-upd" data-live="1">Fuites et rançongiciels depuis 2020</span></span>
+    </a>
+    <nav class="order-last w-full md:order-none md:w-auto" aria-label="Menu principal">
+      <ul class="flex justify-between gap-0.5" role="list">
+        <li class="flex-auto md:flex-none"><a href="/fr/" id="n-latest" class="navl"><span data-icon="NewspaperIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#NewspaperIcon"/></svg></span>Récents</a></li>
+        <li class="flex-auto md:flex-none"><a href="/fr/years/" id="n-years" class="navl"><span data-icon="CalendarDaysIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#CalendarDaysIcon"/></svg></span>Années</a></li>
+        <li class="flex-auto md:flex-none"><a href="/fr/map/" id="n-map" class="navl"><span data-icon="MapIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#MapIcon"/></svg></span>Carte</a></li>
+        <li class="flex-auto md:flex-none"><a href="/fr/sectors/" id="n-sectors" class="navl"><span data-icon="BuildingOffice2Icon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#BuildingOffice2Icon"/></svg></span>Secteurs</a></li>
+        <li class="flex-auto md:flex-none"><a href="/fr/groups/" id="n-groups" class="navl"><span data-icon="UserGroupIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#UserGroupIcon"/></svg></span>Groupes</a></li>
+        <li class="flex-auto md:flex-none"><a href="/fr/stats/" id="n-stats" class="navl"><span data-icon="ChartBarIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#ChartBarIcon"/></svg></span>Stats</a></li>
+      </ul>
+    </nav>
+    <a href="/fr/search/" id="n-search" class="btn size-11 flex-none !px-0 aria-[current=page]:border-slate-900 aria-[current=page]:bg-slate-900 aria-[current=page]:text-white dark:aria-[current=page]:border-amber-300 dark:aria-[current=page]:bg-amber-300 dark:aria-[current=page]:text-slate-900" title="Recherche"><span data-icon="MagnifyingGlassIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#MagnifyingGlassIcon"/></svg></span><span class="sr-only">Recherche</span></a>
+    <button type="button" id="theme" class="btn size-11 flex-none !px-0" aria-label="Changer le thème de couleurs">
+      <span data-icon="MoonIcon" class="dark:!hidden"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#MoonIcon"/></svg></span><span data-icon="SunIcon" class="!hidden dark:!inline-block"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#SunIcon"/></svg></span>
+    </button>
+    <a href="/incident/edward-jones-canada-2020-07-23/" id="lang" lang="en" hreflang="en" translate="no" class="btn flex-none !px-3 max-xl:w-11 max-xl:!px-0"><span class="max-xl:hidden">English</span><abbr class="no-underline xl:hidden" title="English">EN</abbr></a>
+  </div>
+</header>
+
+<main class="wrap flex-1 pb-12 outline-none" id="view" tabindex="-1"><nav class="mt-5" aria-label="Mois"><a class="btn" href="/fr/month/2020-07/"><span data-icon="ArrowLeftIcon" class="!size-4" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.5"><use href="#ArrowLeftIcon"/></svg></span>Juillet 2020</a></nav>
+  <p class="mute mt-6 font-bold sm:mt-8">Edward Jones (Canada)</p><h1 class="h1 !mt-1 max-w-[26ch] !text-3xl sm:!text-4xl">Une fuite chez un fournisseur d’Edward Jones (Canada) touche environ 10 725 personnes</h1>
+  <div class="mt-6 grid gap-6 lg:grid-cols-[minmax(0,1fr)_20rem] lg:items-start lg:gap-10"><div>
+  <section><h2 class="h2 !mt-0">Ce qui a été signalé</h2><ol role="list" class="ml-1.5"><li class="relative border-l-2 border-slate-300 pb-6 pl-6 last:pb-0 dark:border-slate-700"><i class="bar absolute top-1.5 -left-[7px] size-3 rounded-full bg-slate-900 dark:bg-amber-300" aria-hidden="true"></i><p class="mute text-sm font-bold"><time datetime="2020-07-23">23 juill. 2020</time></p><p class="mt-1 max-w-[70ch]">Un rançongiciel a frappé M.J. Brunner, une société qui travaillait pour son fournisseur de placements SEI. Parmi les personnes touchées, 2 107 étaient en Alberta.</p><p class="mt-1.5 text-[15px]"><span class="mute">Source :</span> <a class="lnk" href="https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-187.pdf">Alberta privacy commissioner</a></p></li></ol></section>
+  
+  
+  </div><aside class="card p-4 sm:p-5" aria-label="Faits essentiels"><dl><div class="border-t border-slate-200 py-2.5 first:border-0 first:pt-0 last:pb-0 dark:border-slate-800"><dt class="mute text-sm">Organisation</dt><dd class="font-semibold break-words">Edward Jones (Canada)</dd></div><div class="border-t border-slate-200 py-2.5 first:border-0 first:pt-0 last:pb-0 dark:border-slate-800"><dt class="mute text-sm">Découvert ou signalé pour la première fois</dt><dd class="font-semibold break-words">23 juill. 2020</dd></div><div class="border-t border-slate-200 py-2.5 first:border-0 first:pt-0 last:pb-0 dark:border-slate-800"><dt class="mute text-sm">Type</dt><dd class="font-semibold break-words">Incident confirmé ou signalé</dd></div><div class="border-t border-slate-200 py-2.5 first:border-0 first:pt-0 last:pb-0 dark:border-slate-800"><dt class="mute text-sm">Personnes touchées</dt><dd class="font-semibold break-words">Environ 10 725 personnes</dd></div><div class="border-t border-slate-200 py-2.5 first:border-0 first:pt-0 last:pb-0 dark:border-slate-800"><dt class="mute text-sm">Données exposées, ou peut-être exposées</dt><dd class="font-semibold break-words"><ul role="list"><li>Coordonnées</li><li>Renseignements de compte ou de commande</li></ul></dd></div><div class="border-t border-slate-200 py-2.5 first:border-0 first:pt-0 last:pb-0 dark:border-slate-800"><dt class="mute text-sm">Comment c’est arrivé</dt><dd class="font-semibold break-words">Par l’entremise d’un fournisseur</dd></div><div class="border-t border-slate-200 py-2.5 first:border-0 first:pt-0 last:pb-0 dark:border-slate-800"><dt class="mute text-sm">Secteur</dt><dd class="font-semibold break-words"><a class="lnk" href="/fr/sector/finance/">Finance</a></dd></div><div class="border-t border-slate-200 py-2.5 first:border-0 first:pt-0 last:pb-0 dark:border-slate-800"><dt class="mute text-sm">Province ou territoire</dt><dd class="font-semibold break-words"><a class="lnk" href="/fr/province/ontario/">Ontario</a></dd></div><div class="border-t border-slate-200 py-2.5 first:border-0 first:pt-0 last:pb-0 dark:border-slate-800"><dt class="mute text-sm">Sources</dt><dd class="font-semibold break-words">1</dd></div></dl><p class="mt-4"><a class="btn w-full" href="/fr/exposed/">Que faire si vous êtes touché</a></p><p class="mute mt-4 border-t border-slate-200 pt-4 text-sm dark:border-slate-800">Subir une attaque ne veut pas dire, en soi, qu’une organisation a mal agi. Quelque chose est inexact, ou vous en savez plus? <a class="lnk" href="/fr/corrections/#Edward%20Jones%20(Canada)%7C2020-07-23">Demandez une correction</a>.</p></aside></div></main>
+
+<footer class="border-t border-slate-800 bg-slate-900 text-[15px] text-slate-300">
+  <div class="wrap pt-10 pb-6 lg:pt-14">
+    <div class="grid grid-cols-2 gap-x-6 gap-y-8 md:grid-cols-4 lg:grid-cols-[1.4fr_.7fr_.9fr_2fr] lg:gap-x-12">
+      <div class="col-span-2 md:col-span-4 lg:col-span-1">
+        <p class="flex items-center gap-2.5 text-lg font-extrabold text-white"><span class="grid size-9 flex-none place-items-center rounded-xl bg-amber-300 text-slate-900"><span data-icon="ShieldExclamationIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#ShieldExclamationIcon"/></svg></span></span>Cyberincidents au Canada</p>
+        <p class="mt-3 max-w-[60ch]" id="note">Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues. Pour le moment, certains titres, résumés et profils de groupes sont en anglais seulement.</p>
+      </div>
+      <nav aria-labelledby="f-browse" class="md:col-span-1">
+        <h2 class="footh" id="f-browse">Parcourir</h2>
+        <ul role="list">
+          <li><a class="footl" href="/fr/">Récents</a></li>
+          <li><a class="footl" href="/fr/search/">Recherche</a></li>
+          <li><a class="footl" href="/fr/years/">Années</a></li>
+          <li><a class="footl" href="/fr/map/">Carte</a></li>
+          <li><a class="footl" href="/fr/stats/">Stats</a></li>
+          <li><a class="footl" href="/fr/sectors/">Secteurs</a></li>
+          <li><a class="footl" href="/fr/groups/">Groupes d’extorsion</a></li>
+          <li><a class="footl" href="/fr/data/">Télécharger les données</a></li>
+          <li><a class="footl" href="/fr/api/">API</a></li>
+          <li><a class="footl" href="/fr/feeds/">Fils RSS</a></li>
+          <li><a class="footl" href="/fr/submit/">Signaler un incident</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="f-help" class="md:col-span-1">
+        <h2 class="footh" id="f-help">Aide</h2>
+        <ul role="list">
+          <li><a class="footl" href="/fr/faq/"><span data-icon="QuestionMarkCircleIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#QuestionMarkCircleIcon"/></svg></span>FAQ</a></li>
+          <li><a class="footl" href="/fr/exposed/"><span data-icon="ShieldExclamationIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#ShieldExclamationIcon"/></svg></span>Si vos données ont été exposées</a></li>
+          <li><a class="footl" href="/fr/corrections/"><span data-icon="PencilSquareIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#PencilSquareIcon"/></svg></span>Corrections</a></li>
+          <li><a class="footl" href="/fr/privacy/"><span data-icon="ShieldCheckIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#ShieldCheckIcon"/></svg></span>Confidentialité</a></li>
+          <li><a class="footl" href="mailto:canadiancyberincidents@gmail.com?subject=%5BFooter%5D%20Contact"><span data-icon="EnvelopeIcon"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#EnvelopeIcon"/></svg></span>Nous joindre</a><span class="block text-sm break-all select-all" >canadiancyberincidents@gmail.com</span></li>
+        </ul>
+      </nav>
+      <div class="col-span-2 lg:col-span-1">
+        <h2 class="footh">Comment lire la liste</h2>
+        <dl class="mt-2 space-y-2">
+          <div><dt class="inline font-bold text-white">Confirmé / signalé :</dt> <dd class="inline">selon l’avis de l’organisation, un organisme de réglementation ou les médias.</dd></div>
+          <div><dt class="inline font-bold text-white">Revendications :</dt> <dd class="inline">ce que les groupes de rançongiciel et d’extorsion publient sur leurs victimes, selon des sites de suivi publics comme ransomware.live. Ce sont des affirmations, pas des fuites confirmées.</dd></div>
+          <div><dt class="inline font-bold text-white">Touche des Canadiens :</dt> <dd class="inline">fuite d’une entreprise étrangère qui a touché des Canadiens.</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="mt-10 border-t border-slate-700 pt-6 text-sm">
+      <h2 class="font-bold text-white">Sources surveillées</h2>
+      <p class="mt-1 max-w-[120ch]">Centre canadien pour la cybersécurité, Commissariat à la protection de la vie privée, organismes provinciaux de protection de la vie privée, avis d’entreprises et de municipalités, dépôts auprès de la SEC et de SEDAR+, ransomware.live, KonBriefing, DataBreaches.net, BleepingComputer, The Record, CBC, CTV, Global News, CityNews et médias régionaux. Reddit est surveillé seulement pour y trouver des pistes; rien n’en est tiré sans confirmation d’une autre source.</p>
+    </div>
+    <div class="mt-6 flex flex-wrap items-center justify-between gap-x-6 gap-y-3 border-t border-slate-700 pt-5 text-sm">
+      <p>© <span id="cyear">2026</span> Cyberincidents au Canada · canadiancyberincidents.com. Données sous licence <a class="underline hover:text-white" href="/fr/data/#credit">CC BY 4.0</a>, site sous licence <a class="underline hover:text-white" href="https://github.com/canadiancyberincidents/website/blob/main/LICENSE">GPL-3.0</a>. Les articles liés appartiennent à leurs éditeurs.</p>
+      <button type="button" id="top" class="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-slate-500 px-4 font-semibold text-white hover:border-white"><span data-icon="ArrowUpIcon" class="!size-4"><svg fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#ArrowUpIcon"/></svg></span>Haut de la page</button>
+    </div>
+  </div>
+</footer>
+</div>
+
+<script type="module" src="/assets/app.js"></script>
+</body>
+</html>

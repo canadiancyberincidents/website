@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-02",
- "last_added": "2027-01-02T11:50:59-05:00",
+ "last_added": "2027-01-02T12:07:01-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
@@ -12098,6 +12098,34 @@
    }
   },
   {
+   "date": "2023-06-03",
+   "org": "Ernst & Young",
+   "title": "Breach at a supplier of Ernst & Young affects 2,474 people in Alberta",
+   "title_fr": "Une fuite chez un fournisseur d’Ernst & Young touche 2 474 personnes en Alberta",
+   "summary": "Files were stolen on May 27, 2023 through the worldwide MOVEit file transfer flaw.",
+   "summary_fr": "Des fichiers ont été volés le 27 mai 2023 par la faille mondiale du logiciel de transfert MOVEit.",
+   "sector": "Professional services",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2024/01/P2024-ND-001.pdf"
+    }
+   ],
+   "facts": {
+    "people": "2,474 people in Alberta",
+    "people_fr": "2 474 personnes en Alberta",
+    "data": [
+     "contact",
+     "dob",
+     "health",
+     "bank"
+    ],
+    "attack": "supplier"
+   }
+  },
+  {
    "date": "2023-05-31",
    "org": "Region of Queens Municipality",
    "title": "Region of Queens affected by Nova Scotia's MOVEit breach",
@@ -13600,6 +13628,34 @@
    }
   },
   {
+   "date": "2023-02-12",
+   "org": "Klondike Insurance Agencies",
+   "title": "Breach at a supplier of Klondike Insurance Agencies affects up to 7,000 people",
+   "title_fr": "Une fuite chez un fournisseur de Klondike Insurance Agencies touche jusqu’à 7 000 personnes",
+   "summary": "Ransomware hit Sandbox West, which hosted its computer systems.",
+   "summary_fr": "Un rançongiciel a frappé Sandbox West, qui hébergeait ses systèmes informatiques.",
+   "sector": "Insurance",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2023/05/P2023-ND-016.pdf"
+    }
+   ],
+   "facts": {
+    "people": "Up to 7,000 people",
+    "people_fr": "Jusqu’à 7 000 personnes",
+    "data": [
+     "contact",
+     "id",
+     "bank",
+     "card"
+    ],
+    "attack": "supplier"
+   }
+  },
+  {
    "date": "2023-02-08",
    "org": "Indigo Books & Music",
    "title": "Indigo hit by LockBit ransomware; employee data stolen",
@@ -14038,9 +14094,22 @@
     {
      "name": "The Record",
      "url": "https://therecord.media/canadian-copper-mine-suffers-ransomware-attack-shuts-down-mills"
+    },
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2023/11/P2023-ND-018.pdf"
     }
    ],
    "facts": {
+    "people": "1,500 people",
+    "people_fr": "1 500 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "bank",
+     "work"
+    ],
     "attack": "ransomware"
    }
   },
@@ -14152,6 +14221,32 @@
    }
   },
   {
+   "date": "2022-12-08",
+   "org": "PayPal",
+   "title": "Reused passwords open PayPal accounts, affecting 1,875 people in Canada",
+   "title_fr": "Des mots de passe réutilisés ouvrent des comptes de PayPal; 1 875 personnes touchées au Canada",
+   "summary": "Logins stolen elsewhere were tried on PayPal accounts from Dec. 6 to 8, 2022. Of those affected, 255 were in Alberta.",
+   "summary_fr": "Des identifiants volés ailleurs ont été essayés sur des comptes PayPal du 6 au 8 décembre 2022. Parmi les personnes touchées, 255 étaient en Alberta.",
+   "sector": "Finance",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2023/03/P2023-ND-011.pdf"
+    }
+   ],
+   "facts": {
+    "people": "1,875 people in Canada",
+    "people_fr": "1 875 personnes au Canada",
+    "data": [
+     "contact",
+     "dob"
+    ],
+    "attack": "login"
+   }
+  },
+  {
    "date": "2022-12-05",
    "org": "Amnesty International Canada",
    "title": "Amnesty Canada says likely China-backed hackers breached its systems",
@@ -14183,6 +14278,33 @@
    }
   },
   {
+   "date": "2022-12-03",
+   "org": "Edmonton Law Office",
+   "title": "Stolen or missing Edmonton Law Office equipment held data on about 4,000 people in Alberta",
+   "title_fr": "Du matériel volé ou disparu d’Edmonton Law Office contenait les données d’environ 4 000 personnes en Alberta",
+   "summary": "Not a hack: a server and backup drive with client files were taken in a break-in. They had passwords but were not encrypted.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : un serveur et un disque de sauvegarde contenant des dossiers de clients ont été volés lors d’une effraction. Ils étaient protégés par mot de passe, mais pas chiffrés.",
+   "sector": "Legal",
+   "province": "AB",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2023/05/P2023-ND-015.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 4,000 people in Alberta",
+    "people_fr": "Environ 4 000 personnes en Alberta",
+    "data": [
+     "contact",
+     "sin",
+     "bank",
+     "card"
+    ]
+   }
+  },
+  {
    "date": "2022-12-02",
    "org": "Livingston International",
    "title": "Customs broker Livingston International reports breach affecting 5,199 people",
@@ -14207,6 +14329,32 @@
     "people_fr": "5 199 personnes",
     "other": "U.S. Social Security numbers",
     "other_fr": "numéros de sécurité sociale américains",
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2022-11-27",
+   "org": "LastPass",
+   "title": "LastPass breach affects about 128,000 people in Alberta",
+   "title_fr": "Une fuite chez LastPass touche environ 128 000 personnes en Alberta",
+   "summary": "Intruders copied a backup of the password manager's customer data. Saved passwords were in encrypted form.",
+   "summary_fr": "Des intrus ont copié une sauvegarde des données de clients du gestionnaire de mots de passe. Les mots de passe enregistrés étaient chiffrés.",
+   "sector": "Technology",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2023/05/P2023-ND-014.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 128,000 people in Alberta",
+    "people_fr": "Environ 128 000 personnes en Alberta",
+    "data": [
+     "contact",
+     "password"
+    ],
     "attack": "unauthorized"
    }
   },
@@ -14355,9 +14503,110 @@
     {
      "name": "Yahoo Finance Canada",
      "url": "https://ca.finance.yahoo.com/news/sobeys-cybersecurity-breach-brings-25-m-net-earnings-hit-201458989.html"
+    },
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2023/03/P2023-ND-007.pdf"
+    },
+    {
+     "name": "Alberta privacy commissioner (benefits)",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2023/03/P2023-ND-008.pdf"
     }
    ],
    "facts": {
+    "people": "About 115,175 employees and 172,872 group benefits members in Alberta",
+    "people_fr": "Environ 115 175 employés et 172 872 participants à des régimes collectifs en Alberta",
+    "people_count": [
+     172872,
+     null
+    ],
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "bank",
+     "work"
+    ],
+    "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2022-10-31",
+   "org": "Sobeys",
+   "title": "Reused passwords open Sobeys accounts, affecting about 4,995 people in Alberta",
+   "title_fr": "Des mots de passe réutilisés ouvrent des comptes de Sobeys; environ 4 995 personnes touchées en Alberta",
+   "summary": "Logins stolen elsewhere were used on its online services from late October to December 2022. It is separate from the November ransomware attack.",
+   "summary_fr": "Des identifiants volés ailleurs ont été utilisés sur ses services en ligne de la fin d’octobre à décembre 2022. L’incident est distinct de l’attaque par rançongiciel de novembre.",
+   "sector": "Retail",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2023/03/P2023-ND-006.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 4,995 people in Alberta",
+    "people_fr": "Environ 4 995 personnes en Alberta",
+    "data": [
+     "contact",
+     "dob",
+     "account"
+    ],
+    "attack": "login"
+   }
+  },
+  {
+   "date": "2022-09-19",
+   "org": "AltaLink",
+   "title": "Breach at a supplier of AltaLink affects about 10,000 people in Alberta",
+   "title_fr": "Une fuite chez un fournisseur d’AltaLink touche environ 10 000 personnes en Alberta",
+   "summary": "Attackers took job applicants' files from its recruitment provider, HireGround, and demanded money from the power company.",
+   "summary_fr": "Des attaquants ont pris des dossiers de candidats chez son fournisseur de recrutement, HireGround, et ont exigé de l’argent de l’entreprise d’électricité.",
+   "sector": "Utilities",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2023/03/P2023-ND-010.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 10,000 people in Alberta",
+    "people_fr": "Environ 10 000 personnes en Alberta",
+    "data": [
+     "contact",
+     "work"
+    ],
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2022-09-16",
+   "org": "Felix Pharmacy West",
+   "title": "Ransomware attack on Felix Pharmacy West affects 4,295 people in Alberta",
+   "title_fr": "Une attaque par rançongiciel contre Felix Pharmacy West touche 4 295 personnes en Alberta",
+   "summary": "The online pharmacy said intruders first got in on May 29, 2022. It found no evidence that customer data was taken.",
+   "summary_fr": "La pharmacie en ligne a dit que des intrus étaient entrés dès le 29 mai 2022. Elle n’a trouvé aucune preuve que des données de clients aient été prises.",
+   "sector": "Health",
+   "province": "BC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2023/03/P2023-ND-001.pdf"
+    }
+   ],
+   "facts": {
+    "people": "4,295 people in Alberta",
+    "people_fr": "4 295 personnes en Alberta",
+    "data": [
+     "contact",
+     "dob",
+     "health"
+    ],
     "attack": "ransomware"
    }
   },
@@ -14394,6 +14643,33 @@
      "unspecified"
     ],
     "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2022-09-11",
+   "org": "Canadian Tire",
+   "title": "Reused passwords open Canadian Tire accounts, affecting 8,100 people",
+   "title_fr": "Des mots de passe réutilisés ouvrent des comptes de Canadian Tire; 8 100 personnes touchées",
+   "summary": "Logins stolen elsewhere and a configuration error opened Triangle Rewards and Canadian Tire accounts from August 2022. Of those affected, 1,100 were in Alberta.",
+   "summary_fr": "Des identifiants volés ailleurs et une erreur de configuration ont ouvert des comptes Récompenses Triangle et Canadian Tire à partir d’août 2022. Parmi les personnes touchées, 1 100 étaient en Alberta.",
+   "sector": "Retail",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/11/P2022-ND-059.pdf"
+    }
+   ],
+   "facts": {
+    "people": "8,100 people",
+    "people_fr": "8 100 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "account"
+    ],
+    "attack": "login"
    }
   },
   {
@@ -14519,6 +14795,32 @@
    "facts": {
     "data": [
      "none"
+    ],
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2022-07-31",
+   "org": "DoorDash",
+   "title": "Breach at a supplier of DoorDash affects at least 11,648 people in Canada",
+   "title_fr": "Une fuite chez un fournisseur de DoorDash touche au moins 11 648 personnes au Canada",
+   "summary": "Agents at its customer service contractor Alorica fell for a phishing scam and gave away their logins.",
+   "summary_fr": "Des agents de son sous-traitant Alorica se sont fait piéger par hameçonnage et ont donné leurs identifiants.",
+   "sector": "Technology",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/10/P2022-ND-058.pdf"
+    }
+   ],
+   "facts": {
+    "people": "At least 11,648 people in Canada",
+    "people_fr": "Au moins 11 648 personnes au Canada",
+    "data": [
+     "contact",
+     "card"
     ],
     "attack": "supplier"
    }
@@ -15028,6 +15330,62 @@
    }
   },
   {
+   "date": "2022-04-28",
+   "org": "CareVest Capital",
+   "title": "Email intrusion at CareVest Capital affects 4,619 people",
+   "title_fr": "Une intrusion dans la messagerie de CareVest Capital touche 4 619 personnes",
+   "summary": "An employee of the Calgary mortgage investment firm fell for a phishing message. Of those affected, 3,016 were in Alberta.",
+   "summary_fr": "Un employé de la société calgarienne de placements hypothécaires a été victime d’hameçonnage. Parmi les personnes touchées, 3 016 étaient en Alberta.",
+   "sector": "Finance",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2023/03/P2023-ND-012.pdf"
+    }
+   ],
+   "facts": {
+    "people": "4,619 people",
+    "people_fr": "4 619 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "bank",
+     "sin"
+    ],
+    "attack": "login"
+   }
+  },
+  {
+   "date": "2022-04-26",
+   "org": "Collabria Financial Services",
+   "title": "Breach at a supplier of Collabria Financial Services affects 731 people",
+   "title_fr": "Une fuite chez un fournisseur de Collabria Financial Services touche 731 personnes",
+   "summary": "Files of the credit card issuer's customers were copied at its debt collector, UPLevel.",
+   "summary_fr": "Des fichiers de clients de l’émetteur de cartes de crédit ont été copiés chez son agence de recouvrement, UPLevel.",
+   "sector": "Finance",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2023/01/P2022-ND-082.pdf"
+    }
+   ],
+   "facts": {
+    "people": "731 people",
+    "people_fr": "731 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "account"
+    ],
+    "attack": "supplier"
+   }
+  },
+  {
    "date": "2022-04-19",
    "org": "Arnprior and District Family Health Team",
    "title": "Arnprior family health team learns its data was caught in hospital IT breach",
@@ -15155,6 +15513,32 @@
      "work"
     ],
     "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2022-03-25",
+   "org": "Porsche Centre Calgary",
+   "title": "Insider misuse of Porsche Centre Calgary data affects about 10,000 people",
+   "title_fr": "Un usage abusif à l’interne des données de Porsche Centre Calgary touche environ 10 000 personnes",
+   "summary": "Not an outside hack: a former employee is believed to have kept a copy of the customer database and used it.",
+   "summary_fr": "Il ne s’agit pas d’un piratage externe : une personne ayant déjà travaillé chez le concessionnaire aurait gardé et utilisé une copie de la base de données de clients.",
+   "sector": "Retail",
+   "province": "AB",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/11/P2022-ND-062.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 10,000 people",
+    "people_fr": "Environ 10 000 personnes",
+    "data": [
+     "contact",
+     "dob"
+    ],
+    "attack": "exposed"
    }
   },
   {
@@ -15949,6 +16333,33 @@
    }
   },
   {
+   "date": "2021-11-08",
+   "org": "CARE Canada",
+   "title": "CARE Canada breach affects about 25,000 people",
+   "title_fr": "Une fuite chez CARE Canada touche environ 25 000 personnes",
+   "summary": "Intruders used accounts of its sister organization CARE UK to open files in an email and document system they share. Of those affected, about 6,700 were in Alberta.",
+   "summary_fr": "Des intrus ont utilisé des comptes de l’organisme affilié CARE UK pour ouvrir des fichiers dans un système de courriel et de documents commun. Parmi les personnes touchées, environ 6 700 étaient en Alberta.",
+   "sector": "Non-profit",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2023/01/P2022-ND-070.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 25,000 people",
+    "people_fr": "Environ 25 000 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "card"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
    "date": "2021-10-30",
    "org": "Newfoundland and Labrador health authorities",
    "title": "Cyberattack cripples Newfoundland and Labrador health system",
@@ -16155,6 +16566,32 @@
    }
   },
   {
+   "date": "2021-10-11",
+   "org": "Canadian Bitcoins",
+   "title": "Canadian Bitcoins breach affects 86,384 people",
+   "title_fr": "Une fuite chez Canadian Bitcoins touche 86 384 personnes",
+   "summary": "A flaw in the Ottawa exchange's website let an intruder in, who then claimed to have its database and users' documents. Of those affected, 4,271 were in Alberta.",
+   "summary_fr": "Une faille du site de la plateforme d’Ottawa a laissé entrer un intrus, qui a ensuite affirmé détenir sa base de données et des documents d’utilisateurs. Parmi les personnes touchées, 4 271 étaient en Alberta.",
+   "sector": "Finance",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-282.pdf"
+    }
+   ],
+   "facts": {
+    "people": "86,384 people",
+    "people_fr": "86 384 personnes",
+    "data": [
+     "contact",
+     "dob"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
    "date": "2021-10-08",
    "org": "Agence Goodwin",
    "title": "Ransomware hits Montreal talent agency Goodwin",
@@ -16194,6 +16631,32 @@
     "data": [
      "none"
     ]
+   }
+  },
+  {
+   "date": "2021-09-27",
+   "org": "PORTpass",
+   "title": "Calgary vaccine passport app PORTpass left users' information open online",
+   "title_fr": "L’application calgarienne de passeport vaccinal PORTpass laisse des renseignements d’utilisateurs accessibles en ligne",
+   "summary": "Not a hack at first: a journalist found profiles reachable by web address, and an outsider tried to view some in October. The company counted 31 people.",
+   "summary_fr": "Il ne s’agissait pas d’un piratage au départ : un journaliste a trouvé des profils accessibles par une adresse web, et un tiers a tenté d’en consulter en octobre. L’entreprise a compté 31 personnes.",
+   "sector": "Health",
+   "province": "AB",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-232.pdf"
+    }
+   ],
+   "facts": {
+    "people": "More than 17,000 users, according to media reports",
+    "people_fr": "Plus de 17 000 utilisateurs, selon les médias",
+    "data": [
+     "contact",
+     "id"
+    ],
+    "attack": "exposed"
    }
   },
   {
@@ -16357,6 +16820,35 @@
    }
   },
   {
+   "date": "2021-08-11",
+   "org": "Syncrude",
+   "title": "Syncrude exposes about 13,000 people's information in Alberta by mistake",
+   "title_fr": "Syncrude expose par erreur les renseignements d’environ 13 000 personnes en Alberta",
+   "summary": "Not a hack: wrong settings left payroll files open to anyone on the company network from June 2019. It found no sign of misuse.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : de mauvais paramètres laissaient des fichiers de paie accessibles à tout le réseau de l’entreprise depuis juin 2019. Elle n’a trouvé aucun signe d’utilisation abusive.",
+   "sector": "Energy",
+   "province": "AB",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-220.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 13,000 people in Alberta",
+    "people_fr": "Environ 13 000 personnes en Alberta",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "bank",
+     "work"
+    ],
+    "attack": "exposed"
+   }
+  },
+  {
    "date": "2021-08-06",
    "org": "City of Oshawa",
    "title": "Oshawa accidentally circulates sick-leave file on 160 staff",
@@ -16405,18 +16897,50 @@
     {
      "name": "DataBreaches.net",
      "url": "https://www.databreaches.net/ca-unknown-number-of-peoples-personal-information-for-sale-online-after-homewood-health-hacked"
+    },
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-284.pdf"
     }
    ],
    "facts": {
-    "people": "Some employees of client organizations and their families",
-    "people_fr": "Certains employés d’organisations clientes et leur famille",
+    "people": "At least 19,677 people in Alberta",
+    "people_fr": "Au moins 19 677 personnes en Alberta",
     "data": [
      "contact",
-     "dob"
+     "dob",
+     "health"
     ],
     "other": "type of assistance service used, in some cases",
     "other_fr": "type de service d’aide utilisé, dans certains cas",
     "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2021-07-19",
+   "org": "Direct Energy",
+   "title": "Insider misuse of Direct Energy data affects about 546 people in Alberta",
+   "title_fr": "Un usage abusif à l’interne des données de Direct Energy touche environ 546 personnes en Alberta",
+   "summary": "Not an outside hack: a customer service agent at its contractor HCL in India used customer details to attempt fraud.",
+   "summary_fr": "Il ne s’agit pas d’un piratage externe : un agent du service à la clientèle de son sous-traitant HCL, en Inde, a utilisé des données de clients pour tenter une fraude.",
+   "sector": "Energy",
+   "province": "AB",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/10/P2022-ND-057.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 546 people in Alberta",
+    "people_fr": "Environ 546 personnes en Alberta",
+    "data": [
+     "contact",
+     "dob",
+     "account"
+    ],
+    "attack": "exposed"
    }
   },
   {
@@ -16447,6 +16971,34 @@
      "unspecified"
     ],
     "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2021-07-09",
+   "org": "Mawer Investment Management",
+   "title": "Email intrusion at Mawer Investment Management affects 5,404 people",
+   "title_fr": "Une intrusion dans la messagerie de Mawer Investment Management touche 5 404 personnes",
+   "summary": "The intruder got around two-step verification, searched for financial transactions for about an hour and may have taken a mailing list. Of those affected, 2,830 were in Alberta.",
+   "summary_fr": "L’intrus a contourné la vérification en deux étapes, a cherché des opérations financières pendant environ une heure et a peut-être pris une liste d’envoi. Parmi les personnes touchées, 2 830 étaient en Alberta.",
+   "sector": "Finance",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-334.pdf"
+    }
+   ],
+   "facts": {
+    "people": "5,404 people",
+    "people_fr": "5 404 personnes",
+    "data": [
+     "contact",
+     "account",
+     "bank",
+     "sin"
+    ],
+    "attack": "login"
    }
   },
   {
@@ -16482,6 +17034,36 @@
    }
   },
   {
+   "date": "2021-06-19",
+   "org": "guard.me International Insurance",
+   "title": "guard.me International Insurance breach affects 1,280,866 people",
+   "title_fr": "Une fuite chez guard.me International Insurance touche 1 280 866 personnes",
+   "summary": "Attackers broke into two databases of the student and travel health insurer, deleted records and left a ransom note. Of those affected, 389 were in Alberta.",
+   "summary_fr": "Des attaquants ont pénétré dans deux bases de données de l’assureur santé pour étudiants et voyageurs, supprimé des dossiers et laissé une demande de rançon. Parmi les personnes touchées, 389 étaient en Alberta.",
+   "sector": "Insurance",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-281.pdf"
+    }
+   ],
+   "facts": {
+    "people": "1,280,866 people",
+    "people_fr": "1 280 866 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "id",
+     "password",
+     "bank",
+     "health"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
    "date": "2021-06-14",
    "org": "Humber River Hospital",
    "title": "Humber River Hospital declares code grey after ransomware",
@@ -16506,6 +17088,32 @@
      "none"
     ],
     "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2021-06-07",
+   "org": "Le Creuset Canada",
+   "title": "Le Creuset Canada breach affects about 98,500 people",
+   "title_fr": "Une fuite chez Le Creuset Canada touche environ 98 500 personnes",
+   "summary": "An attacker used stolen logins and password guessing to reach data on online shoppers and employees. Of those affected, 7,750 were in Alberta.",
+   "summary_fr": "Un attaquant a utilisé des identifiants volés et deviné des mots de passe pour atteindre des données d’acheteurs en ligne et d’employés. Parmi les personnes touchées, 7 750 étaient en Alberta.",
+   "sector": "Retail",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-259.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 98,500 people",
+    "people_fr": "Environ 98 500 personnes",
+    "data": [
+     "contact",
+     "account"
+    ],
+    "attack": "unauthorized"
    }
   },
   {
@@ -16594,6 +17202,35 @@
    }
   },
   {
+   "date": "2021-05-22",
+   "org": "Medical Pharmacies Group",
+   "title": "Ransomware attack on Medical Pharmacies Group affects 3,374 people",
+   "title_fr": "Une attaque par rançongiciel contre Medical Pharmacies Group touche 3 374 personnes",
+   "summary": "Information on current and former employees may have been reached. Of those affected, 78 were in Alberta.",
+   "summary_fr": "Des renseignements sur des employés actuels et anciens ont peut-être été consultés. Parmi les personnes touchées, 78 étaient en Alberta.",
+   "sector": "Health",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/07/P2022-ND-008.pdf"
+    }
+   ],
+   "facts": {
+    "people": "3,374 people",
+    "people_fr": "3 374 personnes",
+    "data": [
+     "contact",
+     "sin",
+     "dob",
+     "bank",
+     "work"
+    ],
+    "attack": "ransomware"
+   }
+  },
+  {
    "date": "2021-05-08",
    "org": "La Place 0-5 (Coopérative Enfance Famille)",
    "title": "Data on about 5,000 parents stolen from Quebec's daycare waiting-list site",
@@ -16620,6 +17257,36 @@
      "unspecified"
     ],
     "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2021-05-07",
+   "org": "Soroc Technology",
+   "title": "Ransomware attack on Soroc Technology affects 1,942 people",
+   "title_fr": "Une attaque par rançongiciel contre Soroc Technology touche 1 942 personnes",
+   "summary": "The IT services company received a ransom note the same day and said data may have been taken. Of those affected, 64 were in Alberta.",
+   "summary_fr": "L’entreprise de services informatiques a reçu une demande de rançon le jour même et a dit que des données avaient peut-être été prises. Parmi les personnes touchées, 64 étaient en Alberta.",
+   "sector": "Technology",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-330.pdf"
+    }
+   ],
+   "facts": {
+    "people": "1,942 people",
+    "people_fr": "1 942 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "bank",
+     "id",
+     "work"
+    ],
+    "attack": "ransomware"
    }
   },
   {
@@ -16695,6 +17362,34 @@
    }
   },
   {
+   "date": "2021-04-20",
+   "org": "Saskatchewan Blue Cross",
+   "title": "Ransomware attack on Saskatchewan Blue Cross affects about 1,278 people in Alberta",
+   "title_fr": "Une attaque par rançongiciel contre la Croix Bleue de la Saskatchewan touche environ 1 278 personnes en Alberta",
+   "summary": "A phishing email was the likely way in. Life and disability claims it handled for Blue Cross Life were also reached.",
+   "summary_fr": "Un courriel d’hameçonnage est probablement à l’origine de l’attaque. Des réclamations d’assurance vie et invalidité traitées pour la Croix Bleue Vie ont aussi été consultées.",
+   "sector": "Insurance",
+   "province": "SK",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-260.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 1,278 people in Alberta",
+    "people_fr": "Environ 1 278 personnes en Alberta",
+    "data": [
+     "contact",
+     "dob",
+     "health",
+     "id"
+    ],
+    "attack": "ransomware"
+   }
+  },
+  {
    "date": "2021-04-16",
    "org": "Professional Excavators and Construction",
    "title": "Calgary excavation firm hit by ransomware",
@@ -16712,6 +17407,114 @@
    ],
    "facts": {
     "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2021-04-16",
+   "org": "Desjardins General Insurance",
+   "title": "Insider misuse of Desjardins General Insurance data affects 850 people",
+   "title_fr": "Un usage abusif à l’interne des données de Desjardins Assurances générales touche 850 personnes",
+   "summary": "Not an outside hack: an advisor shared customers' details with an acquaintance over WhatsApp, and seven fraudulent accounts were opened. Of those affected, 62 were in Alberta.",
+   "summary_fr": "Il ne s’agit pas d’un piratage externe : une personne conseillère a transmis des renseignements de clients à une connaissance sur WhatsApp, et sept comptes frauduleux ont été ouverts. Parmi les personnes touchées, 62 étaient en Alberta.",
+   "sector": "Insurance",
+   "province": "QC",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-144.pdf"
+    }
+   ],
+   "facts": {
+    "people": "850 people",
+    "people_fr": "850 personnes",
+    "data": [
+     "contact",
+     "dob"
+    ],
+    "attack": "exposed"
+   }
+  },
+  {
+   "date": "2021-04-08",
+   "org": "Alberta School Employee Benefit Plan",
+   "title": "Email intrusion at the Alberta School Employee Benefit Plan affects 22,585 people in Alberta",
+   "title_fr": "Une intrusion dans la messagerie de l’Alberta School Employee Benefit Plan touche 22 585 personnes en Alberta",
+   "summary": "The intruder also tried to send a fraudulent wire transfer from the account.",
+   "summary_fr": "L’intrus a aussi tenté de faire un virement frauduleux à partir du compte.",
+   "sector": "Insurance",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/12/P2022-ND-045.pdf"
+    }
+   ],
+   "facts": {
+    "people": "22,585 people in Alberta",
+    "people_fr": "22 585 personnes en Alberta",
+    "data": [
+     "contact",
+     "sin",
+     "dob",
+     "work"
+    ],
+    "attack": "login"
+   }
+  },
+  {
+   "date": "2021-04-06",
+   "org": "Financière des professionnels",
+   "title": "Financière des professionnels breach affects about 16,845 people",
+   "title_fr": "Une fuite chez la Financière des professionnels touche environ 16 845 personnes",
+   "summary": "The firm said it stopped a ransomware-type attack before anything was encrypted, but that some data may have been taken. Of those affected, 22 were in Alberta.",
+   "summary_fr": "La société a dit avoir bloqué une attaque de type rançongiciel avant tout chiffrement, mais que des données avaient peut-être été prises. Parmi les personnes touchées, 22 étaient en Alberta.",
+   "sector": "Finance",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/07/P2022-ND-029.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 16,845 people",
+    "people_fr": "Environ 16 845 personnes",
+    "data": [
+     "contact",
+     "sin",
+     "dob",
+     "id",
+     "bank"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2021-04-05",
+   "org": "Alberta Teachers' Association",
+   "title": "Alberta Teachers' Association exposes 1,154 people's information by mistake",
+   "title_fr": "L’Alberta Teachers’ Association expose par erreur les renseignements de 1 154 personnes",
+   "summary": "Not a hack: scholarship applications were stored in a public part of its website and showed up in search engines.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : des demandes de bourse étaient conservées dans une section publique de son site et apparaissaient dans les moteurs de recherche.",
+   "sector": "Non-profit",
+   "province": "AB",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-298.pdf"
+    }
+   ],
+   "facts": {
+    "people": "1,154 people",
+    "people_fr": "1 154 personnes",
+    "data": [
+     "contact"
+    ],
+    "attack": "exposed"
    }
   },
   {
@@ -16768,10 +17571,78 @@
     {
      "name": "IT World Canada",
      "url": "https://itworldcanada.com/?p=445416"
+    },
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-199.pdf"
     }
    ],
    "facts": {
+    "people": "5,242 people in Canada",
+    "people_fr": "5 242 personnes au Canada",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "bank",
+     "work"
+    ],
     "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2021-04-02",
+   "org": "Rowland, Parker & Associates",
+   "title": "Ransomware attack on Rowland, Parker & Associates affects 1,570 people",
+   "title_fr": "Une attaque par rançongiciel contre Rowland, Parker & Associates touche 1 570 personnes",
+   "summary": "The accounting firm said attackers confirmed the breach and reportedly destroyed their copies of client information.",
+   "summary_fr": "Le cabinet comptable a dit que les attaquants avaient confirmé la fuite et auraient détruit leurs copies des renseignements de clients.",
+   "sector": "Professional services",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-342.pdf"
+    }
+   ],
+   "facts": {
+    "people": "1,570 people",
+    "people_fr": "1 570 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "sin"
+    ],
+    "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2021-03-26",
+   "org": "Co-operators Group",
+   "title": "Breach at a supplier of Co-operators Group affects 751 people in Canada",
+   "title_fr": "Une fuite chez un fournisseur du Groupe Co-operators touche 751 personnes au Canada",
+   "summary": "An intruder got into an email account at one of its insurance claims vendors. Of those affected, 42 were in Alberta.",
+   "summary_fr": "Un intrus a accédé à un compte courriel chez l’un de ses fournisseurs de traitement des réclamations. Parmi les personnes touchées, 42 étaient en Alberta.",
+   "sector": "Insurance",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/07/P2022-ND-002.pdf"
+    }
+   ],
+   "facts": {
+    "people": "751 people in Canada",
+    "people_fr": "751 personnes au Canada",
+    "data": [
+     "contact",
+     "dob",
+     "id",
+     "health"
+    ],
+    "attack": "supplier"
    }
   },
   {
@@ -16881,6 +17752,33 @@
    }
   },
   {
+   "date": "2021-03-20",
+   "org": "Pureform Diagnostic Imaging",
+   "title": "Ransomware attack on Pureform Diagnostic Imaging affects 1,139 people in Alberta",
+   "title_fr": "Une attaque par rançongiciel contre Pureform Diagnostic Imaging touche 1 139 personnes en Alberta",
+   "summary": "Attackers guessed an employee's password and took records on 931 patients and 208 current and former employees.",
+   "summary_fr": "Des attaquants ont deviné le mot de passe d’un employé et pris des dossiers sur 931 patients et 208 employés actuels et anciens.",
+   "sector": "Health",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-338.pdf"
+    }
+   ],
+   "facts": {
+    "people": "1,139 people in Alberta",
+    "people_fr": "1 139 personnes en Alberta",
+    "data": [
+     "contact",
+     "health",
+     "work"
+    ],
+    "attack": "ransomware"
+   }
+  },
+  {
    "date": "2021-03-17",
    "org": "Canadian Firearms Program (RCMP)",
    "title": "Hack of RCMP firearms program supplier may affect 2.2 million licence holders",
@@ -16900,6 +17798,89 @@
     "people": "About 2.2 million people (preliminary estimate)",
     "people_fr": "Environ 2,2 millions de personnes (estimation préliminaire)",
     "attack": "supplier"
+   }
+  },
+  {
+   "date": "2021-03-17",
+   "org": "J.V. Driver",
+   "title": "Ransomware attack on J.V. Driver affects about 30,000 people",
+   "title_fr": "Une attaque par rançongiciel contre J.V. Driver touche environ 30 000 personnes",
+   "summary": "An employee gave a login to a phishing email in January 2021. Data was stolen in March, before the ransomware was launched.",
+   "summary_fr": "Un employé a fourni son identifiant à la suite d’un courriel d’hameçonnage en janvier 2021. Des données ont été volées en mars, avant le lancement du rançongiciel.",
+   "sector": "Construction",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-150.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 30,000 people",
+    "people_fr": "Environ 30 000 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "work"
+    ],
+    "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2021-03-17",
+   "org": "RBC Life Insurance",
+   "title": "Breach at a supplier of RBC Life Insurance affects 1,193 people",
+   "title_fr": "Une fuite chez un fournisseur de RBC Assurance vie touche 1 193 personnes",
+   "summary": "An intruder got into an email account at a company that helps assess its insurance claims. Of those affected, 150 were in Alberta.",
+   "summary_fr": "Un intrus a accédé à un compte courriel d’une société qui l’aide à évaluer ses demandes d’indemnisation. Parmi les personnes touchées, 150 étaient en Alberta.",
+   "sector": "Insurance",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-283.pdf"
+    }
+   ],
+   "facts": {
+    "people": "1,193 people",
+    "people_fr": "1 193 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "health",
+     "bank"
+    ],
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2021-03-15",
+   "org": "ParkMobile",
+   "title": "ParkMobile breach affects 3,442 people in Alberta",
+   "title_fr": "Une fuite chez ParkMobile touche 3 442 personnes en Alberta",
+   "summary": "A flaw in outside software gave an intruder access to the parking app's user data, including licence plates.",
+   "summary_fr": "Une faille d’un logiciel externe a donné à un intrus accès aux données d’utilisateurs de l’application de stationnement, dont des plaques d’immatriculation.",
+   "sector": "Transportation",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/07/P2022-ND-030.pdf"
+    }
+   ],
+   "facts": {
+    "people": "3,442 people in Alberta",
+    "people_fr": "3 442 personnes en Alberta",
+    "data": [
+     "contact"
+    ],
+    "other": "licence plate numbers",
+    "other_fr": "numéros de plaque d’immatriculation",
+    "attack": "unauthorized"
    }
   },
   {
@@ -16964,6 +17945,89 @@
    }
   },
   {
+   "date": "2021-03-10",
+   "org": "Audi Canada and Volkswagen Canada",
+   "title": "Breach at a supplier of Audi Canada and Volkswagen Canada affects 13,733 people in Alberta",
+   "title_fr": "Une fuite chez un fournisseur d’Audi Canada et Volkswagen Canada touche 13 733 personnes en Alberta",
+   "summary": "A vendor left cloud storage open and someone took customer and vehicle data. About 3.3 million people were affected in all countries.",
+   "summary_fr": "Un fournisseur avait laissé un espace infonuagique ouvert et quelqu’un a pris des données de clients et de véhicules. Environ 3,3 millions de personnes sont touchées dans tous les pays.",
+   "sector": "Retail",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-333.pdf"
+    }
+   ],
+   "facts": {
+    "people": "13,733 people in Alberta",
+    "people_fr": "13 733 personnes en Alberta",
+    "data": [
+     "contact"
+    ],
+    "other": "vehicle details",
+    "other_fr": "renseignements sur le véhicule",
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2021-03-03",
+   "org": "The Commonwell Mutual Insurance Group",
+   "title": "The Commonwell Mutual Insurance Group breach affects about 275,000 people",
+   "title_fr": "Une fuite chez The Commonwell Mutual Insurance Group touche environ 275 000 personnes",
+   "summary": "Intruders were in the Ontario insurer's network from Feb. 24, 2021. Services kept running and nothing was encrypted. Of those affected, 287 were in Alberta.",
+   "summary_fr": "Des intrus étaient dans le réseau de l’assureur ontarien depuis le 24 février 2021. Les services ont continué et rien n’a été chiffré. Parmi les personnes touchées, 287 étaient en Alberta.",
+   "sector": "Insurance",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-271.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 275,000 people",
+    "people_fr": "Environ 275 000 personnes",
+    "data": [
+     "contact",
+     "bank",
+     "id"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2021-03-01",
+   "org": "Dynamic Insight",
+   "title": "Email intrusion at Dynamic Insight affects about 985 people",
+   "title_fr": "Une intrusion dans la messagerie de Dynamic Insight touche environ 985 personnes",
+   "summary": "Contacts of the employee received phishing messages. The account held health and banking details. Of those affected, 833 were in Alberta.",
+   "summary_fr": "Des contacts de l’employé ont reçu des messages d’hameçonnage. Le compte contenait des données de santé et bancaires. Parmi les personnes touchées, 833 étaient en Alberta.",
+   "sector": "Professional services",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/07/P2022-ND-014.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 985 people",
+    "people_fr": "Environ 985 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "health",
+     "bank"
+    ],
+    "attack": "login"
+   }
+  },
+  {
    "date": "2021-02-23",
    "id": "bombardier-2021-02",
    "org": "Bombardier",
@@ -17001,6 +18065,33 @@
     "other": "confidential customer and supplier information",
     "other_fr": "renseignements confidentiels de clients et de fournisseurs",
     "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2021-02-23",
+   "org": "Guess",
+   "title": "Ransomware attack on Guess affects 1,304 people in Canada",
+   "title_fr": "Une attaque par rançongiciel contre Guess touche 1 304 personnes au Canada",
+   "summary": "The fashion retailer said files on job applicants and employees may have been taken in February 2021. Of those affected, 7 were in Alberta.",
+   "summary_fr": "Le détaillant de mode a dit que des dossiers de candidats et d’employés avaient peut-être été pris en février 2021. Parmi les personnes touchées, 7 étaient en Alberta.",
+   "sector": "Retail",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/07/P2022-ND-005.pdf"
+    }
+   ],
+   "facts": {
+    "people": "1,304 people in Canada",
+    "people_fr": "1 304 personnes au Canada",
+    "data": [
+     "sin",
+     "id",
+     "bank"
+    ],
+    "attack": "ransomware"
    }
   },
   {
@@ -17052,9 +18143,21 @@
     {
      "name": "ITBusiness.ca",
      "url": "https://www.itbusiness.ca/news/canadian-vehicle-rental-service-hit-by-ransomware/117181"
+    },
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-182.pdf"
     }
    ],
    "facts": {
+    "people": "About 18,485 people",
+    "people_fr": "Environ 18 485 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "id",
+     "card"
+    ],
     "attack": "ransomware"
    }
   },
@@ -17080,6 +18183,36 @@
    ],
    "facts": {
     "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2021-02-10",
+   "org": "Hayward Pool Products Canada",
+   "title": "Hayward Pool Products Canada exposes about 1,626 to 1,688 people's information by mistake",
+   "title_fr": "Hayward Pool Products Canada expose par erreur les renseignements d’environ 1 626 à 1 688 personnes",
+   "summary": "Not a hack: a document on customer rebates was saved where anyone could find it online. Of those affected, 5 were in Alberta.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : un document sur les remises accordées aux clients a été enregistré à un endroit accessible en ligne. Parmi les personnes touchées, 5 étaient en Alberta.",
+   "sector": "Retail",
+   "province": "ON",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-247.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 1,626 to 1,688 people",
+    "people_fr": "Environ 1 626 à 1 688 personnes",
+    "people_count": [
+     1626,
+     1688
+    ],
+    "data": [
+     "contact",
+     "account"
+    ],
+    "attack": "exposed"
    }
   },
   {
@@ -17140,6 +18273,140 @@
    }
   },
   {
+   "date": "2021-02-04",
+   "org": "Insurance Bureau of Canada",
+   "title": "Email intrusion at the Insurance Bureau of Canada affects about 1,526 people",
+   "title_fr": "Une intrusion dans la messagerie du Bureau d’assurance du Canada touche environ 1 526 personnes",
+   "summary": "About 1,500 of those affected were vendors whose payment details were in the account; 26 were staff in Alberta.",
+   "summary_fr": "Environ 1 500 des personnes touchées étaient des fournisseurs dont les données de paiement se trouvaient dans le compte; 26 étaient des employés en Alberta.",
+   "sector": "Insurance",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-263.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 1,526 people",
+    "people_fr": "Environ 1 526 personnes",
+    "data": [
+     "contact",
+     "bank",
+     "sin",
+     "dob"
+    ],
+    "attack": "login"
+   }
+  },
+  {
+   "date": "2021-02-04",
+   "org": "Nissan Canada Finance",
+   "title": "Nissan Canada Finance breach affects 1,337 people",
+   "title_fr": "Une fuite chez Nissan Canada Finance touche 1 337 personnes",
+   "summary": "An intruder used a flaw in a cloud server to find a system login.",
+   "summary_fr": "Un intrus a exploité une faille d’un serveur infonuagique pour trouver un identifiant de système.",
+   "sector": "Finance",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/07/P2022-ND-021.pdf"
+    }
+   ],
+   "facts": {
+    "people": "1,337 people",
+    "people_fr": "1 337 personnes",
+    "data": [
+     "contact"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2021-02-02",
+   "org": "Wilson M. Beck Insurance (Alberta)",
+   "title": "Email intrusion at Wilson M. Beck Insurance (Alberta) affects 578 people",
+   "title_fr": "Une intrusion dans la messagerie de Wilson M. Beck Insurance (Alberta) touche 578 personnes",
+   "summary": "A client reported a suspicious message sent from an employee's account.",
+   "summary_fr": "Un client a signalé un message suspect envoyé depuis le compte d’un employé.",
+   "sector": "Insurance",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-213.pdf"
+    }
+   ],
+   "facts": {
+    "people": "578 people",
+    "people_fr": "578 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "card"
+    ],
+    "attack": "login"
+   }
+  },
+  {
+   "date": "2021-01-25",
+   "org": "Premier Tech",
+   "title": "Ransomware attack on Premier Tech affects 2,484 people in Canada",
+   "title_fr": "Une attaque par rançongiciel contre Premier Tech touche 2 484 personnes au Canada",
+   "summary": "Employees' pay information may have been taken between Jan. 13 and 25, 2021. Of those affected, 121 were in Alberta.",
+   "summary_fr": "Des renseignements sur la paie d’employés ont peut-être été pris entre le 13 et le 25 janvier 2021. Parmi les personnes touchées, 121 étaient en Alberta.",
+   "sector": "Manufacturing",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-300.pdf"
+    }
+   ],
+   "facts": {
+    "people": "2,484 people in Canada",
+    "people_fr": "2 484 personnes au Canada",
+    "data": [
+     "work"
+    ],
+    "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2021-01-25",
+   "org": "Robert Thibert",
+   "title": "Ransomware attack on Robert Thibert affects 1,140 people",
+   "title_fr": "Une attaque par rançongiciel contre Robert Thibert touche 1 140 personnes",
+   "summary": "The auto parts distributor said attackers reached a folder with current and former employees' information. Of those affected, 419 were in Alberta.",
+   "summary_fr": "Le distributeur de pièces automobiles a dit que des attaquants avaient accédé à un répertoire contenant des renseignements d’employés actuels et anciens. Parmi les personnes touchées, 419 étaient en Alberta.",
+   "sector": "Manufacturing",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-320.pdf"
+    }
+   ],
+   "facts": {
+    "people": "1,140 people",
+    "people_fr": "1 140 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "bank",
+     "health",
+     "sin"
+    ],
+    "attack": "ransomware"
+   }
+  },
+  {
    "date": "2021-01-22",
    "id": "city-of-toronto-2021-04",
    "org": "City of Toronto",
@@ -17176,6 +18443,252 @@
    }
   },
   {
+   "date": "2021-01-21",
+   "org": "Waste Management",
+   "title": "Waste Management breach affects 3,314 people in Alberta",
+   "title_fr": "Une fuite chez Waste Management touche 3 314 personnes en Alberta",
+   "summary": "The U.S. company, which stores files for its Canadian affiliates, said an intruder was in its network for two days.",
+   "summary_fr": "L’entreprise américaine, qui conserve des dossiers de ses sociétés affiliées canadiennes, a dit qu’un intrus avait passé deux jours dans son réseau.",
+   "sector": "Utilities",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-309.pdf"
+    }
+   ],
+   "facts": {
+    "people": "3,314 people in Alberta",
+    "people_fr": "3 314 personnes en Alberta",
+    "data": [
+     "contact",
+     "sin",
+     "dob",
+     "id"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2021-01-18",
+   "org": "Zumiez Canada",
+   "title": "Zumiez Canada online store compromised, affecting 3,973 people in Alberta",
+   "title_fr": "La boutique en ligne de Zumiez Canada compromise; 3 973 personnes touchées en Alberta",
+   "summary": "Code on zumiez.ca copied card details at checkout at times between August 2020 and January 2021.",
+   "summary_fr": "Un programme placé sur zumiez.ca a copié des données de carte lors du paiement à certains moments entre août 2020 et janvier 2021.",
+   "sector": "Retail",
+   "province": "BC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-209.pdf"
+    }
+   ],
+   "facts": {
+    "people": "3,973 people in Alberta",
+    "people_fr": "3 973 personnes en Alberta",
+    "data": [
+     "contact",
+     "card"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2021-01-07",
+   "org": "Golf Avenue",
+   "title": "Golf Avenue online store compromised, affecting 924 people",
+   "title_fr": "La boutique en ligne de Golf Avenue compromise; 924 personnes touchées",
+   "summary": "Hidden code recorded what customers typed at checkout from Dec. 27, 2020 to Jan. 7, 2021. Of those affected, 42 were in Alberta.",
+   "summary_fr": "Un programme caché a enregistré ce que les clients saisissaient au paiement du 27 décembre 2020 au 7 janvier 2021. Parmi les personnes touchées, 42 étaient en Alberta.",
+   "sector": "Retail",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-208.pdf"
+    }
+   ],
+   "facts": {
+    "people": "924 people",
+    "people_fr": "924 personnes",
+    "data": [
+     "contact",
+     "card",
+     "password"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2021-01-07",
+   "org": "Edmonton Meals on Wheels",
+   "title": "Stolen or missing Edmonton Meals on Wheels equipment held data on 27,163 people",
+   "title_fr": "Du matériel volé ou disparu d’Edmonton Meals on Wheels contenait les données de 27 163 personnes",
+   "summary": "Not a hack: a backup drive went missing from a locked server room, and its encryption had been turned off.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : un disque de sauvegarde a disparu d’une salle de serveurs verrouillée, et son chiffrement avait été désactivé.",
+   "sector": "Social services",
+   "province": "AB",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/07/P2022-ND-023.pdf"
+    }
+   ],
+   "facts": {
+    "people": "27,163 people",
+    "people_fr": "27 163 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "bank",
+     "id",
+     "sin"
+    ]
+   }
+  },
+  {
+   "date": "2021-01-04",
+   "org": "Herbers Autobody Repair",
+   "title": "Email intrusion at Herbers Autobody Repair affects 3,390 people in Alberta",
+   "title_fr": "Une intrusion dans la messagerie de Herbers Autobody Repair touche 3 390 personnes en Alberta",
+   "summary": "A staff member opened an email attachment that contained malware.",
+   "summary_fr": "Un membre du personnel a ouvert une pièce jointe contenant un logiciel malveillant.",
+   "sector": "Retail",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-028.pdf"
+    }
+   ],
+   "facts": {
+    "people": "3,390 people in Alberta",
+    "people_fr": "3 390 personnes en Alberta",
+    "data": [
+     "contact"
+    ],
+    "other": "vehicle details",
+    "other_fr": "renseignements sur le véhicule",
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2021-01-02",
+   "org": "Nissan Canada",
+   "title": "Nissan Canada breach affects about 33,000 people in Canada",
+   "title_fr": "Une fuite chez Nissan Canada touche environ 33 000 personnes au Canada",
+   "summary": "Vehicle identification numbers, names and postal codes of connected-car customers may have been reached. Of those affected, 5,574 were in Alberta.",
+   "summary_fr": "Des numéros d’identification de véhicule, des noms et des codes postaux de clients des services connectés ont peut-être été consultés. Parmi les personnes touchées, 5 574 étaient en Alberta.",
+   "sector": "Retail",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-294.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 33,000 people in Canada",
+    "people_fr": "Environ 33 000 personnes au Canada",
+    "data": [
+     "account"
+    ],
+    "other": "vehicle details",
+    "other_fr": "renseignements sur le véhicule",
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2020-12-29",
+   "org": "AVENIR GLOBAL",
+   "title": "Ransomware attack on AVENIR GLOBAL affects 3,493 people",
+   "title_fr": "Une attaque par rançongiciel contre AVENIR GLOBAL touche 3 493 personnes",
+   "summary": "The communications group said the attack likely began with a phishing email. Of those affected, 19 were in Alberta.",
+   "summary_fr": "Le groupe de communications a dit que l’attaque avait probablement commencé par un courriel d’hameçonnage. Parmi les personnes touchées, 19 étaient en Alberta.",
+   "sector": "Professional services",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-308.pdf"
+    }
+   ],
+   "facts": {
+    "people": "3,493 people",
+    "people_fr": "3 493 personnes",
+    "data": [
+     "contact",
+     "bank",
+     "id",
+     "sin",
+     "health"
+    ],
+    "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2020-12-28",
+   "org": "Don Wheaton Chevrolet GMC Buick Cadillac",
+   "title": "Email intrusion at Don Wheaton Chevrolet GMC Buick Cadillac affects 4,000 people in Alberta",
+   "title_fr": "Une intrusion dans la messagerie de Don Wheaton Chevrolet GMC Buick Cadillac touche 4 000 personnes en Alberta",
+   "summary": "An emailed file infected a service desk computer at the Edmonton dealership and exposed vehicle repair and insurance claim details.",
+   "summary_fr": "Un fichier reçu par courriel a infecté un ordinateur du service du concessionnaire d’Edmonton et exposé des données de réparation et de réclamation.",
+   "sector": "Retail",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-006.pdf"
+    }
+   ],
+   "facts": {
+    "people": "4,000 people in Alberta",
+    "people_fr": "4 000 personnes en Alberta",
+    "data": [
+     "contact",
+     "account"
+    ],
+    "other": "vehicle details",
+    "other_fr": "renseignements sur le véhicule",
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2020-12-27",
+   "org": "Gay Lea Foods",
+   "title": "Ransomware attack on Gay Lea Foods affects about 2,100 people",
+   "title_fr": "Une attaque par rançongiciel contre Gay Lea Foods touche environ 2 100 personnes",
+   "summary": "The dairy co-operative traced the attack to a phishing email opened by an employee.",
+   "summary_fr": "La coopérative laitière a attribué l’attaque à un courriel d’hameçonnage ouvert par un employé.",
+   "sector": "Agriculture",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-317.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 2,100 people",
+    "people_fr": "Environ 2 100 personnes",
+    "data": [
+     "contact",
+     "sin"
+    ],
+    "attack": "ransomware"
+   }
+  },
+  {
    "date": "2020-12-25",
    "org": "Aurora Cannabis",
    "title": "Aurora Cannabis employee data stolen in Christmas Day attack",
@@ -17197,11 +18710,15 @@
     {
      "name": "MJBizDaily",
      "url": "https://mjbizdaily.com/aurora-cannabis-breach-exposes-personal-data-of-former-current-employees/"
+    },
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-009.pdf"
     }
    ],
    "facts": {
-    "people": "An unknown number of current and former employees",
-    "people_fr": "Un nombre inconnu d’employés actuels et anciens",
+    "people": "At least 155 people in Alberta",
+    "people_fr": "Au moins 155 personnes en Alberta",
     "data": [
      "id",
      "card",
@@ -17209,6 +18726,90 @@
      "bank"
     ],
     "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2020-12-20",
+   "org": "Communauto",
+   "title": "Ransomware attack on Communauto affects 9,950 people in Alberta",
+   "title_fr": "Une attaque par rançongiciel contre Communauto touche 9 950 personnes en Alberta",
+   "summary": "An administrator password was stolen through phishing. The attackers took records and reportedly destroyed them later.",
+   "summary_fr": "Un mot de passe d’administrateur a été volé par hameçonnage. Les attaquants ont pris des dossiers, qu’ils auraient ensuite détruits.",
+   "sector": "Transportation",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-166.pdf"
+    }
+   ],
+   "facts": {
+    "people": "9,950 people in Alberta",
+    "people_fr": "9 950 personnes en Alberta",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "id",
+     "bank"
+    ],
+    "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2020-12-18",
+   "org": "Datatax Business Services",
+   "title": "Ransomware attack on Datatax Business Services affects 6,100 people",
+   "title_fr": "Une attaque par rançongiciel contre Datatax Business Services touche 6 100 personnes",
+   "summary": "The MountLocker group's software infected several computers and servers. The entry point was not found. Of those affected, 2,158 were in Alberta.",
+   "summary_fr": "Le logiciel du groupe MountLocker a infecté plusieurs ordinateurs et serveurs. Le point d’entrée n’a pas été trouvé. Parmi les personnes touchées, 2 158 étaient en Alberta.",
+   "sector": "Professional services",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-201.pdf"
+    }
+   ],
+   "facts": {
+    "people": "6,100 people",
+    "people_fr": "6 100 personnes",
+    "data": [
+     "contact",
+     "sin",
+     "bank"
+    ],
+    "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2020-12-05",
+   "org": "CDN Controls",
+   "title": "Ransomware attack on CDN Controls affects 870 people in Alberta",
+   "title_fr": "Une attaque par rançongiciel contre CDN Controls touche 870 personnes en Alberta",
+   "summary": "Employees' information was copied and posted on the attackers' leak site.",
+   "summary_fr": "Des renseignements d’employés ont été copiés et publiés sur le site de fuites des attaquants.",
+   "sector": "Energy",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-042.pdf"
+    }
+   ],
+   "facts": {
+    "people": "870 people in Alberta",
+    "people_fr": "870 personnes en Alberta",
+    "data": [
+     "contact",
+     "bank",
+     "sin",
+     "work"
+    ],
+    "attack": "ransomware"
    }
   },
   {
@@ -17250,6 +18851,59 @@
     "other": "scanned personal cheques",
     "other_fr": "chèques personnels numérisés",
     "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2020-11-30",
+   "org": "UiPath",
+   "title": "UiPath breach affects 6,856 people in Canada",
+   "title_fr": "Une fuite chez UiPath touche 6 856 personnes au Canada",
+   "summary": "A file on people taking the software company's online courses was found on a public website.",
+   "summary_fr": "Un fichier sur les participants aux cours en ligne de l’éditeur de logiciels a été trouvé sur un site public.",
+   "sector": "Technology",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-218.pdf"
+    }
+   ],
+   "facts": {
+    "people": "6,856 people in Canada",
+    "people_fr": "6 856 personnes au Canada",
+    "data": [
+     "contact",
+     "account"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2020-11-30",
+   "org": "Keyera",
+   "title": "Keyera exposes 2,690 people's information by mistake",
+   "title_fr": "Keyera expose par erreur les renseignements de 2 690 personnes",
+   "summary": "Not a hack: its new benefits provider emailed a file on employees and their dependents to the wrong address.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : son nouveau fournisseur d’avantages sociaux a envoyé un fichier sur les employés et leurs personnes à charge à la mauvaise adresse.",
+   "sector": "Energy",
+   "province": "AB",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-275.pdf"
+    }
+   ],
+   "facts": {
+    "people": "2,690 people",
+    "people_fr": "2 690 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "work"
+    ],
+    "attack": "exposed"
    }
   },
   {
@@ -17306,10 +18960,50 @@
     {
      "name": "Insurance Business Canada",
      "url": "https://insurancebusinessmag.com/ca/news/cyber/malicious-actors-publish-data-stolen-from-fuel-company-241242.aspx"
+    },
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-154.pdf"
     }
    ],
    "facts": {
-    "attack": "unauthorized"
+    "people": "About 700 people",
+    "people_fr": "Environ 700 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "id",
+     "work"
+    ],
+    "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2020-11-11",
+   "org": "SE Canada",
+   "title": "Ransomware attack on SE Canada affects 225,176 people",
+   "title_fr": "Une attaque par rançongiciel contre SE Canada touche 225 176 personnes",
+   "summary": "Names, addresses, phone numbers and equipment types were involved. Intruders may have been in since Oct. 9, 2020. Of those affected, 56,718 were in Alberta.",
+   "summary_fr": "Des noms, des adresses, des numéros de téléphone et des types d’équipement sont touchés. Les intrus étaient peut-être présents depuis le 9 octobre 2020. Parmi les personnes touchées, 56 718 étaient en Alberta.",
+   "sector": "Other",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-228.pdf"
+    }
+   ],
+   "facts": {
+    "people": "225,176 people",
+    "people_fr": "225 176 personnes",
+    "data": [
+     "contact"
+    ],
+    "other": "type of equipment",
+    "other_fr": "type d’équipement",
+    "attack": "ransomware"
    }
   },
   {
@@ -17377,6 +19071,33 @@
    ],
    "facts": {
     "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2020-11-03",
+   "org": "Direct Energy",
+   "title": "Breach at a supplier of Direct Energy affects 26,470 people in Alberta",
+   "title_fr": "Une fuite chez un fournisseur de Direct Energy touche 26 470 personnes en Alberta",
+   "summary": "Ransomware attackers stole customer data from its service provider Kitewheel and managed to decrypt it.",
+   "summary_fr": "Des auteurs d’une attaque par rançongiciel ont volé des données de clients chez son fournisseur Kitewheel et ont réussi à les déchiffrer.",
+   "sector": "Energy",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-071.pdf"
+    }
+   ],
+   "facts": {
+    "people": "26,470 people in Alberta",
+    "people_fr": "26 470 personnes en Alberta",
+    "data": [
+     "contact",
+     "password",
+     "bank"
+    ],
+    "attack": "supplier"
    }
   },
   {
@@ -17469,6 +19190,32 @@
    }
   },
   {
+   "date": "2020-10-28",
+   "org": "Home Depot Canada",
+   "title": "Home Depot Canada exposes 2,631 people's information by mistake",
+   "title_fr": "Home Depot Canada expose par erreur les renseignements de 2 631 personnes",
+   "summary": "Not a hack: a system error sent customers emails about other people's orders. Of those affected, 236 were in Alberta.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : une erreur de système a envoyé à des clients des courriels sur les commandes d’autres personnes. Parmi les personnes touchées, 236 étaient en Alberta.",
+   "sector": "Retail",
+   "province": "ON",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-157.pdf"
+    }
+   ],
+   "facts": {
+    "people": "2,631 people",
+    "people_fr": "2 631 personnes",
+    "data": [
+     "contact",
+     "account"
+    ],
+    "attack": "exposed"
+   }
+  },
+  {
    "date": "2020-10-25",
    "id": "stelco-2020-10-26",
    "org": "Stelco",
@@ -17494,6 +19241,61 @@
     }
    ],
    "facts": {}
+  },
+  {
+   "date": "2020-10-25",
+   "org": "USNR",
+   "title": "Ransomware attack on USNR affects 1,234 people in Canada",
+   "title_fr": "Une attaque par rançongiciel contre USNR touche 1 234 personnes au Canada",
+   "summary": "A fake browser update let attackers into the U.S. sawmill equipment maker's network, which held employee records. Of those affected, 2 were in Alberta.",
+   "summary_fr": "Une fausse mise à jour de navigateur a ouvert aux attaquants le réseau du fabricant américain d’équipement de scierie, qui contenait des dossiers d’employés. Parmi les personnes touchées, 2 étaient en Alberta.",
+   "sector": "Manufacturing",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-200.pdf"
+    }
+   ],
+   "facts": {
+    "people": "1,234 people in Canada",
+    "people_fr": "1 234 personnes au Canada",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "bank"
+    ],
+    "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2020-10-22",
+   "org": "TransUnion Canada",
+   "title": "TransUnion Canada breach affects 705 people in Alberta",
+   "title_fr": "Une fuite chez TransUnion Canada touche 705 personnes en Alberta",
+   "summary": "An unusually high number of login attempts hit the site where people view their credit file.",
+   "summary_fr": "Un nombre anormalement élevé de tentatives de connexion a visé le site où l’on consulte son dossier de crédit.",
+   "sector": "Finance",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-237.pdf"
+    }
+   ],
+   "facts": {
+    "people": "705 people in Alberta",
+    "people_fr": "705 personnes en Alberta",
+    "data": [
+     "contact",
+     "dob",
+     "account"
+    ],
+    "attack": "login"
+   }
   },
   {
    "date": "2020-10-19",
@@ -17535,6 +19337,87 @@
    }
   },
   {
+   "date": "2020-10-15",
+   "org": "Christian Labour Association of Canada (CLAC)",
+   "title": "Ransomware attack on the Christian Labour Association of Canada (CLAC) affects 620 people",
+   "title_fr": "Une attaque par rançongiciel contre la Christian Labour Association of Canada (CLAC) touche 620 personnes",
+   "summary": "The union said servers were encrypted and records were likely taken. Of those affected, 100 were in Alberta.",
+   "summary_fr": "Le syndicat a dit que des serveurs avaient été chiffrés et que des dossiers avaient probablement été pris. Parmi les personnes touchées, 100 étaient en Alberta.",
+   "sector": "Non-profit",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-229.pdf"
+    }
+   ],
+   "facts": {
+    "people": "620 people",
+    "people_fr": "620 personnes",
+    "data": [
+     "contact",
+     "sin",
+     "dob",
+     "bank"
+    ],
+    "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2020-10-15",
+   "org": "Operation Eyesight Universal",
+   "title": "Blackbaud breach affects 109,539 people in Canada linked to Operation Eyesight Universal",
+   "title_fr": "La fuite chez Blackbaud touche 109 539 personnes au Canada liées à Operation Eyesight Universal",
+   "summary": "Blackbaud, its former donor records provider, had not deleted its data and was hit by ransomware in May 2020. Of those affected, 39,483 were in Alberta.",
+   "summary_fr": "Blackbaud, son ancien fournisseur de gestion des dons, n’avait pas supprimé ses données et a été victime d’un rançongiciel en mai 2020. Parmi les personnes touchées, 39 483 étaient en Alberta.",
+   "sector": "Non-profit",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-319.pdf"
+    }
+   ],
+   "facts": {
+    "people": "109,539 people in Canada",
+    "people_fr": "109 539 personnes au Canada",
+    "data": [
+     "contact"
+    ],
+    "other": "donation or engagement history",
+    "other_fr": "historique des dons ou des relations avec l’organisme",
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2020-10-14",
+   "org": "College of Licensed Practical Nurses of Alberta",
+   "title": "Breach at a supplier of the College of Licensed Practical Nurses of Alberta affects 9,585 people",
+   "title_fr": "Une fuite chez un fournisseur du College of Licensed Practical Nurses of Alberta touche 9 585 personnes",
+   "summary": "The company hosting its online learning system was compromised.",
+   "summary_fr": "L’entreprise qui héberge son système d’apprentissage en ligne a été piratée.",
+   "sector": "Health",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-278.pdf"
+    }
+   ],
+   "facts": {
+    "people": "9,585 people",
+    "people_fr": "9 585 personnes",
+    "data": [
+     "contact",
+     "password"
+    ],
+    "attack": "supplier"
+   }
+  },
+  {
    "date": "2020-10-05",
    "id": "olymel-2020-10",
    "org": "Olymel",
@@ -17568,6 +19451,31 @@
    }
   },
   {
+   "date": "2020-10-03",
+   "org": "NeuroTrition",
+   "title": "Insider misuse of NeuroTrition data affects 1,937 people in Alberta",
+   "title_fr": "Un usage abusif à l’interne des données de NeuroTrition touche 1 937 personnes en Alberta",
+   "summary": "Not an outside hack: a former contractor got into its mailing list account without permission.",
+   "summary_fr": "Il ne s’agit pas d’un piratage externe : une personne ayant été contractuelle a accédé sans permission au compte de sa liste d’envoi.",
+   "sector": "Health",
+   "province": "AB",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-159.pdf"
+    }
+   ],
+   "facts": {
+    "people": "1,937 people in Alberta",
+    "people_fr": "1 937 personnes en Alberta",
+    "data": [
+     "contact"
+    ],
+    "attack": "exposed"
+   }
+  },
+  {
    "date": "2020-09-29",
    "org": "Medisys Health Group",
    "title": "Medisys pays ransom after breach affecting about 60,000 clients",
@@ -17594,6 +19502,91 @@
      "contact",
      "health",
      "id"
+    ],
+    "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2020-09-27",
+   "org": "Leede Jones Gable",
+   "title": "Ransomware attack on Leede Jones Gable affects 12,090 people",
+   "title_fr": "Une attaque par rançongiciel contre Leede Jones Gable touche 12 090 personnes",
+   "summary": "The attackers used stolen logins. Client records were on the dark web for four days before being taken down. Of those affected, 2,638 were in Alberta.",
+   "summary_fr": "Les attaquants ont utilisé des identifiants volés. Des dossiers de clients sont restés quatre jours sur le web clandestin avant d’être retirés. Parmi les personnes touchées, 2 638 étaient en Alberta.",
+   "sector": "Finance",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-181.pdf"
+    }
+   ],
+   "facts": {
+    "people": "12,090 people",
+    "people_fr": "12 090 personnes",
+    "data": [
+     "contact",
+     "sin",
+     "dob",
+     "account"
+    ],
+    "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2020-09-26",
+   "org": "Arthur J. Gallagher Canada",
+   "title": "Ransomware attack on Arthur J. Gallagher Canada affects 47,241 people",
+   "title_fr": "Une attaque par rançongiciel contre Arthur J. Gallagher Canada touche 47 241 personnes",
+   "summary": "The insurance broker said intruders had been in parts of its network since June 2020. Of those affected, about 1,073 were in Alberta.",
+   "summary_fr": "Le courtier d’assurance a dit que des intrus étaient présents dans des parties de son réseau depuis juin 2020. Parmi les personnes touchées, environ 1 073 étaient en Alberta.",
+   "sector": "Insurance",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/07/P2022-ND-028.pdf"
+    }
+   ],
+   "facts": {
+    "people": "47,241 people",
+    "people_fr": "47 241 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "bank",
+     "health",
+     "sin",
+     "id"
+    ],
+    "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2020-09-24",
+   "org": "Goodfellow",
+   "title": "Ransomware attack on Goodfellow affects 1,200 people",
+   "title_fr": "Une attaque par rançongiciel contre Goodfellow touche 1 200 personnes",
+   "summary": "The wood products distributor said there was evidence that some personal information was taken.",
+   "summary_fr": "Le distributeur de produits du bois a dit avoir des preuves que certains renseignements personnels avaient été pris.",
+   "sector": "Manufacturing",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-252.pdf"
+    }
+   ],
+   "facts": {
+    "people": "1,200 people",
+    "people_fr": "1 200 personnes",
+    "data": [
+     "contact",
+     "bank",
+     "sin"
     ],
     "attack": "ransomware"
    }
@@ -17717,6 +19710,138 @@
    }
   },
   {
+   "date": "2020-09-08",
+   "org": "Guillevin International",
+   "title": "Ransomware attack on Guillevin International affects 1,500 people",
+   "title_fr": "Une attaque par rançongiciel contre Guillevin International touche 1 500 personnes",
+   "summary": "The electrical supplier said attackers got in through phishing and took files containing social insurance numbers. Of those affected, 125 were in Alberta.",
+   "summary_fr": "Le distributeur de matériel électrique a dit que des attaquants étaient entrés par hameçonnage et avaient pris des fichiers contenant des numéros d’assurance sociale. Parmi les personnes touchées, 125 étaient en Alberta.",
+   "sector": "Retail",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-216.pdf"
+    }
+   ],
+   "facts": {
+    "people": "1,500 people",
+    "people_fr": "1 500 personnes",
+    "data": [
+     "sin"
+    ],
+    "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2020-09-02",
+   "org": "Co-operators General Insurance",
+   "title": "Insider misuse of Co-operators General Insurance data affects about 1,900 people",
+   "title_fr": "Un usage abusif à l’interne des données de Co-operators Assurance générale touche environ 1 900 personnes",
+   "summary": "Not a hack: an employee of an independent agency emailed client documents to a personal account. Of those affected, 7 were in Alberta.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : une personne employée par une agence indépendante a envoyé des documents de clients à son courriel personnel. Parmi les personnes touchées, 7 étaient en Alberta.",
+   "sector": "Insurance",
+   "province": "ON",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-172.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 1,900 people",
+    "people_fr": "Environ 1 900 personnes",
+    "data": [
+     "contact",
+     "account"
+    ],
+    "attack": "exposed"
+   }
+  },
+  {
+   "date": "2020-08-31",
+   "org": "Powerside",
+   "title": "Email intrusion at Powerside affects 874 people in Canada",
+   "title_fr": "Une intrusion dans la messagerie de Powerside touche 874 personnes au Canada",
+   "summary": "An intruder forwarded an employee's email and wrote to business contacts. Of those affected, about 45 were in Alberta.",
+   "summary_fr": "Un intrus a fait réacheminer les courriels d’un employé et a écrit à des contacts d’affaires. Parmi les personnes touchées, environ 45 étaient en Alberta.",
+   "sector": "Technology",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-190.pdf"
+    }
+   ],
+   "facts": {
+    "people": "874 people in Canada",
+    "people_fr": "874 personnes au Canada",
+    "data": [
+     "contact",
+     "work"
+    ],
+    "attack": "login"
+   }
+  },
+  {
+   "date": "2020-08-26",
+   "org": "Royal Camp Services",
+   "title": "Ransomware attack on Royal Camp Services affects 3,986 people",
+   "title_fr": "Une attaque par rançongiciel contre Royal Camp Services touche 3 986 personnes",
+   "summary": "Employee records of the work camp operator and its affiliates may have been reached. It found no sign that files were taken. Of those affected, 1,959 were in Alberta.",
+   "summary_fr": "Des dossiers d’employés de l’exploitant de camps de travail et de ses sociétés affiliées ont peut-être été consultés. Il n’a trouvé aucun signe de vol de fichiers. Parmi les personnes touchées, 1 959 étaient en Alberta.",
+   "sector": "Hospitality",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-198.pdf"
+    }
+   ],
+   "facts": {
+    "people": "3,986 people",
+    "people_fr": "3 986 personnes",
+    "data": [
+     "contact",
+     "sin",
+     "dob",
+     "bank",
+     "work"
+    ],
+    "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2020-08-24",
+   "org": "Woodstream Canada (DynaTrap)",
+   "title": "Woodstream Canada (DynaTrap) online store compromised, affecting 1,883 people",
+   "title_fr": "La boutique en ligne de Woodstream Canada (DynaTrap) compromise; 1 883 personnes touchées",
+   "summary": "A flaw in the insect trap brand's online store let an intruder add code to it. Orders may have been intercepted until Sept. 9, 2020. Of those affected, 246 were in Alberta.",
+   "summary_fr": "Une faille de la boutique en ligne de la marque de pièges à insectes a permis à un intrus d’y ajouter un programme. Des commandes ont peut-être été interceptées jusqu’au 9 septembre 2020. Parmi les personnes touchées, 246 étaient en Alberta.",
+   "sector": "Retail",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-266.pdf"
+    }
+   ],
+   "facts": {
+    "people": "1,883 people",
+    "people_fr": "1 883 personnes",
+    "data": [
+     "contact",
+     "account"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
    "date": "2020-08-19",
    "org": "TFI International (Canpar, Loomis Express, ICS Courier)",
    "title": "Ransomware hits TFI International courier divisions",
@@ -17738,9 +19863,21 @@
     {
      "name": "FreightWaves",
      "url": "https://www.freightwaves.com/news/breaking-news-tfi-ransomware-attack-hits-canadian-courier-divisions"
+    },
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-339.pdf"
     }
    ],
    "facts": {
+    "people": "At least 6,715 people, at Canpar alone",
+    "people_fr": "Au moins 6 715 personnes, chez Canpar seulement",
+    "data": [
+     "contact",
+     "sin",
+     "card",
+     "work"
+    ],
     "attack": "ransomware"
    }
   },
@@ -17766,10 +19903,22 @@
     {
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/darkside-ransomware-hits-north-american-real-estate-developer/"
+    },
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-040.pdf"
     }
    ],
    "facts": {
+    "people": "391 people, not counting beneficiaries and dependents",
+    "people_fr": "391 personnes, sans compter les bénéficiaires et les personnes à charge",
     "data": [
+     "contact",
+     "dob",
+     "sin",
+     "id",
+     "bank",
+     "health",
      "work"
     ],
     "attack": "ransomware"
@@ -17882,6 +20031,59 @@
    }
   },
   {
+   "date": "2020-08-09",
+   "org": "Luxottica",
+   "title": "Luxottica breach affects 4,898 people in Alberta",
+   "title_fr": "Une fuite chez Luxottica touche 4 898 personnes en Alberta",
+   "summary": "An automated attack hit the eye care company's appointment booking system, which held notes from health professionals.",
+   "summary_fr": "Une attaque automatisée a visé le système de rendez-vous de l’entreprise de soins de la vue, qui contenait des notes de professionnels de la santé.",
+   "sector": "Health",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-117.pdf"
+    }
+   ],
+   "facts": {
+    "people": "4,898 people in Alberta",
+    "people_fr": "4 898 personnes en Alberta",
+    "data": [
+     "contact",
+     "health"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2020-08-07",
+   "org": "FabFitFun",
+   "title": "FabFitFun online store compromised, affecting about 1,974 people in Alberta",
+   "title_fr": "La boutique en ligne de FabFitFun compromise; environ 1 974 personnes touchées en Alberta",
+   "summary": "Code on the sign-up pages may have copied new members' card details between April and August 2020.",
+   "summary_fr": "Un programme placé sur les pages d’inscription a peut-être copié les données de carte de nouveaux membres entre avril et août 2020.",
+   "sector": "Retail",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-149.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 1,974 people in Alberta",
+    "people_fr": "Environ 1 974 personnes en Alberta",
+    "data": [
+     "contact",
+     "card",
+     "password"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
    "date": "2020-08-05",
    "org": "Trent University",
    "title": "Trent University notifies community of Blackbaud data incident",
@@ -17932,6 +20134,32 @@
    }
   },
   {
+   "date": "2020-07-23",
+   "org": "Edward Jones (Canada)",
+   "title": "Breach at a supplier of Edward Jones (Canada) affects about 10,725 people",
+   "title_fr": "Une fuite chez un fournisseur d’Edward Jones (Canada) touche environ 10 725 personnes",
+   "summary": "Ransomware hit M.J. Brunner, a company working for its investment provider SEI. Of those affected, 2,107 were in Alberta.",
+   "summary_fr": "Un rançongiciel a frappé M.J. Brunner, une société qui travaillait pour son fournisseur de placements SEI. Parmi les personnes touchées, 2 107 étaient en Alberta.",
+   "sector": "Finance",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-187.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 10,725 people",
+    "people_fr": "Environ 10 725 personnes",
+    "data": [
+     "contact",
+     "account"
+    ],
+    "attack": "supplier"
+   }
+  },
+  {
    "date": "2020-07-19",
    "org": "Durham Radio",
    "title": "Ransomware briefly knocks five Durham Radio stations off air",
@@ -17949,6 +20177,34 @@
    ],
    "facts": {
     "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2020-07-17",
+   "org": "Mennonite Economic Development Associates of Canada (MEDA)",
+   "title": "Blackbaud breach affects 28,861 people linked to Mennonite Economic Development Associates of Canada (MEDA)",
+   "title_fr": "La fuite chez Blackbaud touche 28 861 personnes liées à Mennonite Economic Development Associates of Canada (MEDA)",
+   "summary": "Blackbaud, which stored its donor or alumni records, was hit by ransomware between February and May 2020 and said a copy of some data was taken. Of those affected, 339 were in Alberta.",
+   "summary_fr": "Blackbaud, qui conservait ses dossiers de donateurs ou d’anciens, a été victime d’un rançongiciel entre février et mai 2020 et a dit qu’une copie de certaines données avait été prise. Parmi les personnes touchées, 339 étaient en Alberta.",
+   "sector": "Non-profit",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-134.pdf"
+    }
+   ],
+   "facts": {
+    "people": "28,861 people",
+    "people_fr": "28 861 personnes",
+    "data": [
+     "contact",
+     "dob"
+    ],
+    "other": "donation or engagement history",
+    "other_fr": "historique des dons ou des relations avec l’organisme",
+    "attack": "supplier"
    }
   },
   {
@@ -17980,6 +20236,283 @@
     "other": "donation and engagement history",
     "other_fr": "historique des dons et des relations avec l’organisme",
     "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2020-07-16",
+   "org": "Evangelical Fellowship of Canada",
+   "title": "Blackbaud breach affects 77,326 people linked to the Evangelical Fellowship of Canada",
+   "title_fr": "La fuite chez Blackbaud touche 77 326 personnes liées à l’Alliance évangélique du Canada",
+   "summary": "Blackbaud, which stored its donor or alumni records, was hit by ransomware between February and May 2020 and said a copy of some data was taken. Of those affected, 10,860 were in Alberta.",
+   "summary_fr": "Blackbaud, qui conservait ses dossiers de donateurs ou d’anciens, a été victime d’un rançongiciel entre février et mai 2020 et a dit qu’une copie de certaines données avait été prise. Parmi les personnes touchées, 10 860 étaient en Alberta.",
+   "sector": "Non-profit",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-115.pdf"
+    }
+   ],
+   "facts": {
+    "people": "77,326 people",
+    "people_fr": "77 326 personnes",
+    "data": [
+     "contact"
+    ],
+    "other": "donation or engagement history",
+    "other_fr": "historique des dons ou des relations avec l’organisme",
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2020-07-16",
+   "org": "Ashbury College",
+   "title": "Blackbaud breach affects 25,000 people linked to Ashbury College",
+   "title_fr": "La fuite chez Blackbaud touche 25 000 personnes liées à Ashbury College",
+   "summary": "Blackbaud, which stored its donor or alumni records, was hit by ransomware between February and May 2020 and said a copy of some data was taken. Of those affected, about 197 were in Alberta.",
+   "summary_fr": "Blackbaud, qui conservait ses dossiers de donateurs ou d’anciens, a été victime d’un rançongiciel entre février et mai 2020 et a dit qu’une copie de certaines données avait été prise. Parmi les personnes touchées, environ 197 étaient en Alberta.",
+   "sector": "Education",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-157.pdf"
+    }
+   ],
+   "facts": {
+    "people": "25,000 people",
+    "people_fr": "25 000 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "school"
+    ],
+    "other": "donation or engagement history",
+    "other_fr": "historique des dons ou des relations avec l’organisme",
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2020-07-16",
+   "org": "Ambrose University",
+   "title": "Blackbaud breach affects 21,691 people in Alberta linked to Ambrose University",
+   "title_fr": "La fuite chez Blackbaud touche 21 691 personnes en Alberta liées à Ambrose University",
+   "summary": "Blackbaud, which stored its donor or alumni records, was hit by ransomware between February and May 2020 and said a copy of some data was taken.",
+   "summary_fr": "Blackbaud, qui conservait ses dossiers de donateurs ou d’anciens, a été victime d’un rançongiciel entre février et mai 2020 et a dit qu’une copie de certaines données avait été prise.",
+   "sector": "Education",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-171.pdf"
+    }
+   ],
+   "facts": {
+    "people": "21,691 people in Alberta",
+    "people_fr": "21 691 personnes en Alberta",
+    "data": [
+     "contact",
+     "dob",
+     "school"
+    ],
+    "other": "donation or engagement history",
+    "other_fr": "historique des dons ou des relations avec l’organisme",
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2020-07-16",
+   "org": "Hull Services",
+   "title": "Blackbaud breach affects about 7,500 people linked to Hull Services",
+   "title_fr": "La fuite chez Blackbaud touche environ 7 500 personnes liées à Hull Services",
+   "summary": "Blackbaud, which stored its donor or alumni records, was hit by ransomware between February and May 2020 and said a copy of some data was taken.",
+   "summary_fr": "Blackbaud, qui conservait ses dossiers de donateurs ou d’anciens, a été victime d’un rançongiciel entre février et mai 2020 et a dit qu’une copie de certaines données avait été prise.",
+   "sector": "Social services",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-182.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 7,500 people",
+    "people_fr": "Environ 7 500 personnes",
+    "data": [
+     "contact",
+     "dob"
+    ],
+    "other": "donation or engagement history",
+    "other_fr": "historique des dons ou des relations avec l’organisme",
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2020-07-16",
+   "org": "Save the Children (U.S.)",
+   "title": "Blackbaud breach affects 25,269 people in Canada linked to Save the Children (U.S.)",
+   "title_fr": "La fuite chez Blackbaud touche 25 269 personnes au Canada liées à Save the Children (États-Unis)",
+   "summary": "Blackbaud, which stored its donor or alumni records, was hit by ransomware between February and May 2020 and said a copy of some data was taken. Of those affected, 2,931 were in Alberta.",
+   "summary_fr": "Blackbaud, qui conservait ses dossiers de donateurs ou d’anciens, a été victime d’un rançongiciel entre février et mai 2020 et a dit qu’une copie de certaines données avait été prise. Parmi les personnes touchées, 2 931 étaient en Alberta.",
+   "sector": "Non-profit",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-191.pdf"
+    }
+   ],
+   "facts": {
+    "people": "25,269 people in Canada",
+    "people_fr": "25 269 personnes au Canada",
+    "data": [
+     "contact",
+     "dob"
+    ],
+    "other": "donation or engagement history",
+    "other_fr": "historique des dons ou des relations avec l’organisme",
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2020-07-16",
+   "org": "Canadian Bible Society",
+   "title": "Blackbaud breach affects 17,575 people linked to the Canadian Bible Society",
+   "title_fr": "La fuite chez Blackbaud touche 17 575 personnes liées à la Société biblique canadienne",
+   "summary": "Blackbaud, which stored its donor or alumni records, was hit by ransomware between February and May 2020 and said a copy of some data was taken. Of those affected, 2,899 were in Alberta.",
+   "summary_fr": "Blackbaud, qui conservait ses dossiers de donateurs ou d’anciens, a été victime d’un rançongiciel entre février et mai 2020 et a dit qu’une copie de certaines données avait été prise. Parmi les personnes touchées, 2 899 étaient en Alberta.",
+   "sector": "Non-profit",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-195.pdf"
+    }
+   ],
+   "facts": {
+    "people": "17,575 people",
+    "people_fr": "17 575 personnes",
+    "data": [
+     "contact"
+    ],
+    "other": "donation or engagement history",
+    "other_fr": "historique des dons ou des relations avec l’organisme",
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2020-07-16",
+   "org": "Food Banks Canada",
+   "title": "Blackbaud breach affects 63,792 people linked to Food Banks Canada",
+   "title_fr": "La fuite chez Blackbaud touche 63 792 personnes liées à Banques alimentaires Canada",
+   "summary": "Blackbaud, which stored its donor or alumni records, was hit by ransomware between February and May 2020 and said a copy of some data was taken.",
+   "summary_fr": "Blackbaud, qui conservait ses dossiers de donateurs ou d’anciens, a été victime d’un rançongiciel entre février et mai 2020 et a dit qu’une copie de certaines données avait été prise.",
+   "sector": "Non-profit",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-197.pdf"
+    }
+   ],
+   "facts": {
+    "people": "63,792 people",
+    "people_fr": "63 792 personnes",
+    "data": [
+     "contact"
+    ],
+    "other": "donation or engagement history",
+    "other_fr": "historique des dons ou des relations avec l’organisme",
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2020-07-16",
+   "org": "Heart and Stroke Foundation",
+   "title": "Blackbaud breach affects 7,111,322 people linked to the Heart and Stroke Foundation",
+   "title_fr": "La fuite chez Blackbaud touche 7 111 322 personnes liées à la Fondation des maladies du cœur et de l’AVC",
+   "summary": "Blackbaud, which stored its donor or alumni records, was hit by ransomware between February and May 2020 and said a copy of some data was taken. Of those affected, 1,057,405 were in Alberta.",
+   "summary_fr": "Blackbaud, qui conservait ses dossiers de donateurs ou d’anciens, a été victime d’un rançongiciel entre février et mai 2020 et a dit qu’une copie de certaines données avait été prise. Parmi les personnes touchées, 1 057 405 étaient en Alberta.",
+   "sector": "Health",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-198.pdf"
+    }
+   ],
+   "facts": {
+    "people": "7,111,322 people",
+    "people_fr": "7 111 322 personnes",
+    "data": [
+     "contact"
+    ],
+    "other": "donation or engagement history",
+    "other_fr": "historique des dons ou des relations avec l’organisme",
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2020-07-16",
+   "org": "Opportunity International Canada",
+   "title": "Blackbaud breach affects 8,306 people linked to Opportunity International Canada",
+   "title_fr": "La fuite chez Blackbaud touche 8 306 personnes liées à Opportunity International Canada",
+   "summary": "Blackbaud, which stored its donor or alumni records, was hit by ransomware between February and May 2020 and said a copy of some data was taken. Of those affected, 2,634 were in Alberta.",
+   "summary_fr": "Blackbaud, qui conservait ses dossiers de donateurs ou d’anciens, a été victime d’un rançongiciel entre février et mai 2020 et a dit qu’une copie de certaines données avait été prise. Parmi les personnes touchées, 2 634 étaient en Alberta.",
+   "sector": "Non-profit",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-107.pdf"
+    }
+   ],
+   "facts": {
+    "people": "8,306 people",
+    "people_fr": "8 306 personnes",
+    "data": [
+     "contact"
+    ],
+    "other": "donation or engagement history",
+    "other_fr": "historique des dons ou des relations avec l’organisme",
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2020-07-16",
+   "org": "Canadian Crossroads International",
+   "title": "Blackbaud breach affects 3,176 people in Alberta linked to Canadian Crossroads International",
+   "title_fr": "La fuite chez Blackbaud touche 3 176 personnes en Alberta liées à Carrefour international",
+   "summary": "Blackbaud, which stored its donor or alumni records, was hit by ransomware between February and May 2020 and said a copy of some data was taken.",
+   "summary_fr": "Blackbaud, qui conservait ses dossiers de donateurs ou d’anciens, a été victime d’un rançongiciel entre février et mai 2020 et a dit qu’une copie de certaines données avait été prise.",
+   "sector": "Non-profit",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-111.pdf"
+    }
+   ],
+   "facts": {
+    "people": "3,176 people in Alberta",
+    "people_fr": "3 176 personnes en Alberta",
+    "data": [
+     "contact",
+     "dob"
+    ],
+    "other": "donation or engagement history",
+    "other_fr": "historique des dons ou des relations avec l’organisme",
+    "attack": "supplier"
    }
   },
   {
@@ -18026,6 +20559,61 @@
    }
   },
   {
+   "date": "2020-07-11",
+   "org": "LiveAuctioneers",
+   "title": "Breach at a supplier of LiveAuctioneers affects 20,661 people in Alberta",
+   "title_fr": "Une fuite chez un fournisseur de LiveAuctioneers touche 20 661 personnes en Alberta",
+   "summary": "Attackers took a database through a technology provider, and it was later offered for sale.",
+   "summary_fr": "Des attaquants ont pris une base de données par l’entremise d’un fournisseur de technologie; elle a ensuite été mise en vente.",
+   "sector": "Retail",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-165.pdf"
+    }
+   ],
+   "facts": {
+    "people": "20,661 people in Alberta",
+    "people_fr": "20 661 personnes en Alberta",
+    "data": [
+     "contact",
+     "password"
+    ],
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2020-07-10",
+   "org": "Dillon Consulting",
+   "title": "Ransomware attack on Dillon Consulting affects 1,519 people",
+   "title_fr": "Une attaque par rançongiciel contre Dillon Consulting touche 1 519 personnes",
+   "summary": "The engineering firm's whole computer system was encrypted and some information was downloaded. Of those affected, 82 were in Alberta.",
+   "summary_fr": "Tout le système informatique de la firme d’ingénierie a été chiffré et certains renseignements ont été téléchargés. Parmi les personnes touchées, 82 étaient en Alberta.",
+   "sector": "Professional services",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-238.pdf"
+    }
+   ],
+   "facts": {
+    "people": "1,519 people",
+    "people_fr": "1 519 personnes",
+    "data": [
+     "contact",
+     "sin",
+     "dob",
+     "id",
+     "bank"
+    ],
+    "attack": "ransomware"
+   }
+  },
+  {
    "date": "2020-07-03",
    "org": "Royal Military College of Canada",
    "title": "Military college network knocked offline by malware",
@@ -18054,6 +20642,33 @@
     }
    ],
    "facts": {}
+  },
+  {
+   "date": "2020-07-02",
+   "org": "SimpleTax",
+   "title": "Reused passwords open SimpleTax accounts, affecting about 1,676 people in Alberta",
+   "title_fr": "Des mots de passe réutilisés ouvrent des comptes de SimpleTax; environ 1 676 personnes touchées en Alberta",
+   "summary": "Logins stolen from other sites were used to open tax software accounts from June 28 to July 2, 2020.",
+   "summary_fr": "Des identifiants volés sur d’autres sites ont servi à ouvrir des comptes du logiciel d’impôt du 28 juin au 2 juillet 2020.",
+   "sector": "Finance",
+   "province": "BC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-186.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 1,676 people in Alberta",
+    "people_fr": "Environ 1 676 personnes en Alberta",
+    "data": [
+     "contact",
+     "sin",
+     "dob"
+    ],
+    "attack": "login"
+   }
   },
   {
    "date": "2020-06-29",
@@ -18109,6 +20724,61 @@
      "account"
     ],
     "attack": "exposed"
+   }
+  },
+  {
+   "date": "2020-06-29",
+   "org": "International Union of Bricklayers and Allied Craftworkers",
+   "title": "Email intrusion at the International Union of Bricklayers and Allied Craftworkers affects 1,505 people in Alberta",
+   "title_fr": "Une intrusion dans la messagerie de l’International Union of Bricklayers and Allied Craftworkers touche 1 505 personnes en Alberta",
+   "summary": "Several employee accounts at the Washington-based union were open to an intruder in June and July 2020.",
+   "summary_fr": "Plusieurs comptes d’employés du syndicat, établi à Washington, ont été accessibles à un intrus en juin et juillet 2020.",
+   "sector": "Non-profit",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-325.pdf"
+    }
+   ],
+   "facts": {
+    "people": "1,505 people in Alberta",
+    "people_fr": "1 505 personnes en Alberta",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "bank",
+     "id"
+    ],
+    "attack": "login"
+   }
+  },
+  {
+   "date": "2020-06-13",
+   "org": "Centre Street Church",
+   "title": "Ransomware attack on Centre Street Church affects 87,577 people",
+   "title_fr": "Une attaque par rançongiciel contre Centre Street Church touche 87 577 personnes",
+   "summary": "The Calgary church did not pay and restored its servers from backups. It could not rule out that data was copied. Of those affected, 84,513 were in Alberta.",
+   "summary_fr": "L’église de Calgary n’a pas payé et a restauré ses serveurs à partir de sauvegardes. Elle ne pouvait pas exclure que des données aient été copiées. Parmi les personnes touchées, 84 513 étaient en Alberta.",
+   "sector": "Non-profit",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-183.pdf"
+    }
+   ],
+   "facts": {
+    "people": "87,577 people",
+    "people_fr": "87 577 personnes",
+    "data": [
+     "contact",
+     "dob"
+    ],
+    "attack": "ransomware"
    }
   },
   {
@@ -18235,6 +20905,60 @@
    }
   },
   {
+   "date": "2020-05-15",
+   "org": "Minted",
+   "title": "Minted breach affects 12,150 people in Alberta",
+   "title_fr": "Une fuite chez Minted touche 12 150 personnes en Alberta",
+   "summary": "An intruder took information from the online design store's user database on May 6, 2020.",
+   "summary_fr": "Un intrus a pris des renseignements dans la base de données d’utilisateurs de la boutique en ligne le 6 mai 2020.",
+   "sector": "Retail",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-166.pdf"
+    }
+   ],
+   "facts": {
+    "people": "12,150 people in Alberta",
+    "people_fr": "12 150 personnes en Alberta",
+    "data": [
+     "contact",
+     "password",
+     "dob"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2020-05-14",
+   "org": "BlockFi",
+   "title": "BlockFi breach affects 1,327 people in Canada",
+   "title_fr": "Une fuite chez BlockFi touche 1 327 personnes au Canada",
+   "summary": "Attackers took over an employee's phone number to get into the crypto lender's systems. No withdrawals succeeded. Of those affected, 161 were in Alberta.",
+   "summary_fr": "Des attaquants ont pris le contrôle du numéro de téléphone d’un employé pour accéder aux systèmes du prêteur en cryptomonnaie. Aucun retrait n’a réussi. Parmi les personnes touchées, 161 étaient en Alberta.",
+   "sector": "Finance",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-047.pdf"
+    }
+   ],
+   "facts": {
+    "people": "1,327 people in Canada",
+    "people_fr": "1 327 personnes au Canada",
+    "data": [
+     "contact",
+     "dob",
+     "account"
+    ],
+    "attack": "login"
+   }
+  },
+  {
    "date": "2020-05-12",
    "id": "nova-scotia-workers-compensation-appeals-tribunal-2020-05",
    "org": "Nova Scotia Workers' Compensation Appeals Tribunal",
@@ -18269,6 +20993,33 @@
    }
   },
   {
+   "date": "2020-05-11",
+   "org": "Zoosk",
+   "title": "Zoosk breach affects 1,140,431 people in Canada",
+   "title_fr": "Une fuite chez Zoosk touche 1 140 431 personnes au Canada",
+   "summary": "Someone got into a database of the dating site's members in January 2020. It held no payment card data.",
+   "summary_fr": "Quelqu’un a accédé à une base de données des membres du site de rencontres en janvier 2020. Elle ne contenait aucune donnée de carte de paiement.",
+   "sector": "Technology",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-091.pdf"
+    }
+   ],
+   "facts": {
+    "people": "1,140,431 people in Canada",
+    "people_fr": "1 140 431 personnes au Canada",
+    "data": [
+     "contact",
+     "dob",
+     "password"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
    "date": "2020-04-30",
    "org": "Northwest Territories Power Corporation",
    "title": "Power corporation shuts down IT systems after ransomware attack",
@@ -18297,6 +21048,222 @@
      "none"
     ],
     "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2020-04-30",
+   "org": "Grant Thornton",
+   "title": "Email intrusion at Grant Thornton affects 4,296 people",
+   "title_fr": "Une intrusion dans la messagerie de Grant Thornton touche 4 296 personnes",
+   "summary": "An intruder used one employee's account to reach eight others at the accounting firm. Of those affected, 108 were in Alberta.",
+   "summary_fr": "Un intrus s’est servi du compte d’un employé du cabinet comptable pour en atteindre huit autres. Parmi les personnes touchées, 108 étaient en Alberta.",
+   "sector": "Professional services",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-158.pdf"
+    }
+   ],
+   "facts": {
+    "people": "4,296 people",
+    "people_fr": "4 296 personnes",
+    "data": [
+     "contact",
+     "sin",
+     "dob",
+     "id",
+     "bank"
+    ],
+    "attack": "login"
+   }
+  },
+  {
+   "date": "2020-04-24",
+   "org": "Chartered Professional Accountants of Canada",
+   "title": "Breach through Chartered Professional Accountants of Canada website affects 329,640 people",
+   "title_fr": "Une fuite par le site web des Comptables professionnels agréés du Canada touche 329 640 personnes",
+   "summary": "Intruders had access through its website from November 2019 to May 2020. Some partial card numbers were included. Of those affected, 38,913 were in Alberta.",
+   "summary_fr": "Des intrus ont eu accès à des données par l’entremise de son site web de novembre 2019 à mai 2020. Certains numéros de carte partiels étaient touchés. Parmi les personnes touchées, 38 913 étaient en Alberta.",
+   "sector": "Professional services",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-098.pdf"
+    }
+   ],
+   "facts": {
+    "people": "329,640 people",
+    "people_fr": "329 640 personnes",
+    "data": [
+     "contact",
+     "card",
+     "work"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2020-04-22",
+   "org": "Keurig Canada",
+   "title": "Keurig Canada exposes 578 people's information in Canada by mistake",
+   "title_fr": "Keurig Canada expose par erreur les renseignements de 578 personnes au Canada",
+   "summary": "Not a hack: an email about double charges showed every recipient's address. Of those affected, 75 were in Alberta.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : un courriel sur une double facturation affichait l’adresse de tous les destinataires. Parmi les personnes touchées, 75 étaient en Alberta.",
+   "sector": "Retail",
+   "province": "QC",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-073.pdf"
+    }
+   ],
+   "facts": {
+    "people": "578 people in Canada",
+    "people_fr": "578 personnes au Canada",
+    "data": [
+     "contact"
+    ],
+    "attack": "exposed"
+   }
+  },
+  {
+   "date": "2020-04-21",
+   "org": "Pomeroy Lodging",
+   "title": "Stolen or missing Pomeroy Lodging equipment held data on 1,000 people",
+   "title_fr": "Du matériel volé ou disparu de Pomeroy Lodging contenait les données de 1 000 personnes",
+   "summary": "Not a hack: laptops and paper files with payroll and tax slip information were taken in an office break-in. Of those affected, 500 were in Alberta.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : des ordinateurs portables et des dossiers papier contenant des données de paie et des T4 ont été volés lors d’une effraction. Parmi les personnes touchées, 500 étaient en Alberta.",
+   "sector": "Hospitality",
+   "province": "AB",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-067.pdf"
+    }
+   ],
+   "facts": {
+    "people": "1,000 people",
+    "people_fr": "1 000 personnes",
+    "data": [
+     "sin",
+     "bank",
+     "contact"
+    ]
+   }
+  },
+  {
+   "date": "2020-04-21",
+   "org": "Hyde's Distribution (zippo.ca)",
+   "title": "Hyde's Distribution (zippo.ca) online store compromised, affecting 1,131 people",
+   "title_fr": "La boutique en ligne de Hyde’s Distribution (zippo.ca) compromise; 1 131 personnes touchées",
+   "summary": "Code on zippo.ca copied customers' card details from February to April 2020. Of those affected, 124 were in Alberta.",
+   "summary_fr": "Un programme placé sur zippo.ca a copié les données de carte de clients de février à avril 2020. Parmi les personnes touchées, 124 étaient en Alberta.",
+   "sector": "Retail",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-160.pdf"
+    }
+   ],
+   "facts": {
+    "people": "1,131 people",
+    "people_fr": "1 131 personnes",
+    "data": [
+     "contact",
+     "card"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2020-04-20",
+   "org": "Arbonne",
+   "title": "Arbonne breach affects 2,951 people in Canada",
+   "title_fr": "Une fuite chez Arbonne touche 2 951 personnes au Canada",
+   "summary": "Intruders got into a server with details of clients and independent consultants. Of those affected, 288 were in Alberta.",
+   "summary_fr": "Des intrus ont accédé à un serveur contenant des renseignements de clients et de consultants indépendants. Parmi les personnes touchées, 288 étaient en Alberta.",
+   "sector": "Retail",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-148.pdf"
+    }
+   ],
+   "facts": {
+    "people": "2,951 people in Canada",
+    "people_fr": "2 951 personnes au Canada",
+    "data": [
+     "contact",
+     "account",
+     "password"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2020-04-15",
+   "org": "GAIN Capital-Forex.com Canada",
+   "title": "Breach at a supplier of GAIN Capital-Forex.com Canada affects 2,888 people",
+   "title_fr": "Une fuite chez un fournisseur de GAIN Capital-Forex.com Canada touche 2 888 personnes",
+   "summary": "An intruder searched client databases on the network of its U.S. parent, which hosts its data. Some 18,806 demo clients were also affected. Of those affected, 29 were in Alberta.",
+   "summary_fr": "Un intrus a interrogé des bases de données de clients dans le réseau de sa société mère américaine, qui héberge ses données. Quelque 18 806 clients de démonstration sont aussi touchés. Parmi les personnes touchées, 29 étaient en Alberta.",
+   "sector": "Finance",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-179.pdf"
+    }
+   ],
+   "facts": {
+    "people": "2,888 people",
+    "people_fr": "2 888 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "id",
+     "bank"
+    ],
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2020-04-09",
+   "org": "Holt Renfrew",
+   "title": "Email intrusion at Holt Renfrew affects about 19,780 people",
+   "title_fr": "Une intrusion dans la messagerie de Holt Renfrew touche environ 19 780 personnes",
+   "summary": "Six employees received a phishing email sent from a real account at a business partner. Of those affected, 2,202 were in Alberta.",
+   "summary_fr": "Six employés ont reçu un courriel d’hameçonnage envoyé depuis un vrai compte d’un partenaire d’affaires. Parmi les personnes touchées, 2 202 étaient en Alberta.",
+   "sector": "Retail",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-131.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 19,780 people",
+    "people_fr": "Environ 19 780 personnes",
+    "data": [
+     "dob",
+     "sin",
+     "id",
+     "card"
+    ],
+    "attack": "login"
    }
   },
   {
@@ -18395,6 +21362,35 @@
    "facts": {}
   },
   {
+   "date": "2020-03-26",
+   "org": "GroupHEALTH",
+   "title": "Email intrusion at GroupHEALTH affects about 698 people",
+   "title_fr": "Une intrusion dans la messagerie de GroupHEALTH touche environ 698 personnes",
+   "summary": "The account was open to an intruder for about a week and held files on staff and job applicants. Of those affected, about 75 were in Alberta.",
+   "summary_fr": "Un intrus a eu accès au compte pendant environ une semaine; il contenait des dossiers d’employés et de candidats. Parmi les personnes touchées, environ 75 étaient en Alberta.",
+   "sector": "Insurance",
+   "province": "BC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-060.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 698 people",
+    "people_fr": "Environ 698 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "bank",
+     "id"
+    ],
+    "attack": "login"
+   }
+  },
+  {
    "date": "2020-03-18",
    "org": "Rogers Communications",
    "title": "Rogers vendor left customer database exposed online",
@@ -18420,6 +21416,116 @@
      "account"
     ],
     "attack": "exposed"
+   }
+  },
+  {
+   "date": "2020-03-18",
+   "org": "Pfizer Canada",
+   "title": "Breach at a supplier of Pfizer Canada affects 9,640 people",
+   "title_fr": "Une fuite chez un fournisseur de Pfizer Canada touche 9 640 personnes",
+   "summary": "An intruder reached a server of its payroll provider using a valid customer login. Current employees and some retirees were affected. Of those affected, about 315 were in Alberta.",
+   "summary_fr": "Un intrus a atteint un serveur de son fournisseur de paie à l’aide d’un identifiant de client valide. Des employés et certains retraités sont touchés. Parmi les personnes touchées, environ 315 étaient en Alberta.",
+   "sector": "Health",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-077.pdf"
+    }
+   ],
+   "facts": {
+    "people": "9,640 people",
+    "people_fr": "9 640 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "work"
+    ],
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2020-03-18",
+   "org": "Accor Services Canada",
+   "title": "Breach at a supplier of Accor Services Canada affects 1,038 people in Alberta",
+   "title_fr": "Une fuite chez un fournisseur d’Accor Services Canada touche 1 038 personnes en Alberta",
+   "summary": "An intruder reached a server of Ceridian, its payroll provider. Current and former employees were affected.",
+   "summary_fr": "Un intrus a atteint un serveur de Ceridian, son fournisseur de paie. Des employés actuels et anciens sont touchés.",
+   "sector": "Hospitality",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-095.pdf"
+    }
+   ],
+   "facts": {
+    "people": "1,038 people in Alberta",
+    "people_fr": "1 038 personnes en Alberta",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "bank",
+     "work"
+    ],
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2020-03-18",
+   "org": "Law Society of Alberta",
+   "title": "Email intrusion at the Law Society of Alberta affects about 800 people",
+   "title_fr": "Une intrusion dans la messagerie de la Law Society of Alberta touche environ 800 personnes",
+   "summary": "Hundreds of phishing emails went out from an employee's account to staff and about 700 outside contacts.",
+   "summary_fr": "Des centaines de courriels d’hameçonnage ont été envoyés depuis le compte d’un membre du personnel, notamment à environ 700 contacts externes.",
+   "sector": "Legal",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-140.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 800 people",
+    "people_fr": "Environ 800 personnes",
+    "data": [
+     "contact"
+    ],
+    "attack": "login"
+   }
+  },
+  {
+   "date": "2020-03-13",
+   "org": "Raytheon Canada",
+   "title": "Raytheon Canada breach affects 1,236 people",
+   "title_fr": "Une fuite chez Raytheon Canada touche 1 236 personnes",
+   "summary": "U.S. law enforcement warned the company of an intrusion into a server with employee files, including security clearance forms. Of those affected, 439 were in Alberta.",
+   "summary_fr": "Les autorités américaines ont averti l’entreprise d’une intrusion dans un serveur contenant des dossiers d’employés, dont des formulaires d’habilitation de sécurité. Parmi les personnes touchées, 439 étaient en Alberta.",
+   "sector": "Manufacturing",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-117.pdf"
+    }
+   ],
+   "facts": {
+    "people": "1,236 people",
+    "people_fr": "1 236 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "work"
+    ],
+    "attack": "unauthorized"
    }
   },
   {
@@ -18512,6 +21618,34 @@
    }
   },
   {
+   "date": "2020-03-01",
+   "org": "Canadian Forest Products (Canfor)",
+   "title": "Stolen or missing Canadian Forest Products (Canfor) equipment held data on 536 people",
+   "title_fr": "Du matériel volé ou disparu de Canadian Forest Products (Canfor) contenait les données de 536 personnes",
+   "summary": "Not a hack: a laptop stolen in Edmonton held months of emails with employee information. Of those affected, 202 were in Alberta.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : un ordinateur portable volé à Edmonton contenait des mois de courriels avec des renseignements d’employés. Parmi les personnes touchées, 202 étaient en Alberta.",
+   "sector": "Manufacturing",
+   "province": "BC",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-140.pdf"
+    }
+   ],
+   "facts": {
+    "people": "536 people",
+    "people_fr": "536 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "id",
+     "work"
+    ]
+   }
+  },
+  {
    "date": "2020-02-27",
    "id": "district-of-squamish-2020-03",
    "org": "District of Squamish",
@@ -18541,6 +21675,32 @@
      "none"
     ],
     "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2020-02-26",
+   "org": "Marriott",
+   "title": "Marriott breach affects about 17,600 people in Alberta",
+   "title_fr": "Une fuite chez Marriott touche environ 17 600 personnes en Alberta",
+   "summary": "Guest records were looked up in bulk with the logins of employees at a franchise hotel in Russia.",
+   "summary_fr": "Des dossiers de clients ont été consultés en masse avec les identifiants d’employés d’un hôtel franchisé en Russie.",
+   "sector": "Hospitality",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-199.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 17,600 people in Alberta",
+    "people_fr": "Environ 17 600 personnes en Alberta",
+    "data": [
+     "contact",
+     "account"
+    ],
+    "attack": "login"
    }
   },
   {
@@ -18622,6 +21782,33 @@
    }
   },
   {
+   "date": "2020-02-20",
+   "org": "PCL Constructors",
+   "title": "Breach at a supplier of PCL Constructors affects 35,100 people",
+   "title_fr": "Une fuite chez un fournisseur de PCL Constructors touche 35 100 personnes",
+   "summary": "PaperlessPay, which gave staff online access to pay stubs and tax slips, was breached and access to its database was offered for sale. Of those affected, 19,103 were in Alberta.",
+   "summary_fr": "PaperlessPay, qui donnait au personnel un accès en ligne aux talons de paie et aux feuillets fiscaux, a été piratée, et l’accès à sa base de données a été mis en vente. Parmi les personnes touchées, 19 103 étaient en Alberta.",
+   "sector": "Construction",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-149.pdf"
+    }
+   ],
+   "facts": {
+    "people": "35,100 people",
+    "people_fr": "35 100 personnes",
+    "data": [
+     "contact",
+     "sin",
+     "work"
+    ],
+    "attack": "supplier"
+   }
+  },
+  {
    "date": "2020-02-17",
    "org": "Public Services and Procurement Canada",
    "title": "Pay reports on 69,087 public servants sent to wrong departments",
@@ -18647,6 +21834,116 @@
     "other": "overpayment balances and deductions",
     "other_fr": "soldes de trop-payés et retenues",
     "attack": "exposed"
+   }
+  },
+  {
+   "date": "2020-01-30",
+   "org": "Alberta College and Association of Opticians",
+   "title": "Email intrusion at the Alberta College and Association of Opticians affects about 1,000 to 1,300 people",
+   "title_fr": "Une intrusion dans la messagerie de l’Alberta College and Association of Opticians touche environ 1 000 à 1 300 personnes",
+   "summary": "A disused email account was used for about 10 to 15 minutes to send scam messages to opticians and business contacts.",
+   "summary_fr": "Un compte courriel inutilisé a servi pendant environ 10 à 15 minutes à envoyer des messages frauduleux à des opticiens et à des contacts d’affaires.",
+   "sector": "Health",
+   "province": "AB",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-136.pdf"
+    }
+   ],
+   "facts": {
+    "people": "About 1,000 to 1,300 people",
+    "people_fr": "Environ 1 000 à 1 300 personnes",
+    "people_count": [
+     1000,
+     1300
+    ],
+    "data": [
+     "contact"
+    ],
+    "attack": "login"
+   }
+  },
+  {
+   "date": "2020-01-30",
+   "org": "Morneau Shepell",
+   "title": "Email intrusion at Morneau Shepell affects 622 people",
+   "title_fr": "Une intrusion dans la messagerie de Morneau Shepell touche 622 personnes",
+   "summary": "Five employees' accounts were opened through phishing. They held health and workplace complaint information. Of those affected, 42 were in Alberta.",
+   "summary_fr": "Les comptes de cinq employés ont été ouverts par hameçonnage. Ils contenaient des renseignements sur la santé et des plaintes liées au travail. Parmi les personnes touchées, 42 étaient en Alberta.",
+   "sector": "Professional services",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-137.pdf"
+    }
+   ],
+   "facts": {
+    "people": "622 people",
+    "people_fr": "622 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "health",
+     "work"
+    ],
+    "attack": "login"
+   }
+  },
+  {
+   "date": "2020-01-28",
+   "org": "Mountain Equipment Co-op (MEC)",
+   "title": "Mountain Equipment Co-op (MEC) shared 29,117 members' information with Facebook without consent",
+   "title_fr": "Mountain Equipment Co-op (MEC) a transmis à Facebook sans consentement les renseignements de 29 117 membres",
+   "summary": "Not a hack: it sent names, emails and purchase details to Facebook for a 2019 marketing test without members' consent. Of those affected, 5,868 were in Alberta.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : l’entreprise a transmis à Facebook des noms, des courriels et des achats pour un essai de marketing en 2019, sans le consentement des membres. Parmi les personnes touchées, 5 868 étaient en Alberta.",
+   "sector": "Retail",
+   "province": "BC",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2020-ND-061.pdf"
+    }
+   ],
+   "facts": {
+    "people": "29,117 members",
+    "people_fr": "29 117 membres",
+    "data": [
+     "contact",
+     "account"
+    ],
+    "attack": "exposed"
+   }
+  },
+  {
+   "date": "2020-01-17",
+   "org": "Rightway Immigration and Education Services",
+   "title": "Email intrusion at Rightway Immigration and Education Services affects 1,292 people in Canada",
+   "title_fr": "Une intrusion dans la messagerie de Rightway Immigration and Education Services touche 1 292 personnes au Canada",
+   "summary": "The India-based consultancy found that intruders had been reading three mailboxes since September 2019. Of those affected, 162 were in Alberta.",
+   "summary_fr": "Le cabinet, établi en Inde, a découvert que des intrus lisaient trois boîtes de courriel depuis septembre 2019. Parmi les personnes touchées, 162 étaient en Alberta.",
+   "sector": "Professional services",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2022/05/P2021-ND-318.pdf"
+    }
+   ],
+   "facts": {
+    "people": "1,292 people in Canada",
+    "people_fr": "1 292 personnes au Canada",
+    "data": [
+     "contact",
+     "id",
+     "sin"
+    ],
+    "attack": "login"
    }
   },
   {
