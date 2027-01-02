@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-02",
- "last_added": "2027-01-02T11:15:19-05:00",
+ "last_added": "2027-01-02T11:50:59-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
@@ -3521,6 +3521,24 @@
    }
   },
   {
+   "date": "2026-09-12",
+   "org": "Commission de la construction du Québec",
+   "title": "Proposed class action filed over CCQ cyberattack",
+   "title_fr": "Demande d’action collective déposée après la cyberattaque contre la CCQ",
+   "summary": "The application was filed in Quebec Superior Court in Montreal and has not yet been authorized.",
+   "summary_fr": "La demande a été déposée à la Cour supérieure du Québec, à Montréal, et n’a pas encore été autorisée.",
+   "sector": "Government",
+   "province": "QC",
+   "status": "update",
+   "sources": [
+    {
+     "name": "Quebec class action registry",
+     "url": "https://www.registredesactionscollectives.quebec/fr/Consulter/ApercuDemande?NoDossier=500-06-000070-264"
+    }
+   ],
+   "same_as": "2026-08-24 Commission de la construction du Québec"
+  },
+  {
    "date": "2026-09-11",
    "org": "Telus",
    "title": "Telus warns customers their accounts were entered with compromised credentials",
@@ -3787,6 +3805,35 @@
    }
   },
   {
+   "date": "2026-08-22",
+   "org": "Golf Canada",
+   "title": "Golf Canada account data circulates online, breach-tracking service says",
+   "title_fr": "Des données de comptes de Golf Canada circulent en ligne, selon un service de suivi des fuites",
+   "summary": "Have I Been Pwned lists about 569,000 email addresses, with names and birth dates, said to come from Golf Canada in May. It says it is unclear how the data was obtained.",
+   "summary_fr": "Have I Been Pwned recense environ 569 000 adresses courriel, avec des noms et des dates de naissance, qui proviendraient de Golf Canada et dateraient de mai. Le service dit ignorer comment les données ont été obtenues.",
+   "sector": "Non-profit",
+   "province": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/GolfCanada"
+    },
+    {
+     "name": "TechNadu",
+     "url": "https://www.technadu.com/golf-canada-breach-exposes-nearly-570000-accounts-the-governing-body-isnt-talking/633856/"
+    }
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob"
+    ],
+    "other": "gender, usernames and approximate location",
+    "other_fr": "genre, noms d’utilisateur et emplacement approximatif"
+   }
+  },
+  {
    "date": "2026-08-20",
    "org": "SickKids",
    "title": "SickKids employee and applicant data exposed via third-party app",
@@ -4005,6 +4052,28 @@
    }
   },
   {
+   "date": "2026-07-16",
+   "org": "Innomar Strategies (Cencora)",
+   "title": "Quebec court authorizes class action over 2024 Innomar and Cencora breach",
+   "title_fr": "Un tribunal québécois autorise une action collective sur la fuite de 2024 chez Innomar et Cencora",
+   "summary": "The Superior Court let the case against both companies go ahead. Authorization is not a finding that they did anything wrong.",
+   "summary_fr": "La Cour supérieure a permis que la poursuite contre les deux sociétés aille de l’avant. L’autorisation ne veut pas dire qu’elles ont commis une faute.",
+   "sector": "Health",
+   "province": "QC",
+   "status": "update",
+   "sources": [
+    {
+     "name": "Quebec class action registry",
+     "url": "https://www.registredesactionscollectives.quebec/fr/Consulter/ApercuDemande?NoDossier=500-06-001327-242"
+    },
+    {
+     "name": "Superior Court judgment",
+     "url": "https://www.registredesactionscollectives.quebec/fr/Fichier/Document?NomFichier=17258.pdf"
+    }
+   ],
+   "same_as": "2024-02-21 Innomar Strategies (Cencora)"
+  },
+  {
    "date": "2026-07-15",
    "org": "Neopharm Labs",
    "title": "Ransomware group posts Neopharm Labs employee data online",
@@ -4116,6 +4185,39 @@
    ],
    "facts": {
     "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2026-07-02",
+   "org": "Sir Wilfrid Laurier School Board",
+   "title": "Quebec school board emails parents' social insurance numbers to a whole school's parent list",
+   "title_fr": "Une commission scolaire envoie les numéros d’assurance sociale de parents à tous les parents d’une école",
+   "summary": "Not a hack: a spreadsheet with parents' details was sent by mistake to parents of Rosemère High School. A class action has been proposed.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : un fichier contenant des renseignements de parents a été envoyé par erreur aux parents de l’École secondaire de Rosemère. Une action collective a été proposée.",
+   "sector": "Education",
+   "province": "QC",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "CBC News via Yahoo News Canada",
+     "url": "https://ca.news.yahoo.com/mass-email-containing-parents-personal-021013916.html"
+    },
+    {
+     "name": "La Presse",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-07-16/visee-par-une-demande-d-action-collective/une-commission-scolaire-dans-l-embarras-apres-une-fuite-de-donnees.php"
+    }
+   ],
+   "facts": {
+    "people": "Hundreds of parents, according to media reports",
+    "people_fr": "Des centaines de parents, selon des médias",
+    "data": [
+     "sin",
+     "contact",
+     "dob"
+    ],
+    "other": "places of birth and emergency contacts",
+    "other_fr": "lieux de naissance et personnes à joindre en cas d’urgence",
+    "attack": "exposed"
    }
   },
   {
@@ -4423,6 +4525,37 @@
    }
   },
   {
+   "date": "2026-05-21",
+   "org": "Government of the Northwest Territories",
+   "title": "About 1,700 people in the N.W.T. may be affected by Canvas breach",
+   "title_fr": "Environ 1 700 personnes des T.N.-O. sont peut-être touchées par la fuite de Canvas",
+   "summary": "The learning platform's owner, Instructure, was breached. Teachers, government employees, contractors and training participants may be affected; no passwords were accessed.",
+   "summary_fr": "Instructure, propriétaire de la plateforme d’apprentissage, a été piratée. Des enseignants, des fonctionnaires, des entrepreneurs et des participants à des formations sont peut-être touchés; aucun mot de passe n’a été consulté.",
+   "sector": "Government",
+   "province": "NT",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Government of the Northwest Territories",
+     "url": "https://www.gov.nt.ca/en/newsroom/limited-user-information-exposed-canvas-security-incident-gnwt-employees-encouraged-stay"
+    },
+    {
+     "name": "Cabin Radio",
+     "url": "https://cabinradio.ca/291741/news/education/around-1700-people-in-nwt-may-be-affected-by-education-platform-cyberattack/"
+    }
+   ],
+   "facts": {
+    "people": "About 1,700 people",
+    "people_fr": "Environ 1 700 personnes",
+    "data": [
+     "contact"
+    ],
+    "other": "enrolment or training details",
+    "other_fr": "renseignements sur l’inscription ou la formation",
+    "attack": "supplier"
+   }
+  },
+  {
    "date": "2026-05-20",
    "org": "Kinsmen Foundation of Saskatchewan",
    "title": "Kinsmen Foundation warns donors after hack",
@@ -4710,6 +4843,28 @@
    }
   },
   {
+   "date": "2026-04-17",
+   "org": "TELUS Digital",
+   "title": "TELUS Digital notifies people in its AI work programs after breach",
+   "title_fr": "TELUS Digital avise des participants à ses programmes de travail en IA après la fuite",
+   "summary": "Names, contact details and birth dates were taken, and in a few cases health information. A Washington State filing counts 9,343 people there; that is not a count of Canadians.",
+   "summary_fr": "Des noms, des coordonnées et des dates de naissance ont été pris, ainsi que des renseignements sur la santé dans quelques cas. Une déclaration faite à l’État de Washington y compte 9 343 personnes touchées; ce n’est pas un nombre de Canadiens.",
+   "sector": "Telecom",
+   "province": "BC",
+   "status": "update",
+   "sources": [
+    {
+     "name": "TELUS Digital notice (Washington Attorney General)",
+     "url": "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA37809.pdf"
+    },
+    {
+     "name": "Washington State breach data",
+     "url": "https://data.wa.gov/Consumer-Protection/Data-Breach-Notifications-Affecting-Washington-Res/sb4j-ca4h"
+    }
+   ],
+   "same_as": "2026-03-12 TELUS Digital"
+  },
+  {
    "date": "2026-04-01",
    "org": "Duc (Duales)",
    "title": "Fintech app left 360,000 ID files on an open server for ~5 years",
@@ -4874,6 +5029,11 @@
     }
    ],
    "facts": {
+    "data": [
+     "contact",
+     "dob",
+     "health"
+    ],
     "attack": "unauthorized"
    }
   },
@@ -5000,6 +5160,68 @@
     "people": "12.4 million records worldwide",
     "people_fr": "12,4 millions d’enregistrements dans le monde",
     "attack": "login"
+   }
+  },
+  {
+   "date": "2026-02-18",
+   "org": "B.C. health authorities (Lapu Lapu Day patients)",
+   "title": "B.C. health workers snooped on records of Lapu Lapu Day attack victims, watchdog finds",
+   "title_fr": "Des travailleurs de la santé de la C.-B. ont fouiné dans les dossiers de victimes de l’attaque du Jour de Lapu-Lapu, selon le commissaire",
+   "summary": "Not a hack: the privacy commissioner counted 71 cases of improper access by 36 workers in three health authorities after the April 2025 attack in Vancouver.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : le commissaire à la protection de la vie privée a compté 71 accès injustifiés par 36 travailleurs de trois régies de la santé après l’attaque d’avril 2025 à Vancouver.",
+   "sector": "Health",
+   "province": "BC",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "B.C. privacy commissioner",
+     "url": "https://www.oipc.bc.ca/documents/news-releases/3098"
+    },
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/11673674/victims-lapu-lapu-tragedy-snooping-hospitals-report"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/vancouver/article/dozens-of-bc-healthcare-workers-snooped-on-lapu-lapu-festival-victims-medical-records-oipc-report/"
+    }
+   ],
+   "facts": {
+    "people": "16 patients",
+    "people_fr": "16 patients",
+    "data": [
+     "health"
+    ],
+    "attack": "exposed"
+   }
+  },
+  {
+   "date": "2026-02-17",
+   "org": "Groupe Abbatiello",
+   "title": "Cyberattack on Groupe Abbatiello exposes personal information, class action says",
+   "title_fr": "Une cyberattaque contre le Groupe Abbatiello expose des renseignements personnels, selon une action collective",
+   "summary": "A former Pizza Salvatoré delivery driver received a letter from the company the day after the attack. The proposed class action has not been authorized.",
+   "summary_fr": "Un ancien livreur de Pizza Salvatoré a reçu une lettre de l’entreprise le lendemain de l’attaque. L’action collective proposée n’a pas été autorisée.",
+   "sector": "Hospitality",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Droit-inc",
+     "url": "https://droit-inc.com/conseils-carriere/nouvelles/action-collective-contre-groupe-abbatiello"
+    },
+    {
+     "name": "Lambert Avocats",
+     "url": "https://lambertavocats.ca/en/recours-collectif-abbatiello/"
+    }
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "dob",
+     "sin"
+    ],
+    "attack": "unauthorized"
    }
   },
   {
@@ -5456,6 +5678,30 @@
    ],
    "facts": {
     "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2025-12-17",
+   "org": "Tulattavik Health Centre (Ungava)",
+   "title": "Nunavik health centre says patient and staff data compromised in cyberattack",
+   "title_fr": "Un centre de santé du Nunavik dit que des données de patients et d’employés ont été compromises dans une cyberattaque",
+   "summary": "The November attack hit the Kuujjuaq-based organization that runs care in seven Inuit villages. Care continued and Quebec provincial police are investigating.",
+   "summary_fr": "L’attaque de novembre a visé l’organisme de Kuujjuaq qui offre des soins dans sept villages inuits. Les soins se sont poursuivis et la Sûreté du Québec enquête.",
+   "sector": "Health",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2214523/cyberattaque-nunavik-nord-hopital"
+    }
+   ],
+   "facts": {
+    "data": [
+     "health",
      "unspecified"
     ],
     "attack": "unauthorized"
@@ -6089,6 +6335,26 @@
     "other": "IP addresses",
     "other_fr": "adresses IP",
     "attack": "supplier"
+   }
+  },
+  {
+   "date": "2025-08-25",
+   "org": "Centre de services scolaire des Appalaches",
+   "title": "Data stolen from Appalaches school service centre; attackers threaten to publish it",
+   "title_fr": "Des données volées au Centre de services scolaire des Appalaches; les attaquants menacent de les publier",
+   "summary": "The Quebec school organization said its systems were secure again and that it was still working out what was taken.",
+   "summary_fr": "L’organisme scolaire québécois a dit que ses systèmes étaient de nouveau sécurisés et qu’il cherchait encore à savoir ce qui avait été pris.",
+   "sector": "Education",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2190487/malfaiteurs-menacent-diffuser-donnees-appalaches"
+    }
+   ],
+   "facts": {
+    "attack": "unauthorized"
    }
   },
   {
@@ -6967,6 +7233,33 @@
    "facts": {}
   },
   {
+   "date": "2025-03-27",
+   "org": "Conseil scolaire acadien provincial (CSAP)",
+   "title": "Nova Scotia's Acadian school board sends 2,000 employees' tax slips to one person by mistake",
+   "title_fr": "Le conseil scolaire acadien de la Nouvelle-Écosse envoie par erreur les T4 de 2 000 employés à une seule personne",
+   "summary": "Not a hack: a former employee who asked for a copy of her own T4 received everyone's. She confirmed in writing that she deleted the file.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : une ancienne employée qui avait demandé une copie de son T4 a reçu ceux de tout le personnel. Elle a confirmé par écrit avoir supprimé le fichier.",
+   "sector": "Education",
+   "province": "NS",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/nouvelle/2160048/fuite-t4-donnees-personnelles-csap"
+    }
+   ],
+   "facts": {
+    "people": "About 2,000 employees",
+    "people_fr": "Environ 2 000 employés",
+    "data": [
+     "sin",
+     "contact",
+     "bank"
+    ],
+    "attack": "exposed"
+   }
+  },
+  {
    "date": "2025-03-24",
    "org": "Brunswick Health Group",
    "title": "Cyberattack on Brunswick Health Group medical centre in Pointe-Claire",
@@ -7045,6 +7338,36 @@
     }
    ],
    "same_as": "2025-04-25 Nova Scotia Power / Emera"
+  },
+  {
+   "date": "2025-03-12",
+   "org": "Lee Valley Tools",
+   "title": "Lee Valley Tools website breach captured customers' payment cards",
+   "title_fr": "Une brèche du site de Lee Valley Tools a permis de capter les cartes de paiement de clients",
+   "summary": "Cards entered between October 2024 and March 2025 were captured. The reported total of 57,707 people counts only the United States; its notice does not mention Canadians.",
+   "summary_fr": "Les cartes saisies entre octobre 2024 et mars 2025 ont été captées. Le total déclaré de 57 707 personnes ne compte que les États-Unis; l’avis de l’entreprise ne parle pas de Canadiens.",
+   "sector": "Retail",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Lee Valley notice (Massachusetts)",
+     "url": "https://www.mass.gov/doc/2025-629-lee-valley-tools-ltd/download"
+    },
+    {
+     "name": "ClaimDepot",
+     "url": "https://www.claimdepot.com/data-breach/lee-valley-tools"
+    }
+   ],
+   "facts": {
+    "people": "At least 57,707 people in the United States",
+    "people_fr": "Au moins 57 707 personnes aux États-Unis",
+    "data": [
+     "card",
+     "contact"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2025-03-03",
@@ -8194,6 +8517,29 @@
    }
   },
   {
+   "date": "2024-10-30",
+   "org": "Art Gallery of Ontario",
+   "title": "Art Gallery of Ontario says hackers may have accessed some customers' information",
+   "title_fr": "Le Musée des beaux-arts de l’Ontario dit que des pirates ont peut-être consulté des renseignements de clients",
+   "summary": "Intruders were on an internal server from Sept. 9 to 18, 2024. The gallery said most customer and card data was not affected.",
+   "summary_fr": "Des intrus ont eu accès à un serveur interne du 9 au 18 septembre 2024. Le musée a dit que la grande majorité des données de clients et de cartes n’étaient pas touchées.",
+   "sector": "Non-profit",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2116476/ago-cyberattaque-musee-beaux-arts-ontario"
+    }
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
    "date": "2024-10-29",
    "org": "Canada Revenue Agency",
    "title": "Privacy commissioner probes CRA over tens of thousands of account breaches",
@@ -8220,6 +8566,39 @@
      "unspecified"
     ],
     "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2024-10-21",
+   "org": "Fair Vote Canada",
+   "title": "Fair Vote Canada supporters' data exposed after volunteer moved it to an insecure site",
+   "title_fr": "Des données de sympathisants de Fair Vote Canada exposées après leur transfert vers un site non sécurisé par un bénévole",
+   "summary": "Not a hack: 2020 records became public through an outside website. The group counted about 34,000 email addresses; Have I Been Pwned lists about 134,000.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : des dossiers de 2020 sont devenus publics par l’entremise d’un site externe. L’organisme a compté environ 34 000 adresses courriel; Have I Been Pwned en recense environ 134 000.",
+   "sector": "Politics",
+   "province": "",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "GBHackers",
+     "url": "https://gbhackers.com/fair-vote-canada-data-leak"
+    },
+    {
+     "name": "TEISS",
+     "url": "https://www.teiss.co.uk/news/fair-vote-canada-discloses-data-leak-involving-34000-email-addresses-14830"
+    },
+    {
+     "name": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/FairVoteCanada"
+    }
+   ],
+   "facts": {
+    "data": [
+     "contact"
+    ],
+    "other": "donation dates and amounts for some people",
+    "other_fr": "dates et montants des dons pour certaines personnes",
+    "attack": "exposed"
    }
   },
   {
@@ -9014,6 +9393,33 @@
    }
   },
   {
+   "date": "2024-04-19",
+   "org": "Nova Scotia Health (St. Martha's Regional Hospital)",
+   "title": "Antigonish hospital employee looked at 2,690 patients' records without permission",
+   "title_fr": "Une personne employée à l’hôpital d’Antigonish a consulté sans permission les dossiers de 2 690 patients",
+   "summary": "Not a hack: the access was spotted in September 2023 and the employee was fired that November. The RCMP was investigating.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : l’activité a été repérée en septembre 2023 et la personne a été congédiée en novembre. La GRC faisait enquête.",
+   "sector": "Health",
+   "province": "NS",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2066455/fuite-securite-hopital-antigonish-patients"
+    }
+   ],
+   "facts": {
+    "people": "2,690 patients",
+    "people_fr": "2 690 patients",
+    "data": [
+     "contact",
+     "health",
+     "id"
+    ],
+    "attack": "exposed"
+   }
+  },
+  {
    "date": "2024-04-17",
    "org": "Mount Carmel Clinic",
    "title": "Security event at Winnipeg's Mount Carmel Clinic",
@@ -9547,6 +9953,64 @@
    }
   },
   {
+   "date": "2024-02-14",
+   "org": "CISSS de Laval",
+   "title": "About 9,000 Laval health patients affected by breach at survey firm",
+   "title_fr": "Environ 9 000 usagers du CISSS de Laval touchés par une fuite chez une firme de sondage",
+   "summary": "Segma Recherche, which was running a survey for the health agency, had lists of patients seen between July and December 2022.",
+   "summary_fr": "Segma Recherche, qui menait un sondage pour l’établissement de santé, avait des listes d’usagers ayant consulté entre juillet et décembre 2022.",
+   "sector": "Health",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Le Devoir",
+     "url": "https://www.ledevoir.com/actualites/societe/807214/9000-usagers-cisss-laval-touches-fuite-donnees"
+    }
+   ],
+   "facts": {
+    "people": "About 9,000 patients",
+    "people_fr": "Environ 9 000 usagers",
+    "data": [
+     "contact",
+     "health"
+    ],
+    "other": "patient file numbers",
+    "other_fr": "numéros de dossier",
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2024-02-14",
+   "org": "Valsoft (AllTrust)",
+   "title": "Montreal's Valsoft says files were taken from its U.S. AllTrust business",
+   "title_fr": "Valsoft, de Montréal, dit que des fichiers ont été pris à sa division américaine AllTrust",
+   "summary": "Intruders were in the network from Feb. 12 to 15, 2024. Notices went out in 2025 after a filing in Maine; the total is not a count of Canadians.",
+   "summary_fr": "Des intrus étaient dans le réseau du 12 au 15 février 2024. Des avis ont été envoyés en 2025, après une déclaration dans le Maine; le total n’est pas un nombre de Canadiens.",
+   "sector": "Technology",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Valsoft notice (California)",
+     "url": "https://oag.ca.gov/system/files/Valsoft%20Corporation%20Inc.%20-%20Supplemental%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+    },
+    {
+     "name": "TEISS",
+     "url": "https://www.teiss.co.uk/cyber-crime/alltrust-breach-exposes-data-of-over-160000-people-15763"
+    }
+   ],
+   "facts": {
+    "people": "At least 161,359 people, according to a U.S. filing",
+    "people_fr": "Au moins 161 359 personnes, selon une déclaration aux États-Unis",
+    "data": [
+     "id",
+     "unspecified"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
    "date": "2024-02-13",
    "id": "school-district-no-67-okanagan-skaha-2024-02",
    "org": "School District No. 67 (Okanagan Skaha)",
@@ -9990,6 +10454,31 @@
      "unspecified"
     ],
     "attack": "ransomware"
+   }
+  },
+  {
+   "date": "2023-12-03",
+   "org": "Salal Sexual Violence Support Centre",
+   "title": "Server with clients' and donors' details stolen from Vancouver sexual violence support centre",
+   "title_fr": "Un serveur contenant des données d’usagers et de donateurs volé dans un centre d’aide aux victimes d’agression sexuelle de Vancouver",
+   "summary": "Not a hack: a backup server was taken in a break-in. The centre said case files and medical information were stored elsewhere, encrypted.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : un serveur de secours a été volé lors d’une effraction. Le centre a dit que les dossiers individuels et les renseignements médicaux étaient conservés ailleurs et chiffrés.",
+   "sector": "Social services",
+   "province": "BC",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2038528/vol-donnees-cybersecurite-vancouver-enquete"
+    }
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "bank"
+    ],
+    "other": "notes on safety risks or services requested",
+    "other_fr": "notes sur les risques de sécurité ou les services demandés"
    }
   },
   {
@@ -10442,6 +10931,30 @@
    ],
    "approx": 1,
    "same_as": "2023-10-20 BGRS and SIRVA Canada (federal relocation contractors)"
+  },
+  {
+   "date": "2023-10-15",
+   "org": "City of Saguenay",
+   "title": "Attackers used a Saguenay city employee's account to set up a phishing server",
+   "title_fr": "Des pirates ont utilisé le compte d’une employée de la Ville de Saguenay pour installer un serveur d’hameçonnage",
+   "summary": "The city said no data was compromised and that the response cost it $35,000 to $40,000.",
+   "summary_fr": "La Ville a dit qu’aucune donnée n’avait été compromise et que l’intervention lui avait coûté de 35 000 $ à 40 000 $.",
+   "sector": "Municipal",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2040632/serveurs-nuage-informations-pirates-afrique"
+    }
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ],
+    "attack": "login"
+   },
+   "approx": 1
   },
   {
    "date": "2023-10-06",
@@ -10914,6 +11427,31 @@
    }
   },
   {
+   "date": "2023-09-11",
+   "org": "Coopérative de services à domicile du Royaume du Saguenay",
+   "title": "Saguenay home-care co-operative says clients' information may have been stolen",
+   "title_fr": "Une coopérative de services à domicile de Saguenay dit que des renseignements de clients ont peut-être été volés",
+   "summary": "Names, addresses, social insurance numbers and bank details given for automatic payments may be involved. Quebec's privacy regulator was notified.",
+   "summary_fr": "Des noms, des adresses, des numéros d’assurance sociale et des renseignements bancaires fournis pour les prélèvements automatiques sont peut-être touchés. La Commission d’accès à l’information a été avisée.",
+   "sector": "Social services",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2009605/informatique-cyberattaque-identite-vols-technologie"
+    }
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "sin",
+     "bank"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
    "date": "2023-08-16",
    "id": "conversion-digital-2023-07",
    "org": "Conversion Digital",
@@ -11016,6 +11554,39 @@
     }
    ],
    "same_as": "2023-07-09 Alberta Dental Service Corporation (ADSC)"
+  },
+  {
+   "date": "2023-08-08",
+   "org": "Unimarketing",
+   "title": "Breach at Quebec call centre Unimarketing affects about 295,000 people at 46 organizations",
+   "title_fr": "Une fuite au centre d’appels québécois Unimarketing touche environ 295 000 personnes dans 46 organisations",
+   "summary": "The total came out in July 2024. Those affected include donors to the Université du Québec à Trois-Rivières foundation, hospital patients in Montérégie and Le Devoir subscribers.",
+   "summary_fr": "Le bilan a été publié en juillet 2024. Parmi les personnes touchées figurent des donateurs de la Fondation de l’UQTR, des usagers d’un hôpital de la Montérégie et des abonnés du Devoir.",
+   "sector": "Professional services",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Le Devoir",
+     "url": "https://www.ledevoir.com/actualites/societe/816182/pres-295-000-personnes-touchees-fuite-donnees-quebec"
+    },
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2084022/unimarketing-fuite-donnees-fondation-uqtr"
+    }
+   ],
+   "facts": {
+    "people": "About 295,000 people",
+    "people_fr": "Environ 295 000 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "card"
+    ],
+    "other": "student permanent codes",
+    "other_fr": "codes permanents d’étudiants",
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2023-08-04",
@@ -12387,6 +12958,35 @@
    }
   },
   {
+   "date": "2023-04-18",
+   "org": "Government of the Northwest Territories",
+   "title": "Stolen hard drives held details of about 3,000 N.W.T. income assistance clients",
+   "title_fr": "Des disques durs volés contenaient des données d’environ 3 000 bénéficiaires de l’aide au revenu aux T.N.-O.",
+   "summary": "Not a hack: the drives were taken from education department offices in Yellowknife on March 16, 2023. They covered clients from 2006 to 2014, plus spouses and dependents.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : les disques ont été volés dans des bureaux du ministère de l’Éducation à Yellowknife le 16 mars 2023. Ils concernaient des bénéficiaires de 2006 à 2014, ainsi que leurs conjoints et personnes à charge.",
+   "sector": "Government",
+   "province": "NT",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Cabin Radio",
+     "url": "https://cabinradio.ca/126496/news/stolen-hard-drive-privacy-breach-affects-3000-people-gnwt-says/"
+    }
+   ],
+   "facts": {
+    "people": "About 3,000 people",
+    "people_fr": "Environ 3 000 personnes",
+    "data": [
+     "contact",
+     "dob",
+     "sin",
+     "id"
+    ],
+    "other": "marital status and income assistance case reports",
+    "other_fr": "état matrimonial et rapports de dossiers d’aide au revenu"
+   }
+  },
+  {
    "date": "2023-04-16",
    "org": "Gateway Casinos",
    "title": "Cyberattack shuts Gateway Casinos locations in Ontario",
@@ -12681,6 +13281,29 @@
     }
    ],
    "facts": {}
+  },
+  {
+   "date": "2023-04-07",
+   "org": "Government of the Northwest Territories",
+   "title": "N.W.T. government spent about $700,000 on a cyberattack the previous November",
+   "title_fr": "Le gouvernement des T.N.-O. a dépensé environ 700 000 $ à la suite d’une cyberattaque survenue en novembre",
+   "summary": "Intruders gained administrator access to parts of the network. The government said the attack was contained and no personal information was exposed.",
+   "summary_fr": "Des intrus ont obtenu un accès d’administrateur à des parties du réseau. Le gouvernement a dit que l’attaque avait été contenue et qu’aucun renseignement personnel n’avait été exposé.",
+   "sector": "Government",
+   "province": "NT",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Cabin Radio",
+     "url": "https://cabinradio.ca/125783/news/justice/crime/nwt-government-wont-disclose-details-of-700k-november-cyber-attack/"
+    }
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ],
+    "attack": "unauthorized"
+   }
   },
   {
    "date": "2023-04-04",
@@ -13028,6 +13651,39 @@
    }
   },
   {
+   "date": "2023-02-08",
+   "org": "Shopper+",
+   "title": "Online retailer Shopper+ says customer file was exposed and posted on a hacking forum",
+   "title_fr": "Le détaillant en ligne Shopper+ dit qu’un fichier de clients a été exposé, puis publié sur un forum de pirates",
+   "summary": "The Quebec company told Alberta's privacy commissioner that a cloud file was most likely left reachable online between September 2020 and February 2023.",
+   "summary_fr": "L’entreprise québécoise a dit au commissaire à la protection de la vie privée de l’Alberta qu’un fichier infonuagique était fort probablement resté accessible en ligne entre septembre 2020 et février 2023.",
+   "sector": "Retail",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Alberta privacy commissioner",
+     "url": "https://oipc.ab.ca/wp-content/uploads/2023/05/P2023-ND-013.pdf"
+    },
+    {
+     "name": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/ShopperPlus"
+    }
+   ],
+   "facts": {
+    "people": "874,276 account holders",
+    "people_fr": "874 276 titulaires de compte",
+    "data": [
+     "contact",
+     "dob",
+     "account"
+    ],
+    "other": "gender",
+    "other_fr": "genre",
+    "attack": "exposed"
+   }
+  },
+  {
    "date": "2023-02-06",
    "id": "cineplex-2023-03",
    "org": "Cineplex",
@@ -13194,6 +13850,35 @@
      "card"
     ],
     "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2023-01-18",
+   "org": "School District 42 (Maple Ridge-Pitt Meadows)",
+   "title": "Names, emails and grades released in B.C. school district breach",
+   "title_fr": "Des noms, des courriels et des niveaux scolaires divulgués dans une fuite d’un district scolaire de la C.-B.",
+   "summary": "More than 19,000 records on students and staff were released. The district called the information low in sensitivity but warned of phishing.",
+   "summary_fr": "Plus de 19 000 dossiers d’élèves et d’employés ont été divulgués. Le district a jugé ces renseignements peu sensibles, mais a mis en garde contre l’hameçonnage.",
+   "sector": "Education",
+   "province": "BC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/9425599/b-c-school-district-data-breach/"
+    },
+    {
+     "name": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/breach/SchoolDistrict42"
+    }
+   ],
+   "facts": {
+    "people": "Up to 19,000 people",
+    "people_fr": "Jusqu’à 19 000 personnes",
+    "data": [
+     "contact",
+     "school"
+    ]
    }
   },
   {
@@ -13740,6 +14425,50 @@
    }
   },
   {
+   "date": "2022-08-17",
+   "org": "Institut national de la recherche scientifique (INRS)",
+   "title": "Cyberattack knocks out computers and phones at Quebec research institute INRS",
+   "title_fr": "Une cyberattaque paralyse les ordinateurs et les téléphones de l’INRS",
+   "summary": "The institute spent at least $268,778 on outside experts. It said it had no evidence that data was misused and offered credit monitoring as a precaution.",
+   "summary_fr": "L’Institut a dépensé au moins 268 778 $ en experts externes. Il a dit n’avoir aucune preuve d’utilisation malveillante de données et a offert une surveillance du crédit par précaution.",
+   "sector": "Education",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/article/info/1931029/pirates-informatiques-organismes-publics-rancongiciel"
+    }
+   ],
+   "facts": {
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2022-08-10",
+   "org": "Davincys",
+   "title": "Cyberattack on supplier Davincys disrupts paratransit in five Quebec transit networks",
+   "title_fr": "Une cyberattaque contre le fournisseur Davincys perturbe le transport adapté de cinq réseaux québécois",
+   "summary": "Transit agencies in the Outaouais, Sherbrooke, Lévis, Trois-Rivières and Saguenay were affected; some limited paratransit to essential trips.",
+   "summary_fr": "Les sociétés de transport de l’Outaouais, de Sherbrooke, de Lévis, de Trois-Rivières et du Saguenay ont été touchées; certaines ont limité le transport adapté aux déplacements essentiels.",
+   "sector": "Technology",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Radio-Canada (Outaouais)",
+     "url": "https://ici.radio-canada.ca/article/info/1904690/cyberattaque-sto-davincys-panne"
+    },
+    {
+     "name": "Radio-Canada (Sherbrooke)",
+     "url": "https://ici.radio-canada.ca/article/info/1904624/sts-sherbrooke-societe-transport-adapte-cyberattaque"
+    }
+   ],
+   "facts": {
+    "attack": "unauthorized"
+   }
+  },
+  {
    "date": "2022-08-08",
    "org": "BRP (Bombardier Recreational Products)",
    "title": "Ski-Doo maker BRP halts operations after cyberattack",
@@ -13769,6 +14498,29 @@
      "unspecified"
     ],
     "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2022-08-05",
+   "org": "Ontario Cannabis Store",
+   "title": "Ontario Cannabis Store halts deliveries after attack on its logistics partner",
+   "title_fr": "La Société ontarienne du cannabis suspend ses livraisons après une attaque contre son partenaire logistique",
+   "summary": "Attackers got into systems of the parent company of Domain Logistics. The store said its own systems were not affected and customer information was safe.",
+   "summary_fr": "Des attaquants ont infiltré les systèmes de la société mère de Domain Logistics. La société a dit que ses propres systèmes n’étaient pas touchés et que les renseignements de ses clients étaient en sécurité.",
+   "sector": "Retail",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/article/info/1904300/marijuana-cybersecurite-fuite-donnees-ontario"
+    }
+   ],
+   "facts": {
+    "data": [
+     "none"
+    ],
+    "attack": "supplier"
    }
   },
   {
@@ -13915,6 +14667,28 @@
    }
   },
   {
+   "date": "2022-06-27",
+   "org": "Paroisse de Plessisville",
+   "title": "Quebec municipality of Plessisville says cyber incident may have touched residents' data",
+   "title_fr": "La Paroisse de Plessisville dit qu’un incident de cybersécurité a peut-être touché des données de citoyens",
+   "summary": "Residents and employees who may be affected were contacted. It was the municipality's second cyber incident in under eight months.",
+   "summary_fr": "Les citoyens et les employés peut-être concernés ont été joints. Il s’agissait du deuxième incident de cybersécurité de la municipalité en moins de huit mois.",
+   "sector": "Municipal",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/article/info/1906177/cyberattaque-plessisville-paroisse-securite"
+    }
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ]
+   }
+  },
+  {
    "date": "2022-06-20",
    "org": "University of Windsor",
    "title": "Cyberattack blamed for University of Windsor computer outage",
@@ -13937,12 +14711,35 @@
    "facts": {}
   },
   {
+   "date": "2022-06-15",
+   "org": "Northern Credit Union",
+   "title": "Northern Credit Union says members' information was caught in Celero breach",
+   "title_fr": "La Northern Credit Union dit que des renseignements de membres sont touchés par la fuite chez Celero",
+   "summary": "Its technology provider, Celero, was breached in June 2022. The credit union did not say how many members were affected and had no evidence of misuse.",
+   "summary_fr": "Son fournisseur de technologie, Celero, a été victime d’une brèche en juin 2022. La coopérative de crédit n’a pas précisé le nombre de membres touchés et n’avait aucune preuve d’utilisation malveillante.",
+   "sector": "Finance",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/northern-ontario/article/northern-credit-union-says-members-private-info-compromised-during-cyber-incident/"
+    }
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "supplier"
+   }
+  },
+  {
    "date": "2022-06-08",
    "org": "Celero Solutions",
    "title": "Credit union IT provider Celero targeted in cyber incident",
    "title_fr": "Celero, fournisseur informatique de coopératives de crédit, visé par un cyberincident",
-   "summary": "Celero, which serves more than 115 credit unions and financial institutions, found unauthorized access to its systems. It said it had no evidence member data was compromised. Manitoba's Sunrise Credit Union was among those affected.",
-   "summary_fr": "Celero, qui sert plus de 115 coopératives de crédit et institutions financières, a découvert un accès non autorisé à ses systèmes. Elle a dit n’avoir aucune preuve que des données de membres aient été compromises. La Sunrise Credit Union, au Manitoba, figure parmi les établissements touchés.",
+   "summary": "Celero, which serves more than 115 credit unions and financial institutions, found unauthorized access to its systems. It first said it had no evidence member data was compromised, but told Northern Credit Union on June 15 that members' information was likely affected.",
+   "summary_fr": "Celero, qui sert plus de 115 coopératives de crédit et institutions financières, a découvert un accès non autorisé à ses systèmes. Elle a d’abord dit n’avoir aucune preuve que des données de membres aient été compromises, mais a informé la Northern Credit Union le 15 juin que des renseignements de membres étaient probablement touchés.",
    "sector": "Finance",
    "province": "AB",
    "status": "confirmed",
@@ -13958,13 +14755,40 @@
     {
      "name": "NivervilleOnline",
      "url": "https://nivervilleonline.com/articles/cyber-security-threat-closes-manitoba-credit-unions"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/northern-ontario/article/northern-credit-union-says-members-private-info-compromised-during-cyber-incident/"
     }
    ],
    "facts": {
     "data": [
-     "none"
+     "unspecified"
     ],
     "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2022-06-06",
+   "org": "CHU de Québec-Université Laval Research Centre",
+   "title": "Computer equipment with 10,000 employee files stolen from Quebec City hospital research centre",
+   "title_fr": "Vol de matériel informatique contenant 10 000 dossiers d’employés au centre de recherche du CHU de Québec",
+   "summary": "Not a hack: the equipment was taken in a break-in, and two people were arrested. No patient or research participant data was involved.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : le matériel a été volé lors d’une effraction et deux personnes ont été arrêtées. Aucune donnée de patient ou de participant à la recherche n’est touchée.",
+   "sector": "Health",
+   "province": "QC",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/article/info/1891247/fuite-donnees-vol-materiel-informatique-centre-recherche-chu-quebec"
+    }
+   ],
+   "facts": {
+    "data": [
+     "sin",
+     "contact"
+    ]
    }
   },
   {
@@ -15022,6 +15846,29 @@
    "same_as": "2021-10-18 Conseil des écoles publiques de l'Est de l'Ontario (CEPEO)"
   },
   {
+   "date": "2021-11-23",
+   "org": "Government of Ontario (COVID-19 vaccine portal)",
+   "title": "Ontario vaccine booking data allegedly used for scam texts; two people charged",
+   "title_fr": "Des données du portail de vaccination de l’Ontario auraient servi à des textos frauduleux; deux personnes accusées",
+   "summary": "Not an outside hack: one of the accused worked in the vaccine call centre, police said. The province said no health information was accessed.",
+   "summary_fr": "Il ne s’agit pas d’un piratage externe : l’une des personnes accusées travaillait au centre d’appels pour la vaccination, selon la police. La province a dit qu’aucun renseignement sur la santé n’avait été consulté.",
+   "sector": "Government",
+   "province": "ON",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/article/info/1842016/cyberattaque-ontario-portail-vaccination-covid-19-employe-sms"
+    }
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "exposed"
+   }
+  },
+  {
    "date": "2021-11-15",
    "org": "McMurray Métis",
    "title": "Fort McMurray Métis government loses about $857,000 to spear-phishing",
@@ -15072,6 +15919,33 @@
     "data": [
      "none"
     ]
+   }
+  },
+  {
+   "date": "2021-11-14",
+   "org": "Ritchie Bros. Auctioneers",
+   "title": "Ritchie Bros. says intruder took files and put them online",
+   "title_fr": "Ritchie Bros. dit qu’un intrus a pris des fichiers et les a mis en ligne",
+   "summary": "The auctioneer, based in Burnaby, B.C., said the intruder had access from Oct. 28 to Nov. 15, 2021. Notices went out in 2022.",
+   "summary_fr": "L’encanteur de Burnaby, en Colombie-Britannique, a dit que l’intrus avait eu accès à ses systèmes du 28 octobre au 15 novembre 2021. Des avis ont été envoyés en 2022.",
+   "sector": "Professional services",
+   "province": "BC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Ritchie Bros. notice (Massachusetts)",
+     "url": "https://www.mass.gov/doc/assigned-data-breach-number-26136-ritchie-bros-auctioneers/download"
+    },
+    {
+     "name": "ClassAction.org",
+     "url": "https://classaction.org/news/class-action-filed-against-ritchie-bros-auctioneers-over-fall-2021-data-breach"
+    }
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
    }
   },
   {
@@ -15281,6 +16155,26 @@
    }
   },
   {
+   "date": "2021-10-08",
+   "org": "Agence Goodwin",
+   "title": "Ransomware hits Montreal talent agency Goodwin",
+   "title_fr": "Un rançongiciel frappe l’agence d’artistes montréalaise Goodwin",
+   "summary": "The agency restored its systems but did not know which files the Conti group reached. It notified its clients and staff.",
+   "summary_fr": "L’agence a rétabli ses systèmes, mais ignorait à quels fichiers le groupe Conti avait eu accès. Elle a avisé ses clients et ses employés.",
+   "sector": "Media",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "La Presse",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2021-10-12/cybersecurite/l-agence-d-artistes-goodwin-victime-d-un-rancongiciel.php"
+    }
+   ],
+   "facts": {
+    "attack": "ransomware"
+   }
+  },
+  {
    "date": "2021-10-03",
    "org": "Institut Secondaire Keranna",
    "title": "Cyberattack on Trois-Rivières high school Keranna",
@@ -15443,6 +16337,26 @@
    }
   },
   {
+   "date": "2021-08-26",
+   "org": "Sault Ste. Marie Police",
+   "title": "Ransomware attack hits some Sault Ste. Marie police systems",
+   "title_fr": "Une attaque par rançongiciel touche des systèmes de la police de Sault-Sainte-Marie",
+   "summary": "Email went down. Police said 911 and their ability to respond to calls were not affected.",
+   "summary_fr": "La messagerie est tombée en panne. La police a dit que le 911 et sa capacité de répondre aux appels n’étaient pas touchés.",
+   "sector": "Justice",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "SooToday",
+     "url": "https://www.sootoday.com/city-police-beat/some-sault-police-systems-impacted-by-ransomware-attack-4265806"
+    }
+   ],
+   "facts": {
+    "attack": "ransomware"
+   }
+  },
+  {
    "date": "2021-08-06",
    "org": "City of Oshawa",
    "title": "Oshawa accidentally circulates sick-leave file on 160 staff",
@@ -15595,6 +16509,62 @@
    }
   },
   {
+   "date": "2021-06-03",
+   "org": "CIUSSS de l'Est-de-l'Île-de-Montréal",
+   "title": "Hackers steal data on about 2,340 medical residents from east Montreal health agency",
+   "title_fr": "Des pirates volent les données d’environ 2 340 médecins résidents au CIUSSS de l’Est-de-l’Île-de-Montréal",
+   "summary": "Nine patients' complaint files were also taken. Internet access was cut in hospitals and care homes while systems were secured.",
+   "summary_fr": "Les dossiers de plainte de neuf patients ont aussi été volés. L’accès à Internet a été coupé dans les hôpitaux et les CHSLD pendant la sécurisation des systèmes.",
+   "sector": "Health",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/article/info/1802548/renseignements-personnels-vol-identite-hopitaux-medecins-residents"
+    }
+   ],
+   "facts": {
+    "people": "About 2,340 medical residents and 9 patients",
+    "people_fr": "Environ 2 340 médecins résidents et 9 patients",
+    "people_count": [
+     2349,
+     2349
+    ],
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2021-06-02",
+   "org": "Government of the Northwest Territories",
+   "title": "Student loan details of 1,159 N.W.T. residents emailed to one person by mistake",
+   "title_fr": "Les renseignements sur les prêts étudiants de 1 159 résidents des T.N.-O. envoyés par erreur à une personne",
+   "summary": "Not a hack: the document was attached to an email in February 2021. The recipient reported it to the privacy commissioner.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : le document était joint à un courriel envoyé en février 2021. Le destinataire l’a signalé au commissaire à la protection de la vie privée.",
+   "sector": "Government",
+   "province": "NT",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Cabin Radio",
+     "url": "https://cabinradio.ca/64511/news/more-than-1000-nwt-residents-student-loan-information-breached/"
+    }
+   ],
+   "facts": {
+    "people": "1,159 people",
+    "people_fr": "1 159 personnes",
+    "data": [
+     "contact"
+    ],
+    "other": "interest paid on student loans",
+    "other_fr": "intérêts payés sur les prêts étudiants",
+    "attack": "exposed"
+   }
+  },
+  {
    "date": "2021-05-26",
    "org": "Canada Post (supplier Commport)",
    "title": "Supplier ransomware exposes shipping data of ~950K Canada Post recipients",
@@ -15621,6 +16591,35 @@
      "contact"
     ],
     "attack": "supplier"
+   }
+  },
+  {
+   "date": "2021-05-08",
+   "org": "La Place 0-5 (Coopérative Enfance Famille)",
+   "title": "Data on about 5,000 parents stolen from Quebec's daycare waiting-list site",
+   "title_fr": "Les données d’environ 5 000 parents volées sur le site de La Place 0-5",
+   "summary": "The site, used to find daycare spaces across Quebec, was offline for weeks. A class action over the theft led to a settlement in 2024.",
+   "summary_fr": "Le site, qui sert à trouver une place en garderie partout au Québec, a été hors ligne pendant des semaines. Une action collective sur ce vol a mené à une entente de règlement en 2024.",
+   "sector": "Social services",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/article/info/1799941/cyberattaque-vol-donnees-reouverture-enfants-cpe-place"
+    },
+    {
+     "name": "Quebec class action registry",
+     "url": "https://www.registredesactionscollectives.quebec/fr/Consulter/ApercuDemande?NoDossier=500-06-001148-218"
+    }
+   ],
+   "facts": {
+    "people": "About 5,000 parents",
+    "people_fr": "Environ 5 000 parents",
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
    }
   },
   {
@@ -15670,6 +16669,29 @@
      "unspecified"
     ],
     "attack": "unauthorized"
+   }
+  },
+  {
+   "date": "2021-04-22",
+   "org": "Government of the Northwest Territories",
+   "title": "Protect NWT email reveals addresses of people in COVID-19 isolation",
+   "title_fr": "Un courriel de Protect NWT révèle les adresses de personnes en isolement lié à la COVID-19",
+   "summary": "Not a hack: a staff member left the mailing list visible to everyone isolating in Yellowknife between March 31 and April 17, 2021.",
+   "summary_fr": "Il ne s’agit pas d’un piratage : un membre du personnel a laissé la liste d’envoi visible pour toutes les personnes isolées à Yellowknife entre le 31 mars et le 17 avril 2021.",
+   "sector": "Government",
+   "province": "NT",
+   "status": "accidental",
+   "sources": [
+    {
+     "name": "Cabin Radio",
+     "url": "https://cabinradio.ca/60850/news/yellowknife/protect-nwt-admits-privacy-breach-involving-isolation/"
+    }
+   ],
+   "facts": {
+    "data": [
+     "contact"
+    ],
+    "attack": "exposed"
    }
   },
   {
@@ -15877,6 +16899,30 @@
    "facts": {
     "people": "About 2.2 million people (preliminary estimate)",
     "people_fr": "Environ 2,2 millions de personnes (estimation préliminaire)",
+    "attack": "supplier"
+   }
+  },
+  {
+   "date": "2021-03-14",
+   "org": "FortisOntario",
+   "title": "Possible ransomware attack hits billing contractor for four Ontario electric utilities",
+   "title_fr": "Une possible attaque par rançongiciel vise le fournisseur de facturation de quatre distributeurs d’électricité de l’Ontario",
+   "summary": "FortisOntario said the attack may have reached customer bills at Canadian Niagara Power, Algoma Power, Eastern Ontario Power and Cornwall Electric, but not banking information.",
+   "summary_fr": "FortisOntario a dit que l’attaque avait peut-être touché des factures de clients de Canadian Niagara Power, d’Algoma Power, d’Eastern Ontario Power et de Cornwall Electric, mais pas de renseignements bancaires.",
+   "sector": "Utilities",
+   "province": "ON",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "SooToday",
+     "url": "https://www.sootoday.com/local-news/algoma-power-billing-company-falls-victim-to-ransomware-attack-3551937"
+    }
+   ],
+   "facts": {
+    "data": [
+     "contact",
+     "account"
+    ],
     "attack": "supplier"
    }
   },
@@ -16361,6 +17407,33 @@
     "data": [
      "none"
     ]
+   }
+  },
+  {
+   "date": "2020-10-30",
+   "org": "Huron-Wendat Nation",
+   "title": "Huron-Wendat Nation says cybercriminals accessed students' personal information",
+   "title_fr": "La Nation huronne-wendat dit que des cybercriminels ont eu accès à des renseignements personnels d’étudiants",
+   "summary": "The Nation's council near Quebec City said its systems were accessed without authorization. It notified police and was still working out what else was affected.",
+   "summary_fr": "Le Conseil de la Nation, près de Québec, a dit que ses systèmes avaient fait l’objet d’un accès non autorisé. Il a porté plainte à la police et cherchait encore à savoir quelles autres données étaient touchées.",
+   "sector": "Government",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Huron-Wendat Nation",
+     "url": "https://wendake.ca/wp-content/uploads/2020/10/atteinte--la-confidentialit-de-renseignements-personnels.pdf"
+    },
+    {
+     "name": "La Presse",
+     "url": "https://www.lapresse.ca/affaires/entreprises/2021-10-12/cybersecurite/l-agence-d-artistes-goodwin-victime-d-un-rancongiciel.php"
+    }
+   ],
+   "facts": {
+    "data": [
+     "unspecified"
+    ],
+    "attack": "unauthorized"
    }
   },
   {
@@ -17381,6 +18454,26 @@
      "contact"
     ],
     "attack": "login"
+   }
+  },
+  {
+   "date": "2020-03-05",
+   "org": "City of Châteauguay",
+   "title": "Ransomware locks City of Châteauguay out of its data",
+   "title_fr": "Un rançongiciel prive la Ville de Châteauguay de ses données",
+   "summary": "The Ryuk attack cut staff off from servers and email. The mayor said police, fire and water services were not affected.",
+   "summary_fr": "L’attaque au moyen de Ryuk a privé le personnel de ses serveurs et de ses courriels. Le maire a dit que la police, les incendies et l’eau n’étaient pas touchés.",
+   "sector": "Municipal",
+   "province": "QC",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/nouvelle/1657257/chateauguay-quebec-rancongiciel-randomware-pirate-pirates-piratage-hacking-informatique"
+    }
+   ],
+   "facts": {
+    "attack": "ransomware"
    }
   },
   {
@@ -26671,7 +27764,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/incransom"
     }
-   ]
+   ],
+   "related": "2025-08-25 Centre de services scolaire des Appalaches"
   },
   {
    "date": "2025-09-02",
@@ -37215,7 +38309,8 @@
      "name": "ransomware.live group page",
      "url": "https://www.ransomware.live/group/cactus"
     }
-   ]
+   ],
+   "related": "2023-08-08 Unimarketing"
   },
   {
    "date": "2023-09-08",
@@ -39966,7 +41061,8 @@
      "name": "ransomware.live",
      "url": "https://www.ransomware.live/group/lockbit2"
     }
-   ]
+   ],
+   "related": "2021-11-14 Ritchie Bros. Auctioneers"
   },
   {
    "date": "2021-12-10",
