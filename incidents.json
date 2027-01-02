@@ -1,10 +1,40 @@
 {
- "updated": "2027-01-01",
- "last_added": "2027-01-01T18:10:35-05:00",
+ "updated": "2027-01-02",
+ "last_added": "2027-01-02T06:16:25-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
  "incidents": [
+  {
+   "date": "2026-12-31",
+   "org": "Plaud",
+   "title": "Plaud says someone accessed customers' voice recordings and transcripts",
+   "title_fr": "Plaud dit que quelqu’un a accédé à des enregistrements vocaux et à des transcriptions de clients",
+   "summary": "The AI voice recorder maker found unusual activity in part of its cloud storage on Dec. 15; Canadians are among those affected, but it has not said how many customers are.",
+   "summary_fr": "Le fabricant d’enregistreurs vocaux à IA a découvert une activité inhabituelle dans une partie de son stockage infonuagique le 15 décembre; des Canadiens sont touchés, mais il n’a pas précisé le nombre de clients concernés.",
+   "sector": "Technology",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "iPhone in Canada",
+     "url": "https://www.iphoneincanada.ca/2027/01/01/plaud-data-breach-recordings-transcripts/"
+    },
+    {
+     "name": "Engadget",
+     "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/plaud-breach-recordings-transcripts-ai-summaries-accessed"
+    }
+   ],
+   "facts": {
+    "other": "voice recordings, transcripts and AI summaries",
+    "other_fr": "enregistrements vocaux, transcriptions et résumés produits par l’IA",
+    "attack": "unauthorized"
+   }
+  },
   {
    "date": "2026-12-31",
    "org": "University of Windsor",

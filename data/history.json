@@ -1,5 +1,6 @@
 {
  "incidents": {
+  "plaud-2026-12-31": {"key":"2026-12-31|Plaud|","title":"db0f1dee81ee","added":"2027-01-02","changed":"2027-01-02","hash":"d2bb6fdb7bbb"},
   "university-of-windsor-2026-12-31": {"key":"2026-12-31|University of Windsor|","title":"984e5bccea04","added":"2027-01-01","changed":"2027-01-01","hash":"c973f482c736"},
   "government-of-alberta-2026-12-31-update-2": {"key":"2026-12-31|Government of Alberta|","title":"569225885459","added":"2027-01-01","changed":"2027-01-01","hash":"69538232c9be"},
   "government-of-alberta-2026-12-31-update": {"key":"2026-12-31|Government of Alberta|","title":"eae5f02833a0","added":"2026-12-31","changed":"2026-12-31","hash":"730f9a5b72a9"},
