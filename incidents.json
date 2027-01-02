@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-02",
- "last_added": "2027-01-02T11:07:54-05:00",
+ "last_added": "2027-01-02T11:15:19-05:00",
  "contact_email": "canadiancyberincidents@gmail.com",
  "coverage_note": "Covers January 1, 2020 to today. Confirmed incidents come from news, regulators and organizations' own notices. Leak-site claims come from public trackers (mainly ransomware.live); trackers recorded few Canadian victims before 2023, so early years are under-counted, and some early claim dates are approximate. Anonymized 'Company #' claims are left out.",
  "coverage_note_fr": "Couvre la période du 1er janvier 2020 à aujourd’hui. Les incidents confirmés proviennent des médias, des organismes de réglementation et des avis des organisations. Les revendications proviennent de sites de suivi publics (surtout ransomware.live); ceux-ci ont recensé peu de victimes canadiennes avant 2023, si bien que les premières années sont sous-estimées et que certaines dates anciennes sont approximatives. Les revendications anonymisées de type « Company # » sont exclues.",
@@ -280,6 +280,28 @@
     }
    ],
    "same_as": "2026-12-21 Canadian Blood Services"
+  },
+  {
+   "date": "2026-12-27",
+   "org": "HaloPSA",
+   "title": "HaloPSA takes its hosted service offline, including in Canada, over a zero-day flaw",
+   "title_fr": "HaloPSA met son service hébergé hors ligne, y compris au Canada, en raison d’une faille du jour zéro",
+   "summary": "The IT service software was patched and back online Dec. 28. Halo says attackers exploited the flaw on some customer-run servers, but it has found no evidence of that on its hosted service.",
+   "summary_fr": "Le logiciel de services informatiques a été corrigé et remis en ligne le 28 décembre. Halo dit que des attaquants ont exploité la faille sur certains serveurs gérés par des clients, mais n’en a trouvé aucune preuve sur son service hébergé.",
+   "sector": "Technology",
+   "province": "",
+   "status": "affects",
+   "sources": [
+    {
+     "name": "Halo status page",
+     "url": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306"
+    },
+    {
+     "name": "Canadian Centre for Cyber Security",
+     "url": "https://www.cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308"
+    }
+   ],
+   "facts": {}
   },
   {
    "date": "2026-12-27",
